@@ -1980,3 +1980,48 @@
   beach_underwater: null
   beach_sand: 4
   beach_waves: "なし"
+- name: ベリトゥン島
+  en_name: "Belitung, Indonesia"
+  slug: belitung-guide
+  country: インドネシア
+  country_slug: indonesia
+  description: "花崗岩の巨岩が転がる白砂のビーチが続く島。ジャカルタから国内線で向かう、アイランドホッピングが定番のまだ観光客の少ない離島。"
+  lat: -2.7410
+  lng: 107.6425
+  flight_min: 55000
+  flight_max: 180000
+  flight_min_kansai: 75000
+  flight_max_kansai: 195000
+  hotel_min: 3000
+  hotel_max: 25000
+  transport_min: 5000
+  transport_max: 15000
+  food_min: 2000
+  food_max: 6000
+  yasu_hotel: 3000
+  yasu_transport: 6000
+  yasu_food: 2500
+  yuru_hotel: 8000
+  yuru_transport: 8000
+  yuru_food: 4000
+  ragu_hotel: 22000
+  ragu_transport: 12000
+  ragu_food: 6000
+  flight_hours: "約10〜12時間（ジャカルタ経由、国内線乗継含む）"
+  recommended_nights: "4〜5泊"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Tanjung_Tinggi_Beach%2C_Belitung.jpg/960px-Tanjung_Tinggi_Beach%2C_Belitung.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Tanjung_Tinggi_Beach,_Belitung.jpg"
+  suited_for: [couple, solo, friends]
+  best_months: [5, 6, 9]
+  budget_tags:
+    yasu: [TR02, TR05]
+    yuru: [TR03, TR04, SC03]
+    ragu: [TR03, TR04, SC03, HT03]
+  url: /2026/11/29/belitung-guide/
+  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 1, activity: 4 }
+  beach_name: "パンタイ・タンジュンティンギ"
+  beach_visibility: 4
+  beach_underwater: 4
+  beach_sand: 5
+  beach_waves: "なし"

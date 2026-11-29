@@ -1,4 +1,16 @@
 # 記事ごとの「おすすめ持ち物」掲載設定（商品本体の情報はproducts.ymlを参照、IDで紐付け）
+belitung-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "巨岩の上やボートの乗り降りはこれ一足で"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "アイランドホッピングのボートでの撮影に"
+      status: active
+
 koh-larn-guide:
   heading: "持っていくと便利なもの"
   items:

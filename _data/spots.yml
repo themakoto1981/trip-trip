@@ -2493,3 +2493,44 @@ belitung-guide:
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268"
     image: "https://pix8.agoda.net/hotelImages/13754268/0/9c00b918a2fdac82bd5e733c8f11fa68.jpeg?va=1&ce=3&s=1024x768"
 
+bintan-guide:
+  - name: ラゴイ湾ビーチ
+    lat: 1.1701
+    lng: 104.3784
+    desc: 北部リゾートエリアに広がる白砂のビーチ。海水浴やマリンアクティビティの拠点
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bintan_north_beach.jpg/960px-Bintan_north_beach.jpg"
+    category: beach
+    tags: ["ビーチ", "リゾート"]
+  - name: ビンタン・ラグーン・ビーチ
+    lat: 1.1914
+    lng: 104.4241
+    desc: 港に近いリゾートのビーチ。フェリー到着後すぐにビーチへ行ける
+    category: beach
+    tags: ["ビーチ"]
+  - name: テルク・ブルンバン
+    lat: 1.1876
+    lng: 104.3412
+    desc: 高級ヴィラリゾートが面する静かなビーチ
+    category: beach
+    tags: ["ビーチ", "リゾート"]
+  - name: "Mayang Sari Beach Resort"
+    lat: 1.1801
+    lng: 104.3576
+    desc: "やす旅向け、ラゴイ地区のビーチ沿いリゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D69562"
+  - name: "Bintan Lagoon Resort"
+    lat: 1.1914
+    lng: 104.4241
+    desc: "ゆる旅向け、ビーチ沿いの大型リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D515536"
+  - name: "Banyan Tree Bintan"
+    lat: 1.1876
+    lng: 104.3412
+    desc: "らぐ旅向け、ヴィラ型の高級リゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3888"

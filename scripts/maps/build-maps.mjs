@@ -427,7 +427,7 @@ function renderIsland(dest, osm, W, H, { frame = true, scale = 1, bounds: forced
 const P = {
   bkk: ["バンコク", 100.75, 13.69], kul: ["クアラルンプール", 101.71, 2.74], mnl: ["マニラ", 121.02, 14.51],
   sgn: ["ホーチミン", 106.66, 10.82], cgk: ["ジャカルタ", 106.66, -6.13], ceb: ["セブ", 123.98, 10.31],
-  dps: ["デンパサール", 115.17, -8.75],
+  dps: ["デンパサール", 115.17, -8.75], sin: ["シンガポール", 103.99, 1.36],
 };
 const L = (pt, by, label, note) => [...pt, by, label, note];
 const D = (by, label, note) => [null, null, null, by, label, note];
@@ -440,6 +440,7 @@ const INTL_CGK = "国際線 直行 約8時間"; // pulau-pari-guide（ANA直行�
 const INTL_KUL = "国際線 直行 約7〜8時間"; // 記事に記載なし。成田→KL直行の時刻表（7時間15分〜7時間40分）をWebSearchで確認、2026-11-20
 const ROUTES = {
   "bali-guide": { from: "成田", legs: [D("air", "国際線 直行 約7〜8時間")], altFrom: ["羽田", "関西"], altMain: { via: P.kul, label: "クアラルンプール", note: "ここで乗継 約12〜14時間", inLabel: "国際線 約7時間", outLabel: "国際線 約3時間" } },
+  "bintan-guide": { local: "港→ラゴイ地区：車 約15分", from: "成田・羽田・関西", legs: [L(P.sin, "air", "国際線 直行 約7時間"), D("boat", "高速フェリー 約1時間")] },
   "belitung-guide": { local: "空港→タンジュンクラヤン：車 約30〜40分", from: "成田", legs: [L(P.cgk, "air", "国際線 直行 約7時間50分"), D("air", "国内線 約1時間10分")], altFrom: ["関西"], altMain: { via: P.kul, label: "クアラルンプール", note: "ここで乗継", inLabel: "国際線 約7時間", outLabel: "国際線 約2時間10分" } },
   "cebu-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間")] },
   "danang-hoian-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間40分")] },

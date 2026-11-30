@@ -2025,3 +2025,46 @@
   beach_underwater: 4
   beach_sand: 5
   beach_waves: "なし"
+- name: ビンタン島
+  en_name: "Bintan, Indonesia"
+  slug: bintan-guide
+  country: インドネシア
+  country_slug: indonesia
+  description: "シンガポールから高速フェリーで約1時間。白砂のビーチに大型リゾートが並ぶ、移動がラクなリゾートアイランド。"
+  lat: 1.1914
+  lng: 104.4241
+  flight_min: 45000
+  flight_max: 130000
+  flight_min_kansai: 50000
+  flight_max_kansai: 135000
+  hotel_min: 8000
+  hotel_max: 40000
+  transport_min: 8000
+  transport_max: 14000
+  food_min: 3000
+  food_max: 9000
+  yasu_hotel: 9000
+  yasu_transport: 9000
+  yasu_food: 3500
+  yuru_hotel: 15000
+  yuru_transport: 10000
+  yuru_food: 5000
+  ragu_hotel: 35000
+  ragu_transport: 12000
+  ragu_food: 8000
+  flight_hours: "約8〜9時間（シンガポール経由、フェリー約1時間含む）"
+  recommended_nights: "5泊以上"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bintan_north_beach.jpg/960px-Bintan_north_beach.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Bintan_north_beach.jpg"
+  suited_for: [couple, family, friends]
+  best_months: [4, 5, 6, 7]
+  budget_tags:
+    yasu: [TR02, SC03]
+    yuru: [TR03, TR06, HT03]
+    ragu: [TR03, TR06, HT03]
+  url: /2026/11/30/bintan-guide/
+  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  beach_name: "ラゴイ湾ビーチ"
+  beach_visibility: 3
+  beach_underwater: 2

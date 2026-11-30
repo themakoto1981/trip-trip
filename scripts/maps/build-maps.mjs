@@ -646,7 +646,14 @@ function renderRoute(dest, countries, osm, sp = false) {
   let labelSvg = "";
   let prev = jp;
   const mainArcs = [];
-  const mainBoxes = [[jb.x - 6, jb.y - 6, jb.x + jb.w + 6, jb.y + jb.h + 6]];
+  // タイトル枠（地図左上）のジオメトリ。経路ラベル・ピン等の衝突回避に使うため、
+  // 実際の描画（下のg id="title"）より先にここで計算しておく
+  const extra = [...(route.local ? wrapJa(`着いてから　${route.local}`, sp ? 30 : 46) : []), ...(route.alt ? wrapJa(`※${route.alt}`, sp ? 30 : 46) : [])];
+  const nameSize = sp ? 30 : 26, sumSize = sp ? 18 : 14, extraSize = sp ? 17 : 13.5, extraStep = sp ? 26 : 20;
+  const tx0 = sp ? 20 : 24, ty0 = sp ? 20 : 24, nameOff = sp ? 50 : 38, sumOff = sp ? 86 : 66, extraOff = sp ? 114 : 88;
+  const tw = Math.max(sp ? 380 : 330, textW(summary, sumSize) + 40, ...extra.map((t) => textW(t, extraSize) + (sp ? 50 : 60)));
+  const th = (sp ? 110 : 84) + extra.length * extraStep;
+  const mainBoxes = [[jb.x - 6, jb.y - 6, jb.x + jb.w + 6, jb.y + jb.h + 6], [tx0 - 6, ty0 - 6, tx0 + tw + 6, ty0 + th + 6]];
   for (const { b } of altBoxes) mainBoxes.push([b.x - 6, b.y - 6, b.x + b.w + 6, b.y + b.h + 6]);
   mainLegs.forEach((l, i) => {
     const to = proj([l[1], l[2]]);
@@ -860,11 +867,6 @@ function renderRoute(dest, countries, osm, sp = false) {
     `<svg x="0" y="${headH}" width="${IW}" height="${MAPH}" viewBox="0 0 ${IW} ${MAPH}" overflow="hidden">${island.body}</svg></g>`;
   g += m;
   g += insetSvg;
-  const extra = [...(route.local ? wrapJa(`着いてから　${route.local}`, sp ? 30 : 46) : []), ...(route.alt ? wrapJa(`※${route.alt}`, sp ? 30 : 46) : [])];
-  const nameSize = sp ? 30 : 26, sumSize = sp ? 18 : 14, extraSize = sp ? 17 : 13.5, extraStep = sp ? 26 : 20;
-  const tx0 = sp ? 20 : 24, ty0 = sp ? 20 : 24, nameOff = sp ? 50 : 38, sumOff = sp ? 86 : 66, extraOff = sp ? 114 : 88;
-  const tw = Math.max(sp ? 380 : 330, textW(summary, sumSize) + 40, ...extra.map((t) => textW(t, extraSize) + (sp ? 50 : 60)));
-  const th = (sp ? 110 : 84) + extra.length * extraStep;
   g += `<g id="title"><rect x="${tx0}" y="${ty0}" width="${fmt(tw)}" height="${th}" rx="4" fill="#fff" fill-opacity="0.95"/>` +
     text(tx0 + 20, ty0 + nameOff, `${shortName}への行き方`, { size: nameSize, fill: C.cityText, weight: 700, anchor: "start" }) +
     text(tx0 + 20, ty0 + sumOff, summary, { size: sumSize, fill: C.cityText, weight: 400, anchor: "start" }) +

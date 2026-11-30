@@ -14,7 +14,7 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 
 日本からベリトゥン島への直行便はなく、**ジャカルタ乗継**が基本です。成田からはJALがジャカルタへ直行便を運航（約7時間50分）。関西発の直行便はなく、クアラルンプール経由が基本です。ジャカルタ（スカルノハッタ国際空港）からはベリトゥン島のタンジュンパンダン空港（TJQ）まで国内線で約1時間10分、空港からタンジュンクラヤン方面のビーチエリアまでは車で約30〜40分です。
 
-- **国内線**：ジャカルタ⇔タンジュンパンダンはCitilink・スーパーエアジェット・ガルーダ・インドネシア航空などが1日十数便運航、時刻は日によって異なります<br><a class="schedule-tag" href="https://12go.asia/en/flights/jakarta/belitung?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
+- **国内線**：ジャカルタ⇔タンジュンパンダンはCitilink・スーパーエアジェット・スリウィジャヤ航空などが1日数便運航、時刻は日によって異なります<br><a class="schedule-tag" href="https://12go.asia/en/flights/jakarta/belitung?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
 - **ビザ**：到着ビザ（VOA）が必要（空港で取得、30日以内の滞在で約50万ルピア）。
 - **島内の移動**：タンジュンクラヤンを拠点に、ビーチ巡りは車チャーターかレンタルバイクが基本。離島へは桟橋から小型ボートをチャーターします。
 
@@ -40,22 +40,22 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 **狙い目は5〜6月と9月**。乾季で海が穏やかになり、離島へのボートツアーも欠航しにくい時期です。
 
 ## 予算の目安
-ジャカルタ乗継で向かうため、**5泊6日**が目安です（やす旅は成田発に限り、帰りの便がうまく同日中に羽田へ戻れるため4泊5日で収まります。やす旅・関西発は5泊6日です）。
+ジャカルタ乗継で向かうため、**5泊6日**が目安です（やす旅はクアラルンプールで1泊を挟みます）。
 
 - **やす旅**：LCCでクアラルンプール・ジャカルタ経由｜タンジュンパンダンの街なかホテルを拠点に身軽に周遊｜移動費を抑えてビーチを満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：JALでジャカルタへ直行｜タンジュンクラヤンのビーチフロントリゾートに連泊｜アイランドホッピングを満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：JALでジャカルタへ直行｜プライベートビーチを持つ高級リゾート｜専用ボートで離島を優雅に満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・クアラルンプール＆ジャカルタ経由・4泊5日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け／LCC利用・クアラルンプール＆ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（機内泊）**
-- 23:50　羽田発（AirAsia X D7523、クアラルンプール行き、約7時間20分）
+- 23:55　羽田発（AirAsia X D7523、クアラルンプール行き、約7時間55分）
 
 **2日目（タンジュンパンダン泊）**
-- 06:10　クアラルンプール着。乗継エリアで待機
-- 10:50　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間10分）
-- 12:00　ジャカルタ（スカルノハッタ国際空港）着。国内線ターミナルへ移動
-- 14:00　ジャカルタ発（スーパーエアジェットなど、タンジュンパンダン行き、約1時間5分）
+- 06:50　クアラルンプール着。乗継エリアで待機
+- 11:30　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間10分）
+- 12:40　ジャカルタ（スカルノハッタ国際空港）着。国内線ターミナルへ移動
+- 14:00　ジャカルタ発（スーパーエアジェット、タンジュンパンダン行き、約1時間5分）
 - 15:05　タンジュンパンダン着。車でタンジュンクラヤン方面へ（約30分）
 - 16:00頃　[ラ ルシア ブティック ホテル バイ プラサンティ](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585)にチェックイン（タンジュンパンダン中心部、コスパの良いブティックホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/4984585/0/caf451fe1a156b47d2d8f0605c0f2d3c.jpeg?va=1&ce=3&s=1024x768" alt="ラ ルシア ブティック ホテル バイ プラサンティ" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -73,20 +73,25 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
 - 16:00頃　タンジュンクラヤンに帰着
 
-**5日目（帰国日）**
+**5日目（クアラルンプール泊）**
 - 07:50　タンジュンパンダン発（スリウィジャヤ航空、ジャカルタ行き、約1時間）
 - 08:50　ジャカルタ着。乗継エリアで待機
-- 11:00　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
-- 13:10　クアラルンプール着
-- 15:30　クアラルンプール発（AirAsia X、羽田行き、約7時間）
-- 23:30　羽田着
+- 11:40　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
+- 14:50　クアラルンプール着
+- 16:00頃　[Tune Hotel KLIA-KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)にチェックイン（空港直結、翌朝の便に便利）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/621161/0/0abc93ce9a5295eb45cd16d5d787799a.jpeg?va=1&ce=2&s=1024x768" alt="Tune Hotel KLIA-KLIA2" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**6日目（帰国日）**
+- 12:00頃　チェックアウト
+- 14:45　クアラルンプール発（AirAsia X、羽田行き、約6時間55分）
+- 22:40　羽田着
 
 ## おすすめ旅程（やす旅向け・関西発／LCC利用・クアラルンプール＆ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ泊）**
 - 10:55　関空発（AirAsia X D7533、約7時間）
 - 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約1時間20分）
+- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
 - 20:20　ジャカルタ着
 - 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（空港から無料シャトルあり、翌朝の国内線に備えて前泊）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -111,15 +116,14 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 - 16:00頃　タンジュンクラヤンに帰着
 
 **5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、空港へ（約30分）
+- 06:00頃　チェックアウトし、空港へ（約30分）
+- 07:50　タンジュンパンダン発（スリウィジャヤ航空、ジャカルタ行き、約1時間）
+- 08:50　ジャカルタ着。乗継エリアで待機
+- 11:40　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
+- 14:50　クアラルンプール着（半日クアラルンプール市内観光も可能）
+- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
 
 **6日目（帰国日）**
-- 07:50　タンジュンパンダン発（スリウィジャヤ航空、ジャカルタ行き、約1時間）
-- 08:50　ジャカルタ着
-- 11:00　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
-- 13:10　クアラルンプール着（半日クアラルンプール市内観光も可能）
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
 - 09:45　関空着
 
 ## おすすめ旅程（ゆる旅向け／JAL直行・ジャカルタ経由・5泊6日（うち機内1泊）の例）
@@ -167,7 +171,7 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 **1日目（ジャカルタ泊）**
 - 10:55　関空発（AirAsia X D7533、約7時間）
 - 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約1時間20分）
+- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
 - 20:20　ジャカルタ着
 - 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備えて前泊）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -196,8 +200,8 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 - 12:30頃　チェックアウトし、空港へ（約30分）
 - 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
 - 15:35　ジャカルタ着。乗継エリアで待機
-- 19:00　ジャカルタ発（AirAsia、クアラルンプール行き、約1時間20分）
-- 20:20　クアラルンプール着（乗継時間が長めのため、空港内のラウンジやレストランで過ごす）
+- 18:55　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間5分）
+- 22:00　クアラルンプール着（乗継時間が長めのため、空港内のラウンジやレストランで過ごす）
 - 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
 
 **6日目（帰国日）**
@@ -248,7 +252,7 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 **1日目（ジャカルタ泊）**
 - 10:55　関空発（AirAsia X D7533、約7時間）
 - 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約1時間20分）
+- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
 - 20:20　ジャカルタ着
 - 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備え、空港近くで1泊）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -278,8 +282,8 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 - 12:30頃　チェックアウトし、専用車で空港へ（約30分）
 - 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
 - 15:35　ジャカルタ着。乗継エリアで待機
-- 19:00　ジャカルタ発（AirAsia、クアラルンプール行き、約1時間20分）
-- 20:20　クアラルンプール着（乗継時間が長めのため、空港内のラウンジで過ごす）
+- 18:55　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間5分）
+- 22:00　クアラルンプール着（乗継時間が長めのため、空港内のラウンジで過ごす）
 - 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
 
 **6日目（帰国日）**

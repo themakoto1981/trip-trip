@@ -593,11 +593,11 @@ function renderRoute(dest, countries, osm, sp = false) {
       text(x, y + (sub ? -size * 0.2 : size * 0.36), label, { size, fill: "#fff", weight: 700 }) +
       (sub ? text(x, y + size * 0.95, sub, { size: size * 0.72, fill: "#fff", weight: 400 }) : "");
   };
-  const stopMark = (x, y, name, note, size, side = "r") => {
-    const g0 = size * 0.65;
+  const stopMark = (x, y, name, note, size, side = "r", gm = 1) => {
+    const g0 = size * 0.65 * gm;
     const pos = {
       r: [g0, size * 0.36, "start"], l: [-g0, size * 0.36, "end"],
-      t: [0, -size * (note ? 1.6 : 0.8), "middle"], b: [0, size * 1.45, "middle"],
+      t: [0, -size * (note ? 1.6 : 0.8) * gm, "middle"], b: [0, size * 1.45 * gm, "middle"],
     }[side];
     return `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="${size * 0.36}" fill="${C.route}" stroke="#fff" stroke-width="${size * 0.085}"/>` +
       text(x + pos[0], y + pos[1], name, { size, fill: C.cityText, weight: 700, anchor: pos[2], halo: "rgba(255,255,255,0.85)" }) +
@@ -682,28 +682,55 @@ function renderRoute(dest, countries, osm, sp = false) {
   // 経由地どうしが地図上で近いと、優先方向（画面端を避けるだけの左右判定）だけでは
   // 別の経由地のラベルと重なったり画面外にはみ出したりすることがあるので、
   // 上下左右の4方向から、画面内に収まり他のラベルとも重ならないものを探す
-  const placeMainStop = (x, y, label, note, size) => {
+  const placeMainStop = (x, y, label, note, size, neighbors = [], otherPointBoxes = []) => {
     const tw = Math.max(textW(label, size), note ? textW(note, size * 0.72) : 0), g0 = size * 0.65;
     const hhBottom = size * (note ? 1.6 : 0.5), hhTop = size * (note ? 1.9 : 1.1);
-    const boxFor = (sd) => sd === "r" ? [x + g0, y - size * 0.7, x + g0 + tw, y + hhBottom]
-      : sd === "l" ? [x - g0 - tw, y - size * 0.7, x - g0, y + hhBottom]
-      : sd === "t" ? [x - tw / 2, y - g0 - hhTop, x + tw / 2, y - g0]
-      : [x - tw / 2, y + g0, x + tw / 2, y + g0 + hhTop];
+    const boxFor = (sd, gm = 1) => {
+      const g = g0 * gm;
+      return sd === "r" ? [x + g, y - size * 0.7, x + g + tw, y + hhBottom]
+        : sd === "l" ? [x - g - tw, y - size * 0.7, x - g, y + hhBottom]
+        : sd === "t" ? [x - tw / 2, y - g - hhTop, x + tw / 2, y - g]
+        : [x - tw / 2, y + g, x + tw / 2, y + g + hhTop];
+    };
     const within = (B) => B[0] > 4 && B[1] > 4 && B[2] < MW - 4 && B[3] < MH - 4;
-    const overlapsMain = (B) => mainBoxes.some((Q) => B[0] < Q[2] && B[2] > Q[0] && B[1] < Q[3] && B[3] > Q[1]);
-    const prefSide = x + size + tw > MW - 8 ? "l" : "r";
+    // pad: 数ピクセルの余白込みで衝突判定する。隙間なくギリギリ隣接するだけの配置
+    // （数学的には重ならなくても、見た目には2つのラベルがくっついて見える）を避けるため
+    const pad = size * 0.3;
+    const overlapsMain = (B) => [...mainBoxes, ...otherPointBoxes].some((Q) => B[0] < Q[2] + pad && B[2] > Q[0] - pad && B[1] < Q[3] + pad && B[3] > Q[1] - pad);
+    const edgePref = x + size + tw > MW - 8 ? "l" : "r";
+    // 近くの地点（前後の経由地）がある場合は、そちらとは反対側を優先する
+    // （経由地どうしが近いと、お互いのラベルに向かって伸びて重なりやすいため）
+    let vx = 0, vy = 0;
+    for (const q of neighbors) { const d = Math.hypot(q[0] - x, q[1] - y) || 1; vx += (q[0] - x) / d; vy += (q[1] - y) / d; }
+    const prefSide = neighbors.length ? (Math.abs(vx) > Math.abs(vy) ? (vx > 0 ? "l" : "r") : (vy > 0 ? "t" : "b")) : edgePref;
     const order = [prefSide, prefSide === "r" ? "l" : "r", "b", "t"];
     let side = order.find((sd) => within(boxFor(sd)) && !overlapsMain(boxFor(sd)));
-    if (!side) side = order.find((sd) => within(boxFor(sd))) || prefSide;
-    m += stopMark(x, y, label, note, size, side);
+    let gm = 1;
+    // 通常の距離で4方向とも既存ラベルと衝突する場合（地点同士が近すぎる場合）は、
+    // 少しずつ離して再探索する。諦めて重ねたまま描かない
+    if (!side) {
+      outer: for (const g of [1.8, 2.6, 3.4, 4.2, 5]) {
+        for (const sd of order) {
+          if (within(boxFor(sd, g)) && !overlapsMain(boxFor(sd, g))) { side = sd; gm = g; break outer; }
+        }
+      }
+    }
+    if (!side) { side = order.find((sd) => within(boxFor(sd))) || prefSide; gm = 1; }
+    m += stopMark(x, y, label, note, size, side, gm);
     mainBoxes.push([x - size * 0.5, y - size * 0.5, x + size * 0.5, y + size * 0.5]);
-    mainBoxes.push(boxFor(side));
+    mainBoxes.push(boxFor(side, gm));
   };
+  // 経由地どうしのラベルを置く前に、各経由地の座標（点そのもの）を把握しておく。
+  // ラベルを置く際、自分以外の経由地の「周辺」も避けるようにする（そうしないと、
+  // 先に処理された地点のラベルが、まだ処理されていない次の地点の真上まで伸びてしまう）
+  const stopProj = mainLegs.map((l, i) => (i === legs.length - 1 ? null : proj([l[1], l[2]])));
   mainLegs.forEach((l, i) => {
     if (i === legs.length - 1) return;
-    const [x, y] = proj([l[1], l[2]]);
+    const [x, y] = stopProj[i];
     const nt = hasLocal && i === lastAir ? null : l[5];
-    placeMainStop(x, y, l[0], nt, K.stop);
+    const neighbors = [stopProj[i - 1], stopProj[i + 1]].filter(Boolean);
+    const otherPointBoxes = stopProj.filter((p, j) => p && j !== i).map((p) => [p[0] - K.stop * 0.9, p[1] - K.stop * 0.9, p[0] + K.stop * 0.9, p[1] + K.stop * 0.9]);
+    placeMainStop(x, y, l[0], nt, K.stop, neighbors, otherPointBoxes);
   });
   // 出発空港によって経由地が変わる行き先（例：バリ島は羽田・関西発だとKL乗継）は、
   // それぞれの出発地からの線を経由地点に集約し、その先は1本の線で目的地まで描く

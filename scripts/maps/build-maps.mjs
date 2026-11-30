@@ -422,7 +422,8 @@ function renderIsland(dest, osm, W, H, { frame = true, scale = 1, bounds: forced
 // from : 日本側の出発空港の表記
 // legs : [到着地点名, lng, lat, 手段, ラベル, メモ]  最後の要素は行き先（地点名・座標は null で destinations.yml の値を使う）
 //        手段: air=飛行機（実線） / car=車・バス（破線） / boat=船（点線）
-// alt  : 別ルートの注記。altFrom があれば拡大図に細い点線で描く
+// alt  : 別ルートの注記。altFromPoint（[地名, lng, lat]）があれば拡大図に細い点線で描く
+//        （dualOrigin用の altFrom＝出発地名の配列とは別物。混同しないこと）
 // local: 着いてからの現地移動（空港→ホテルなど）。記事に所要時間が書いてあるものだけ
 const P = {
   bkk: ["バンコク", 100.75, 13.69], kul: ["クアラルンプール", 101.71, 2.74], mnl: ["マニラ", 121.02, 14.51],
@@ -447,7 +448,7 @@ const ROUTES = {
   "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL), L(["カティクラン空港", 121.95, 11.93], "air", "国内線"), D("boat", "車＋船 合わせて1〜2時間")] },
   "phuket-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("air", "国内線 約1時間20分")] },
   "langkawi-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約1時間15分")], alt: "ペナン島から高速フェリーの別ルートあり" },
-  "koh-lipe-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["ハジャイ", 100.39, 6.93], "air", "国内線 約1時間半", "ここで1泊"), L(["パクバラ桟橋", 99.73, 6.86], "car", "車"), D("boat", "スピードボート 約1時間30分", "最終便 13:30頃")], alt: "ランカウイ島（マレーシア）からフェリーの別ルートあり", altFrom: ["ランカウイ島", 99.85, 6.30] },
+  "koh-lipe-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["ハジャイ", 100.39, 6.93], "air", "国内線 約1時間半", "ここで1泊"), L(["パクバラ桟橋", 99.73, 6.86], "car", "車"), D("boat", "スピードボート 約1時間30分", "最終便 13:30頃")], alt: "ランカウイ島（マレーシア）からフェリーの別ルートあり", altFromPoint: ["ランカウイ島", 99.85, 6.30] },
   "redang-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), L(["クアラトレンガヌ", 103.10, 5.38], "air", "国内線 約1時間"), D("boat", "車 約30分＋フェリー 約1時間")] },
   "koh-phiphi-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間半"), D("boat", "フェリー 約1.5〜2時間")], alt: "クラビ経由（フェリー同程度）の別ルートあり" },
   "koh-chang-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["トラート", 102.32, 12.27], "air", "国内線"), D("boat", "車＋フェリー")], alt: "バンコクの空港から直行バスの別ルートあり" },
@@ -502,8 +503,8 @@ function wrapJa(str, max) {
     }
     if (cut < 0) {
       cut = end;
-      // 「1時間15分」「1〜1.5時間」のような数字表現の途中では切らない
-      const num = /[0-9.〜~時間分]/;
+      // 「1時間15分」「1〜1.5時間」「KL」「D7523」のような数字・英字表現の途中では切らない
+      const num = /[0-9A-Za-z.〜~時間分]/;
       while (cut > 1 && num.test(rest[cut - 1]) && num.test(rest[cut])) cut--;
     }
     while (cut < rest.length && "）、。".includes(rest[cut])) cut++;
@@ -639,8 +640,12 @@ function renderRoute(dest, countries, osm, sp = false) {
     ? (sp ? { w: 0, h: 50, y: altY, t: 24 } : { w: 0, h: 42, y: altY, t: 16 })
     : (sp ? { w: 0, h: 74, y: 14, t: 26, f: 19 } : { w: 0, h: 62, y: 24, t: 20, f: 14 });
   const label1 = dualOrigin ? `${route.from}から` : null;
-  jb.w = (dualOrigin ? textW(label1, jb.t) : Math.max(textW("日本から", jb.t), textW(route.from, jb.f))) + 36;
+  // 単一出発地（dualOriginでない）でfromの表記が長いと、バッジが際限なく広がって
+  // タイトル枠と重なるので、折り返して幅を頭打ちにする（高さ方向に逃がす）
+  const fromLines = dualOrigin ? null : wrapJa(route.from, sp ? 8 : 10);
+  jb.w = (dualOrigin ? textW(label1, jb.t) : Math.max(textW("日本から", jb.t), ...fromLines.map((t) => textW(t, jb.f)))) + 36;
   jb.x = MW - jb.w - (sp ? 14 : 24);
+  if (!dualOrigin && fromLines.length > 1) jb.h += (fromLines.length - 1) * jb.f * 1.35;
   const jp = [jb.x + 14, jb.y + jb.h];
   let routeSvg = `<g id="routes" fill="none" stroke="${C.route}" stroke-linecap="round">`;
   let labelSvg = "";
@@ -668,7 +673,7 @@ function renderRoute(dest, countries, osm, sp = false) {
     (dualOrigin
       ? text(jb.x + 18, jb.y + jb.h / 2 + jb.t * 0.32, label1, { size: jb.t, fill: C.cityText, weight: 700, anchor: "start" })
       : text(jb.x + 18, jb.y + jb.t * 1.15, "日本から", { size: jb.t, fill: C.cityText, weight: 700, anchor: "start" }) +
-        text(jb.x + 18, jb.y + jb.t * 1.15 + jb.f * 1.35, route.from, { size: jb.f, fill: C.cityText, weight: 500, anchor: "start" })
+        fromLines.map((t, i) => text(jb.x + 18, jb.y + jb.t * 1.15 + jb.f * 1.35 * (i + 1), t, { size: jb.f, fill: C.cityText, weight: 500, anchor: "start" })).join("")
     ) + `</g>`;
   const altBadges = altBoxes.map(({ b, label }, i) =>
     `<g id="from-alt-${i}"><rect x="${fmt(b.x)}" y="${b.y}" width="${fmt(b.w)}" height="${fmt(b.h)}" rx="4" fill="#fff" fill-opacity="0.96" stroke="${C.route}" stroke-width="1.5" stroke-dasharray="4 3"/>` +
@@ -721,10 +726,13 @@ function renderRoute(dest, countries, osm, sp = false) {
   const ib = islandBounds(dest, osm, IW / MAPH).bounds;
   let insetBounds = ib;
   const insetPts = [...(insetStart ? [insetStart] : []), ...localLegs].map((l) => [l[1], l[2]]);
-  if (route.altFrom) insetPts.push([route.altFrom[1], route.altFrom[2]]);
+  if (route.altFromPoint) insetPts.push([route.altFromPoint[1], route.altFromPoint[2]]);
   if (hasLocal) {
-    let iw = Math.min(ib.west, ...insetPts.map((p) => p[0])), ie = Math.max(ib.east, ...insetPts.map((p) => p[0]));
-    let is = Math.min(ib.south, ...insetPts.map((p) => p[1])), inn = Math.max(ib.north, ...insetPts.map((p) => p[1]));
+    // 現地の区間（空港〜ビーチ等）だけにズームする。islandBounds()の外枠（ib、主役の島全体を
+    // 見せるための広い範囲）は混ぜない：混ぜると、区間が狭い範囲に収まる場合でも
+    // 島全体ぶんの余白が残ってしまう（例：クラビ空港〜ライレイビーチの左側に広い空白ができる）
+    let iw = Math.min(...insetPts.map((p) => p[0])), ie = Math.max(...insetPts.map((p) => p[0]));
+    let is = Math.min(...insetPts.map((p) => p[1])), inn = Math.max(...insetPts.map((p) => p[1]));
     const pw = (ie - iw) * 0.22 + 0.03, ph = (inn - is) * 0.2 + 0.03;
     insetBounds = { west: iw - pw, east: ie + pw, south: is - ph, north: inn + ph * (sp ? 1.3 : 1.5) };
   }
@@ -733,11 +741,11 @@ function renderRoute(dest, countries, osm, sp = false) {
     frame: true, scale: sp ? 1.7 : 1.1, bounds: insetBounds, noTitle: true,
     overlay: (ip) => {
       let o = "";
-      if (route.altFrom) {
-        const a = arc(ip([route.altFrom[1], route.altFrom[2]]), ip([dest.lng, dest.lat]), 0.15);
+      if (route.altFromPoint) {
+        const a = arc(ip([route.altFromPoint[1], route.altFromPoint[2]]), ip([dest.lng, dest.lat]), 0.15);
         o += `<path d="${a.d}" fill="none" stroke="${C.route}" stroke-opacity="0.55" stroke-width="${K.lwIn * 0.8}" stroke-dasharray="${sp ? "1 10" : "2 6"}" stroke-linecap="round"/>`;
-        const [x, y] = ip([route.altFrom[1], route.altFrom[2]]);
-        o += text(x, y + K.alt * 1.7, route.altFrom[0] + "（別ルート）", { size: K.alt, fill: C.cityText, weight: 500, halo: "rgba(255,255,255,0.9)" });
+        const [x, y] = ip([route.altFromPoint[1], route.altFromPoint[2]]);
+        o += text(x, y + K.alt * 1.7, route.altFromPoint[0] + "（別ルート）", { size: K.alt, fill: C.cityText, weight: 500, halo: "rgba(255,255,255,0.9)" });
       }
       // ---- ラベル配置（重なりを避ける）：地点の点 → 地名 → 区間ラベル の順に置く
       let lbl = "", stops = "";

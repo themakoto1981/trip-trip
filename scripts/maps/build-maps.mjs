@@ -440,6 +440,7 @@ const INTL_CGK = "国際線 直行 約8時間"; // pulau-pari-guide（ANA直行�
 const INTL_KUL = "国際線 直行 約7〜8時間"; // 記事に記載なし。成田→KL直行の時刻表（7時間15分〜7時間40分）をWebSearchで確認、2026-11-20
 const ROUTES = {
   "bali-guide": { from: "成田", legs: [D("air", "国際線 直行 約7〜8時間")], altFrom: ["羽田", "関西"], altMain: { via: P.kul, label: "クアラルンプール", note: "ここで乗継 約12〜14時間", inLabel: "国際線 約7時間", outLabel: "国際線 約3時間" } },
+  "belitung-guide": { local: "空港→タンジュンクラヤン：車 約30〜40分", from: "成田", legs: [L(P.cgk, "air", "国際線 直行 約7時間50分"), D("air", "国内線 約1時間10分")], altFrom: ["関西"], altMain: { via: P.kul, label: "クアラルンプール", note: "ここで乗継", inLabel: "国際線 約7時間", outLabel: "国際線 約2時間10分" } },
   "cebu-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間")] },
   "danang-hoian-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間40分")] },
   "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL), L(["カティクラン空港", 121.95, 11.93], "air", "国内線"), D("boat", "車＋船 合わせて1〜2時間")] },

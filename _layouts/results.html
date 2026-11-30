@@ -52,6 +52,9 @@ layout: default
   .mini-season.warn { color: #B54A32; }
   .search-summary { color: var(--sb-brown-soft); margin-bottom: 1.25rem; }
   .back-link { display: inline-block; margin-top: 1.5rem; }
+  .result-reasons { list-style: none; padding: 0; margin: 0.3rem 0 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
+  .result-reasons li { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
+  .result-reasons li::before { content: "✓ "; color: var(--sb-green); }
   .cost-breakdown { list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--sb-brown-soft); line-height: 1.7; }
   .beach-rating-box { background: #fff; border: 1px solid var(--sb-border); border-radius: 12px; padding: 0.85rem 1rem; margin: 0.4rem 0 0.6rem; }
   .beach-rating-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
@@ -85,6 +88,7 @@ layout: default
 <ul id="result-list"></ul>
 <a class="back-link" id="back-link" href="{{ '/' | relative_url }}">← 条件を変更する</a>
 
+<script src="{{ '/assets/js/recommendation-reasons.js' | relative_url }}"></script>
 <script>
   var destinations = {{ site.data.destinations | jsonify }};
   document.getElementById('back-link').href = '{{ site.baseurl }}/' + window.location.search;
@@ -223,9 +227,19 @@ layout: default
   if (filtered.length === 0) {
     list.innerHTML = '<li class="no-result">条件に合う島がまだ見つかりませんでした。記事は随時追加中です。</li>';
   } else {
-    filtered.forEach(function (d) {
+    filtered.slice(0, 3).forEach(function (d, index) {
       var li = document.createElement('li');
       li.className = 'result-card';
+      var tierBadge = index === 0
+        ? '<span class="mini-season on">おすすめ</span>'
+        : '<span class="mini-season off">別の選択肢</span>';
+      var reasons = window.computeRecommendationReasons(d, {
+        tag1: tag1, tag2: tag2, currentMonth: currentMonth, companion: companion, budget: budget,
+        tagLabelMap: tagLabelMap, companionLabelMap: companionLabelMap
+      });
+      var reasonsHtml = reasons.length
+        ? '<ul class="result-reasons">' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>'
+        : '';
       var targetUrl = '{{ site.baseurl }}' + d.url;
       var seasonBadge = d.inSeason
         ? '<span class="mini-season on">今がベストシーズン</span>'
@@ -250,9 +264,11 @@ layout: default
       li.innerHTML =
         (d.photo ? '<a class="result-banner-link" href="' + targetUrl + '"><img class="result-banner" src="' + d.photo + '" alt="' + d.name + '" loading="lazy"></a>' : '') +
         '<div class="result-card-head">' +
+        tierBadge + ' ' +
         '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge + ' ' + tagBadge +
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
+        reasonsHtml +
         '<div class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</div>' +
         '<div class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</div>' +
         beachRatingBoxHtml(d) +

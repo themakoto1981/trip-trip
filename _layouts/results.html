@@ -249,9 +249,6 @@ layout: default
             ? '<span class="mini-season on">' + (companionLabelMap[companion] || companion) + '向き</span>'
             : '')
         : '';
-      var tagBadge = (d.tagScore !== null)
-        ? '<span class="mini-season on">相性スコア ' + d.tagScore + '/10</span>'
-        : '';
       var hotelTotalMin = d.yasu_hotel * nights, hotelTotalMax = d.ragu_hotel * nights;
       var transportTotalMin = d.yasu_transport * nights, transportTotalMax = d.ragu_transport * nights;
       var foodTotalMin = d.yasu_food * nights, foodTotalMax = d.ragu_food * nights;
@@ -265,7 +262,7 @@ layout: default
         (d.photo ? '<a class="result-banner-link" href="' + targetUrl + '"><img class="result-banner" src="' + d.photo + '" alt="' + d.name + '" loading="lazy"></a>' : '') +
         '<div class="result-card-head">' +
         tierBadge + ' ' +
-        '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge + ' ' + tagBadge +
+        '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge +
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
         reasonsHtml +

@@ -90,4 +90,21 @@ assert.deepEqual(
   3
 );
 
+// 「島」タグはこのサイトの全候補が常に該当する（差別化にならない）ため、理由としては出さない
+const tagLabelMapWithIsland = { ...tagLabelMap, island: '島' };
+assert.deepEqual(
+  computeRecommendationReasons(
+    { tags: { island: 5, resort: 5 }, totalMin: 100000 },
+    { ...baseCtx, tag1: 'island', tag2: 'resort', tagLabelMap: tagLabelMapWithIsland }
+  ),
+  ['リゾートとの相性が高い']
+);
+assert.deepEqual(
+  computeRecommendationReasons(
+    { tags: { island: 5 }, totalMin: 100000 },
+    { ...baseCtx, tag1: 'island', tag2: null, tagLabelMap: tagLabelMapWithIsland }
+  ),
+  []
+);
+
 console.log('All recommendation-reasons tests passed.');

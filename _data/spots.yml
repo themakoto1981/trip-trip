@@ -2534,3 +2534,39 @@ bintan-guide:
     type: hotel
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3888"
+
+karimunjawa-guide:
+  - name: タンジュンゲラム海岸
+    lat: -5.8192
+    lng: 110.459
+    desc: "島の南西にある白砂のビーチ。夕日の名所としても知られる"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
+    category: beach
+    tags: ["ビーチ", "サンセット"]
+  - name: メンジャンガン・クチル島
+    lat: -5.8192
+    lng: 110.459
+    desc: "本島から小舟で渡れるシュノーケリングスポットの一つ"
+    category: beach
+    tags: ["シュノーケリング", "離島"]
+  - name: "The Bodhi Tree Hostel & Resto"
+    lat: -5.8192
+    lng: 110.459
+    desc: "やす旅向け、町エリアのホステル"
+    type: hotel
+    letter: "や"
+    url: "https://www.booking.com/searchresults.html?ss=The+Bodhi+Tree+Hostel+Karimunjawa"
+  - name: "d'SEASON Hotel Karimunjawa"
+    lat: -5.8192
+    lng: 110.459
+    desc: "ゆる旅向け、スタンダードクラスのホテル"
+    type: hotel
+    letter: "ゆ"
+    url: "https://www.booking.com/searchresults.html?ss=d%27SEASON+Hotel+Karimunjawa"
+  - name: "Royal Ocean View Karimunjawa"
+    lat: -5.8192
+    lng: 110.459
+    desc: "らぐ旅向け、ビーチ沿いのリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://www.booking.com/searchresults.html?ss=Royal+Ocean+View+Karimunjawa"

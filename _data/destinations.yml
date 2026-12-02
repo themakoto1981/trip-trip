@@ -2068,3 +2068,50 @@
   beach_name: "ラゴイ湾ビーチ"
   beach_visibility: 3
   beach_underwater: 2
+
+- name: カリムンジャワ諸島
+  en_name: "Karimunjawa, Indonesia"
+  slug: karimunjawa-guide
+  country: インドネシア
+  country_slug: indonesia
+  description: "ジャワ海に浮かぶ27島の国立海洋公園。透明度の高い海でのシュノーケリングで知られるが、ジャワ本島からは陸路とフェリーの乗り継ぎが必須で、観光開発はまだ控えめ。"
+  lat: -5.8192
+  lng: 110.459
+  flight_min: 70000
+  flight_max: 230000
+  flight_min_kansai: 91000
+  flight_max_kansai: 245000
+  hotel_min: 2000
+  hotel_max: 18000
+  transport_min: 5000
+  transport_max: 18000
+  food_min: 2000
+  food_max: 6000
+  yasu_hotel: 2500
+  yasu_transport: 6000
+  yasu_food: 2000
+  yuru_hotel: 6000
+  yuru_transport: 10000
+  yuru_food: 3500
+  ragu_hotel: 15000
+  ragu_transport: 16000
+  ragu_food: 5000
+  flight_hours: "約13〜16時間（ジャカルタ経由、スマラン乗り継ぎ）＋陸路・フェリーで約3時間（ジュパラ経由）"
+  recommended_nights: "6泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Karimunjawa_Beach.jpg"
+  suited_for: [solo, friends, couple]
+  best_months: [6, 7, 8, 9, 10]
+  budget_tags:
+    yasu: [TR02, TR04, SC03]
+    yuru: [TR01, TR03, SC03, HT04]
+    ragu: [TR01, TR03, SC03, HT04]
+  url: /2026/12/02/karimunjawa-guide/
+  tags: { beach: 4, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 4 }
+  beach_name: "タンジュンゲラム海岸"
+  beach_visibility: 4
+  beach_underwater: 4
+  beach_sand: 4
+  beach_waves: "なし"
+  beach_note: "国立海洋公園内に離島シュノーケリングスポットが複数あり、透明度は島・季節によって差がある（要現地確認）"

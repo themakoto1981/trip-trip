@@ -124,6 +124,7 @@ const ISLAND_OVERRIDES = {
   "koh-larn-guide": { spanKm: 20, center: [12.92, 100.83] },
   "redang-guide": { spanKm: 30 },
   "koh-lipe-guide": { spanKm: 22, center: [6.52, 99.27] },
+  "karimunjawa-guide": { spanKm: 30, center: [-5.82, 110.46], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -485,6 +486,7 @@ const ROUTES = {
   "mui-ne-guide": { from: "成田・関西", legs: [L(P.sgn, "air", "国際線 直行 約6時間", "ここで1泊"), D("car", "バス 約5.5時間")] },
   "koh-mak-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["トラート", 102.32, 12.27], "air", "国内線"), D("boat", "車＋スピードボート（船は約50分）")] },
   "siquijor-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB), D("boat", "高速船 約4〜5時間")] },
+  "karimunjawa-guide": { from: "成田・羽田・関西", legs: [L(P.cgk, "air", INTL_CGK), L(["スマラン", 110.42, -6.97], "air", "国内線 約1時間10分"), L(["ジュパラ", 110.67, -6.59], "car", "車 約1時間", "ここで前泊"), D("boat", "高速船 約1時間45分〜2時間15分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

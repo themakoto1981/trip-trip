@@ -53,18 +53,19 @@ excerpt: "ジャワ海に浮かぶ27島の国立海洋公園、カリムンジ�
 
 **1日目（シンガポール泊）**
 - 08:20　成田発（Scoot TR885、約7時間15分）
-- 14:35　シンガポール着。入国審査後、空港近くの[Hotel 81 Changi](https://www.booking.com/searchresults.html?ss=Hotel+81+Changi+Singapore)で1泊
+- 14:35　シンガポール着。入国審査後、空港近くの[Hotel 81 Changi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1515706)で1泊
 
 **2日目（ジュパラ泊）**
 - 07:50　シンガポール発（Scoot TR274、ジャカルタ行き、約1時間40分）
 - 08:30頃　ジャカルタ着。入国審査後、ターミナル間を移動
 - 14:00頃　ジャカルタ発（シティリンクなど、スマラン行き、約1時間10分）
 - 15:10頃　スマラン着。車でジュパラへ移動（約1時間）
-- 16:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://www.booking.com/searchresults.html?ss=Hotel+Shilla+Cafe+%26+Resto+Jepara)で1泊
+- 16:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)で1泊
 
 **3日目（カリムンジャワ泊）**
 - 08:00　ジュパラ（カルティニ港）発、Express Bahariの高速船（約1時間45分〜2時間15分）
-- 10:00頃　カリムンジャワ着。[The Bodhi Tree Hostel & Resto](https://www.booking.com/searchresults.html?ss=The+Bodhi+Tree+Hostel+Karimunjawa)にチェックイン
+- 10:00頃　カリムンジャワ着。[The Bodhi Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6853251)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6853251" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/6853251/0/4c2cfdf61966aa6b2dc2f5af4c67066d.jpeg?va=1&ce=3&s=1024x768" alt="The Bodhi Tree Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 午後　町周辺を散策、翌日以降のシュノーケリングツアーを手配
 
 **4日目（終日フリー）**
@@ -89,9 +90,33 @@ excerpt: "ジャワ海に浮かぶ27島の国立海洋公園、カリムンジ�
 
 **1日目（シンガポール泊）**
 - 11:30　関空発（Scoot TR819、約7時間）
-- 17:30　シンガポール着。入国審査後、空港近くの[Hotel 81 Changi](https://www.booking.com/searchresults.html?ss=Hotel+81+Changi+Singapore)で1泊
+- 17:30　シンガポール着。入国審査後、空港近くの[Hotel 81 Changi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1515706)で1泊
 
-**2日目（ジュパラ泊）〜6日目は東京発と同じ日程です**
+**2日目（ジュパラ泊）**
+- 07:50　シンガポール発（Scoot TR274、ジャカルタ行き、約1時間40分）
+- 08:30頃　ジャカルタ着。入国審査後、ターミナル間を移動
+- 14:00頃　ジャカルタ発（シティリンクなど、スマラン行き、約1時間10分）
+- 15:10頃　スマラン着。車でジュパラへ移動（約1時間）
+- 16:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)で1泊
+
+**3日目（カリムンジャワ泊）**
+- 08:00　ジュパラ（カルティニ港）発、Express Bahariの高速船（約1時間45分〜2時間15分）
+- 10:00頃　カリムンジャワ着。[The Bodhi Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6853251)にチェックイン
+- 午後　町周辺を散策、翌日以降のシュノーケリングツアーを手配
+
+**4日目（終日フリー）**
+- 終日　チャーターボートで離島シュノーケリング（メンジャンガン・クチル島など）
+
+**5日目（終日フリー）**
+- 終日　タンジュンゲラム海岸でのんびり、夕日を眺める
+
+**6日目**
+- 10:00　カリムンジャワ発、Express Bahariの高速船でジュパラへ（約1時間45分〜2時間15分）
+- 12:00頃　ジュパラ着。車でスマランへ移動（約1時間）
+- 14:55　スマラン発（シティリンク、ジャカルタ行き、約1時間10分）
+- 16:05　ジャカルタ着
+- 17:55　ジャカルタ発（Scoot TR271、シンガポール行き、約1時間40分）
+- 20:35頃　シンガポール着。乗継エリアで待機
 
 **7日目（帰国日）**
 - 03:05　シンガポール発（Scoot TR818、関空行き、約6時間10分、冬ダイヤの時刻。シーズンにより前後するため予約時に要確認）
@@ -101,16 +126,17 @@ excerpt: "ジャワ海に浮かぶ27島の国立海洋公園、カリムンジ�
 
 **1日目（ジャカルタ空港そば泊）**
 - 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://www.booking.com/searchresults.html?ss=FM7+Resort+Hotel+Jakarta+Airport)へ
+- 17:05　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ
 
 **2日目（ジュパラ泊）**
 - 10:00頃　ジャカルタ発（ガルーダ・インドネシア航空など、スマラン行き、約1時間10分）
 - 11:10頃　スマラン着。車でジュパラへ移動（約1時間）
-- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://www.booking.com/searchresults.html?ss=Hotel+Shilla+Cafe+%26+Resto+Jepara)にチェックイン。午後は市内を散策
+- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)にチェックイン。午後は市内を散策
 
 **3日目（カリムンジャワ泊）**
 - 08:00　ジュパラ発、Express Bahariの高速船（約1時間45分〜2時間15分）
-- 10:00頃　カリムンジャワ着。[d'SEASON Hotel Karimunjawa](https://www.booking.com/searchresults.html?ss=d%27SEASON+Hotel+Karimunjawa)にチェックイン
+- 10:00頃　カリムンジャワ着。[d'SEASON Hotel Karimunjawa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1110397)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1110397" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1110397/0/576cf45d2d2c795bd288f1035159883b.jpeg?va=1&ce=3&s=1024x768" alt="d'SEASON Hotel Karimunjawa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **4日目（終日フリー）**
 - 終日　チャーターボートで離島シュノーケリング
@@ -136,9 +162,29 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 - 07:00　関空発（ANA、羽田行き、約1時間15分）
 - 08:15頃　羽田着。国内線ターミナルから国際線ターミナルへ移動
 - 10:15　羽田発（ANA NH855、約7時間45分）
-- 16:00　ジャカルタ着（時差−2時間）。入国審査・荷物受取後、[FM7 Resort Hotel Jakarta Airport](https://www.booking.com/searchresults.html?ss=FM7+Resort+Hotel+Jakarta+Airport)へ
+- 16:00　ジャカルタ着（時差−2時間）。入国審査・荷物受取後、[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ
 
-**2日目〜6日目は東京発と同じ日程です**
+**2日目（ジュパラ泊）**
+- 10:00頃　ジャカルタ発（ガルーダ・インドネシア航空など、スマラン行き、約1時間10分）
+- 11:10頃　スマラン着。車でジュパラへ移動（約1時間）
+- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)にチェックイン。午後は市内を散策
+
+**3日目（カリムンジャワ泊）**
+- 08:00　ジュパラ発、Express Bahariの高速船（約1時間45分〜2時間15分）
+- 10:00頃　カリムンジャワ着。[d'SEASON Hotel Karimunjawa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1110397)にチェックイン
+
+**4日目（終日フリー）**
+- 終日　チャーターボートで離島シュノーケリング
+
+**5日目（終日フリー）**
+- 終日　タンジュンゲラム海岸でのんびり
+
+**6日目**
+- 10:00　カリムンジャワ発、Express Bahariの高速船でジュパラへ
+- 12:00頃　ジュパラ着。車でスマランへ移動（約1時間）
+- 14:55　スマラン発（シティリンクなど、ジャカルタ行き、約1時間10分）
+- 16:05　ジャカルタ着
+- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
 
 **7日目（帰国日）**
 - 06:50　羽田着。国内線ターミナルへ移動
@@ -149,16 +195,17 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 
 **1日目（ジャカルタ空港そば泊）**
 - 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着。入国審査・荷物受取後、[Sheraton Jakarta Soekarno Hatta Airport](https://www.booking.com/searchresults.html?ss=Sheraton+Jakarta+Soekarno+Hatta+Airport)などの空港そばの上質なホテルへ
+- 17:05　ジャカルタ着。入国審査・荷物受取後、[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
 
 **2日目（ジュパラ泊）**
 - 10:00頃　ジャカルタ発（ガルーダ・インドネシア航空など、スマラン行き、約1時間10分）
 - 11:10頃　スマラン着。車でジュパラへ移動（約1時間）
-- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://www.booking.com/searchresults.html?ss=Hotel+Shilla+Cafe+%26+Resto+Jepara)にチェックイン
+- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)にチェックイン
 
 **3日目（カリムンジャワ泊）**
 - 08:00　ジュパラ発、Express Bahariの高速船（約1時間45分〜2時間15分）
-- 10:00頃　カリムンジャワ着。[Royal Ocean View Karimunjawa](https://www.booking.com/searchresults.html?ss=Royal+Ocean+View+Karimunjawa)にチェックイン（ビーチ沿いのリゾート）
+- 10:00頃　カリムンジャワ着。[Royal Ocean Resort Karimunjawa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6797411)にチェックイン（ビーチ沿いのリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6797411" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/6797411/0/b02b16de530666edb56aa9ea6c39d3db.jpeg?va=1&ce=3&s=1024x768" alt="Royal Ocean Resort Karimunjawa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **4日目（終日フリー）**
 - 終日　チャーターボートで離島シュノーケリング、プライベート感のある島でのんびり
@@ -184,9 +231,29 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 - 07:00　関空発（ANA、羽田行き、約1時間15分）
 - 08:15頃　羽田着。国内線ターミナルから国際線ターミナルへ移動
 - 10:15　羽田発（ANA NH855、約7時間45分）
-- 16:00　ジャカルタ着（時差−2時間）。[Sheraton Jakarta Soekarno Hatta Airport](https://www.booking.com/searchresults.html?ss=Sheraton+Jakarta+Soekarno+Hatta+Airport)などの空港そばの上質なホテルへ
+- 16:00　ジャカルタ着（時差−2時間）。[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
 
-**2日目〜6日目は東京発と同じ日程です**
+**2日目（ジュパラ泊）**
+- 10:00頃　ジャカルタ発（ガルーダ・インドネシア航空など、スマラン行き、約1時間10分）
+- 11:10頃　スマラン着。車でジュパラへ移動（約1時間）
+- 12:30頃　ジュパラ着。[Hotel Shilla Cafe & Resto](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D73701687)にチェックイン
+
+**3日目（カリムンジャワ泊）**
+- 08:00　ジュパラ発、Express Bahariの高速船（約1時間45分〜2時間15分）
+- 10:00頃　カリムンジャワ着。[Royal Ocean Resort Karimunjawa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6797411)にチェックイン（ビーチ沿いのリゾート）
+
+**4日目（終日フリー）**
+- 終日　チャーターボートで離島シュノーケリング、プライベート感のある島でのんびり
+
+**5日目（終日フリー）**
+- 終日　ビーチでのんびり、リゾート内で過ごす
+
+**6日目**
+- 10:00　カリムンジャワ発、Express Bahariの高速船でジュパラへ
+- 12:00頃　ジュパラ着。車でスマランへ移動（約1時間）
+- 14:55　スマラン発（シティリンクなど、ジャカルタ行き、約1時間10分）
+- 16:05　ジャカルタ着
+- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
 
 **7日目（帰国日）**
 - 06:50　羽田着。国内線ターミナルへ移動
@@ -195,7 +262,7 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 
 ## おすすめビーチ・スポット
 
-- **タンジュンゲラム海岸**：島の南西にある白砂のビーチ。夕日の名所としても知られる
+- **タンジュンゲラム海岸**：島の西側にある白砂のビーチ。夕日の名所としても知られる
 - **メンジャンガン・クチル島**：本島から小舟で渡れるシュノーケリングスポットの一つ
 - **カリムンジャワ国立海洋公園**：島々の周囲がサンゴ礁の保護区に指定されており、チャーターボートでの離島巡りシュノーケリングが観光の中心
 

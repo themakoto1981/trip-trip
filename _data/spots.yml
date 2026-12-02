@@ -2537,36 +2537,40 @@ bintan-guide:
 
 karimunjawa-guide:
   - name: タンジュンゲラム海岸
-    lat: -5.8192
-    lng: 110.459
-    desc: "島の南西にある白砂のビーチ。夕日の名所としても知られる"
+    lat: -5.82
+    lng: 110.41
+    desc: "島の西側にある白砂のビーチ。夕日の名所としても知られる"
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
     category: beach
     tags: ["ビーチ", "サンセット"]
   - name: メンジャンガン・クチル島
-    lat: -5.8192
-    lng: 110.459
+    lat: -5.8917
+    lng: 110.4092
     desc: "本島から小舟で渡れるシュノーケリングスポットの一つ"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
     category: beach
     tags: ["シュノーケリング", "離島"]
-  - name: "The Bodhi Tree Hostel & Resto"
+  - name: "The Bodhi Tree Hostel"
     lat: -5.8192
     lng: 110.459
     desc: "やす旅向け、町エリアのホステル"
     type: hotel
     letter: "や"
-    url: "https://www.booking.com/searchresults.html?ss=The+Bodhi+Tree+Hostel+Karimunjawa"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6853251"
+    image: "https://pix8.agoda.net/hotelImages/6853251/0/4c2cfdf61966aa6b2dc2f5af4c67066d.jpeg?va=1&ce=3&s=1024x768"
   - name: "d'SEASON Hotel Karimunjawa"
     lat: -5.8192
     lng: 110.459
     desc: "ゆる旅向け、スタンダードクラスのホテル"
     type: hotel
     letter: "ゆ"
-    url: "https://www.booking.com/searchresults.html?ss=d%27SEASON+Hotel+Karimunjawa"
-  - name: "Royal Ocean View Karimunjawa"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1110397"
+    image: "https://pix8.agoda.net/hotelImages/1110397/0/576cf45d2d2c795bd288f1035159883b.jpeg?va=1&ce=3&s=1024x768"
+  - name: "Royal Ocean Resort Karimunjawa"
     lat: -5.8192
     lng: 110.459
     desc: "らぐ旅向け、ビーチ沿いのリゾート"
     type: hotel
     letter: "ら"
-    url: "https://www.booking.com/searchresults.html?ss=Royal+Ocean+View+Karimunjawa"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6797411"
+    image: "https://pix8.agoda.net/hotelImages/6797411/0/b02b16de530666edb56aa9ea6c39d3db.jpeg?va=1&ce=3&s=1024x768"

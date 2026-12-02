@@ -537,9 +537,7 @@ function renderRoute(dest, countries, osm, sp = false) {
   const insetStart = lastAir >= 0 ? legs[lastAir] : null;
 
   // ---- レイアウト
-  const path = ["日本", ...legs.slice(0, -1).filter((l) => l[3] === "air" || l === legs[lastAir]).map((l) => l[0]), shortName];
-  const summary = [...new Set(path)].join(" → ");
-  // PC・スマホ共通：タイトル・凡例・拡大図を1枚の地図に重ねて収める（別パネルに分けない）
+  // PC・スマホ共通：凡例・拡大図を1枚の地図に重ねて収める（別パネルに分けない）
   let W, H, MX, MY, MW, MH, IX, IY, IW, IH;
   if (sp) {
     W = 750; H = 1020; MX = 0; MY = 0; MW = W; MH = H;
@@ -653,14 +651,15 @@ function renderRoute(dest, countries, osm, sp = false) {
   let labelSvg = "";
   let prev = jp;
   const mainArcs = [];
-  // タイトル枠（地図左上）のジオメトリ。経路ラベル・ピン等の衝突回避に使うため、
-  // 実際の描画（下のg id="title"）より先にここで計算しておく
+  // 補足メモ枠（地図左上、着いてから/別ルートがある時だけ表示）のジオメトリ。
+  // 経路ラベル・ピン等の衝突回避に使うため、実際の描画（下のg id="note"）より先にここで計算しておく
   const extra = [...(route.local ? wrapJa(`着いてから　${route.local}`, sp ? 30 : 46) : []), ...(route.alt ? wrapJa(`※${route.alt}`, sp ? 30 : 46) : [])];
-  const nameSize = sp ? 30 : 26, sumSize = sp ? 18 : 14, extraSize = sp ? 17 : 13.5, extraStep = sp ? 26 : 20;
-  const tx0 = sp ? 20 : 24, ty0 = sp ? 20 : 24, nameOff = sp ? 50 : 38, sumOff = sp ? 86 : 66, extraOff = sp ? 114 : 88;
-  const tw = Math.max(sp ? 380 : 330, textW(summary, sumSize) + 40, ...extra.map((t) => textW(t, extraSize) + (sp ? 50 : 60)));
-  const th = (sp ? 110 : 84) + extra.length * extraStep;
-  const mainBoxes = [[jb.x - 6, jb.y - 6, jb.x + jb.w + 6, jb.y + jb.h + 6], [tx0 - 6, ty0 - 6, tx0 + tw + 6, ty0 + th + 6]];
+  const extraSize = sp ? 17 : 13.5, extraStep = sp ? 26 : 20;
+  const tx0 = sp ? 20 : 24, ty0 = sp ? 20 : 24, extraOff = sp ? 28 : 22;
+  const tw = extra.length ? Math.max(sp ? 380 : 330, ...extra.map((t) => textW(t, extraSize) + (sp ? 50 : 60))) : 0;
+  const th = extra.length ? (sp ? 24 : 18) + extra.length * extraStep : 0;
+  const mainBoxes = [[jb.x - 6, jb.y - 6, jb.x + jb.w + 6, jb.y + jb.h + 6]];
+  if (extra.length) mainBoxes.push([tx0 - 6, ty0 - 6, tx0 + tw + 6, ty0 + th + 6]);
   for (const { b } of altBoxes) mainBoxes.push([b.x - 6, b.y - 6, b.x + b.w + 6, b.y + b.h + 6]);
   mainLegs.forEach((l, i) => {
     const to = proj([l[1], l[2]]);
@@ -904,10 +903,10 @@ function renderRoute(dest, countries, osm, sp = false) {
     `<svg x="0" y="${headH}" width="${IW}" height="${MAPH}" viewBox="0 0 ${IW} ${MAPH}" overflow="hidden">${island.body}</svg></g>`;
   g += m;
   g += insetSvg;
-  g += `<g id="title"><rect x="${tx0}" y="${ty0}" width="${fmt(tw)}" height="${th}" rx="4" fill="#fff" fill-opacity="0.95"/>` +
-    text(tx0 + 20, ty0 + nameOff, `${shortName}への行き方`, { size: nameSize, fill: C.cityText, weight: 700, anchor: "start" }) +
-    text(tx0 + 20, ty0 + sumOff, summary, { size: sumSize, fill: C.cityText, weight: 400, anchor: "start" }) +
-    extra.map((t, i) => text(tx0 + 20, ty0 + extraOff + i * extraStep, t, { size: extraSize, fill: C.cityText, weight: t.startsWith("着いてから") ? 700 : 400, anchor: "start" })).join("") + `</g>`;
+  if (extra.length) {
+    g += `<g id="note"><rect x="${tx0}" y="${ty0}" width="${fmt(tw)}" height="${th}" rx="4" fill="#fff" fill-opacity="0.95"/>` +
+      extra.map((t, i) => text(tx0 + 20, ty0 + extraOff + i * extraStep, t, { size: extraSize, fill: C.cityText, weight: t.startsWith("着いてから") ? 700 : 400, anchor: "start" })).join("") + `</g>`;
+  }
   return svgDoc(W, H, g, { title: `${dest.name}への行き方` });
 }
 

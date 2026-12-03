@@ -114,10 +114,12 @@ layout: default
   var tag1 = params.get('tag1') || '';
   var tag2 = params.get('tag2') || '';
   var waves = params.get('waves') || '';
+  var country = params.get('country') || '';
 
   var nightsLabelMap = { 1: '1泊2日', 2: '2泊3日', 3: '3泊4日', 4: '4泊5日', 6: '5泊以上' };
   var budgetLabelMap = { '80000': '8万円まで', '120000': '12万円まで', '180000': '18万円まで', '250000': '25万円まで', '400000': '40万円まで', '999999999': '上限なし' };
   var companionLabelMap = { solo: '一人旅', couple: 'カップル・夫婦', family: '家族', friends: '友人グループ' };
+  var countryLabelMap = { thailand: 'タイ', indonesia: 'インドネシア', philippines: 'フィリピン', vietnam: 'ベトナム', malaysia: 'マレーシア', cambodia: 'カンボジア' };
   var tagLabelMap = { beach: '透明な海', resort: 'リゾート', island: '島', city_base: '街拠点', sightseeing: '観光', relax: 'まったり', party: 'パーティ', activity: 'アクティビティ' };
   var wavesLabelMap = { 'なし': '波なし希望', 'あり': '波あり希望' };
 
@@ -185,6 +187,7 @@ layout: default
   var currentMonth = monthParam ? parseInt(monthParam, 10) : (new Date().getMonth() + 1);
 
   var summaryParts = [currentMonth + '月', nightsLabelMap[nights] || nights + '泊'];
+  if (country) { summaryParts.push(countryLabelMap[country] || country); }
   if (budget) { summaryParts.push('予算 ' + (budgetLabelMap[budget] || budget + '円')); }
   if (companion) { summaryParts.push(companionLabelMap[companion] || companion); }
   if (tag1 && tag2) { summaryParts.push((tagLabelMap[tag1] || tag1) + '×' + (tagLabelMap[tag2] || tag2)); }
@@ -209,7 +212,11 @@ layout: default
     return Object.assign({}, d, { totalMin: totalMin, totalMax: totalMax, inSeason: inSeason, matchesCompanion: matchesCompanion, tooShort: tooShort, tagScore: tagScore });
   });
 
-  var budgetFiltered = withTotals.filter(function (d) {
+  var countryFiltered = withTotals.filter(function (d) {
+    return !country || d.country_slug === country;
+  });
+
+  var budgetFiltered = countryFiltered.filter(function (d) {
     return !budget || d.totalMin <= parseInt(budget, 10);
   });
   var feasible = budgetFiltered.filter(function (d) { return !d.tooShort; });

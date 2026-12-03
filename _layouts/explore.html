@@ -276,13 +276,15 @@ layout: default
     </select>
   </div>
   <div>
-    <label for="companion">誰と行く？</label>
-    <select id="companion">
+    <label for="country">どの国へ行く？</label>
+    <select id="country">
       <option value="">指定なし</option>
-      <option value="solo">一人旅</option>
-      <option value="couple">カップル・夫婦</option>
-      <option value="family">家族</option>
-      <option value="friends">友人グループ</option>
+      <option value="thailand">タイ</option>
+      <option value="indonesia">インドネシア</option>
+      <option value="philippines">フィリピン</option>
+      <option value="vietnam">ベトナム</option>
+      <option value="malaysia">マレーシア</option>
+      <option value="cambodia">カンボジア</option>
     </select>
   </div>
   <div class="tag-picker-wrap">
@@ -481,7 +483,7 @@ layout: default
     var rMonth = restoreParams.get('month'); if (rMonth) { document.getElementById('month').value = rMonth; }
     var rNights = restoreParams.get('nights'); if (rNights) { document.getElementById('nights').value = rNights; }
     var rBudget = restoreParams.get('budget'); if (rBudget) { document.getElementById('budget').value = rBudget; }
-    var rCompanion = restoreParams.get('companion'); if (rCompanion) { document.getElementById('companion').value = rCompanion; }
+    var rCountry = restoreParams.get('country'); if (rCountry) { document.getElementById('country').value = rCountry; }
     ['tag1', 'tag2'].forEach(function (key) {
       var t = restoreParams.get(key);
       if (!t) { return; }
@@ -497,12 +499,12 @@ layout: default
     var month = document.getElementById('month').value;
     var nights = document.getElementById('nights').value;
     var budget = document.getElementById('budget').value;
-    var companion = document.getElementById('companion').value;
+    var country = document.getElementById('country').value;
     var params = new URLSearchParams();
     if (month) { params.set('month', month); }
     params.set('nights', nights);
     if (budget) { params.set('budget', budget); }
-    if (companion) { params.set('companion', companion); }
+    if (country) { params.set('country', country); }
     if (selectedTags.length === 2) {
       params.set('tag1', selectedTags[0]);
       params.set('tag2', selectedTags[1]);

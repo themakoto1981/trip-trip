@@ -1341,7 +1341,7 @@
   beach_underwater: 4
   beach_sand: 4
   beach_waves: "なし"
-- name: コクード島
+- name: クード島
   en_name: "Koh Kood, Thailand"
   slug: koh-kood-guide
   country: タイ
@@ -1890,12 +1890,12 @@
   beach_sand: 2
   beach_waves: "あり"
   beach_note: "カイトサーフィン・ウィンドサーフィンで有名"
-- name: コマック島
+- name: マック島
   en_name: "Koh Mak, Thailand"
   slug: koh-mak-guide
   country: タイ
   country_slug: thailand
-  description: "ジェットスキーを禁止する「低炭素アイランド」。車はほとんど走らず、移動は自転車が基本で、隣のコクード島よりも静かな時間が流れる。"
+  description: "ジェットスキーを禁止する「低炭素アイランド」。車はほとんど走らず、移動は自転車が基本で、隣のクード島よりも静かな時間が流れる。"
   lat: 11.8194
   lng: 102.4783
   flight_min: 50000
@@ -2115,7 +2115,7 @@
   beach_sand: 4
   beach_waves: "なし"
   beach_note: "国立海洋公園内に離島シュノーケリングスポットが複数あり、透明度は島・季節によって差がある（要現地確認）"
-- name: コーヤオ・ノイ島
+- name: ヤオ・ノイ島
   en_name: "Koh Yao Noi, Thailand"
   slug: koh-yao-noi-guide
   country: タイ

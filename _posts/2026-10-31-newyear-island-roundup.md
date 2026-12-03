@@ -17,7 +17,7 @@ exclude_from_adjacent_nav: true
 ## まず結論｜過ごし方で選ぶ
 
 - **賑やかに年越ししたい** → プーケット島／ボラカイ島
-- **海を見ながら静かに過ごしたい** → リペ島／コクード島
+- **海を見ながら静かに過ごしたい** → リペ島／クード島
 - **弾丸で安く行きたい** → ラン島
 - **ちょうど乾季入りでコスパも良い** → フーコック島
 
@@ -65,14 +65,14 @@ exclude_from_adjacent_nav: true
 
 「タイ最後の楽園」と呼ばれる透明度抜群の海が魅力の島。ベストシーズンの12〜2月は海が一番穏やかで綺麗な時期でもあります。賑やかなカウントダウンより、**海を見ながら静かに年を越したい人**向き。島内にWalking Streetもあるので、静けさと多少の賑わいの両方を選べるのもポイントです。
 
-## コクード島（タイ）｜隠れ家で年越しするなら
+## クード島（タイ）｜隠れ家で年越しするなら
 
 <div>
 <a class="experience-card" href="/2026/10/26/koh-kood-guide/">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg/960px-Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg" alt="コクード島ビーチ完全ガイド">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg/960px-Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg" alt="クード島ビーチ完全ガイド">
   <div class="experience-card-body">
     <span class="experience-card-label">行き方・予算まとめ</span>
-    <span class="experience-card-title">コクード島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ</span>
+    <span class="experience-card-title">クード島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ</span>
   </div>
 </a>
 </div>

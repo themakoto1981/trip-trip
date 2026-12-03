@@ -1,19 +1,19 @@
 ---
 layout: post
-title: "コクード島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
+title: "クード島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-26
 last_verified: 2026-11-15
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg/960px-Koh_Kut%2C_Thailand%2C_Palms_on_the_beach.jpg"
 categories: [タイ, 島]
-excerpt: "カンボジア国境に近いタイ東部の静かな島、コクード島。開発が進んでいない白砂のビーチと透明な海で、のんびり過ごしたい人に人気の基本情報をまとめました。"
+excerpt: "カンボジア国境に近いタイ東部の静かな島、クード島。開発が進んでいない白砂のビーチと透明な海で、のんびり過ごしたい人に人気の基本情報をまとめました。"
 ---
 
-タイ東部、カンボジア国境のすぐ近くに浮かぶ**コクード島（コークット島）**は、タイで4番目に大きな島ながら、開発が進まず素朴な景色が残っています。西海岸に白砂のビーチが並び、夜はお店も少なく静かなので、何もしない時間を楽しみたい人に向いています。
+タイ東部、カンボジア国境のすぐ近くに浮かぶ**クード島（コークット島）**は、タイで4番目に大きな島ながら、開発が進まず素朴な景色が残っています。西海岸に白砂のビーチが並び、夜はお店も少なく静かなので、何もしない時間を楽しみたい人に向いています。
 
 ## 行き方
 
 東京からは、成田発のZIPAIRまたは羽田発ANAで、関西から関空発のタイ国際航空またはエアアジアでバンコクへ（約6時間〜6時間30分）。
-バンコクからトラート空港へ飛び、車でレムソク桟橋へ、そこからフェリーで約1時間でコクード島に着きます。総移動時間は10〜12時間ほどです。バンコクからミニバン＋フェリーの通し券で陸路を使うと、さらに割安になります<br><a class="schedule-tag" href="https://12go.asia/en/travel/bangkok/koh-kood?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+バンコクからトラート空港へ飛び、車でレムソク桟橋へ、そこからフェリーで約1時間でクード島に着きます。総移動時間は10〜12時間ほどです。バンコクからミニバン＋フェリーの通し券で陸路を使うと、さらに割安になります<br><a class="schedule-tag" href="https://12go.asia/en/travel/bangkok/koh-kood?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 
 - **フェリー**：レムソク桟橋発の便は日によって異なります。トラート空港着の飛行機からは、午後の便に乗る組み方が現実的です。
 - **島内の移動**：ビーチ間は距離があるため、宿の送迎かレンタルバイクが基本です。バイクを借りる場合は国際運転免許証とヘルメット着用が必須です。
@@ -53,8 +53,8 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 22:15　バンコク（スワンナプーム空港）着。入国審査に1〜1.5時間ほどみておく
 - 夜遅く　[Canalis Suvarnabhumi Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10561361)にチェックイン、1泊（無料送迎シャトルあり）
 
-**2日目（コクード泊）**
-- 06:00　空港発のミニバン＋フェリー（[12go.asiaで予約可](https://12go.asia/en/travel/bangkok/koh-kood?z=17114820)、島のホテルまで送迎込み）でコクード島へ（所要約7時間）
+**2日目（クード泊）**
+- 06:00　空港発のミニバン＋フェリー（[12go.asiaで予約可](https://12go.asia/en/travel/bangkok/koh-kood?z=17114820)、島のホテルまで送迎込み）でクード島へ（所要約7時間）
 - 13:30頃　島着。[Mangrove Bungalow and Restaurant](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37281143)にチェックイン（クロンチャオビーチ周辺の素朴なバンガロー）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37281143" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/643525994.jpg?k=6a769653d3ff2cd746e5005b5964e0cb7096b60ec792c511ceb3f2611ed745c8&o=" alt="Mangrove Bungalow and Restaurant" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - クロンチャオビーチで昼食
@@ -86,8 +86,8 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 13:30　バンコク（スワンナプーム空港）着。入国審査後、午後はバンコク市内や空港周辺でゆっくり過ごす
 - 夜遅く　[Canalis Suvarnabhumi Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10561361)にチェックイン、1泊（無料送迎シャトルあり）
 
-**2日目（コクード泊）**
-- 06:00　空港発のミニバン＋フェリー（[12go.asiaで予約可](https://12go.asia/en/travel/bangkok/koh-kood?z=17114820)、島のホテルまで送迎込み）でコクード島へ（所要約7時間）
+**2日目（クード泊）**
+- 06:00　空港発のミニバン＋フェリー（[12go.asiaで予約可](https://12go.asia/en/travel/bangkok/koh-kood?z=17114820)、島のホテルまで送迎込み）でクード島へ（所要約7時間）
 - 13:30頃　島着。[Mangrove Bungalow and Restaurant](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37281143)にチェックイン（クロンチャオビーチ周辺の素朴なバンガロー）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37281143" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/643525994.jpg?k=6a769653d3ff2cd746e5005b5964e0cb7096b60ec792c511ceb3f2611ed745c8&o=" alt="Mangrove Bungalow and Restaurant" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - クロンチャオビーチで昼食
@@ -119,12 +119,12 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 16:20　バンコク（スワンナプーム空港）着。入国審査後、空港のホテルへ
 - 18:00頃　[Courtyard by Marriott Bangkok Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46063163)にチェックイン（空港シャトルあり）
 
-**2日目（コクード泊）**
+**2日目（クード泊）**
 - 10:00頃　ホテルをチェックアウトし、空港へ
 - 11:40　バンコク発（バンコクエアウェイズPG305）
 - 12:40　トラート着
 - 13:15頃　乗合ミニバンでレムソク桟橋へ（約1時間）
-- 15:00　レムソク桟橋発のフェリーでコクード島へ（約1時間）
+- 15:00　レムソク桟橋発のフェリーでクード島へ（約1時間）
 - 16:30頃　島着。[Koh Kood Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248041)にチェックイン（ビーチ近くのバンガロー型リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248041" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/248041/0/4abcc183c93d557fc2437bbb9453c47d.jpeg?va=1&s=1024x768" alt="Koh Kood Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
@@ -157,12 +157,12 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 15:35　バンコク（スワンナプーム空港）着。入国審査後、空港のホテルへ
 - 17:00頃　[Courtyard by Marriott Bangkok Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46063163)にチェックイン（空港シャトルあり）
 
-**2日目（コクード泊）**
+**2日目（クード泊）**
 - 10:00頃　ホテルをチェックアウトし、空港へ
 - 11:40　バンコク発（バンコクエアウェイズPG305）
 - 12:40　トラート着
 - 13:15頃　乗合ミニバンでレムソク桟橋へ（約1時間）
-- 15:00　レムソク桟橋発のフェリーでコクード島へ（約1時間）
+- 15:00　レムソク桟橋発のフェリーでクード島へ（約1時間）
 - 16:30頃　島着。[Koh Kood Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248041)にチェックイン（ビーチ近くのバンガロー型リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248041" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/248041/0/4abcc183c93d557fc2437bbb9453c47d.jpeg?va=1&s=1024x768" alt="Koh Kood Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
@@ -195,12 +195,12 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 16:20　バンコク（スワンナプーム空港）着。入国審査後、空港直結のホテルへ
 - 17:00頃　[Hyatt Regency Bangkok Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70837)にチェックイン（空港直結の高級ホテル）
 
-**2日目（コクード泊）**
+**2日目（クード泊）**
 - 10:00頃　ホテルをチェックアウトし、徒歩で空港へ
 - 11:40　バンコク発（バンコクエアウェイズPG305）
 - 12:40　トラート着
 - 13:15頃　専用車でレムソク桟橋へ（約1時間）
-- 15:00　レムソク桟橋発のフェリーでコクード島へ（約1時間）
+- 15:00　レムソク桟橋発のフェリーでクード島へ（約1時間）
 - 16:30頃　島着。[Hideout Koh Kood](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D16912268)にチェックイン（クロンヒンベイの隠れ家リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D16912268" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/16912268/0/f7e9e66db2ec5ed285d1f22b0ec3e26e.jpeg?va=1&ce=2&s=1024x768" alt="Hideout Koh Kood" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
@@ -233,12 +233,12 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 - 15:35　バンコク（スワンナプーム空港）着。入国審査後、空港直結のホテルへ
 - 16:00頃　[Hyatt Regency Bangkok Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70837)にチェックイン（空港直結の高級ホテル）
 
-**2日目（コクード泊）**
+**2日目（クード泊）**
 - 10:00頃　ホテルをチェックアウトし、徒歩で空港へ
 - 11:40　バンコク発（バンコクエアウェイズPG305）
 - 12:40　トラート着
 - 13:15頃　専用車でレムソク桟橋へ（約1時間）
-- 15:00　レムソク桟橋発のフェリーでコクード島へ（約1時間）
+- 15:00　レムソク桟橋発のフェリーでクード島へ（約1時間）
 - 16:30頃　島着。[Hideout Koh Kood](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D16912268)にチェックイン（クロンヒンベイの隠れ家リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D16912268" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/16912268/0/f7e9e66db2ec5ed285d1f22b0ec3e26e.jpeg?va=1&ce=2&s=1024x768" alt="Hideout Koh Kood" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
@@ -283,4 +283,4 @@ excerpt: "カンボジア国境に近いタイ東部の静かな島、コクー�
 
 ---
 
-コクード島は夜の遊び場がほとんどない分、星空がきれいに見えます。ビーチで過ごす時間をたっぷり取って、のんびりした日々を楽しんでください。
+クード島は夜の遊び場がほとんどない分、星空がきれいに見えます。ビーチで過ごす時間をたっぷり取って、のんびりした日々を楽しんでください。

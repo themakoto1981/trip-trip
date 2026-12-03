@@ -8,15 +8,24 @@ layout: default
     border-bottom: 1px solid var(--sb-border);
   }
   #result-list li.result-card:last-child { border-bottom: none; padding-bottom: 0; }
-  .result-banner-link { display: block; }
+  .result-list-card { background: #fff; border: 1px solid var(--sb-border); border-radius: 16px; padding: 1.1rem 1.1rem 0.1rem; }
+  .result-card-top { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin-bottom: 0.6rem; }
+  .result-rank { font-weight: 700; font-size: 0.95rem; }
+  .result-card-body { display: flex; gap: 0.9rem; align-items: flex-start; margin-bottom: 0.6rem; }
+  .result-banner-link { flex: 0 0 auto; width: 34%; max-width: 150px; }
   .result-banner {
     width: 100%;
-    height: 44vw;
-    max-height: 220px;
-    min-height: 140px;
+    aspect-ratio: 1 / 1;
+    height: auto;
     object-fit: cover;
-    border-radius: 2px;
-    margin-bottom: 0.75rem;
+    border-radius: 10px;
+    display: block;
+  }
+  .result-card-content { flex: 1 1 auto; min-width: 0; }
+  @media (max-width: 340px) {
+    .result-card-body { flex-direction: column; }
+    .result-banner-link { width: 100%; max-width: none; }
+    .result-banner { aspect-ratio: 16 / 9; }
   }
   .result-card-head {
     display: flex;
@@ -50,11 +59,16 @@ layout: default
   .mini-season.on { color: var(--sb-green); }
   .mini-season.off { color: var(--sb-brown-soft); font-weight: 500; }
   .mini-season.warn { color: #B54A32; }
-  .search-summary { color: var(--sb-brown-soft); margin-bottom: 1.25rem; }
   .back-link { display: inline-block; margin-top: 1.5rem; }
-  .result-reasons { list-style: none; padding: 0; margin: 0.3rem 0 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
+  .result-highlight { color: var(--sb-green-dark); font-weight: 700; font-size: 0.88rem; margin: 0.2rem 0; }
+  .result-reasons-heading { font-size: 0.76rem; font-weight: 700; color: var(--sb-brown-soft); margin: 0.4rem 0 0.15rem; }
+  .result-reasons { list-style: none; padding: 0; margin: 0 0 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
   .result-reasons li { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
   .result-reasons li::before { content: "✓ "; color: var(--sb-green); }
+  .page-subtitle { color: var(--sb-brown-soft); margin: 0.2rem 0 0.6rem; font-size: 0.92rem; }
+  .condition-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
+  .condition-chip { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown-soft); font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .results-note { font-size: 0.76rem; color: var(--sb-brown-soft); margin: 0 0 1.25rem; }
   .cost-breakdown { list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--sb-brown-soft); line-height: 1.7; }
   .beach-rating-box { background: #fff; border: 1px solid var(--sb-border); border-radius: 12px; padding: 0.85rem 1rem; margin: 0.4rem 0 0.6rem; }
   .beach-rating-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
@@ -83,9 +97,11 @@ layout: default
   .beach-rating-note { background: var(--sb-cream); border-left: 3px solid var(--sb-gold); padding: 0.5rem 0.7rem; border-radius: 8px; font-size: 0.76rem; color: var(--sb-brown-soft); line-height: 1.6; margin-top: 0.7rem; }
 </style>
 
-<h1>検索結果</h1>
-<p class="search-summary" id="search-summary"></p>
-<ul id="result-list"></ul>
+<h1>あなたにおすすめの島</h1>
+<p class="page-subtitle">検索条件に合う候補から、おすすめ順に表示</p>
+<div class="condition-chips" id="condition-chips"></div>
+<p class="results-note">※予算・航空券の価格やベストシーズンなどは季節や為替で変動します。最新情報は各記事でご確認ください。</p>
+<div class="result-list-card"><ul id="result-list"></ul></div>
 <a class="back-link" id="back-link" href="{{ '/' | relative_url }}">← 条件を変更する</a>
 
 <script src="{{ '/assets/js/recommendation-reasons.js' | relative_url }}"></script>
@@ -162,7 +178,9 @@ layout: default
   if (companion) { summaryParts.push(companionLabelMap[companion] || companion); }
   if (tag1 && tag2) { summaryParts.push((tagLabelMap[tag1] || tag1) + '×' + (tagLabelMap[tag2] || tag2)); }
   if (waves) { summaryParts.push(wavesLabelMap[waves] || waves); }
-  document.getElementById('search-summary').textContent = '条件: ' + summaryParts.join('／');
+  document.getElementById('condition-chips').innerHTML = summaryParts.map(function (p) {
+    return '<span class="condition-chip">' + p + '</span>';
+  }).join('');
 
   var withTotals = destinations.map(function (d) {
     var stayMin = (d.yasu_hotel + d.yasu_transport + d.yasu_food) * nights;
@@ -203,13 +221,13 @@ layout: default
     var warnEl3 = document.createElement('p');
     warnEl3.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl3.textContent = '「' + (wavesLabelMap[waves] || waves) + '」に完全一致する島が見つかりませんでした。（以下は参考情報として表示しています）';
-    document.getElementById('search-summary').insertAdjacentElement('afterend', warnEl3);
+    document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl3);
   }
   if (allOffSeason) {
     var warnEl2 = document.createElement('p');
     warnEl2.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl2.textContent = currentMonth + '月はベストシーズンの島がありません。（以下はオフシーズンの参考情報として表示しています）';
-    document.getElementById('search-summary').insertAdjacentElement('afterend', warnEl2);
+    document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl2);
   }
   if (allTooShort) {
     var minNightsValues = withTotals.map(function (d) {
@@ -220,7 +238,7 @@ layout: default
     var warnEl = document.createElement('p');
     warnEl.style.cssText = 'background:#FCEAE6;color:#B54A32;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl.textContent = 'この日数（' + (nightsLabelMap[nights] || nights + '泊') + '）では、移動時間を考えると現実的に行ける島がありません。' + (easiestMin ? '最低' + easiestMin + '泊以上での検索をおすすめします。' : '') + '（以下は参考情報として表示しています）';
-    document.getElementById('search-summary').insertAdjacentElement('afterend', warnEl);
+    document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl);
   }
 
   var list = document.getElementById('result-list');
@@ -230,6 +248,7 @@ layout: default
     filtered.slice(0, 3).forEach(function (d, index) {
       var li = document.createElement('li');
       li.className = 'result-card';
+      var rankLabel = '第' + (index + 1) + '候補';
       var tierBadge = index === 0
         ? '<span class="mini-season on">おすすめ</span>'
         : '<span class="mini-season off">別の選択肢</span>';
@@ -237,8 +256,11 @@ layout: default
         tag1: tag1, tag2: tag2, currentMonth: currentMonth, companion: companion, budget: budget,
         tagLabelMap: tagLabelMap, companionLabelMap: companionLabelMap
       });
+      var highlightHtml = (index === 0 && reasons.length)
+        ? '<p class="result-highlight">今回の条件との相性が高い候補</p>'
+        : '';
       var reasonsHtml = reasons.length
-        ? '<ul class="result-reasons">' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>'
+        ? '<p class="result-reasons-heading">おすすめ理由</p><ul class="result-reasons">' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>'
         : '';
       var targetUrl = '{{ site.baseurl }}' + d.url;
       var seasonBadge = d.inSeason
@@ -259,15 +281,20 @@ layout: default
         '<li>食費・アクティビティ（' + (nightsLabelMap[nights] || nights + '日') + '）: ' + foodTotalMin.toLocaleString() + '〜' + foodTotalMax.toLocaleString() + '円</li>' +
         '</ul>';
       li.innerHTML =
+        '<div class="result-card-top"><span class="result-rank">' + rankLabel + '</span>' + tierBadge + '</div>' +
+        '<div class="result-card-body">' +
         (d.photo ? '<a class="result-banner-link" href="' + targetUrl + '"><img class="result-banner" src="' + d.photo + '" alt="' + d.name + '" loading="lazy"></a>' : '') +
+        '<div class="result-card-content">' +
         '<div class="result-card-head">' +
-        tierBadge + ' ' +
         '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge +
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
+        highlightHtml +
         reasonsHtml +
         '<div class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</div>' +
         '<div class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</div>' +
+        '</div>' +
+        '</div>' +
         beachRatingBoxHtml(d) +
         '<details class="result-breakdown"><summary></summary>' + breakdown + '</details>';
       list.appendChild(li);

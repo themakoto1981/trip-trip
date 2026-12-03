@@ -60,11 +60,8 @@ layout: default
   .mini-season.off { color: var(--sb-brown-soft); font-weight: 500; }
   .mini-season.warn { color: #B54A32; }
   .back-link { display: inline-block; margin-top: 1.5rem; }
-  .result-highlight { color: var(--sb-green-dark); font-weight: 700; font-size: 0.88rem; margin: 0.2rem 0; }
   .result-reasons-heading { font-size: 0.76rem; font-weight: 700; color: var(--sb-brown-soft); margin: 0.4rem 0 0.15rem; }
-  .result-reasons { list-style: none; padding: 0; margin: 0 0 0.6rem; display: flex; flex-direction: column; gap: 0.2rem; }
-  .result-reasons li { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
-  .result-reasons li::before { content: "✓ "; color: var(--sb-green); }
+  .result-reasons-text { font-size: 0.84rem; color: var(--sb-green-dark); line-height: 1.6; margin: 0 0 0.6rem; }
   .page-subtitle { color: var(--sb-brown-soft); margin: 0.2rem 0 0.6rem; font-size: 0.92rem; }
   .condition-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
   .condition-chip { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown-soft); font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
@@ -137,6 +134,20 @@ layout: default
       html += '<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z" fill="' + fill + '"></path></svg>';
     }
     return html;
+  }
+
+  function decidingFactor(top, runnerUp, ctx) {
+    if (!runnerUp) { return null; }
+    if (top.tagScore !== null && runnerUp.tagScore !== null && top.tagScore !== runnerUp.tagScore) {
+      return { categories: ['tag1', 'tag2'], text: 'ほかの候補より、条件タグとの一致度が高いのが決め手' };
+    }
+    if (top.matchesCompanion !== runnerUp.matchesCompanion) {
+      return { categories: ['companion'], text: 'ほかの候補の中で、' + (ctx.companionLabelMap[ctx.companion] || ctx.companion) + 'に合う条件を満たしているのが決め手' };
+    }
+    if (top.inSeason !== runnerUp.inSeason) {
+      return { categories: ['season'], text: 'ほかの候補より、今の時期がベストシーズンに当てはまるのが決め手' };
+    }
+    return { categories: ['budget'], text: '条件を満たす候補の中で、一番予算を抑えられるのが決め手' };
   }
 
   function beachRatingBoxHtml(d) {
@@ -256,11 +267,17 @@ layout: default
         tag1: tag1, tag2: tag2, currentMonth: currentMonth, companion: companion, budget: budget,
         tagLabelMap: tagLabelMap, companionLabelMap: companionLabelMap
       });
-      var highlightHtml = (index === 0 && reasons.length)
-        ? '<p class="result-highlight">今回の条件との相性が高い候補</p>'
-        : '';
-      var reasonsHtml = reasons.length
-        ? '<p class="result-reasons-heading">おすすめ理由</p><ul class="result-reasons">' + reasons.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>'
+      var reasonSentences = reasons.map(function (r) { return r.text; });
+      if (index === 0) {
+        var decisive = decidingFactor(d, filtered[1], { companion: companion, companionLabelMap: companionLabelMap });
+        if (decisive) {
+          reasons = reasons.filter(function (r) { return decisive.categories.indexOf(r.category) === -1; });
+          reasonSentences = [decisive.text].concat(reasons.slice(0, 2).map(function (r) { return r.text; }));
+        }
+      }
+      var reasonsHeading = index === 0 ? 'この島を選んだ理由' : '気になるポイント';
+      var reasonsHtml = reasonSentences.length
+        ? '<p class="result-reasons-heading">' + reasonsHeading + '</p><p class="result-reasons-text">' + reasonSentences.join('、') + '。</p>'
         : '';
       var targetUrl = '{{ site.baseurl }}' + d.url;
       var seasonBadge = d.inSeason
@@ -289,10 +306,9 @@ layout: default
         '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge +
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
-        highlightHtml +
         reasonsHtml +
         '<div class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</div>' +
-        '<div class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</div>' +
+        (d.inSeason ? '' : '<div class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</div>') +
         '</div>' +
         '</div>' +
         beachRatingBoxHtml(d) +

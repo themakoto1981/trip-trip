@@ -2115,3 +2115,49 @@
   beach_sand: 4
   beach_waves: "なし"
   beach_note: "国立海洋公園内に離島シュノーケリングスポットが複数あり、透明度は島・季節によって差がある（要現地確認）"
+- name: コーヤオ・ノイ島
+  en_name: "Koh Yao Noi, Thailand"
+  slug: koh-yao-noi-guide
+  country: タイ
+  country_slug: thailand
+  description: "プーケットとクラビの間、パンガー湾に浮かぶ静かな島。ムスリムの漁村が多く残り、高級リゾートが中心でナイトライフはほぼ無い。何もしない贅沢を求める旅行者やハネムーナー向け。"
+  lat: 8.08
+  lng: 98.60
+  flight_min: 45000
+  flight_max: 180000
+  flight_min_kansai: 40000
+  flight_max_kansai: 160000
+  hotel_min: 3000
+  hotel_max: 150000
+  transport_min: 4000
+  transport_max: 9000
+  food_min: 3000
+  food_max: 9000
+  yasu_hotel: 3500
+  yasu_transport: 4000
+  yasu_food: 3500
+  yuru_hotel: 25000
+  yuru_transport: 6000
+  yuru_food: 5500
+  ragu_hotel: 150000
+  ragu_transport: 9000
+  ragu_food: 9000
+  flight_hours: "約9〜11時間（バンコク経由プーケットへ）、プーケットのバンロン桟橋から高速ボートで約30分"
+  recommended_nights: "5泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg/960px-Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Sunrise,_Koh_Yao_Noi_(island),_Phang_Nga_Bay,_Thailand.jpg"
+  suited_for: [couple, solo]
+  best_months: [12, 1, 2]
+  budget_tags:
+    yasu: [TR02, TR04, SC03, HT04]
+    yuru: [TR01, TR04, SC03, HT04, HT03]
+    ragu: [TR01, TR04, SC03, HT04, HT11]
+  url: /2026/12/03/koh-yao-noi-guide/
+  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 2 }
+  beach_name: "ロングビーチ"
+  beach_visibility: 3
+  beach_underwater: 3
+  beach_sand: 4
+  beach_waves: "なし"
+  beach_note: "格安ゲストハウスを除くと中級〜ラグジュアリーリゾートが中心の島で、他の行き先よりゆる旅・らぐ旅の宿泊費が高め（要現地確認）"

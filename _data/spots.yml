@@ -2574,3 +2574,60 @@ karimunjawa-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6797411"
     image: "https://pix8.agoda.net/hotelImages/6797411/0/b02b16de530666edb56aa9ea6c39d3db.jpeg?va=1&ce=3&s=1024x768"
+koh-yao-noi-guide:
+  - name: ロングビーチ
+    lat: 8.1577
+    lng: 98.6344
+    desc: 島北東部の遊泳向きビーチ。コーヤオ・ノイで最も泳ぎやすい砂浜のひとつ
+    category: beach
+    tags: ["ビーチ", "遠浅"]
+  - name: ター・カオ・ベイ
+    lat: 8.1300
+    lng: 98.6221
+    desc: 地元感の残る静かな入り江。シーフードレストランが並ぶ
+    category: spot
+    tags: ["静か", "グルメ"]
+  - name: ホン島
+    lat: 8.2244
+    lng: 98.5006
+    desc: 満潮時のみ入れる潟（ラグーン）がある離島。ボートツアーで立ち寄る定番スポット
+    category: spot
+    tags: ["ボートツアー", "ラグーン"]
+  - name: ノック島
+    lat: 8.0164
+    lng: 98.5617
+    desc: 島の南西沖に浮かぶ小島。夕日の名所として知られる
+    category: spot
+    tags: ["夕日", "ボートツアー"]
+  - name: "Snooze Inn Phuket"
+    lat: 8.0537
+    lng: 98.4090
+    desc: "プーケット空港・バンロン桟橋に近い前泊宿（送迎あり）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486"
+    image: "https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768"
+  - name: "Leam Sai Bungalows Koh Yao Noi"
+    lat: 8.0968
+    lng: 98.6098
+    desc: "やす旅向け、ビーチ沿いの格安バンガロー"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175"
+    image: "https://pix8.agoda.net/hotelImages/63137175/0/7acb63a04976e3a1c976634575bcfe2c.jpg?va=1&ce=0&s=1024x768"
+  - name: "Koyao Island Resort"
+    lat: 8.1169
+    lng: 98.6249
+    desc: "ゆる旅向け、島内で最も選びやすい中級リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396"
+    image: "https://pix8.agoda.net/hotelImages/48396/0/b699c65b2a525490b517ebf8b281df78.jpg?va=1&ce=2&s=1024x768"
+  - name: "Six Senses Yao Noi"
+    lat: 8.1197
+    lng: 98.6251
+    desc: "らぐ旅向け、島を代表するラグジュアリーリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532"
+    image: "https://pix8.agoda.net/hotelImages/21979532/1332576222/502f30aefa4e01a70997e49573f2624d.jpeg?va=1&ce=3&s=1024x768"

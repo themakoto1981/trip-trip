@@ -2161,3 +2161,50 @@
   beach_sand: 4
   beach_waves: "なし"
   beach_note: "格安ゲストハウスを除くと中級〜ラグジュアリーリゾートが中心の島で、他の行き先よりゆる旅・らぐ旅の宿泊費が高め（要現地確認）"
+
+- name: ヤオ・ヤイ島
+  en_name: "Koh Yao Yai, Thailand"
+  slug: koh-yao-yai-guide
+  country: タイ
+  country_slug: thailand
+  description: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島。ムスリムの漁村が多く残る点は姉妹島と同じだが、こちらはゲストハウスから5つ星リゾートまで宿泊の選択肢が広く、起伏のあるサイクリングコースが特徴。"
+  lat: 7.99
+  lng: 98.58
+  flight_min: 45000
+  flight_max: 180000
+  flight_min_kansai: 40000
+  flight_max_kansai: 160000
+  hotel_min: 8000
+  hotel_max: 45000
+  transport_min: 4000
+  transport_max: 9000
+  food_min: 3000
+  food_max: 9000
+  yasu_hotel: 10000
+  yasu_transport: 4000
+  yasu_food: 3500
+  yuru_hotel: 18000
+  yuru_transport: 6000
+  yuru_food: 5500
+  ragu_hotel: 42000
+  ragu_transport: 9000
+  ragu_food: 9000
+  flight_hours: "約9〜11時間（バンコク経由プーケットへ）、プーケットのラッサダ桟橋から高速ボートで約30分〜1時間（運航会社・曜日により変動）"
+  recommended_nights: "5泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://tripxtrip.com/assets/images/koh-yao-yai-guide/laemhad-beach-hammock.jpg"
+  photo_credit_url: ""
+  suited_for: [couple, solo, family]
+  best_months: [12, 1, 2]
+  budget_tags:
+    yasu: [TR02, TR04, SC03, HT04]
+    yuru: [TR01, TR04, SC03, HT04, HT03]
+    ragu: [TR01, TR04, SC03, HT04, HT11]
+  url: /2026/12/04/koh-yao-yai-guide/
+  tags: { beach: 3, resort: 4, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 3 }
+  beach_name: "レームハート・ビーチ"
+  beach_visibility: 2
+  beach_underwater: 2
+  beach_sand: 4
+  beach_waves: "なし"
+  beach_note: "パンガー湾の遠浅・干潟地形のため海水は常時濁りがちで、透明度の高いシュノーケリングには不向き（現地滞在者の実体験に基づく）"

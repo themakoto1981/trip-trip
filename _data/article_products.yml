@@ -549,3 +549,15 @@ koh-yao-noi-guide:
       order: 2
       reason: "ホン島ボートツアーで海水を被ることがあるので撮影に"
       status: active
+
+koh-yao-yai-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "起伏のあるサイクリングやボート乗り降りもこれ一足で"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "カイ諸島へのボートツアーでの撮影に"
+      status: active

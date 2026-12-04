@@ -2631,3 +2631,47 @@ koh-yao-noi-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532"
     image: "https://pix8.agoda.net/hotelImages/21979532/1332576222/502f30aefa4e01a70997e49573f2624d.jpeg?va=1&ce=3&s=1024x768"
+
+koh-yao-yai-guide:
+  - name: レームハート・ビーチ
+    lat: 8.0676
+    lng: 98.5922
+    desc: 島北東部、ヤオ・ノイ島を望む遠浅のビーチ。白い砂浜が続くが海水は濁りがち
+    category: beach
+    tags: ["ビーチ", "遠浅"]
+  - name: カイ諸島
+    lat: 7.8913
+    lng: 98.5152
+    desc: 島の南西沖に浮かぶ小島群。シュノーケリングツアーで立ち寄る定番スポット
+    category: spot
+    tags: ["ボートツアー", "シュノーケリング"]
+  - name: ロー・パレット・ビーチ
+    lat: 7.9866
+    lng: 98.5666
+    desc: 島の西海岸、夕日の名所として知られる静かなビーチ
+    category: beach
+    tags: ["夕日", "静か"]
+  - name: "Elixir Koh Yao Yai"
+    lat: 7.9248
+    lng: 98.5780
+    desc: "やす旅向け、プールとスパを備えた4つ星リゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84309"
+    image: "https://pix8.agoda.net/hotelImages/84309/0/385aa24e6de5e14c475c1e806b947fde.jpeg?va=1&ce=3&s=1024x768"
+  - name: "Koh Yao Yai Hillside Resort"
+    lat: 8.0502
+    lng: 98.6011
+    desc: "ゆる旅向け、レームハート・ビーチ近くの高評価ブティックリゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1192074"
+    image: "https://pix8.agoda.net/hotelImages/1192074/0/659ad69ae7009ec7c485880c9b4db512.jpeg?va=1&ce=3&s=1024x768"
+  - name: "Santhiya Koh Yao Yai Resort & Spa"
+    lat: 7.9866
+    lng: 98.5666
+    desc: "らぐ旅向け、専用スピードボートで渡る5つ星ビーチリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D335179"
+    image: "https://pix8.agoda.net/hotelImages/335179/0/21834da423f3807ec90b89e3707f2b3d.jpeg?va=1&ce=2&s=1024x768"

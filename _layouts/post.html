@@ -1490,23 +1490,45 @@ layout: default
     {%- assign guide_cards = site.posts | where_exp: "p", "explicit_slugs contains p.slug" | sort: "date" | reverse -%}
     {%- assign guide_cards_count = guide_cards | size -%}
 
-    {%- comment -%} tier2: 同じ国の他のガイド(destinations.ymlのcountry_slugで判定) {%- endcomment -%}
+    {%- comment -%} tier2: 同じ国の他のガイドをタグ類似度順に(destinations.ymlのcountry_slugで判定、単純な新着順にはしない) {%- endcomment -%}
     {%- assign dest = site.data.destinations | where: "slug", page.slug | first -%}
     {%- if guide_cards_count < 3 and dest -%}
-      {%- assign same_country_slugs_str = "" -%}
+      {%- assign tag_keys = "beach,resort,island,city_base,sightseeing,relax,party,activity" | split: "," -%}
       {%- assign country_dests = site.data.destinations | where: "country_slug", dest.country_slug -%}
+      {%- assign scored_str2 = "" -%}
       {%- for d in country_dests -%}
         {%- assign already = false -%}
         {%- if d.slug == page.slug -%}{%- assign already = true -%}{%- endif -%}
         {%- for g in guide_cards -%}{%- if g.slug == d.slug -%}{%- assign already = true -%}{%- endif -%}{%- endfor -%}
         {%- unless already -%}
-          {%- assign same_country_slugs_str = same_country_slugs_str | append: d.slug | append: "|" -%}
+          {%- assign tag_score2 = 0 -%}
+          {%- for key in tag_keys -%}
+            {%- assign a_val2 = dest.tags[key] | default: 0 -%}
+            {%- assign b_val2 = d.tags[key] | default: 0 -%}
+            {%- assign diff2 = a_val2 | minus: b_val2 | abs -%}
+            {%- assign pair_score2 = 5 | minus: diff2 -%}
+            {%- assign tag_score2 = tag_score2 | plus: pair_score2 -%}
+          {%- endfor -%}
+          {%- assign tag_score2_padded = tag_score2 | plus: 1000 -%}
+          {%- assign scored_str2 = scored_str2 | append: tag_score2_padded | append: ":" | append: d.slug | append: "," -%}
         {%- endunless -%}
       {%- endfor -%}
-      {%- assign same_country_slugs = same_country_slugs_str | split: "|" -%}
-      {%- assign same_country_posts = site.posts | where_exp: "p", "same_country_slugs contains p.slug" | sort: "date" | reverse -%}
+      {%- assign scored_list2 = scored_str2 | split: "," | sort | reverse -%}
       {%- assign need1 = 3 | minus: guide_cards_count -%}
-      {%- assign guide_cards = guide_cards | concat: same_country_posts | slice: 0, 3 -%}
+      {%- assign added1 = 0 -%}
+      {%- for entry in scored_list2 -%}
+        {%- if added1 < need1 -%}
+          {%- assign entry_parts2 = entry | split: ":" -%}
+          {%- if entry_parts2.size == 2 -%}
+            {%- assign slug2 = entry_parts2[1] -%}
+            {%- assign matched2 = site.posts | where_exp: "p", "p.slug == slug2" -%}
+            {%- if matched2.size > 0 -%}
+              {%- assign guide_cards = guide_cards | concat: matched2 -%}
+              {%- assign added1 = added1 | plus: 1 -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
       {%- assign guide_cards_count = guide_cards | size -%}
     {%- endif -%}
 
@@ -1553,16 +1575,21 @@ layout: default
         {%- endif -%}
       {%- endfor -%}
       {%- assign scored_list = scored_str | split: "," | sort | reverse -%}
-      {%- assign tag_match_slugs_str = "" -%}
+      {%- assign need4 = 3 | minus: guide_cards_count -%}
+      {%- assign added4 = 0 -%}
       {%- for entry in scored_list -%}
-        {%- assign entry_parts = entry | split: ":" -%}
-        {%- if entry_parts.size == 2 -%}
-          {%- assign tag_match_slugs_str = tag_match_slugs_str | append: entry_parts[1] | append: "|" -%}
+        {%- if added4 < need4 -%}
+          {%- assign entry_parts = entry | split: ":" -%}
+          {%- if entry_parts.size == 2 -%}
+            {%- assign slug4 = entry_parts[1] -%}
+            {%- assign matched4 = site.posts | where_exp: "p", "p.slug == slug4" -%}
+            {%- if matched4.size > 0 -%}
+              {%- assign guide_cards = guide_cards | concat: matched4 -%}
+              {%- assign added4 = added4 | plus: 1 -%}
+            {%- endif -%}
+          {%- endif -%}
         {%- endif -%}
       {%- endfor -%}
-      {%- assign tag_match_slugs = tag_match_slugs_str | split: "|" -%}
-      {%- assign tag_match_posts = site.posts | where_exp: "p", "tag_match_slugs contains p.slug" | sort: "date" | reverse -%}
-      {%- assign guide_cards = guide_cards | concat: tag_match_posts | slice: 0, 3 -%}
     {%- endif -%}
   {%- else -%}
     {%- comment -%} 体験記/比較記事: 対応するガイドを表示 {%- endcomment -%}

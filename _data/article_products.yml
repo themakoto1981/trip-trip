@@ -537,3 +537,15 @@ siquijor-guide:
       order: 2
       reason: "滝つぼのブランコ遊びやパリトンビーチの夕日の撮影に"
       status: active
+
+koh-yao-noi-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "ボート乗り降りやホン島でのシュノーケリングもこれ一足で"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "ホン島ボートツアーで海水を被ることがあるので撮影に"
+      status: active

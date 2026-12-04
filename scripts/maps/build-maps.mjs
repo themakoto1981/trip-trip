@@ -916,29 +916,37 @@ function renderRoute(dest, countries, osm, sp = false) {
 // ---------------------------------------------------------------- 日帰りサテライト記事の行き方マップ
 // destinations.ymlに載らない軽量フォーマット（拠点＋日帰り島）専用。
 // 「日本から拠点まで」は描かず、拠点→現地だけの拡大図1枚をそのまま記事の地図にする。
-// legs : [名前, lng, lat, 手段, ラベル]  1本の区間のみ（経由地が増えたら配列に追加する想定）
+// ツアー種別によって発着桟橋が複数に分かれる行き先（記事の「行き方」本文と一致させること）は、
+// basesに複数の発着点を列挙し、1本の線に集約しない（単純化すると「結局どこから乗るのか」が
+// 地図から読み取れなくなるため。2026-12-05、ユーザー指摘で単一発着点表示から変更）
+// bases: [{ name, lng, lat, mode, label, side }]  side省略時は自動
 const SATELLITE_ROUTES = {
   "james-bond-island-daytrip": {
     name: "ジェームズボンド島", en_name: "James Bond Island, Thailand",
     lng: 98.500561, lat: 8.275378,
-    base: ["プーケット", 98.32, 8.11],
-    mode: "boat", label: "ボート 約1〜1.5時間（ツアーにより異なる）",
+    from: { name: "プーケット空港", lng: 98.3058, lat: 8.1101 },
+    // 行き方は代表的な1ルート（スピードボート／ロイヤルプーケットマリーナ発着）のみ地図化する。
+    // ロングテールボート・ヨットの別ルートは本文のみで案内（2026-12-05、ユーザー指示で単一ルートに変更）
+    bases: [
+      { name: "ロイヤルプーケットマリーナ", lng: 98.3868, lat: 7.9633, mode: "boat", label: "スピードボート発着", side: "b" },
+    ],
   },
 };
 
 function renderSatelliteRoute(slug, osm, sp = false) {
   const entry = SATELLITE_ROUTES[slug];
   const W = sp ? 750 : 1500, H = sp ? 1020 : 1000;
-  const basePt = entry.base;
-  const pts = [[basePt[1], basePt[2]], [entry.lng, entry.lat]];
+  const bases = entry.bases;
+  const from = entry.from;
+  const pts = [[from.lng, from.lat], ...bases.map((b) => [b.lng, b.lat]), [entry.lng, entry.lat]];
   const w = Math.min(...pts.map((p) => p[0])), e = Math.max(...pts.map((p) => p[0]));
   const so = Math.min(...pts.map((p) => p[1])), n = Math.max(...pts.map((p) => p[1]));
-  const pw = (e - w) * 0.35 + 0.05, ph = (n - so) * 0.3 + 0.05;
-  const bounds = { west: w - pw, east: e + pw, south: so - ph, north: n + ph * 1.4 };
+  const pw = (e - w) * 0.3 + 0.04, ph = (n - so) * 0.3 + 0.04;
+  const bounds = { west: w - pw, east: e + pw, south: so - ph, north: n + ph };
   const dest = { slug, name: entry.name, en_name: entry.en_name, lng: entry.lng, lat: entry.lat };
   const K = sp
-    ? { stopIn: 28, dest: 30, pillIn: 22, lwIn: 3.8 }
-    : { stopIn: 20, dest: 24, pillIn: 16, lwIn: 3 };
+    ? { stopIn: 24, dest: 28, pillIn: 19, lwIn: 3.4, from: 26 }
+    : { stopIn: 17, dest: 23, pillIn: 14, lwIn: 2.6, from: 19 };
   const dashLocal = sp ? { car: ` stroke-dasharray="15 10"`, boat: ` stroke-dasharray="1 10"` } : { car: ` stroke-dasharray="10 7"`, boat: ` stroke-dasharray="1 7"` };
   const sw = (by, b) => (by === "boat" ? b * 1.5 : b);
   const textWLocal = (t, size) => [...(t || "")].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.58 : 1), 0) * size;
@@ -948,26 +956,39 @@ function renderSatelliteRoute(slug, osm, sp = false) {
     const c = [mx + nx * len * bend, my + ny * len * bend];
     return { d: `M${fmt(x1)} ${fmt(y1)}Q${fmt(c[0])} ${fmt(c[1])} ${fmt(x2)} ${fmt(y2)}`, p0: [x1, y1], c, p2: [x2, y2] };
   };
-  const pillLocal = (x, y, label, size) => {
-    const wpx = textWLocal(label, size) + size * 1.4, hpx = size * 1.75;
-    return `<rect x="${fmt(x - wpx / 2)}" y="${fmt(y - hpx / 2)}" width="${fmt(wpx)}" height="${fmt(hpx)}" rx="3" fill="${C.pill}"/>` +
-      text(x, y + size * 0.36, label, { size, fill: "#fff", weight: 700 });
-  };
   const island = renderIsland(dest, osm, W, H, {
     frame: true, scale: sp ? 1.5 : 1, bounds,
     overlay: (ip) => {
-      const bxy = ip([basePt[1], basePt[2]]);
       const dxy = ip([entry.lng, entry.lat]);
-      const a = arcLocal(bxy, dxy, -0.12);
-      let o = `<path d="${a.d}" fill="none" stroke="${C.route}" stroke-width="${sw(entry.mode, K.lwIn)}"${dashLocal[entry.mode] || ""} stroke-linecap="round"/>`;
-      o += `<circle cx="${fmt(bxy[0])}" cy="${fmt(bxy[1])}" r="${K.stopIn * 0.36}" fill="${C.route}" stroke="#fff" stroke-width="${K.stopIn * 0.085}"/>`;
-      o += text(bxy[0] + K.stopIn * 0.65, bxy[1] + K.stopIn * 0.36, basePt[0], { size: K.stopIn, fill: C.cityText, weight: 700, halo: "rgba(255,255,255,0.85)" });
+      const fxy = ip([from.lng, from.lat]);
+      let o = "";
+      const bends = bases.length > 1 ? [-0.1, 0.16, -0.22] : [-0.12];
+      const fromBends = bases.length > 1 ? [0.12, -0.1, 0.2] : [0.1];
+      bases.forEach((base, i) => {
+        const bxy = ip([base.lng, base.lat]);
+        // 空港→桟橋（車・ホテル経由。記事に時間の記載が無いため手段のみ表示）
+        const fa = arcLocal(fxy, bxy, fromBends[i % fromBends.length]);
+        o += `<path d="${fa.d}" fill="none" stroke="${C.route}" stroke-opacity="0.75" stroke-width="${sw('car', K.lwIn)}"${dashLocal.car} stroke-linecap="round"/>`;
+        // 桟橋→目的地（船）
+        const a = arcLocal(bxy, dxy, bends[i % bends.length]);
+        o += `<path d="${a.d}" fill="none" stroke="${C.route}" stroke-width="${sw(base.mode, K.lwIn)}"${dashLocal[base.mode] || ""} stroke-linecap="round"/>`;
+        o += `<circle cx="${fmt(bxy[0])}" cy="${fmt(bxy[1])}" r="${K.stopIn * 0.36}" fill="${C.route}" stroke="#fff" stroke-width="${K.stopIn * 0.085}"/>`;
+        const side = base.side || "r";
+        const pos = {
+          r: [K.stopIn * 0.65, K.stopIn * 0.36, "start"], l: [-K.stopIn * 0.65, K.stopIn * 0.36, "end"],
+          t: [0, -K.stopIn * 1.5, "middle"], b: [0, K.stopIn * 1.5, "middle"],
+        }[side];
+        o += text(bxy[0] + pos[0], bxy[1] + pos[1], base.name, { size: K.stopIn, fill: C.cityText, weight: 700, anchor: pos[2], halo: "rgba(255,255,255,0.9)" });
+        if (base.label) {
+          o += text(bxy[0] + pos[0], bxy[1] + pos[1] + K.stopIn * 1.1, base.label, { size: K.stopIn * 0.78, fill: C.cityText, weight: 500, anchor: pos[2], halo: "rgba(255,255,255,0.9)" });
+        }
+      });
+      // 空港マーカー（出発地点）
+      o += `<circle cx="${fmt(fxy[0])}" cy="${fmt(fxy[1])}" r="${K.from * 0.4}" fill="#fff" stroke="${C.route}" stroke-width="${K.lwIn * 0.9}"/>`;
+      o += text(fxy[0], fxy[1] - K.from * 0.9, from.name, { size: K.from, fill: C.cityText, weight: 700, anchor: "middle", halo: "rgba(255,255,255,0.9)" });
+      o += text(fxy[0], fxy[1] + K.from * 1.3, "車で送迎（ホテル経由）", { size: K.from * 0.7, fill: C.cityText, weight: 500, anchor: "middle", halo: "rgba(255,255,255,0.9)" });
       const r = K.dest * 0.58;
       o += `<circle cx="${fmt(dxy[0])}" cy="${fmt(dxy[1])}" r="${fmt(r)}" fill="none" stroke="${C.dest}" stroke-width="${K.lwIn * 0.8}"/><circle cx="${fmt(dxy[0])}" cy="${fmt(dxy[1])}" r="${fmt(r * 0.45)}" fill="${C.dest}"/>`;
-      const mt = 0.5;
-      const mx = (1 - mt) ** 2 * a.p0[0] + 2 * (1 - mt) * mt * a.c[0] + mt * mt * a.p2[0];
-      const my = (1 - mt) ** 2 * a.p0[1] + 2 * (1 - mt) * mt * a.c[1] + mt * mt * a.p2[1];
-      o += pillLocal(mx, my - K.pillIn * 1.4, entry.label, K.pillIn);
       return o;
     },
   });

@@ -21,6 +21,8 @@ exclude_from_adjacent_nav: true
 
 いずれも**ツアー会社の送迎バス・ボートがセットになったパッケージ**で、個人で桟橋まで行く必要はありません。集合時間はツアーにより05:00台〜09:00台まで幅があり、所要時間は半日〜10時間程度（スピードボートは短め、ロングテールボートは長め）。ホテルへの送迎時刻・桟橋の場所はツアーごとに異なるため、予約時に必ず確認してください。
 
+{% include route-map.html slug="james-bond-island-daytrip" name="ジェームズボンド島" %}
+
 <a href="https://www.klook.com/en-US/search/?query=james%20bond%20island%20phuket" target="_blank" rel="noopener noreferrer" class="schedule-tag">Klookでツアーを探す</a>
 
 ## 料金の目安

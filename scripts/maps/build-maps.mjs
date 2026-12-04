@@ -913,6 +913,67 @@ function renderRoute(dest, countries, osm, sp = false) {
   return svgDoc(W, H, g, { title: `${dest.name}への行き方` });
 }
 
+// ---------------------------------------------------------------- 日帰りサテライト記事の行き方マップ
+// destinations.ymlに載らない軽量フォーマット（拠点＋日帰り島）専用。
+// 「日本から拠点まで」は描かず、拠点→現地だけの拡大図1枚をそのまま記事の地図にする。
+// legs : [名前, lng, lat, 手段, ラベル]  1本の区間のみ（経由地が増えたら配列に追加する想定）
+const SATELLITE_ROUTES = {
+  "james-bond-island-daytrip": {
+    name: "ジェームズボンド島", en_name: "James Bond Island, Thailand",
+    lng: 98.500561, lat: 8.275378,
+    base: ["プーケット", 98.32, 8.11],
+    mode: "boat", label: "ボート 約1〜1.5時間（ツアーにより異なる）",
+  },
+};
+
+function renderSatelliteRoute(slug, osm, sp = false) {
+  const entry = SATELLITE_ROUTES[slug];
+  const W = sp ? 750 : 1500, H = sp ? 1020 : 1000;
+  const basePt = entry.base;
+  const pts = [[basePt[1], basePt[2]], [entry.lng, entry.lat]];
+  const w = Math.min(...pts.map((p) => p[0])), e = Math.max(...pts.map((p) => p[0]));
+  const so = Math.min(...pts.map((p) => p[1])), n = Math.max(...pts.map((p) => p[1]));
+  const pw = (e - w) * 0.35 + 0.05, ph = (n - so) * 0.3 + 0.05;
+  const bounds = { west: w - pw, east: e + pw, south: so - ph, north: n + ph * 1.4 };
+  const dest = { slug, name: entry.name, en_name: entry.en_name, lng: entry.lng, lat: entry.lat };
+  const K = sp
+    ? { stopIn: 28, dest: 30, pillIn: 22, lwIn: 3.8 }
+    : { stopIn: 20, dest: 24, pillIn: 16, lwIn: 3 };
+  const dashLocal = sp ? { car: ` stroke-dasharray="15 10"`, boat: ` stroke-dasharray="1 10"` } : { car: ` stroke-dasharray="10 7"`, boat: ` stroke-dasharray="1 7"` };
+  const sw = (by, b) => (by === "boat" ? b * 1.5 : b);
+  const textWLocal = (t, size) => [...(t || "")].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.58 : 1), 0) * size;
+  const arcLocal = ([x1, y1], [x2, y2], bend) => {
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, len = Math.hypot(x2 - x1, y2 - y1) || 1;
+    const nx = -(y2 - y1) / len, ny = (x2 - x1) / len;
+    const c = [mx + nx * len * bend, my + ny * len * bend];
+    return { d: `M${fmt(x1)} ${fmt(y1)}Q${fmt(c[0])} ${fmt(c[1])} ${fmt(x2)} ${fmt(y2)}`, p0: [x1, y1], c, p2: [x2, y2] };
+  };
+  const pillLocal = (x, y, label, size) => {
+    const wpx = textWLocal(label, size) + size * 1.4, hpx = size * 1.75;
+    return `<rect x="${fmt(x - wpx / 2)}" y="${fmt(y - hpx / 2)}" width="${fmt(wpx)}" height="${fmt(hpx)}" rx="3" fill="${C.pill}"/>` +
+      text(x, y + size * 0.36, label, { size, fill: "#fff", weight: 700 });
+  };
+  const island = renderIsland(dest, osm, W, H, {
+    frame: true, scale: sp ? 1.5 : 1, bounds,
+    overlay: (ip) => {
+      const bxy = ip([basePt[1], basePt[2]]);
+      const dxy = ip([entry.lng, entry.lat]);
+      const a = arcLocal(bxy, dxy, -0.12);
+      let o = `<path d="${a.d}" fill="none" stroke="${C.route}" stroke-width="${sw(entry.mode, K.lwIn)}"${dashLocal[entry.mode] || ""} stroke-linecap="round"/>`;
+      o += `<circle cx="${fmt(bxy[0])}" cy="${fmt(bxy[1])}" r="${K.stopIn * 0.36}" fill="${C.route}" stroke="#fff" stroke-width="${K.stopIn * 0.085}"/>`;
+      o += text(bxy[0] + K.stopIn * 0.65, bxy[1] + K.stopIn * 0.36, basePt[0], { size: K.stopIn, fill: C.cityText, weight: 700, halo: "rgba(255,255,255,0.85)" });
+      const r = K.dest * 0.58;
+      o += `<circle cx="${fmt(dxy[0])}" cy="${fmt(dxy[1])}" r="${fmt(r)}" fill="none" stroke="${C.dest}" stroke-width="${K.lwIn * 0.8}"/><circle cx="${fmt(dxy[0])}" cy="${fmt(dxy[1])}" r="${fmt(r * 0.45)}" fill="${C.dest}"/>`;
+      const mt = 0.5;
+      const mx = (1 - mt) ** 2 * a.p0[0] + 2 * (1 - mt) * mt * a.c[0] + mt * mt * a.p2[0];
+      const my = (1 - mt) ** 2 * a.p0[1] + 2 * (1 - mt) * mt * a.c[1] + mt * mt * a.p2[1];
+      o += pillLocal(mx, my - K.pillIn * 1.4, entry.label, K.pillIn);
+      return o;
+    },
+  });
+  return svgDoc(W, H, island.body, { title: `${entry.name}への行き方` });
+}
+
 // ---------------------------------------------------------------- メイン
 function loadDestinations() {
   // destinations.yml から name/slug/lat/lng/en_name だけを読む簡易パーサ
@@ -953,6 +1014,13 @@ function main() {
     fs.writeFileSync(path.join(OUT, `routes/${d.slug}.svg`), renderRoute(d, countries, osm));
     fs.writeFileSync(path.join(OUT, `routes/${d.slug}-sp.svg`), renderRoute(d, countries, osm, true));
     console.log(`islands/${d.slug}.svg, routes/${d.slug}.svg`);
+  }
+
+  const satelliteSlugs = Object.keys(SATELLITE_ROUTES).filter((s) => !only.length || only.includes(s));
+  for (const slug of satelliteSlugs) {
+    fs.writeFileSync(path.join(OUT, `routes/${slug}.svg`), renderSatelliteRoute(slug, osm));
+    fs.writeFileSync(path.join(OUT, `routes/${slug}-sp.svg`), renderSatelliteRoute(slug, osm, true));
+    console.log(`routes/${slug}.svg (satellite)`);
   }
 }
 

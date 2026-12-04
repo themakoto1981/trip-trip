@@ -5,7 +5,10 @@ layout: default
   .beach-rating-stars { display: flex; gap: 2px; justify-content: flex-end; }
   .beach-rating-na { font-size: 0.75rem; color: var(--sb-brown-soft); }
   .beach-rating-row-name { display: block; white-space: normal; font-size: 0.72rem; font-weight: 400; color: var(--sb-brown-soft); }
-  .beach-rating-value-inline { display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; }
+  .beach-rating-value-inline { display: flex; flex-direction: column; align-items: flex-end; gap: 0.3rem; }
+  .beach-rating-mini-rows { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+  .beach-rating-mini-row { display: flex; align-items: center; gap: 0.4rem; }
+  .beach-rating-mini-label { font-size: 0.72rem; color: var(--sb-brown-soft); white-space: nowrap; }
   .beach-rating-wave-inline { font-size: 0.78rem; color: var(--sb-brown-soft); white-space: nowrap; }
   .beach-rating-detail-box { background: #fff; border: 1px solid var(--sb-border); border-radius: 12px; padding: 0.85rem 1rem; margin: 0.8rem 0 1.5rem; }
   .beach-rating-detail-box-title { font-family: "Noto Serif JP", serif; font-weight: 700; color: var(--sb-green-dark); font-size: 0.95rem; margin-bottom: 0.4rem; }
@@ -158,12 +161,20 @@ layout: default
         { label: '砂の質', key: 'sand', value: d.beach_sand }
       ];
     }
-    function beachOverallStarsHtml(d) {
-      var presentValues = beachRatingValueRows(d).map(function (r) { return r.value; }).filter(function (v) { return v !== null && v !== undefined; });
-      var overall = presentValues.length ? Math.round(presentValues.reduce(function (a, b) { return a + b; }, 0) / presentValues.length) : null;
-      return (overall === null)
-        ? '<span class="beach-rating-na">評価準備中</span>'
-        : '<span class="beach-rating-stars">' + starsSvg(overall) + '</span>';
+    // 早見表の「海の綺麗さ」は平均ではなく3項目を個別表示する（カードを開かなくても
+    // 違いが分かるように。2026-12-05、ユーザー指摘：平均化すると候補間の違いが消えて見える）
+    function beachMiniRowsHtml(d) {
+      var rows = [
+        { label: '透明度', value: d.beach_visibility },
+        { label: '水中', value: d.beach_underwater },
+        { label: '砂浜', value: d.beach_sand }
+      ];
+      return '<span class="beach-rating-mini-rows">' + rows.map(function (r) {
+        var valueHtml = (r.value === null || r.value === undefined)
+          ? '<span class="beach-rating-na">未確認</span>'
+          : '<span class="beach-rating-stars">' + starsSvg(r.value) + '</span>';
+        return '<span class="beach-rating-mini-row"><span class="beach-rating-mini-label">' + r.label + '</span>' + valueHtml + '</span>';
+      }).join('') + '</span>';
     }
     function findMatchingSpotName(beachName, spots) {
       if (!beachName || !spots) { return null; }
@@ -304,8 +315,9 @@ layout: default
       // 評価対象のビーチ名を明記しないと、島全体の説明文（サーフィン有名、等）と
       // 「波なし」等の評価が矛盾しているように読めてしまうため、ここで対象ビーチ名を添える
       var beachRowLabel = '海の綺麗さ<span class="beach-rating-row-name">（' + match.beach_name + '）</span>';
-      var beachRowValue = '<span class="beach-rating-value-inline">' + beachOverallStarsHtml(match) +
+      var beachRowValue = '<span class="beach-rating-value-inline">' +
         (match.beach_waves ? '<span class="beach-rating-wave-inline">波' + match.beach_waves + '</span>' : '') +
+        beachMiniRowsHtml(match) +
         '</span>';
       rows.push([beachRowLabel, beachRowValue]);
     }

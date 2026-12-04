@@ -73,7 +73,7 @@ layout: default
   .beach-wave-badge { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown-soft); font-size: 0.72rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
   .beach-rating-rows { display: flex; flex-direction: column; gap: 0.3rem; }
   .beach-rating-row { display: flex; align-items: center; gap: 0.5rem; }
-  .beach-rating-label { font-size: 0.78rem; color: var(--sb-brown-soft); width: 76px; flex-shrink: 0; }
+  .beach-rating-label { font-size: 0.78rem; color: var(--sb-brown-soft); width: 88px; flex-shrink: 0; }
   .beach-rating-stars { display: flex; gap: 2px; }
   .beach-rating-na { font-size: 0.75rem; color: var(--sb-brown-soft); }
   .beach-rating-detail summary {
@@ -92,6 +92,9 @@ layout: default
   .beach-rating-detail-label { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
   .beach-rating-detail-desc { font-size: 0.78rem; color: var(--sb-brown-soft); line-height: 1.55; }
   .beach-rating-note { background: var(--sb-cream); border-left: 3px solid var(--sb-gold); padding: 0.5rem 0.7rem; border-radius: 8px; font-size: 0.76rem; color: var(--sb-brown-soft); line-height: 1.6; margin-top: 0.7rem; }
+  .result-season-row { margin: 0 0 0.4rem; }
+  .result-price-note { font-size: 0.74rem; color: var(--sb-brown-soft); margin: 0 0 0.5rem; line-height: 1.5; }
+  .result-detail-link { display: inline-block; margin-top: 0.7rem; font-size: 0.85rem; font-weight: 700; color: var(--sb-green); }
 </style>
 
 <h1>あなたにおすすめの島</h1>
@@ -149,24 +152,39 @@ layout: default
     if (top.inSeason !== runnerUp.inSeason) {
       return { categories: ['season'], text: 'ほかの候補より、今の時期がベストシーズンに当てはまるのが決め手' };
     }
-    return { categories: ['budget'], text: '条件を満たす候補の中で、総額が一番安いのが決め手' };
+    // タグ・同行者・季節が同点の場合、総額の差が実質的な決め手になる。
+    // ただし「価格だけで1位が決まった」ように読めないよう、条件適合度が同水準であることを前置きし、
+    // 価格は数ある判断材料のうちの一つ（強み）として表現する（2026-12-04、ユーザー指摘）
+    return { categories: ['budget'], text: '条件の一致度が同じくらいの候補の中では、総額を抑えられるのが強み' };
   }
 
-  function beachRatingBoxHtml(d) {
+  // 海の特徴（3項目）：カードを開かなくても個別の★が見える、常時表示のコンパクト版
+  function beachQualityCompactHtml(d) {
     if (!d.beach_name) { return ''; }
-    var compactRows = [
-      { label: '海の透明感', key: 'visibility', value: d.beach_visibility },
-      { label: '魚・サンゴ', key: 'underwater', value: d.beach_underwater },
-      { label: '砂の質', key: 'sand', value: d.beach_sand }
+    var rows = [
+      { label: '海の透明度', value: d.beach_visibility },
+      { label: '水中の美しさ', value: d.beach_underwater },
+      { label: '砂浜の美しさ', value: d.beach_sand }
     ];
-    var presentValues = compactRows.map(function (r) { return r.value; }).filter(function (v) { return v !== null && v !== undefined; });
-    var overall = presentValues.length ? Math.round(presentValues.reduce(function (a, b) { return a + b; }, 0) / presentValues.length) : null;
-    var overallStars = (overall === null)
-      ? '<span class="beach-rating-na">評価準備中</span>'
-      : starsSvg(overall);
-    var compactHtml = '<div class="beach-rating-row"><span class="beach-rating-label">海の綺麗さ</span><span class="beach-rating-stars">' + overallStars + '</span></div>';
+    var rowsHtml = rows.map(function (r) {
+      var valueHtml = (r.value === null || r.value === undefined)
+        ? '<span class="beach-rating-na">未確認</span>'
+        : '<span class="beach-rating-stars">' + starsSvg(r.value) + '</span>';
+      return '<div class="beach-rating-row"><span class="beach-rating-label">' + r.label + '</span>' + valueHtml + '</div>';
+    }).join('');
+    return '<div class="beach-rating-box"><div class="beach-rating-rows">' + rowsHtml + '</div></div>';
+  }
+
+  // 代表ビーチ名・波の有無・評価の根拠（詳細展開）：カード後半に表示
+  function beachDetailBoxHtml(d) {
+    if (!d.beach_name) { return ''; }
     var detailLabels = { visibility: '①浅瀬の海底視認性', underwater: '②水中の美しさ', sand: '③砂の美しさ' };
-    var detailHtml = compactRows.map(function (r) {
+    var detailRows = [
+      { key: 'visibility', value: d.beach_visibility },
+      { key: 'underwater', value: d.beach_underwater },
+      { key: 'sand', value: d.beach_sand }
+    ];
+    var detailHtml = detailRows.map(function (r) {
       var desc = (r.value === null || r.value === undefined)
         ? '情報が十分でないため未評価です。'
         : (RUBRIC[r.key][r.value] || '');
@@ -179,7 +197,6 @@ layout: default
     var waveBadge = d.beach_waves ? '<span class="beach-wave-badge">波' + d.beach_waves + '</span>' : '';
     return '<div class="beach-rating-box">' +
       '<div class="beach-rating-box-head"><span class="beach-rating-beach">おすすめビーチ：' + d.beach_name + '</span>' + waveBadge + '</div>' +
-      '<div class="beach-rating-rows">' + compactHtml + '</div>' +
       '<details class="beach-rating-detail"><summary></summary>' + detailHtml + '</details>' +
       '</div>';
   }
@@ -310,16 +327,19 @@ layout: default
         (d.photo ? '<a class="result-banner-link" href="' + targetUrl + '"><img class="result-banner" src="' + d.photo + '" alt="' + d.name + '" loading="lazy"></a>' : '') +
         '<div class="result-card-content">' +
         '<div class="result-card-head">' +
-        '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + seasonBadge + ' ' + companionBadge +
+        '<a class="result-name" href="' + targetUrl + '">' + d.name + '（' + d.country + '）</a> ' + companionBadge +
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
         reasonsHtml +
+        beachQualityCompactHtml(d) +
+        '<div class="result-season-row">' + seasonBadge + (d.inSeason ? '' : ' <span class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</span>') + '</div>' +
         '<div class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</div>' +
-        (d.inSeason ? '' : '<div class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</div>') +
+        '<p class="result-price-note">やす旅（LCC＋格安宿）〜らぐ旅（ANA・JAL＋高級宿）までの幅です</p>' +
         '</div>' +
         '</div>' +
-        beachRatingBoxHtml(d) +
-        '<details class="result-breakdown"><summary></summary>' + breakdown + '</details>';
+        beachDetailBoxHtml(d) +
+        '<details class="result-breakdown"><summary></summary>' + breakdown + '</details>' +
+        '<a class="result-detail-link" href="' + targetUrl + '">記事で詳しく見る →</a>';
       list.appendChild(li);
     });
   }

@@ -162,11 +162,12 @@
     ragu: [TR01, TR04, TR06, SC06]
   url: /2026/09/28/phuket-guide/
   tags: { beach: 5, resort: 4, island: 3, city_base: 4, sightseeing: 4, relax: 3, party: 4, activity: 4 }
-  beach_name: "コーラル島（Koh Hae）"
+  beach_name: "ナイハーン・ビーチ"
   beach_visibility: 4
-  beach_underwater: 3
-  beach_sand: 5
-  beach_waves: "なし"
+  beach_underwater: 2
+  beach_sand: 4
+  beach_waves: "あり"
+  beach_note: "乾季（11月〜4月頃）は穏やかで遊泳向きですが、雨季（5月〜10月）は高波・離岸流が出やすく注意が必要です。サンゴ・魚が豊富なシュノーケリングスポットは、隣接するアオサネ・ビーチなど周辺に点在します。"
 - name: ランカウイ島
   en_name: "Langkawi, Malaysia"
   slug: langkawi-guide

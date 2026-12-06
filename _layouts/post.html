@@ -1510,14 +1510,10 @@ layout: default
       if (text.indexOf('送還') !== -1 || text.indexOf('解散') !== -1) { return 'checkin'; }
       return null;
     }
-    var headings = [];
-    document.querySelectorAll('.post-content h2').forEach(function (h) {
-      if (h.textContent.indexOf('行き方') !== -1) { headings.push(h); }
-    });
-    headings.forEach(function (heading) {
-      var node = heading.nextElementSibling;
+    function buildItineraryTimeline(container) {
+      var node = container.firstElementChild;
       var dayBlocks = [];
-      while (node && node.tagName !== 'H2') {
+      while (node) {
         if (node.tagName === 'P' && node.querySelector('strong')) {
           var strongEl = node.querySelector('strong');
           var listNode = node.nextElementSibling;
@@ -1571,7 +1567,85 @@ layout: default
         block.pNode.remove();
         block.ulNode.remove();
       });
-    });
+    }
+
+    // 複数ツアー案（.tour-plan）は、ベース記事の予算プランスライドと同じ見た目の
+    // 横スライドカードにまとめる。各カード内の「当日のスケジュール」はカード単位で変換する
+    var plans = Array.prototype.slice.call(document.querySelectorAll('.post-content .tour-plan'));
+    plans.forEach(function (plan) { buildItineraryTimeline(plan); });
+
+    if (plans.length > 1) {
+      var firstPlan = plans[0];
+      var wrapEl = document.createElement('div');
+      wrapEl.className = 'tour-slide-wrap';
+      var slideEl = document.createElement('div');
+      slideEl.className = 'tour-slide';
+      firstPlan.parentNode.insertBefore(wrapEl, firstPlan);
+      plans.forEach(function (plan) {
+        plan.classList.add('tour-card');
+        var badge = document.createElement('div');
+        badge.className = 'tour-card-badge';
+        badge.textContent = plan.getAttribute('data-badge') || '';
+        plan.insertBefore(badge, plan.firstChild);
+        slideEl.appendChild(plan);
+      });
+      wrapEl.appendChild(slideEl);
+      var navPrev = document.createElement('button');
+      navPrev.type = 'button';
+      navPrev.className = 'tour-nav tour-nav-prev';
+      navPrev.setAttribute('aria-label', '前のプラン');
+      navPrev.textContent = '‹';
+      var navNext = document.createElement('button');
+      navNext.type = 'button';
+      navNext.className = 'tour-nav tour-nav-next';
+      navNext.setAttribute('aria-label', '次のプラン');
+      navNext.textContent = '›';
+      wrapEl.appendChild(navPrev);
+      wrapEl.appendChild(navNext);
+      var dotsEl = document.createElement('div');
+      dotsEl.className = 'tour-dots';
+      plans.forEach(function (plan, i) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'tour-pagedot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('data-idx', i);
+        dot.setAttribute('aria-label', plan.getAttribute('data-badge') || ('プラン' + (i + 1)));
+        dotsEl.appendChild(dot);
+      });
+      wrapEl.parentNode.insertBefore(dotsEl, wrapEl.nextSibling);
+
+      function cardOffsetLeft(card) {
+        return card.getBoundingClientRect().left - slideEl.getBoundingClientRect().left + slideEl.scrollLeft;
+      }
+      function goToCard(idx, smooth) {
+        slideEl.scrollTo({ left: cardOffsetLeft(plans[idx]), behavior: smooth ? 'smooth' : 'auto' });
+      }
+      function setActiveIdx(idx) {
+        dotsEl.querySelectorAll('.tour-pagedot').forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+      }
+      var currentIdx = 0;
+      navPrev.addEventListener('click', function () { currentIdx = Math.max(0, currentIdx - 1); goToCard(currentIdx, true); setActiveIdx(currentIdx); });
+      navNext.addEventListener('click', function () { currentIdx = Math.min(plans.length - 1, currentIdx + 1); goToCard(currentIdx, true); setActiveIdx(currentIdx); });
+      dotsEl.querySelectorAll('.tour-pagedot').forEach(function (dot, i) {
+        dot.addEventListener('click', function () { currentIdx = i; goToCard(currentIdx, true); setActiveIdx(currentIdx); });
+      });
+      var scrollTimer = null;
+      slideEl.addEventListener('scroll', function () {
+        if (scrollTimer) { clearTimeout(scrollTimer); }
+        scrollTimer = setTimeout(function () {
+          var center = slideEl.scrollLeft + slideEl.clientWidth / 2;
+          var closest = 0;
+          var closestDist = Infinity;
+          plans.forEach(function (p, i) {
+            var c = cardOffsetLeft(p) + p.offsetWidth / 2;
+            var d = Math.abs(c - center);
+            if (d < closestDist) { closestDist = d; closest = i; }
+          });
+          currentIdx = closest;
+          setActiveIdx(currentIdx);
+        }, 100);
+      });
+    }
   })();
   {%- endif -%}
   </script>

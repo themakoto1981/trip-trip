@@ -531,6 +531,72 @@
     cursor: pointer;
   }
   .budget-tier-pagedot.active { background: var(--sb-green); }
+  /* 日帰りサテライト記事：複数ツアー案（.tour-plan）を予算プランと同じ見た目の横スライドで比較 */
+  .tour-slide-wrap { position: relative; margin: 0.8rem 0 0; }
+  .tour-slide {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.3rem;
+  }
+  .tour-card {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    background: var(--sb-card);
+    border: 1px solid var(--sb-border);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(30, 57, 50, 0.08);
+  }
+  .tour-card-badge {
+    display: inline-block;
+    background: #fff;
+    border: 1px solid var(--sb-border);
+    color: var(--sb-brown);
+    border-radius: 999px;
+    padding: 0.25rem 0.8rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+  }
+  .tour-card[data-badge="イチオシ"] .tour-card-badge {
+    background: var(--sb-green);
+    border-color: var(--sb-green);
+    color: #fff;
+  }
+  .tour-nav {
+    position: absolute;
+    top: 2.4rem;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(30, 57, 50, 0.55);
+    color: #fff;
+    border: none;
+    font-size: 1.2rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+  }
+  .tour-nav-prev { left: 0.5rem; }
+  .tour-nav-next { right: 0.5rem; }
+  .tour-dots { display: flex; justify-content: center; gap: 0.4rem; margin: 0.6rem 0 1.2rem; }
+  .tour-pagedot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--sb-border);
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  .tour-pagedot.active { background: var(--sb-green); }
   .tier-note {
     font-size: 0.82rem;
     color: var(--sb-brown-soft);

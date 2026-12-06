@@ -54,11 +54,19 @@ layout: default
   {%- include share-bar.html position="top" -%}
 
   {%- assign my_destination = site.data.destinations | where_exp: "d", "d.url == page.url" | first -%}
-  {%- if my_destination and my_destination.photo -%}
+  {%- assign page_slug = page.url | split: "/" | last -%}
+  {%- assign sat_fact = site.data.satellite_facts[page_slug] -%}
+  {%- assign hero_photo = my_destination.photo -%}
+  {%- assign hero_photo_credit = my_destination.photo_credit_url -%}
+  {%- if hero_photo == nil and page.categories contains "日帰り" -%}
+  {%- assign hero_photo = page.image -%}
+  {%- assign hero_photo_credit = sat_fact.photo_credit_url -%}
+  {%- endif -%}
+  {%- if hero_photo -%}
   <figure class="hero-photo">
-    <img src="{{ my_destination.photo }}" alt="{{ my_destination.name }}" loading="lazy">
-    {%- if my_destination.photo_credit_url and my_destination.photo_credit_url != "" -%}
-    <figcaption><a href="{{ my_destination.photo_credit_url }}" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>
+    <img src="{{ hero_photo }}" alt="{{ my_destination.name | default: page.title }}" loading="lazy">
+    {%- if hero_photo_credit and hero_photo_credit != "" -%}
+    <figcaption><a href="{{ hero_photo_credit }}" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>
     {%- endif -%}
   </figure>
   {%- endif -%}
@@ -132,11 +140,18 @@ layout: default
     var productMaster = {{ site.data.products | jsonify }} || [];
     var articleProducts = {{ site.data.article_products | jsonify }} || {};
     var pageUrl = "{{ page.url }}";
+    var satelliteFacts = {{ site.data.satellite_facts | jsonify }} || {};
     var match = null;
     for (var i = 0; i < destinations.length; i++) {
       if (destinations[i].url === pageUrl) { match = destinations[i]; break; }
     }
-    if (!match) { return; }
+    // 日帰りサテライト記事（destinations.yml未登録）はsatellite_facts.ymlの簡易データで
+    // 早見表（国・いつ行く等）のみ表示する。予算プラン・旅程・スポット地図はmatchがある記事のみ
+    var pageSlugMatch = pageUrl.match(/\/([^\/]+)\/?$/);
+    var pageSlug = pageSlugMatch ? pageSlugMatch[1] : '';
+    var satData = (!match && satelliteFacts[pageSlug]) ? satelliteFacts[pageSlug] : null;
+    if (!match && !satData) { return; }
+    var factsSource = match || satData;
 
     // ビーチ評価（①浅瀬の海底視認性／②水中の美しさ／③砂の美しさ／④波）。
     // destinations.ymlにbeach_nameが設定されている記事のみ表示。
@@ -220,23 +235,23 @@ layout: default
 
     // ラン島トライアル記事のみ：spots.ymlにtagsがあるかどうかで判定し、
     // 予算プラン・旅程を横スライド比較レイアウトにする（他記事は従来通り）
-    var slideSpots = allSpots[match.slug] || [];
+    var slideSpots = match ? (allSpots[match.slug] || []) : [];
     var isSlideTrial = slideSpots.some(function (s) { return s.tags && s.tags.length; });
 
     var titleMainEl = document.getElementById('post-title-main');
-    if (titleMainEl && match.name && match.country) {
+    if (match && titleMainEl && match.name && match.country) {
       titleMainEl.textContent = match.name + '｜' + match.country;
     }
 
     var month = new Date().getMonth() + 1;
-    var inSeason = !match.best_months || match.best_months.indexOf(month) !== -1;
+    var inSeason = !factsSource.best_months || factsSource.best_months.indexOf(month) !== -1;
     var seasonHtml = inSeason
       ? '<span class="season-pill season-on">今がベストシーズン</span>'
       : '<span class="season-pill season-off">今はオフシーズン</span>';
 
     // 現地までの移動が長い島ほど滞在も長くなるため、固定の2泊ではなく
     // recommended_nights（例: "4泊以上" "3〜5泊"）の最短泊数を使って計算する
-    var nightsMatch = (match.recommended_nights || '').match(/(\d+)/);
+    var nightsMatch = ((match || {}).recommended_nights || '').match(/(\d+)/);
     var nights = nightsMatch ? parseInt(nightsMatch[1], 10) : 2;
 
     // 各プラン（やす旅/ゆる旅/らぐ旅）・各発着（東京/関西）の実際の宿泊数は、経由地泊の有無で
@@ -263,19 +278,19 @@ layout: default
 
     // 宿泊・移動・食費はプランごとに実際の金額を確定値として持つ
     // （yasu_hotel等、destinations.ymlで実在ホテルの相場等をもとに設定）
-    var yasuDaily = match.yasu_hotel + match.yasu_transport + match.yasu_food;
-    var yuruDaily = match.yuru_hotel + match.yuru_transport + match.yuru_food;
-    var raguDaily = match.ragu_hotel + match.ragu_transport + match.ragu_food;
+    var yasuDaily = (match || {}).yasu_hotel + (match || {}).yasu_transport + (match || {}).yasu_food;
+    var yuruDaily = (match || {}).yuru_hotel + (match || {}).yuru_transport + (match || {}).yuru_food;
+    var raguDaily = (match || {}).ragu_hotel + (match || {}).ragu_transport + (match || {}).ragu_food;
 
     // 関西発の航空券データ（flight_min_kansai/flight_max_kansai）がある記事だけ、
     // 東京発/関西発トグルで金額を出し分ける。無ければ東京発の数字を関西発にもフォールバック
-    var hasKansaiFlight = (match.flight_min_kansai != null) || (match.flight_max_kansai != null);
-    var kansaiFlightMin = match.flight_min_kansai != null ? match.flight_min_kansai : match.flight_min;
-    var kansaiFlightMax = match.flight_max_kansai != null ? match.flight_max_kansai : match.flight_max;
+    var hasKansaiFlight = ((match || {}).flight_min_kansai != null) || ((match || {}).flight_max_kansai != null);
+    var kansaiFlightMin = (match || {}).flight_min_kansai != null ? match.flight_min_kansai : (match || {}).flight_min;
+    var kansaiFlightMax = (match || {}).flight_max_kansai != null ? match.flight_max_kansai : (match || {}).flight_max;
 
     var companionLabelMap = { solo: '一人旅', couple: 'カップル・夫婦', family: '家族', friends: '友人グループ' };
-    var companionText = (match.suited_for && match.suited_for.length)
-      ? match.suited_for.map(function (c) {
+    var companionText = (factsSource.suited_for && factsSource.suited_for.length)
+      ? factsSource.suited_for.map(function (c) {
           return '<span class="tag-chip">' + (companionLabelMap[c] || c) + '</span>';
         }).join('')
       : '-';
@@ -286,9 +301,9 @@ layout: default
       'ミャンマー': '🇲🇲', 'ブルネイ': '🇧🇳', '日本': '🇯🇵', 'モルディブ': '🇲🇻',
       'ギリシャ': '🇬🇷', 'アメリカ': '🇺🇸'
     };
-    var countryText = match.country + (countryFlagMap[match.country] ? ' ' + countryFlagMap[match.country] : '');
-    var countryDisplay = match.country_slug
-      ? '<a href="{{ site.baseurl }}/country/' + match.country_slug + '/">' + countryText + '</a>'
+    var countryText = factsSource.country + (countryFlagMap[factsSource.country] ? ' ' + countryFlagMap[factsSource.country] : '');
+    var countryDisplay = factsSource.country_slug
+      ? '<a href="{{ site.baseurl }}/country/' + factsSource.country_slug + '/">' + countryText + '</a>'
       : countryText;
 
     var entryRegistrationMap = {
@@ -298,26 +313,32 @@ layout: default
       'ベトナム': 'https://prearrival.immigration.gov.vn',
       'マレーシア': 'https://imigresen-online.imi.gov.my/mdac/main'
     };
-    var entryRegUrl = entryRegistrationMap[match.country];
+    var entryRegUrl = entryRegistrationMap[factsSource.country];
     var entryRegValue = entryRegUrl
       ? '必要（<a href="' + entryRegUrl + '" target="_blank" rel="noopener">入国カード登録</a>）'
       : '不要';
 
+    // 宿泊を伴う通常の目的地記事は「必要日数」、destinations.yml未登録の日帰りサテライト記事は
+    // satellite_facts.ymlのduration（例: "日帰り（所要9時間程度）"）を「所要時間」として表示する
+    var necessaryRow = match
+      ? ['必要日数', match.recommended_nights || '-']
+      : ['所要時間', satData.duration || '-'];
+
     var rows = [
       ['国', countryDisplay],
-      ['いつ行く', (match.best_months ? match.best_months.join('・') + '月' : '-') + '　' + seasonHtml],
-      ['ビザ要否', match.visa || '要確認'],
+      ['いつ行く', (factsSource.best_months ? factsSource.best_months.join('・') + '月' : '-') + '　' + seasonHtml],
+      ['ビザ要否', factsSource.visa || '要確認'],
       ['事前登録', entryRegValue],
-      ['必要日数', match.recommended_nights || '-'],
+      necessaryRow,
       ['誰と行く？', companionText]
     ];
-    if (match.beach_name) {
+    if (factsSource.beach_name) {
       // 評価対象のビーチ名を明記しないと、島全体の説明文（サーフィン有名、等）と
       // 「波なし」等の評価が矛盾しているように読めてしまうため、ここで対象ビーチ名を添える
-      var beachRowLabel = '海の綺麗さ<span class="beach-rating-row-name">（' + match.beach_name + '）</span>';
+      var beachRowLabel = '海の綺麗さ<span class="beach-rating-row-name">（' + factsSource.beach_name + '）</span>';
       var beachRowValue = '<span class="beach-rating-value-inline">' +
-        (match.beach_waves ? '<span class="beach-rating-wave-inline">波' + match.beach_waves + '</span>' : '') +
-        beachMiniRowsHtml(match) +
+        (factsSource.beach_waves ? '<span class="beach-rating-wave-inline">波' + factsSource.beach_waves + '</span>' : '') +
+        beachMiniRowsHtml(factsSource) +
         '</span>';
       rows.push([beachRowLabel, beachRowValue]);
     }
@@ -329,6 +350,9 @@ layout: default
     html += '</div>';
 
     document.getElementById('quick-facts').innerHTML = html;
+
+    // 日帰りサテライト記事はここまで（予算プラン・旅程・スポット地図はdestinations.yml登録記事のみ）
+    if (!match) { return; }
 
     var tierDefs = [
       { name: 'やす旅', airline: 'LCC', hotel: '安宿（ゲストハウス等）' },

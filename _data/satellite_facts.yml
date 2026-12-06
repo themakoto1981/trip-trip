@@ -1,0 +1,21 @@
+# destinations.ymlに登録しない「日帰りサテライト記事」（拠点都市からの日帰りツアー等）用の簡易データ
+# _layouts/post.htmlの早見表（国・いつ行く・ビザ要否・事前登録・所要時間・誰と行く？）とヒーロー写真クレジットにのみ使用。
+# 予算プラン・おすすめ旅程・スポット地図・検索結果（/results/）には連動しない。
+#
+# キーは記事のURLスラッグ（例: /2026/12/05/james-bond-island-daytrip/ → james-bond-island-daytrip）
+#
+# country / country_slug: destinations.ymlと同じ規則（国スラッグは_countries/*.mdのslugと一致）
+# visa: ビザの要否・条件（拠点記事と同じ国なので同じ文言を使う）
+# best_months: おすすめの月（1-12の配列）
+# suited_for: 向いている同行者タイプ（solo/couple/family/friendsの配列）
+# duration: 必要日数の代わりに表示する「所要時間」の文言（日帰りのため）
+# photo_credit_url: page.image（front matterのimage）がWikimedia Commons等の場合の出典URL。自社撮影の場合は空文字 ""
+
+james-bond-island-daytrip:
+  country: タイ
+  country_slug: thailand
+  visa: "不要（30日以内）"
+  best_months: [11, 12, 1, 2, 3, 4]
+  suited_for: [couple, family, friends, solo]
+  duration: "日帰り（所要9時間程度）"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG"

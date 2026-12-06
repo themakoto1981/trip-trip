@@ -15,11 +15,23 @@ exclude_from_adjacent_nav: true
 
 ジェームズボンド島単体を個人で訪れる手段はほぼ無く、プーケット発の**日帰りツアー**に参加するのが基本です。数あるツアーの中から、実際の評価・内容で選ぶなら次の2つがおすすめです。
 
-**イチオシ：[James Bond with Khai Islands or Hong Island Speedboat Day Tour](https://www.klook.com/en-US/activity/2785-james-bond-khai-islands-day-trip-phuket/)**（評価4.7・77件、所要9時間／09:00〜18:00、ホテル送迎込み）
-ロイヤルプーケットマリーナからスピードボートで出発し、パナック島の洞窟探検→ジェームズボンド島→水上集落パンイー島で昼食→カイ島で遊泳・シュノーケル→ホン島でマングローブカヌーと、1日で主要スポットを効率よく回れる構成。料金目安は1人US$63.09〜（約9,800円〜、時期により変動）。
+**イチオシ：[James Bond with Khai Islands or Hong Island Speedboat Day Tour](https://www.klook.com/en-US/activity/2785-james-bond-khai-islands-day-trip-phuket/)**（評価4.7・77件、ホテル送迎込み）
 
-**価格重視なら：[Phuket James Bond Island Full-Day Tour with Kayaking](https://www.klook.com/en-US/activity/3435-james-bond-island-phang-nga-bay-long-tail-boat-tour-phuket/)**（Klook's Choice・評価4.4・677件／10,000組以上が利用、所要9時間／09:00〜18:00、ホテル送迎・昼食込み）
-スワンクハ洞窟（モンキーケイブ）→アオパンガー国立公園→ジェームズボンド島→コー・タルを巡るロングテールボートツアー。送迎バスでパンガー県側の桟橋まで移動するため、ホテルの立地によっては片道1.5時間ほどの陸路移動が発生します。料金目安は1人US$43.19〜（約6,700円〜）。
+**当日のスケジュール（例）**
+- 07:00　ホテル出発（送迎バス）
+- 09:30頃　桟橋着、スピードボートでパナック島（洞窟探検）→ジェームズボンド島→パンイー島（昼食）→アイスクリームケイブ→ナカ島と周遊
+- 16:00頃　ホテルへ送還、解散
+
+料金目安は1人US$63.09〜（約9,800円〜、時期により変動）。
+
+**価格重視なら：[Phuket James Bond Island Full-Day Tour with Kayaking](https://www.klook.com/en-US/activity/3435-james-bond-island-phang-nga-bay-long-tail-boat-tour-phuket/)**（Klook's Choice・評価4.4・677件／10,000組以上が利用、ホテル送迎・昼食込み）
+
+**当日のスケジュール（例）**
+- 09:00　ホテル出発（送迎バス。立地によっては片道1.5時間ほどの陸路移動）
+- 以降　ロングテールボートでスワンクハ洞窟（モンキーケイブ）→アオパンガー国立公園→ジェームズボンド島→コー・タルと周遊（昼食込み）
+- 18:00頃　ホテルへ送還、解散
+
+料金目安は1人US$43.19〜（約6,700円〜）。
 
 {% include route-map.html slug="james-bond-island-daytrip" name="ジェームズボンド島" %}
 

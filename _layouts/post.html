@@ -1491,6 +1491,89 @@ layout: default
       h.appendChild(small);
     });
   })();
+
+  {%- if page.categories contains "日帰り" -%}
+  // 日帰りサテライト記事用：destinations.yml連動の旅程タイムライン機能はmatchが無いと動かないため、
+  // 「行き方」見出し配下の「**当日のスケジュール（例）**」＋箇条書きを、他のベース記事と同じ
+  // タイムラインUI（アイコン付き）に変換する簡易版。ベース記事側の処理（match必須）とは独立。
+  (function () {
+    var iconPaths = {
+      plane: '<path d="M12 2.2c-.9 0-1.5.7-1.5 1.7v6.2L3.2 14v2.2l7.3-2.2v4.2l-2.1 1.5v1.5l3.6-1 3.6 1v-1.5l-2.1-1.5V14l7.3 2.2V14l-7.3-3.9V3.9c0-1-.6-1.7-1.5-1.7z"/>',
+      ferry: '<path d="M4 13h16l-2.2 5H6.2z"/><path d="M7 12V8h10v4zM9 8V5h3v3M14 8V6h2v2"/><path d="M2 20c2-2 4 2 6 0s4 2 6 0 4 2 8 0v2c-2 2-4-2-8 0s-4-2-6 0-4-2-6 0z"/>',
+      checkin: '<path d="M2 11L12 2l10 9h-3v10h-6v-6h-3v6H5V11z"/>',
+      restaurant: '<path d="M5 2c-1 0-1.5 1-1.5 2.2v5.3c0 2 1 3 2.5 3v9h3V2H7v5H6V2z"/><path d="M16 2c-2 2-3 5-3 8v3h3v9h3V2z"/>'
+    };
+    function itineraryIcon(text) {
+      if (text.indexOf('出発') !== -1 || text.indexOf('ホテル') !== -1) { return 'checkin'; }
+      if (text.indexOf('ボート') !== -1 || text.indexOf('スピードボート') !== -1) { return 'ferry'; }
+      if (text.indexOf('昼食') !== -1 || text.indexOf('ランチ') !== -1) { return 'restaurant'; }
+      if (text.indexOf('送還') !== -1 || text.indexOf('解散') !== -1) { return 'checkin'; }
+      return null;
+    }
+    var headings = [];
+    document.querySelectorAll('.post-content h2').forEach(function (h) {
+      if (h.textContent.indexOf('行き方') !== -1) { headings.push(h); }
+    });
+    headings.forEach(function (heading) {
+      var node = heading.nextElementSibling;
+      var dayBlocks = [];
+      while (node && node.tagName !== 'H2') {
+        if (node.tagName === 'P' && node.querySelector('strong')) {
+          var strongEl = node.querySelector('strong');
+          var listNode = node.nextElementSibling;
+          if (listNode && listNode.tagName === 'UL') {
+            dayBlocks.push({ label: strongEl.textContent, pNode: node, ulNode: listNode });
+          }
+        }
+        node = node.nextElementSibling;
+      }
+      dayBlocks.forEach(function (block) {
+        var wrap = document.createElement('div');
+        wrap.className = 'itinerary-timeline';
+        var dayDiv = document.createElement('div');
+        dayDiv.className = 'itinerary-day';
+        var titleDiv = document.createElement('div');
+        titleDiv.className = 'itinerary-day-title';
+        titleDiv.textContent = block.label;
+        dayDiv.appendChild(titleDiv);
+        var listUl = document.createElement('ul');
+        listUl.className = 'itinerary-list';
+        block.ulNode.querySelectorAll('li').forEach(function (li) {
+          var html = li.innerHTML;
+          var idx = html.indexOf('　');
+          var timeLabel = idx > -1 ? html.slice(0, idx) : '';
+          var desc = idx > -1 ? html.slice(idx + 1) : html;
+          var itemLi = document.createElement('li');
+          itemLi.className = 'itinerary-item itinerary-item-rich';
+          var icon = itineraryIcon(li.textContent);
+          var iconSpan = document.createElement('span');
+          iconSpan.className = 'itinerary-icon';
+          iconSpan.innerHTML = icon ? ('<svg viewBox="0 0 24 24">' + iconPaths[icon] + '</svg>') : '<span class="itinerary-dot"></span>';
+          itemLi.appendChild(iconSpan);
+          var contentDiv = document.createElement('div');
+          contentDiv.className = 'itinerary-content';
+          if (timeLabel) {
+            var timeDiv = document.createElement('div');
+            timeDiv.className = 'itinerary-time-rich';
+            timeDiv.textContent = timeLabel;
+            contentDiv.appendChild(timeDiv);
+          }
+          var mainDiv = document.createElement('div');
+          mainDiv.className = 'itinerary-main';
+          mainDiv.innerHTML = desc;
+          contentDiv.appendChild(mainDiv);
+          itemLi.appendChild(contentDiv);
+          listUl.appendChild(itemLi);
+        });
+        dayDiv.appendChild(listUl);
+        wrap.appendChild(dayDiv);
+        block.pNode.parentNode.insertBefore(wrap, block.pNode);
+        block.pNode.remove();
+        block.ulNode.remove();
+      });
+    });
+  })();
+  {%- endif -%}
   </script>
 
   {%- comment -%} ===== 関連記事(体験記/比較記事/関連ガイド) ===== {%- endcomment -%}

@@ -543,13 +543,16 @@
   }
   .tour-card {
     flex: 0 0 100%;
+    min-width: 0;
     scroll-snap-align: start;
     background: var(--sb-card);
     border: 1px solid var(--sb-border);
     border-radius: 10px;
     padding: 1rem;
     box-shadow: 0 1px 4px rgba(30, 57, 50, 0.08);
+    overflow-wrap: break-word;
   }
+  .tour-slide-controls { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
   .tour-card-badge {
     display: inline-block;
     background: #fff;
@@ -567,13 +570,11 @@
     color: #fff;
   }
   .tour-nav {
-    position: absolute;
-    top: 2.4rem;
-    transform: translateY(-50%);
+    position: static;
     width: 32px;
     height: 32px;
     border-radius: 50%;
-    background: rgba(30, 57, 50, 0.55);
+    background: var(--sb-green);
     color: #fff;
     border: none;
     font-size: 1.2rem;
@@ -582,10 +583,9 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    z-index: 2;
+    flex-shrink: 0;
   }
-  .tour-nav-prev { left: 0.5rem; }
-  .tour-nav-next { right: 0.5rem; }
+  .tour-nav:hover { background: var(--sb-green-dark); }
   .tour-dots { display: flex; justify-content: center; gap: 0.4rem; margin: 0.6rem 0 1.2rem; }
   .tour-pagedot {
     width: 7px;

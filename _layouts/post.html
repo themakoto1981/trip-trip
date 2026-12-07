@@ -1950,7 +1950,8 @@ layout: default
   </div>
   {%- endif -%}
 
-  {%- include comments.html -%}
+  {%- comment -%} 2026-12-07、ユーザー指示でDisqusコメント欄を一旦全記事で非表示化。再開する場合はこのincludeを戻す {%- endcomment -%}
+  {%- comment -%} {%- include comments.html -%} {%- endcomment -%}
 
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 

@@ -244,7 +244,7 @@ excerpt: "アンダマン海に浮かぶタイ最大の島プーケット。ビ�
 </a>
 
 <a href="/2026/12/07/coral-island-daytrip/" style="display:flex;gap:0.8rem;align-items:center;background:#fff;border:1px solid var(--sb-border);border-radius:10px;padding:0.8rem;margin:0.8rem 0;text-decoration:none;color:inherit;">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Ko_Hae.jpg/960px-Ko_Hae.jpg" alt="コーラル島（コーヘー島）" style="width:96px;height:96px;object-fit:cover;border-radius:8px;flex-shrink:0;" loading="lazy">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_hae%2C_Thailand.jpg/960px-Koh_hae%2C_Thailand.jpg" alt="コーラル島（コーヘー島）" style="width:96px;height:96px;object-fit:cover;border-radius:8px;flex-shrink:0;" loading="lazy">
 <span>
 <strong style="display:block;color:var(--sb-green-dark);font-size:0.95rem;">コーラル島 日帰りツアー</strong>
 <span style="display:block;font-size:0.82rem;color:var(--sb-brown-soft);margin-top:0.2rem;">白砂ビーチとシュノーケリングが人気。行き方・料金・おすすめツアーまとめ →</span>

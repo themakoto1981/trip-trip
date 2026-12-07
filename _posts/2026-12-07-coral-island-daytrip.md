@@ -3,7 +3,7 @@ layout: post
 title: "コーラル島（コーヘー島）日帰りツアー完全ガイド｜プーケットからの行き方・料金・見どころ"
 date: 2026-12-07
 last_verified: 2026-12-07
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Ko_Hae.jpg/960px-Ko_Hae.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_hae%2C_Thailand.jpg/960px-Koh_hae%2C_Thailand.jpg"
 categories: [タイ, 日帰り]
 excerpt: "白砂ビーチと透明度の高い海でシュノーケリングが人気のコーラル島（通称コーヘー島）。プーケットに宿泊しながら日帰りで行けるツアーの行き方・料金・見どころをまとめました。"
 exclude_from_adjacent_nav: true
@@ -88,18 +88,11 @@ exclude_from_adjacent_nav: true
 ## 見どころ
 
 <figure style="margin:0 0 0.4rem;">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Ko_Hae.jpg/960px-Ko_Hae.jpg" alt="コーラル島のビーチ" style="width:100%;max-width:640px;border-radius:8px;display:block;" loading="lazy">
-<figcaption style="font-size:0.78rem;color:var(--sb-brown-soft);text-align:right;margin-top:0.3rem;"><a href="https://commons.wikimedia.org/wiki/File:Ko_Hae.jpg" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>
-</figure>
-
-**島内のビーチ**：白砂のビーチと遠浅で透明度の高い海が特徴。島には通称ロングビーチ・バナナビーチと呼ばれる2つの主なビーチがあり、ツアーによって上陸するビーチが異なる
-
-<figure style="margin:1.2rem 0 0.4rem;">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_hae%2C_Thailand.jpg/960px-Koh_hae%2C_Thailand.jpg" alt="コーラル島の伝統的なロングテールボート" style="width:100%;max-width:640px;border-radius:8px;display:block;" loading="lazy">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_hae%2C_Thailand.jpg/960px-Koh_hae%2C_Thailand.jpg" alt="コーラル島（コーヘー島）" style="width:100%;max-width:640px;border-radius:8px;display:block;" loading="lazy">
 <figcaption style="font-size:0.78rem;color:var(--sb-brown-soft);text-align:right;margin-top:0.3rem;"><a href="https://commons.wikimedia.org/wiki/File:Koh_hae,_Thailand.jpg" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>
 </figure>
 
-**伝統的なロングテールボート**：地元の漁師や島の送迎に今も使われる、タイならではの細長い木造ボート
+**コーラル島（コーヘー島）**：プーケット島の南沖に浮かぶ小島。白砂のビーチと遠浅で透明度の高い海が特徴で、シュノーケリングの定番スポット。島には通称ロングビーチ・バナナビーチと呼ばれる2つの主なビーチがあり、ツアーによって上陸するビーチが異なる
 
 ## 持ち物チェックリスト
 

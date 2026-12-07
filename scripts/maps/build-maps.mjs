@@ -933,7 +933,7 @@ const SATELLITE_ROUTES = {
   },
   "coral-island-daytrip": {
     name: "コーラル島", en_name: "Coral Island (Koh Hae), Thailand",
-    lng: 98.3735, lat: 7.7487,
+    lng: 98.3655, lat: 7.7414,
     from: { name: "プーケット空港", lng: 98.3058, lat: 8.1101 },
     bases: [
       { name: "チャロン桟橋", lng: 98.3355, lat: 7.8205, mode: "boat", label: "スピードボート発着", side: "b" },

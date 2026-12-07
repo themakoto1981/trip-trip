@@ -75,6 +75,22 @@ layout: default
 
   <div id="beach-rating"></div>
 
+  {%- comment -%}
+    予算プラン（やす旅/ゆる旅/らぐ旅の合計金額）は通常ここより下でJSがdestinations.ymlから
+    組み立てて描画するため、JSを実行しないクローラー・解析ツールには総額が一切見えない。
+    noscript内に「やす旅」合計だけを先出しし、JS実行環境（通常のブラウザ）には表示されないまま、
+    総額が静的HTMLに存在する状態にする。
+  {%- endcomment -%}
+  {%- if my_destination -%}
+  {%- assign nights_str = my_destination.recommended_nights | split: "〜" | first | split: "泊" | first -%}
+  {%- assign nights = nights_str | plus: 0 -%}
+  {%- assign yasu_daily = my_destination.yasu_hotel | plus: my_destination.yasu_transport | plus: my_destination.yasu_food -%}
+  {%- assign yasu_total = yasu_daily | times: nights | plus: my_destination.flight_min -%}
+  <noscript>
+    <p>予算目安（やす旅・LCC利用の場合）：航空券{{ my_destination.flight_min }}円〜 ＋ 現地費用{{ yasu_daily }}円×{{ nights }}泊 ＝ 合計 約{{ yasu_total }}円〜（{{ nights }}泊{{ nights | plus: 1 }}日）</p>
+  </noscript>
+  {%- endif -%}
+
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>

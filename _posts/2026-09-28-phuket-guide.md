@@ -231,6 +231,7 @@ excerpt: "アンダマン海に浮かぶタイ最大の島プーケット。ビ�
 - **プーケットタウン**：中国様式の古い街並みが残るエリア。土日開催のナイトマーケット（サンデーマーケット）が人気
 - **ピピ諸島ツアー**：映画の舞台にもなったマヤベイなど、日帰りボートツアーが定番
 - **パンガー湾（[ジェームズボンド島](/2026/12/05/james-bond-island-daytrip/)）**：奇岩が連なる絶景をカヤックやロングテールボートで巡る日帰りツアーが定番（行き方・料金は[こちら](/2026/12/05/james-bond-island-daytrip/)）
+- **[コーラル島（コーヘー島）](/2026/12/07/coral-island-daytrip/)**：白砂ビーチとシュノーケリングが人気の島。スピードボートで日帰りできる（行き方・料金は[こちら](/2026/12/07/coral-island-daytrip/)）
 
 **日帰りツアーの詳しい行き方・料金・おすすめツアーは、専用記事でまとめています。**
 
@@ -239,6 +240,14 @@ excerpt: "アンダマン海に浮かぶタイ最大の島プーケット。ビ�
 <span>
 <strong style="display:block;color:var(--sb-green-dark);font-size:0.95rem;">ジェームズボンド島 日帰りツアー</strong>
 <span style="display:block;font-size:0.82rem;color:var(--sb-brown-soft);margin-top:0.2rem;">奇岩が連なるパンガー湾を巡る定番コース。行き方・料金・おすすめツアーまとめ →</span>
+</span>
+</a>
+
+<a href="/2026/12/07/coral-island-daytrip/" style="display:flex;gap:0.8rem;align-items:center;background:#fff;border:1px solid var(--sb-border);border-radius:10px;padding:0.8rem;margin:0.8rem 0;text-decoration:none;color:inherit;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koh_hae%2C_Thailand.jpg/960px-Koh_hae%2C_Thailand.jpg" alt="コーラル島（コーヘー島）" style="width:96px;height:96px;object-fit:cover;border-radius:8px;flex-shrink:0;" loading="lazy">
+<span>
+<strong style="display:block;color:var(--sb-green-dark);font-size:0.95rem;">コーラル島 日帰りツアー</strong>
+<span style="display:block;font-size:0.82rem;color:var(--sb-brown-soft);margin-top:0.2rem;">白砂ビーチとシュノーケリングが人気。行き方・料金・おすすめツアーまとめ →</span>
 </span>
 </a>
 

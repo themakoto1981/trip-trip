@@ -1114,6 +1114,17 @@
   .post-content table td:nth-child(1) {
     white-space: nowrap;
   }
+  /*
+    月別シーズン表・プラン名表は列1が短い値（例:「1月」「やす旅」）なので
+    nowrap+中央寄せで問題ないが、料金比較表のように列1にツアー名等の長文が
+    入ると中央寄せ+nowrapで列1が肥大化し、列2・列3が異常に狭く折り返される。
+    該当テーブルだけ<div class="wide-table-col1" markdown="1">で囲んで解除する
+  */
+  .wide-table-col1 table th:nth-child(1),
+  .wide-table-col1 table td:nth-child(1) {
+    white-space: normal;
+    text-align: left;
+  }
 
   /* Country hub + country pages — hairline rows, no cards */
   .country-hub-list { list-style: none; padding: 0; }

@@ -342,6 +342,7 @@ layout: default
 <script src="https://unpkg.com/@googlemaps/markerclusterer@2.5.3/dist/index.min.js"></script>
 <script>
   var destinations = {{ site.data.destinations | jsonify }};
+  var satelliteFacts = {{ site.data.satellite_facts | jsonify }};
 
   (function () {
     var currentMonth = new Date().getMonth() + 1;
@@ -409,6 +410,18 @@ layout: default
     };
   }
 
+  // 日帰りサテライト記事（destinations.ymlに登録しない拠点都市からの日帰りツアー等）用の
+  // 小さい別マーカー。本来の行き先（緑の丸）と見分けがつくよう一回り小さく、別配色にする
+  function satelliteDotIcon() {
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="11" height="11">' +
+      '<circle cx="5.5" cy="5.5" r="4" fill="#8C7A5B" stroke="#fff" stroke-width="1.5"/></svg>';
+    return {
+      url: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg),
+      scaledSize: new google.maps.Size(11, 11),
+      anchor: new google.maps.Point(5.5, 5.5)
+    };
+  }
+
   function clusterIcon(count) {
     var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36">' +
       '<circle cx="18" cy="18" r="16" fill="#00704A" stroke="#fff" stroke-width="2"/>' +
@@ -435,9 +448,28 @@ layout: default
     return marker;
   });
 
+  var satelliteMarkers = Object.keys(satelliteFacts).filter(function (slug) {
+    return satelliteFacts[slug].lat != null && satelliteFacts[slug].lng != null;
+  }).map(function (slug) {
+    var s = satelliteFacts[slug];
+    var targetUrl = '{{ site.baseurl }}' + s.url;
+    var marker = new google.maps.Marker({
+      position: { lat: s.lat, lng: s.lng },
+      icon: satelliteDotIcon(),
+      title: s.name + '（日帰り）'
+    });
+    marker.addListener('click', function () {
+      infoWindow.setContent('<a href="' + targetUrl + '" style="color:#1E3932;font-weight:700;font-size:0.9rem;text-decoration:none;white-space:nowrap;">' + s.name + '（日帰り）</a>');
+      infoWindow.open(map, marker);
+    });
+    return marker;
+  });
+
+  var allMarkers = markers.concat(satelliteMarkers);
+
   new markerClusterer.MarkerClusterer({
     map: map,
-    markers: markers,
+    markers: allMarkers,
     renderer: {
       render: function (cluster) {
         return new google.maps.Marker({
@@ -449,11 +481,11 @@ layout: default
     }
   });
 
-  if (markers.length > 0) {
+  if (allMarkers.length > 0) {
     var bounds = new google.maps.LatLngBounds();
-    markers.forEach(function (m) { bounds.extend(m.getPosition()); });
+    allMarkers.forEach(function (m) { bounds.extend(m.getPosition()); });
     map.fitBounds(bounds, 40);
-    if (markers.length === 1) {
+    if (allMarkers.length === 1) {
       google.maps.event.addListenerOnce(map, 'bounds_changed', function () { map.setZoom(6); });
     }
   }

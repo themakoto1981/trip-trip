@@ -2675,3 +2675,53 @@ koh-yao-yai-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D335179"
     image: "https://pix8.agoda.net/hotelImages/335179/0/21834da423f3807ec90b89e3707f2b3d.jpeg?va=1&ce=2&s=1024x768"
+
+huahin-guide:
+  - name: ホアヒンビーチ
+    lat: 12.5700
+    lng: 99.9640
+    desc: 中心部から約5kmにわたって続く砂浜。遠浅で海水浴に向く
+    category: beach
+    tags: ["ビーチ"]
+  - name: カオタキアブ（モンキーマウンテン）
+    lat: 12.5075
+    lng: 99.9661
+    desc: ビーチ南端の岩山。巨大な立像仏と野生の猿、ホアヒンを一望できる展望スポット
+    category: spot
+    tags: ["展望", "観光"]
+  - name: ホアヒン・ナイトマーケット
+    lat: 12.5693
+    lng: 99.9583
+    desc: 毎晩開催、新鮮なシーフードや屋台グルメが並ぶ定番スポット
+    category: restaurant
+    tags: ["ナイトマーケット", "グルメ"]
+  - name: チチャダー市場（Cicada Market）
+    lat: 12.5280
+    lng: 99.9580
+    desc: 週末（金〜日）限定のアート・クラフトマーケット
+    category: spot
+    tags: ["マーケット", "週末限定"]
+  - name: サムローイヨート国立公園
+    lat: 12.2186
+    lng: 99.9627
+    desc: 石灰岩の断崖と洞窟が広がる国立公園。プラヤー・ナコーン洞窟が名所（日帰りツアーで訪問）
+    category: spot
+    tags: ["国立公園", "日帰り"]
+  - name: The Moon Hostel Huahin
+    lat: 12.5693
+    lng: 99.9583
+    desc: "やす旅向け、中心部のホステル"
+    type: hotel
+    image: "https://pix8.agoda.net/hotelImages/1411300/0/f526c88d671c5a2bda592e05e9177461.jpeg?s=1024x768"
+  - name: Hilton Hua Hin Resort & Spa
+    lat: 12.5670
+    lng: 99.9610
+    desc: "ゆる旅向け、ビーチフロントの5つ星リゾート"
+    type: hotel
+    image: "https://pix8.agoda.net/hotelImages/10770/0/16e8712a3a6fc3f626e6c231d2eb0bf2.jpg?s=1024x768"
+  - name: InterContinental Hua Hin Resort By IHG
+    lat: 12.5720
+    lng: 99.9630
+    desc: "らぐ旅向け、ビーチフロントの5つ星リゾート"
+    type: hotel
+    image: "https://pix8.agoda.net/hotelImages/165399/0/0cce1549ab96ffc14b38365fe6606083.jpeg?s=1024x768"

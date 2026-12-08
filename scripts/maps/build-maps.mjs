@@ -126,6 +126,7 @@ const ISLAND_OVERRIDES = {
   "koh-lipe-guide": { spanKm: 22, center: [6.52, 99.27] },
   "karimunjawa-guide": { spanKm: 30, center: [-5.82, 110.46], marker: true },
   "koh-yao-noi-guide": { spanKm: 22, center: [8.10, 98.59], marker: true },
+  "huahin-guide": { local: "バスターミナル→宿泊エリア：Grabカー 約10〜15分", spanKm: 45, center: [12.57, 99.96], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -490,6 +491,7 @@ const ROUTES = {
   "karimunjawa-guide": { from: "成田・羽田・関西", legs: [L(P.cgk, "air", INTL_CGK), L(["スマラン", 110.42, -6.97], "air", "国内線 約1時間10分"), L(["ジュパラ", 110.67, -6.59], "car", "車 約1時間", "ここで前泊"), D("boat", "高速船 約1時間45分〜2時間15分")] },
   "koh-yao-noi-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間20分", "ここで前泊"), L(["バンロン桟橋", 98.416, 8.0497], "car", "車 約30分"), D("boat", "高速ボート 約30分")] },
   "koh-yao-yai-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間20分", "ここで前泊"), L(["ラッサダ桟橋", 98.4148, 7.8729], "car", "車 約50分"), D("boat", "高速ボート 約30分〜1時間")] },
+  "huahin-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("car", "直行ミニバン 約3時間〜3時間30分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

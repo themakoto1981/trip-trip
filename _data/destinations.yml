@@ -2209,3 +2209,49 @@
   beach_sand: 4
   beach_waves: "なし"
   beach_note: "パンガー湾の遠浅・干潟地形のため海水は常時濁りがちで、透明度の高いシュノーケリングには不向き（現地滞在者の実体験に基づく）"
+
+- name: ホアヒン
+  en_name: "Hua Hin, Thailand"
+  slug: huahin-guide
+  country: タイ
+  country_slug: thailand
+  description: "バンコクから車で約3時間。タイ王室の避暑地として知られる老舗ビーチリゾート。ナイトマーケットやゴルフ、サムローイヨート国立公園への日帰りも楽しめる。"
+  lat: 12.5684
+  lng: 99.9577
+  flight_min: 45000
+  flight_max: 170000
+  flight_min_kansai: 40000
+  flight_max_kansai: 150000
+  hotel_min: 1200
+  hotel_max: 70000
+  transport_min: 1500
+  transport_max: 6000
+  food_min: 2000
+  food_max: 5000
+  yasu_hotel: 1800
+  yasu_transport: 2000
+  yasu_food: 2500
+  yuru_hotel: 15000
+  yuru_transport: 3000
+  yuru_food: 4000
+  ragu_hotel: 45000
+  ragu_transport: 6000
+  ragu_food: 6000
+  flight_hours: "約10〜12時間（バンコク経由、空港からホアヒンまで直行ミニバンで約3時間〜3時間30分）"
+  recommended_nights: "3泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/01_Hua_Hin_Beach.jpg/960px-01_Hua_Hin_Beach.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:01_Hua_Hin_Beach.jpg"
+  suited_for: [couple, family, friends, solo]
+  best_months: [1, 2, 11, 12]
+  budget_tags:
+    yasu: [TR02, SC03, HT16]
+    yuru: [TR01, SC01, HT03]
+    ragu: [TR01, SC01, HT11]
+  url: /2026/12/08/huahin-guide/
+  tags: { beach: 3, resort: 4, island: 1, city_base: 4, sightseeing: 3, relax: 4, party: 1, activity: 3 }
+  beach_name: "ホアヒンビーチ"
+  beach_visibility: 1
+  beach_underwater: 1
+  beach_sand: 3
+  beach_waves: "なし"

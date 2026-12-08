@@ -46,12 +46,6 @@ excerpt: "バンコクから車で約3時間。タイ王室の避暑地として
 - **ゆる旅**：ANAでバンコクへ直行｜直行ミニバンでホアヒンへ｜ビーチフロントの高評価リゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：ANAでバンコクへ直行｜専用車でビーチフロントの5つ星リゾートへ｜バンコク泊なしで到着後すぐ寛げる<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-| スタイル | バンコクへの往路 | ホアヒンへの移動 | 宿泊ホテル | 現地での過ごし方 |
-|---|---|---|---|---|
-| やす旅 | LCC（バンコク1泊） | 直行ミニバン（約3時間〜3時間30分） | The Moon Hostel Huahin（中心部、3つ星） | ナイトマーケット、ホアヒンビーチ |
-| ゆる旅 | ANA直行（バンコク泊なし） | 直行ミニバン（約3時間〜3時間30分） | Hilton Hua Hin Resort & Spa（ビーチフロント、5つ星） | ビーチ、カオタキアブ、サムローイヨート日帰り |
-| らぐ旅 | ANA直行（バンコク泊なし） | 専用車（約3時間） | InterContinental Hua Hin Resort By IHG（ビーチフロント、5つ星） | リゾート内プール、ゴルフ、専用車でサムローイヨート |
-
 以下は東京発の旅程例です。関西発は往路・復路の便名と時刻だけが異なり、現地での過ごし方は共通のため、各旅程の末尾に関西発の便情報だけ添えています。
 
 ## おすすめ旅程（やす旅向け／バンコク1泊・5泊6日（うち機内1泊）の例）

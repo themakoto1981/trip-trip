@@ -1171,6 +1171,11 @@ layout: default
               dayBlocks.push({ label: strongEl.textContent, pNode: node, ulNode: listNode });
             } else if (node.textContent.indexOf('費用の内訳') !== -1) {
               costNode = node;
+            } else if (isMultiPlan) {
+              // 「**関西発の場合**：...」のような、太字見出し付きだが日程リストを伴わない説明文。
+              // 上のUL判定・費用の内訳判定のどちらにも当てはまらないまま放置すると、
+              // 複数プラン構成で見出し自体が除去された際に本文の最後に取り残される
+              noteNodes.push(node);
             }
           } else if (node.tagName === 'P' && isMultiPlan) {
             // 経由便の注釈など、日程リストを伴わない説明文。複数プラン構成では見出し自体が

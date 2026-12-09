@@ -2731,3 +2731,65 @@ huahin-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D165399"
     image: "https://pix8.agoda.net/hotelImages/165399/0/0cce1549ab96ffc14b38365fe6606083.jpeg?s=1024x768"
+
+kota-kinabalu-guide:
+  - name: マヌカン島
+    lat: 6.0144
+    lng: 116.0346
+    desc: トゥンク・アブドゥル・ラーマン海洋公園で最も設備が整った島。白砂のビーチとシュノーケリングスポットが広がる
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: サピ島
+    lat: 6.0211
+    lng: 116.0297
+    desc: マヌカン島の隣、遊歩道で陸続きのガヤ島と結ばれる小島。透明度の高い海で人気のシュノーケリングスポット
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: ガヤストリート（サンデーマーケット）
+    lat: 5.9815
+    lng: 116.0735
+    desc: 毎週日曜の朝に開催される市内最大の朝市。屋台グルメや雑貨が並ぶコタキナバル名物
+    category: spot
+    tags: ["マーケット", "週末限定"]
+  - name: シグナルヒル展望台
+    lat: 5.9875
+    lng: 116.0786
+    desc: 市街とサウス・チャイナ海を見渡せる高台の展望台。夕日鑑賞の穴場スポット
+    category: spot
+    tags: ["展望", "夕日"]
+  - name: タンジュンアル・ビーチ
+    lat: 5.9472
+    lng: 116.0494
+    desc: 空港近くのビーチ。南シナ海に沈む夕日の名所で、シーフードレストランが並ぶ
+    category: beach
+    tags: ["夕日", "シーフード"]
+  - name: アトキンソン時計台
+    lat: 5.9825
+    lng: 116.0732
+    desc: 1905年建造、市内最古の建造物のひとつ。ガヤストリート近くの街歩きスポット
+    category: spot
+    tags: ["歴史", "街歩き"]
+  - name: Akinabalu Youth Hostel
+    lat: 5.9820
+    lng: 116.0745
+    desc: "やす旅向け、ガヤストリート徒歩圏のホステル"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D267595"
+    image: "https://pix8.agoda.net/hotelImages//267595/-1/cbed7f1948421948d4c0e54bfcd4786b.jpg?s=1024x768"
+  - name: Hyatt Regency Kinabalu
+    lat: 5.9834
+    lng: 116.0745
+    desc: "ゆる旅向け、ガヤストリート至近のシティホテル"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10396"
+    image: "https://pix8.agoda.net/property/10396/0/5729a8c591a9e42a49d90848bca3cba2.jpeg?s=1024x768"
+  - name: "Shangri-La's Tanjung Aru Resort & Spa"
+    lat: 5.9460
+    lng: 116.0480
+    desc: "らぐ旅向け、プライベートビーチを持つ5つ星リゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096639"
+    image: "https://pix8.agoda.net/property/30138249/0/b2f97b9e13f72fe74060e0fbabc804de.jpg?s=1024x768"

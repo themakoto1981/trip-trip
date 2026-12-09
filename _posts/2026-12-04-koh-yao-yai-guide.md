@@ -47,8 +47,6 @@ excerpt: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島�
 | ゆる旅 | ANA＋バンコクエアウェイズ（バンコク乗継） | ラッサダ桟橋から高速ボート（30分〜1時間） | Koh Yao Yai Hillside Resort（レームハート・ビーチ近く） | レンタサイクル＋レームハート・ビーチ、カイ諸島ボートツアー |
 | らぐ旅 | ANA＋バンコクエアウェイズ（バンコク乗継） | アオポー・グランドマリーナから専用スピードボート（20〜30分） | Santhiya Koh Yao Yai Resort & Spa（5つ星） | プール・スパでのんびり、プライベートボートでカイ諸島、ロー・パレット・ビーチで夕日 |
 
-以下は東京発の旅程例です。関西発は往路・復路の便名と時刻だけが異なり、島での過ごし方（2〜5日目）は共通のため、各旅程の末尾に関西発の便情報だけ添えています。
-
 ## おすすめ旅程（やす旅向け／LCC利用・5泊6日の例）
 
 **1日目（プーケット泊）**
@@ -82,7 +80,38 @@ excerpt: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島�
 **6日目（帰国日）**
 - 07:55　成田着
 
-**関西発の場合**：1日目は関空発（タイベトジェットVZ821、08:55発・約6時間35分でバンコク着13:30）に、6日目はバンコク発（タイベトジェットVZ820、23:59発・約5時間30分）→関空着07:20に読み替えてください。2〜5日目の島での過ごし方は共通です。
+## おすすめ旅程（やす旅向け・関西発／LCC利用・5泊6日の例）
+
+**1日目（プーケット泊）**
+- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
+- 13:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
+- 19:30　ドンムアン空港発（Thai AirAsia、約1時間25分）
+- 20:55　プーケット着
+- 21:30頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**2日目（ヤオ・ヤイ泊）**
+- 09:00頃　ホテル発、車でラッサダ桟橋へ移動（約50分）
+- 10:00頃　ラッサダ桟橋発、高速ボートでヤオ・ヤイ島へ（運航会社・曜日により変動するため事前に要確認、所要30分〜1時間）
+- 11:00頃　ヤオ・ヤイ着。[Elixir Koh Yao Yai](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84309)にチェックイン（プールとスパを備えた4つ星リゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84309" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/84309/0/385aa24e6de5e14c475c1e806b947fde.jpeg?va=1&ce=3&s=1024x768" alt="Elixir Koh Yao Yai" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**3日目（終日フリー）**
+- 終日　レンタサイクルで起伏のある島内ルートを巡る（約25km、集落で休憩）
+
+**4日目（終日フリー）**
+- 終日　カイ諸島へのボートツアー（シュノーケリング）
+
+**5日目**
+- 09:00頃　ヤオ・ヤイ発、高速ボートでラッサダ桟橋へ（所要30分〜1時間）
+- 10:00頃　ラッサダ桟橋着。車でプーケット空港へ移動（約50分）
+- 14:00頃　プーケット発（Thai AirAsia、所要約1時間20分）
+- ドンムアン空港着
+- 17:30頃　スワンナプーム空港着。空港内で夕食や休憩をとりながら出発まで待機
+- 00:25　バンコク発（タイベトジェットVZ820、約5時間30分）
+
+**6日目（帰国日）**
+- 07:55　関空着
 
 ## おすすめ旅程（ゆる旅向け／空路ルート・5泊6日（うち機内1泊）の例）
 
@@ -116,7 +145,37 @@ excerpt: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島�
 **6日目（帰国日）**
 - 06:05　羽田着
 
-**関西発の場合**：1日目は関空発（タイ国際航空TG623、11:45発・所要約5時間50分でバンコク着15:35）に、6日目はバンコク発（タイ国際航空TG622、23:59発・約5時間20分）→関空着07:20に読み替えてください。2〜5日目の島での過ごし方は共通です。
+## おすすめ旅程（ゆる旅向け・関西発／空路ルート・5泊6日（うち機内1泊）の例）
+
+**1日目（プーケット泊）**
+- 11:45　関空発（タイ国際航空TG623、約5時間50分）
+- 15:35　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
+- 19:45　バンコク発（バンコクエアウェイズPG279）
+- 21:15　プーケット着
+- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**2日目（ヤオ・ヤイ泊）**
+- 09:00頃　ホテル発、車でラッサダ桟橋へ移動（約50分）
+- 10:00頃　ラッサダ桟橋発、高速ボートでヤオ・ヤイ島へ（運航会社・曜日により変動するため事前に要確認、所要30分〜1時間）
+- 11:00頃　ヤオ・ヤイ着。[Koh Yao Yai Hillside Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1192074)にチェックイン（レームハート・ビーチ近くの高評価ブティックリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1192074" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1192074/0/659ad69ae7009ec7c485880c9b4db512.jpeg?va=1&ce=3&s=1024x768" alt="Koh Yao Yai Hillside Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**3日目（終日フリー）**
+- 終日　レンタサイクルで起伏のある島内ルートを巡り、レームハート・ビーチで休憩
+
+**4日目（終日フリー）**
+- 終日　カイ諸島へのボートツアー（シュノーケリング）
+
+**5日目**
+- 09:00頃　ヤオ・ヤイ発、高速ボートでラッサダ桟橋へ（所要30分〜1時間）
+- 10:00頃　ラッサダ桟橋着。車でプーケット空港へ移動（約50分）
+- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
+- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
+- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+
+**6日目（帰国日）**
+- 07:20　関空着
 
 ## おすすめ旅程（らぐ旅向け／空路ルート・5泊6日（うち機内1泊）の例）
 
@@ -150,7 +209,37 @@ excerpt: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島�
 **6日目（帰国日）**
 - 06:05　羽田着
 
-**関西発の場合**：1日目は関空発（タイ国際航空TG623、11:45発・所要約5時間50分でバンコク着15:35）に、6日目はバンコク発（タイ国際航空TG622、23:59発・約5時間20分）→関空着07:20に読み替えてください。2〜5日目の島での過ごし方は共通です。
+## おすすめ旅程（らぐ旅向け・関西発／空路ルート・5泊6日（うち機内1泊）の例）
+
+**1日目（プーケット泊）**
+- 11:45　関空発（タイ国際航空TG623、約5時間50分）
+- 15:35　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
+- 19:45　バンコク発（バンコクエアウェイズPG279）
+- 21:15　プーケット着
+- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**2日目（ヤオ・ヤイ泊）**
+- 09:30頃　ホテル発、車でアオポー・グランドマリーナへ移動（約30分）
+- 10:00頃　アオポー・グランドマリーナ発、リゾート専用スピードボートでヤオ・ヤイ島へ（約20〜30分）
+- 10:30頃　ヤオ・ヤイ着。[Santhiya Koh Yao Yai Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D335179)にチェックイン（島西岸の5つ星ビーチリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D335179" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/335179/0/21834da423f3807ec90b89e3707f2b3d.jpeg?va=1&ce=2&s=1024x768" alt="Santhiya Koh Yao Yai Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**3日目（終日フリー）**
+- 終日　リゾート内のプールとスパでのんびり
+
+**4日目（終日フリー）**
+- 終日　プライベートボートでカイ諸島ツアー、夕方はロー・パレット・ビーチで夕日観賞
+
+**5日目**
+- 10:00頃　ヤオ・ヤイ発、リゾート専用スピードボートでアオポー・グランドマリーナへ（約20〜30分）
+- 10:30頃　アオポー・グランドマリーナ着。車でプーケット空港へ移動（約30分）
+- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
+- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
+- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+
+**6日目（帰国日）**
+- 07:20　関空着
 
 ## おすすめビーチ・スポット
 

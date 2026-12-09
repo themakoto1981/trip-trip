@@ -2712,16 +2712,22 @@ huahin-guide:
     lng: 99.9583
     desc: "やす旅向け、中心部のホステル"
     type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1411300"
     image: "https://pix8.agoda.net/hotelImages/1411300/0/f526c88d671c5a2bda592e05e9177461.jpeg?s=1024x768"
   - name: Hilton Hua Hin Resort & Spa
     lat: 12.5670
     lng: 99.9610
     desc: "ゆる旅向け、ビーチフロントの5つ星リゾート"
     type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10770"
     image: "https://pix8.agoda.net/hotelImages/10770/0/16e8712a3a6fc3f626e6c231d2eb0bf2.jpg?s=1024x768"
   - name: InterContinental Hua Hin Resort By IHG
     lat: 12.5720
     lng: 99.9630
     desc: "らぐ旅向け、ビーチフロントの5つ星リゾート"
     type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D165399"
     image: "https://pix8.agoda.net/hotelImages/165399/0/0cce1549ab96ffc14b38365fe6606083.jpeg?s=1024x768"

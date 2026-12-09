@@ -162,25 +162,35 @@
   }
   .footer-links a { font-size: 0.8rem; opacity: 0.85; }
   .footer-sep { margin: 0 0.5rem; opacity: 0.5; }
-  .footer-articles {
-    display: flex; flex-wrap: wrap; gap: 2rem;
-    padding: 2rem 0 1rem;
+  .footer-articles-section {
+    padding: 2rem 0 1.5rem;
     border-bottom: 1px solid rgba(247, 243, 234, 0.15);
   }
-  .footer-articles-col { flex: 1 1 240px; min-width: 0; }
-  .footer-articles-col h2 {
+  .footer-articles-block + .footer-articles-block { margin-top: 1.75rem; }
+  .footer-articles-heading {
     font-size: 0.85rem; font-weight: 700; letter-spacing: 0.02em;
-    color: var(--sb-gold); margin-bottom: 0.7rem;
+    color: var(--sb-gold); margin: 0 0 0.8rem;
   }
-  .footer-articles-col ul { list-style: none; margin: 0; padding: 0; }
-  .footer-articles-col li { margin-bottom: 0.5rem; }
-  .footer-articles-col a {
-    font-size: 0.82rem; line-height: 1.5; opacity: 0.85; text-decoration: none;
+  .footer-articles-scroll {
+    display: flex; gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch;
   }
-  .footer-articles-col a:hover { opacity: 1; text-decoration: underline; }
-  @media screen and (max-width: 600px) {
-    .footer-articles { flex-direction: column; gap: 1.2rem; }
+  .footer-article-card {
+    scroll-snap-align: start; flex: 0 0 170px;
+    background: var(--sb-card); border: 1px solid var(--sb-border); border-radius: 12px;
+    overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit;
+    transition: box-shadow 0.15s;
   }
+  .footer-article-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.25); }
+  .footer-article-card-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+  .footer-article-card-body { padding: 0.65rem; display: flex; flex-direction: column; gap: 0.3rem; flex: 1; }
+  .footer-article-card-meta { display: flex; align-items: center; gap: 0.4rem; font-size: 0.66rem; }
+  .footer-article-card-date { color: var(--sb-brown-soft); }
+  .footer-article-card-category {
+    background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-green-dark);
+    font-weight: 700; border-radius: 999px; padding: 0.05rem 0.5rem;
+  }
+  .footer-article-card-title { font-size: 0.85rem; font-weight: 700; color: var(--sb-brown); line-height: 1.4; }
 
   /* Post list (homepage article list) — hairline rows, no cards */
   .post-list { list-style: none; padding: 0; }

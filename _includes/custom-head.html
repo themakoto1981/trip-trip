@@ -162,6 +162,25 @@
   }
   .footer-links a { font-size: 0.8rem; opacity: 0.85; }
   .footer-sep { margin: 0 0.5rem; opacity: 0.5; }
+  .footer-articles {
+    display: flex; flex-wrap: wrap; gap: 2rem;
+    padding: 2rem 0 1rem;
+    border-bottom: 1px solid rgba(247, 243, 234, 0.15);
+  }
+  .footer-articles-col { flex: 1 1 240px; min-width: 0; }
+  .footer-articles-col h2 {
+    font-size: 0.85rem; font-weight: 700; letter-spacing: 0.02em;
+    color: var(--sb-gold); margin-bottom: 0.7rem;
+  }
+  .footer-articles-col ul { list-style: none; margin: 0; padding: 0; }
+  .footer-articles-col li { margin-bottom: 0.5rem; }
+  .footer-articles-col a {
+    font-size: 0.82rem; line-height: 1.5; opacity: 0.85; text-decoration: none;
+  }
+  .footer-articles-col a:hover { opacity: 1; text-decoration: underline; }
+  @media screen and (max-width: 600px) {
+    .footer-articles { flex-direction: column; gap: 1.2rem; }
+  }
 
   /* Post list (homepage article list) — hairline rows, no cards */
   .post-list { list-style: none; padding: 0; }

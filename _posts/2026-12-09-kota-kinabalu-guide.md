@@ -106,9 +106,9 @@ excerpt: "ボルネオ島サバ州の州都コタキナバル。市街から船�
 **1日目（コタキナバル泊）**
 - 11:30　成田発（JAL JL723）
 - 18:20　クアラルンプール着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 20:10頃　クアラルンプール発（AirAsia国内線）
-- 22:55頃　コタキナバル着
-- 23:30頃　[Hyatt Regency Kinabalu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10396)にチェックイン（ガヤストリート至近のシティホテル）
+- 21:00　クアラルンプール発（マレーシア航空国内線）
+- 23:40　コタキナバル着
+- 23:55頃　[Hyatt Regency Kinabalu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10396)にチェックイン（ガヤストリート至近のシティホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10396" rel="nofollow"><img src="https://pix8.agoda.net/property/10396/0/5729a8c591a9e42a49d90848bca3cba2.jpeg?s=1024x768" alt="Hyatt Regency Kinabalu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（終日フリー）**
@@ -119,9 +119,9 @@ excerpt: "ボルネオ島サバ州の州都コタキナバル。市街から船�
 
 **4日目**
 - 09:00頃　チェックアウト、ガヤストリートでお土産探し
-- 14:00頃　ホテル発、車で空港へ（約20分）
-- 16:55　コタキナバル発（AirAsia）
-- 19:30　クアラルンプール着
+- 13:00頃　ホテル発、車で空港へ（約20分）
+- 15:40　コタキナバル発（マレーシア航空国内線）
+- 18:20　クアラルンプール着
 - 22:50　クアラルンプール発（JAL JL724）
 
 **5日目（帰国日）**
@@ -147,9 +147,9 @@ JALは関西発着のクアラルンプール線を運航していないため�
 
 **4日目**
 - 09:00頃　チェックアウト、ガヤストリートでお土産探し
-- 14:00頃　ホテル発、車で空港へ（約20分）
-- 16:55　コタキナバル発（AirAsia）
-- 19:30　クアラルンプール着
+- 13:00頃　ホテル発、車で空港へ（約20分）
+- 15:40　コタキナバル発（マレーシア航空国内線）
+- 18:20　クアラルンプール着
 - 02:20　クアラルンプール発（AirAsia X、約6時間30分）
 
 **5日目（帰国日）**
@@ -160,9 +160,9 @@ JALは関西発着のクアラルンプール線を運航していないため�
 **1日目（コタキナバル泊）**
 - 11:30　成田発（JAL JL723）
 - 18:20　クアラルンプール着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 20:10頃　クアラルンプール発（AirAsia国内線）
-- 22:55頃　コタキナバル着
-- 23:30頃　[Shangri-La's Tanjung Aru Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096639)にチェックイン（プライベートビーチを持つ5つ星リゾート）
+- 21:00　クアラルンプール発（マレーシア航空国内線）
+- 23:40　コタキナバル着
+- 23:55頃　[Shangri-La's Tanjung Aru Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096639)にチェックイン（プライベートビーチを持つ5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096639" rel="nofollow"><img src="https://pix8.agoda.net/property/30138249/0/b2f97b9e13f72fe74060e0fbabc804de.jpg?s=1024x768" alt="Shangri-La's Tanjung Aru Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（終日フリー）**
@@ -173,9 +173,9 @@ JALは関西発着のクアラルンプール線を運航していないため�
 
 **4日目**
 - 10:00頃　チェックアウト
-- 14:00頃　ホテル発、車で空港へ（約20分）
-- 16:55　コタキナバル発（AirAsia）
-- 19:30　クアラルンプール着
+- 13:00頃　ホテル発、車で空港へ（約20分）
+- 15:40　コタキナバル発（マレーシア航空国内線）
+- 18:20　クアラルンプール着
 - 22:50　クアラルンプール発（JAL JL724）
 
 **5日目（帰国日）**
@@ -201,9 +201,9 @@ JALは関西発着のクアラルンプール線を運航していないため�
 
 **4日目**
 - 10:00頃　チェックアウト
-- 14:00頃　ホテル発、車で空港へ（約20分）
-- 16:55　コタキナバル発（AirAsia）
-- 19:30　クアラルンプール着
+- 13:00頃　ホテル発、車で空港へ（約20分）
+- 15:40　コタキナバル発（マレーシア航空国内線）
+- 18:20　クアラルンプール着
 - 02:20　クアラルンプール発（AirAsia X、約6時間30分）
 
 **5日目（帰国日）**

@@ -801,6 +801,8 @@ layout: default
       var beaches = mySpots.filter(function (s) { return !s.type; });
       var hotels = mySpots.filter(function (s) { return s.type === 'hotel'; });
       var others = mySpots.filter(function (s) { return s.type && s.type !== 'hotel'; });
+      var otherNames = {};
+      others.forEach(function (o) { otherNames[o.name] = true; });
 
       var activeTiers = {};
       hotels.forEach(function (h) { activeTiers[h.letter] = true; });
@@ -944,14 +946,18 @@ layout: default
           });
         }
         markerByName = {};
-        var shown = visibleBeaches().map(function (s, idx) { return { s: s, num: idx + 1 }; })
-          .concat(hotels.filter(function (h) { return activeTiers[h.letter]; }).map(function (h) { return { s: h, num: null }; }))
-          .concat(others.map(function (o) { return { s: o, num: null }; }));
-        var positions = [];
+        var shownMain = visibleBeaches().map(function (s, idx) { return { s: s, num: idx + 1 }; })
+          .concat(hotels.filter(function (h) { return activeTiers[h.letter]; }).map(function (h) { return { s: h, num: null }; }));
+        var shownOthers = others.map(function (o) { return { s: o, num: null }; });
+        var shown = shownMain.concat(shownOthers);
+        // 空港・港など遠方の参考ピンはマーカーとして表示はするが、
+        // ズーム・中心位置の自動フィットは目的地本体（ビーチ・スポット・ホテル）だけで決める
+        // （遠方ピンまで含めると、肝心の島がズームアウトしすぎて見えなくなるため）
+        var fitPositions = [];
         shown.forEach(function (item) {
           var s = item.s;
           var pos = spotLatLng(s);
-          positions.push(pos);
+          if (shownMain.indexOf(item) !== -1) { fitPositions.push(pos); }
           var label = item.num ? String(item.num) : (s.letter || null);
           var m = new google.maps.Marker({
             position: pos,
@@ -961,8 +967,8 @@ layout: default
           m.addListener('click', function () { selectSpot(s.name); });
           markerByName[s.name] = { marker: m, label: (s.name === selectedName) ? new PinLabel(spotMap, pos, s.name) : null };
         });
-        fitMapToPositions(spotMap, positions);
         google.maps.event.trigger(spotMap, 'resize');
+        fitMapToPositions(spotMap, fitPositions);
       }
 
       function listItems() {
@@ -1007,15 +1013,21 @@ layout: default
         document.body.classList.toggle('spot-fullscreen-active', isFullscreen);
         fullscreenBtn.textContent = isFullscreen ? '✕ 閉じる' : '⛶ 全画面';
         if (isFullscreen) { wrap.scrollIntoView({ behavior: 'instant', block: 'start' }); }
-        setTimeout(function () {
-          if (spotMap) {
-            google.maps.event.trigger(spotMap, 'resize');
-            var positions = Object.keys(markerByName).map(function (name) {
-              return markerByName[name].marker.getPosition();
-            });
-            fitMapToPositions(spotMap, positions);
-          }
-        }, 0);
+        // クラス切り替え直後はレイアウトが未確定のため、ペイントを1〜2回挟んでから
+        // リサイズ・再フィットする（でないとGoogle Mapsが古い（狭い）サイズをキャッシュしてしまう）
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            if (spotMap) {
+              google.maps.event.trigger(spotMap, 'resize');
+              var positions = Object.keys(markerByName).filter(function (name) {
+                return !otherNames[name];
+              }).map(function (name) {
+                return markerByName[name].marker.getPosition();
+              });
+              fitMapToPositions(spotMap, positions);
+            }
+          });
+        });
       });
 
       renderTierRow();

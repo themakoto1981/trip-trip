@@ -937,9 +937,17 @@ layout: default
       function renderTierRow() {
         var el = document.getElementById('spot-tier-row');
         if (!hotels.length) { el.innerHTML = ''; return; }
-        el.innerHTML = '<span class="label">ホテル</span>' + hotels.map(function (h) {
-          return '<button type="button" class="spot-tier-chip" data-tier="' + h.letter + '" data-name="' + h.name + '" data-active="' + !!activeTiers[h.letter] + '">' +
-            '<span class="spot-schematic-hotel">' + h.letter + '</span>' + (tierLabels[h.letter] || h.letter) + '</button>';
+        // 1泊目・2泊目などで同じ予算帯のホテルが複数ある記事では、
+        // チップは文字（letter）ごとに1個だけ出す（押すとその文字のホテルがまとめて表示/非表示になるため）
+        var hotelsByLetter = {};
+        var lettersInOrder = [];
+        hotels.forEach(function (h) {
+          if (!hotelsByLetter[h.letter]) { hotelsByLetter[h.letter] = []; lettersInOrder.push(h.letter); }
+          hotelsByLetter[h.letter].push(h);
+        });
+        el.innerHTML = '<span class="label">ホテル</span>' + lettersInOrder.map(function (letter) {
+          return '<button type="button" class="spot-tier-chip" data-tier="' + letter + '" data-active="' + !!activeTiers[letter] + '">' +
+            '<span class="spot-schematic-hotel">' + letter + '</span>' + (tierLabels[letter] || letter) + '</button>';
         }).join('');
         el.querySelectorAll('.spot-tier-chip').forEach(function (btn) {
           btn.addEventListener('click', function () {
@@ -947,7 +955,7 @@ layout: default
             activeTiers[t] = !activeTiers[t];
             renderTierRow();
             renderMap();
-            selectSpot(btn.dataset.name);
+            if (hotelsByLetter[t].length === 1) { selectSpot(hotelsByLetter[t][0].name); }
           });
         });
       }

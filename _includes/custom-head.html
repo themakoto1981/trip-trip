@@ -1369,7 +1369,8 @@
       var q = toHiragana(query.trim().toLowerCase());
       if (!q) { resultsEl.hidden = true; return; }
       var matches = indexData.filter(function (item) {
-        return toHiragana(item.title.toLowerCase()).indexOf(q) !== -1;
+        var haystack = item.title + ' ' + (item.excerpt || '');
+        return toHiragana(haystack.toLowerCase()).indexOf(q) !== -1;
       }).slice(0, 8);
 
       if (matches.length === 0) {

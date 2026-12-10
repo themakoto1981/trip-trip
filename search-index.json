@@ -6,7 +6,7 @@ layout: null
 {%- for post in site.posts -%}
   {%- unless first_item %},{% endunless -%}
   {%- assign first_item = false -%}
-  {"type":"記事","title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }}}
+  {"type":"記事","title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }},"excerpt":{{ post.excerpt | strip_html | jsonify }}}
 {%- endfor -%}
 {%- for dest in site.data.destinations -%}
   {%- unless first_item %},{% endunless -%}

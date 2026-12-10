@@ -5,7 +5,7 @@ date: 2026-11-27
 last_verified: 2026-11-27
 categories: [まとめ, 航空券]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg/960px-All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg"
-excerpt: "ANAの国際線タイムセールは、ほぼ月1回のペースで開催されますが、回によって最安値はかなり変わります。開催のたびに東南アジア行き航空券の価格を記録し、一番お得な時期を更新していきます。"
+excerpt: "ANAの国際線タイムセールは、ほぼ月1回のペースで開催されますが、回によって最安値はかなり変わります。開催のたびに東南アジア行き航空券の価格を記録し、一番お得な時期を更新。同日程でのJALとの価格比較も掲載しています。"
 exclude_from_adjacent_nav: true
 ---
 

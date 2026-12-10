@@ -221,49 +221,20 @@
   .other-islands a { color: var(--sb-green); font-weight: 600; }
   .other-islands .sep { color: var(--sb-border); margin: 0 0.4rem; }
 
-  /* Quick facts — packing-checklist styled label/value rows */
+  /* Quick facts — label/value rows, no table box */
   .quick-facts-list {
     display: flex;
     flex-direction: column;
     margin: 1rem 0 1.75rem;
   }
   .quick-facts-row {
-    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 1rem;
-    padding: 0.75rem 0 0.75rem 1.55rem;
+    padding: 0.75rem 0;
   }
-  .quick-facts-row::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.92rem;
-    width: 15px;
-    height: 15px;
-    border: 1.5px solid var(--sb-green);
-    border-radius: 4px;
-    background: var(--sb-cream);
-  }
-  .quick-facts-row::after {
-    content: '';
-    position: absolute;
-    left: 3.5px;
-    top: 1.12rem;
-    width: 7px;
-    height: 4px;
-    border-left: 1.5px solid var(--sb-green-dark);
-    border-bottom: 1.5px solid var(--sb-green-dark);
-    transform: rotate(-45deg);
-  }
-  .quick-facts-row + .quick-facts-row {
-    border-top: none;
-    background-image: linear-gradient(to right, var(--sb-border) 0 5px, transparent 5px 10px);
-    background-repeat: repeat-x;
-    background-size: 10px 1px;
-    background-position: 1.55rem top;
-  }
+  .quick-facts-row + .quick-facts-row { border-top: 1px solid var(--sb-border); }
   .quick-facts-row:first-child { padding-top: 0; }
   .quick-facts-label {
     color: var(--sb-brown-soft);
@@ -526,24 +497,6 @@
     gap: 0.35rem 0.7rem;
     padding: 0.8rem;
   }
-  /* 搭乗券（ボーディングパス）風：写真と詳細の間をミシン目で区切り、両端に切り込みの穴を開ける */
-  .budget-tiers-slide .budget-tier-body {
-    position: relative;
-    margin-top: 10px;
-    border-top: 2px dashed var(--sb-border);
-  }
-  .budget-tiers-slide .budget-tier-body::before,
-  .budget-tiers-slide .budget-tier-body::after {
-    content: '';
-    position: absolute;
-    top: -9px;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: var(--sb-cream);
-  }
-  .budget-tiers-slide .budget-tier-body::before { left: -9px; }
-  .budget-tiers-slide .budget-tier-body::after { right: -9px; }
   .budget-tiers-slide .budget-tier-body > * { flex: 0 0 auto; width: 100%; min-width: 0; }
   .budget-tiers-slide .budget-tier-body > .schedule-tag { width: fit-content; }
   .budget-tiers-slide .budget-tier-breakdown {
@@ -757,10 +710,9 @@
     position: absolute;
     top: 0;
     bottom: 0;
-    left: calc(3.4rem + 0.7rem + 0.5rem - 4px);
-    width: 8px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='16'%3E%3Cpath d='M4 0 Q6 4 4 8 Q2 12 4 16' fill='none' stroke='%23C9BFA0' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: repeat-y;
+    left: calc(3.4rem + 0.7rem + 0.5rem);
+    width: 1px;
+    background: var(--sb-border);
   }
   .itinerary-item {
     display: flex;
@@ -805,10 +757,8 @@
   }
   .budget-tiers-slide .itinerary-list::before,
   .itinerary-timeline-rich .itinerary-list::before {
-    left: 14px;
-    width: 8px;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='16'%3E%3Cpath d='M4 0 Q6 4 4 8 Q2 12 4 16' fill='none' stroke='%23C9BFA0' stroke-width='1.3' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: repeat-y;
+    left: 18px;
+    background: var(--sb-border);
   }
   .budget-tiers-slide .itinerary-item-rich + .itinerary-item-rich {
     border-top: none;
@@ -827,7 +777,7 @@
     height: 36px;
     border-radius: 50%;
     background: #EEF4EE;
-    border: 1.5px dashed var(--sb-green);
+    border: 1px solid var(--sb-border);
     display: flex;
     align-items: center;
     justify-content: center;

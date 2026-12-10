@@ -660,10 +660,13 @@ layout: default
 
     function renderSimpleSpotMap(spotHeading, mySpots) {
         {
-          var mapWrap = document.createElement('div');
-          mapWrap.id = 'spot-map-wrap';
-          mapWrap.innerHTML = '<div id="spot-map"></div>';
-          spotHeading.parentNode.insertBefore(mapWrap, spotHeading.nextSibling);
+          var explorerWrap = document.createElement('div');
+          explorerWrap.className = 'spot-explorer';
+          explorerWrap.innerHTML =
+            '<div class="spot-explorer-tabs"><button type="button" class="spot-fullscreen-btn" id="spot-fullscreen-btn">⛶ 全画面</button></div>' +
+            '<div id="spot-map-wrap"><div id="spot-map"></div></div>';
+          spotHeading.parentNode.insertBefore(explorerWrap, spotHeading.nextSibling);
+          var mapWrap = explorerWrap.querySelector('#spot-map-wrap');
 
           var simpleMatchedSpotName = findMatchingSpotName(match.beach_name, mySpots);
           var simpleDetailHtml = beachRatingDetailBoxHtml(match, simpleMatchedSpotName);
@@ -672,7 +675,7 @@ layout: default
             var simpleDetailWrap = document.createElement('div');
             simpleDetailWrap.innerHTML = simpleDetailHtml;
             simpleDetailNode = simpleDetailWrap.firstChild;
-            mapWrap.parentNode.insertBefore(simpleDetailNode, mapWrap.nextSibling);
+            explorerWrap.parentNode.insertBefore(simpleDetailNode, explorerWrap.nextSibling);
             beachDetailInserted = true;
           }
 
@@ -689,9 +692,11 @@ layout: default
 
           var spotMarkersByName = {};
           var positions = [];
+          var fitPositions = [];
           mySpots.forEach(function (s, idx) {
             var pos = spotLatLng(s);
             positions.push(pos);
+            if (!s.type || s.type === 'hotel') { fitPositions.push(pos); }
             var m = new google.maps.Marker({
               position: pos,
               map: spotMap,
@@ -726,8 +731,25 @@ layout: default
             openLabelName = null;
           });
 
-          fitMapToPositions(spotMap, positions);
           google.maps.event.trigger(spotMap, 'resize');
+          fitMapToPositions(spotMap, fitPositions);
+
+          var simpleFullscreenBtn = explorerWrap.querySelector('#spot-fullscreen-btn');
+          var simpleIsFullscreen = false;
+          simpleFullscreenBtn.addEventListener('click', function () {
+            simpleIsFullscreen = !simpleIsFullscreen;
+            explorerWrap.classList.toggle('spot-explorer-fullscreen', simpleIsFullscreen);
+            document.body.classList.toggle('spot-fullscreen-active', simpleIsFullscreen);
+            simpleFullscreenBtn.textContent = simpleIsFullscreen ? '✕ 閉じる' : '⛶ 全画面';
+            if (simpleIsFullscreen) { explorerWrap.scrollIntoView({ behavior: 'instant', block: 'start' }); }
+            requestAnimationFrame(function () {
+              requestAnimationFrame(function () {
+                spotMap.setOptions({ gestureHandling: simpleIsFullscreen ? 'greedy' : 'cooperative' });
+                google.maps.event.trigger(spotMap, 'resize');
+                fitMapToPositions(spotMap, fitPositions);
+              });
+            });
+          });
 
           // 「おすすめ」リスト（ビーチ・ホテルとも）の項目名とピンをリンクさせる
           document.querySelectorAll('.post-content li').forEach(function (li) {
@@ -1018,6 +1040,9 @@ layout: default
         requestAnimationFrame(function () {
           requestAnimationFrame(function () {
             if (spotMap) {
+              // 全画面時はページスクロールと競合しないので、Googleマップアプリと同じ
+              // 片指ドラッグ・ピンチでそのまま操作できるgreedyに切り替える
+              spotMap.setOptions({ gestureHandling: isFullscreen ? 'greedy' : 'cooperative' });
               google.maps.event.trigger(spotMap, 'resize');
               var positions = Object.keys(markerByName).filter(function (name) {
                 return !otherNames[name];

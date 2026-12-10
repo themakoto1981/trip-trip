@@ -564,39 +564,10 @@ layout: default
     }
 
     // Google Maps用のピンアイコン（色付き円＋文字/絵文字）をSVGデータURIで生成する共通ヘルパー
-    // ※ buildPinIcon()はこの直後のtryブロックから呼ばれるため、呼び出しより前に定義しておく必要がある
+    // ※ この先の地図描画（tryブロック）より前に、使う値・関数をすべて定義しておく必要がある
+    //   （varの値代入やXxx.prototype=...の代入はホイスティングされず、関数宣言のように先読みされないため）
     var SPOT_PIN_COLORS = { hotel: '#00704A', airport: '#56463A', port: '#1E3932' };
     var SPOT_PIN_FONT_SIZE = { airport: 22, port: 20 };
-
-    // 地図の描画は他の要素と切り離す（失敗しても早見表・予算表に影響させない）
-    try {
-      var mySpots = allSpots[match.slug];
-      if (mySpots && mySpots.length > 0) {
-        var spotHeading = null;
-        document.querySelectorAll('.post-content h2').forEach(function (h) {
-          if (spotHeading) { return; }
-          var t = h.textContent;
-          if (t.indexOf('おすすめ') !== -1 && (t.indexOf('ビーチ') !== -1 || t.indexOf('スポット') !== -1)) { spotHeading = h; }
-        });
-
-        var isRichSpots = mySpots.some(function (s) { return s.tags && s.tags.length; });
-
-        if (spotHeading && isRichSpots) {
-          renderRichSpotExplorer(spotHeading, mySpots);
-        } else if (spotHeading) {
-          renderSimpleSpotMap(spotHeading, mySpots);
-        }
-      }
-    } catch (e) {
-      if (window.console && console.error) { console.error('spot map failed to render:', e); }
-    }
-
-    // スポット地図が無い記事ではビーチ評価の詳細を早見表の直後に表示する（フォールバック）
-    if (!beachDetailInserted && ratingEl) {
-      var fallbackDetailHtml = beachRatingDetailBoxHtml(match);
-      if (fallbackDetailHtml) { ratingEl.insertAdjacentHTML('beforeend', fallbackDetailHtml); }
-    }
-
     function buildPinIcon(type, label) {
       var hasLabel = !!label;
       var size = hasLabel ? 20 : 14;
@@ -658,6 +629,35 @@ layout: default
       var bounds = new google.maps.LatLngBounds();
       positions.forEach(function (p) { bounds.extend(p); });
       map.fitBounds(bounds, 40);
+    }
+
+    // 地図の描画は他の要素と切り離す（失敗しても早見表・予算表に影響させない）
+    try {
+      var mySpots = allSpots[match.slug];
+      if (mySpots && mySpots.length > 0) {
+        var spotHeading = null;
+        document.querySelectorAll('.post-content h2').forEach(function (h) {
+          if (spotHeading) { return; }
+          var t = h.textContent;
+          if (t.indexOf('おすすめ') !== -1 && (t.indexOf('ビーチ') !== -1 || t.indexOf('スポット') !== -1)) { spotHeading = h; }
+        });
+
+        var isRichSpots = mySpots.some(function (s) { return s.tags && s.tags.length; });
+
+        if (spotHeading && isRichSpots) {
+          renderRichSpotExplorer(spotHeading, mySpots);
+        } else if (spotHeading) {
+          renderSimpleSpotMap(spotHeading, mySpots);
+        }
+      }
+    } catch (e) {
+      if (window.console && console.error) { console.error('spot map failed to render:', e); }
+    }
+
+    // スポット地図が無い記事ではビーチ評価の詳細を早見表の直後に表示する（フォールバック）
+    if (!beachDetailInserted && ratingEl) {
+      var fallbackDetailHtml = beachRatingDetailBoxHtml(match);
+      if (fallbackDetailHtml) { ratingEl.insertAdjacentHTML('beforeend', fallbackDetailHtml); }
     }
 
     function renderSimpleSpotMap(spotHeading, mySpots) {

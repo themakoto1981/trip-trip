@@ -324,6 +324,18 @@ koh-phiphi-guide:
     category: spot
     tags: ["港"]
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tonsai_Pier.jpg/960px-Tonsai_Pier.jpg"
+  - name: ラッサダ桟橋（プーケット）
+    lat: 7.8728
+    lng: 98.4144
+    desc: プーケット本島側の乗船地。ここからスピードボートでピピ島へ渡る
+    type: port
+    letter: "⚓︎"
+  - name: プーケット国際空港
+    lat: 8.1053
+    lng: 98.3054
+    desc: 日本からの乗り継ぎ後に到着する、プーケット本島の空の玄関口
+    type: airport
+    letter: "✈︎"
   - name: マヤベイ
     lat: 7.6790
     lng: 98.7639

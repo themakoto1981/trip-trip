@@ -821,6 +821,7 @@ layout: default
         '<div class="spot-explorer-tabs">' +
           '<button type="button" class="spot-tab active" data-view="map">地図</button>' +
           '<button type="button" class="spot-tab" data-view="list">一覧</button>' +
+          '<button type="button" class="spot-fullscreen-btn" id="spot-fullscreen-btn">⛶ 全画面</button>' +
         '</div>' +
         '<div id="spot-map-wrap"><div id="spot-map"></div>' +
           '<div class="spot-tier-row" id="spot-tier-row"></div>' +
@@ -996,6 +997,25 @@ layout: default
           document.getElementById('spot-summary-wrap').hidden = true; // 地図カード（InfoWindow）と内容が重複するため常に非表示
           if (currentView === 'list') { renderList(); }
         });
+      });
+
+      var fullscreenBtn = document.getElementById('spot-fullscreen-btn');
+      var isFullscreen = false;
+      fullscreenBtn.addEventListener('click', function () {
+        isFullscreen = !isFullscreen;
+        wrap.classList.toggle('spot-explorer-fullscreen', isFullscreen);
+        document.body.classList.toggle('spot-fullscreen-active', isFullscreen);
+        fullscreenBtn.textContent = isFullscreen ? '✕ 閉じる' : '⛶ 全画面';
+        if (isFullscreen) { wrap.scrollIntoView({ behavior: 'instant', block: 'start' }); }
+        setTimeout(function () {
+          if (spotMap) {
+            google.maps.event.trigger(spotMap, 'resize');
+            var positions = Object.keys(markerByName).map(function (name) {
+              return markerByName[name].marker.getPosition();
+            });
+            fitMapToPositions(spotMap, positions);
+          }
+        }, 0);
       });
 
       renderTierRow();

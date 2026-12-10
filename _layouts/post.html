@@ -563,6 +563,11 @@ layout: default
 
     }
 
+    // Google Maps用のピンアイコン（色付き円＋文字/絵文字）をSVGデータURIで生成する共通ヘルパー
+    // ※ buildPinIcon()はこの直後のtryブロックから呼ばれるため、呼び出しより前に定義しておく必要がある
+    var SPOT_PIN_COLORS = { hotel: '#00704A', airport: '#56463A', port: '#1E3932' };
+    var SPOT_PIN_FONT_SIZE = { airport: 22, port: 20 };
+
     // 地図の描画は他の要素と切り離す（失敗しても早見表・予算表に影響させない）
     try {
       var mySpots = allSpots[match.slug];
@@ -592,9 +597,6 @@ layout: default
       if (fallbackDetailHtml) { ratingEl.insertAdjacentHTML('beforeend', fallbackDetailHtml); }
     }
 
-    // Google Maps用のピンアイコン（色付き円＋文字/絵文字）をSVGデータURIで生成する共通ヘルパー
-    var SPOT_PIN_COLORS = { hotel: '#00704A', airport: '#56463A', port: '#1E3932' };
-    var SPOT_PIN_FONT_SIZE = { airport: 22, port: 20 };
     function buildPinIcon(type, label) {
       var hasLabel = !!label;
       var size = hasLabel ? 20 : 14;

@@ -702,8 +702,9 @@ layout: default
               map: spotMap,
               icon: buildPinIcon(s.type, s.letter)
             });
-            // ビーチ（type指定なし）だけ常時ラベル表示。ホテル/空港/港は名前バッジを出さずクリックでポップアップのみ表示
-            var label = !s.type ? new PinLabel(spotMap, pos, s.name) : null;
+            // ビーチ（type指定なし）と空港/港は常時ラベル表示（空港・港は本島側など離れた場所にあり見つけにくいため）。
+            // ホテルは数が多くクラスタしやすいので名前バッジを出さずクリックでポップアップのみ表示
+            var label = (!s.type || s.type === 'port' || s.type === 'airport') ? new PinLabel(spotMap, pos, s.name) : null;
             var gmapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lng;
             var popupHtml = '<strong>' + s.name + '</strong>' + (s.desc ? '<br>' + s.desc : '') +
               (s.url ? '<br><a href="' + s.url + '" target="_blank" rel="noopener">予約ページを見る ↗</a>' : '') +
@@ -995,7 +996,9 @@ layout: default
             icon: buildPinIcon(s.type, label)
           });
           m.addListener('click', function () { selectSpot(s.name); });
-          markerByName[s.name] = { marker: m, label: (s.name === selectedName) ? new PinLabel(spotMap, pos, s.name) : null };
+          // 空港・港は本島側など離れた場所にあり見つけにくいため常時ラベル表示する
+          var showLabel = (s.name === selectedName) || s.type === 'port' || s.type === 'airport';
+          markerByName[s.name] = { marker: m, label: showLabel ? new PinLabel(spotMap, pos, s.name) : null };
         });
         google.maps.event.trigger(spotMap, 'resize');
         fitMapToPositions(spotMap, fitPositions);

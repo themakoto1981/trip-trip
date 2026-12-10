@@ -1114,7 +1114,7 @@
 
   /* Post content links / body */
   .post-content a { text-decoration: underline; }
-  .post-content table { border-collapse: collapse; width: 100%; }
+  .post-content table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .post-content table th, .post-content table td {
     background: transparent;
     border-bottom: 1px solid var(--sb-border);
@@ -1145,6 +1145,13 @@
     white-space: normal;
     text-align: left;
   }
+
+  /*
+    都市×日程のような多列比較表は、見出し行が無いとどの列が何を表すか分からなくなる。
+    該当テーブルだけ<div class="show-table-head" markdown="1">で囲んで見出し行を復活させる
+  */
+  .show-table-head table:not(.tiers-popup-table) thead { display: table-header-group; }
+  .show-table-head table thead th { white-space: nowrap; }
 
   /* Country hub + country pages — hairline rows, no cards */
   .country-hub-list { list-style: none; padding: 0; }

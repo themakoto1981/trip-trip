@@ -227,8 +227,90 @@ layout: default
     .home-article-card { flex: 0 0 calc((100% - 3 * 0.9rem) / 4); }
   }
 
+  /* ===== PCレイアウト（2026-12-12）：1200px以上だけ2カラム。それ未満は従来どおり ===== */
+  .home-side { display: none; }
+  @media screen and (min-width: 1200px) {
+    body:has(.home-grid) .page-content .wrapper,
+    body:has(.home-grid) .site-header .wrapper { max-width: 1600px; }
+    .home-mobile-only { display: none; }
+
+    .home-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(360px, 30%, 480px);
+      column-gap: 32px;
+      row-gap: 48px;
+      margin-top: 10px;
+    }
+    .home-top-main { min-width: 0; }
+    .home-top-map { min-width: 0; height: 100%; }
+    .home-top-map #trip-map { height: 100%; min-height: 480px; margin: 0; }
+
+    /* ヒーロー：写真16:9＋タイトルを写真の上に重ねる */
+    .home-grid .hero {
+      width: auto; max-width: none; margin: 0;
+      border-radius: 10px; overflow: hidden;
+    }
+    .home-grid .hero-photo { height: auto; min-height: 0; max-height: none; aspect-ratio: 16 / 9; margin: 0; }
+    .home-grid .hero-photo img { max-height: none; }
+    .home-grid .hero-photo::after {
+      content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: linear-gradient(180deg, rgba(17,32,27,0) 40%, rgba(17,32,27,0.65) 100%);
+    }
+    .home-grid .hero-slide-label { top: 1rem; bottom: auto; left: 1.25rem; z-index: 2; }
+    .home-grid .hero-season-badge { z-index: 2; }
+    .home-grid .hero-caption {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+      background: transparent; padding: 0 40px 32px; pointer-events: none;
+    }
+    .home-grid .hero-caption-inner { margin: 0; max-width: 760px; }
+    .home-grid .hero-title { color: #fff; font-size: 2.6rem; }
+    .home-grid .hero-sub { color: rgba(255,255,255,0.9); max-width: none; }
+
+    .home-grid .hero-sub:first-of-type { display: none; }
+
+    /* 検索カード：ヒーローの下に独立して置く。セレクト4つ＋検索ボタンを1行、旅のタイプを1行に */
+    .home-grid .search-card { max-width: none; margin: 32px 0 0; padding: 22px 28px; }
+    .home-grid #search-panel > div:last-child { order: 1; }
+    .home-grid #search-panel .tag-picker-wrap {
+      order: 2; flex-direction: row; align-items: center; gap: 12px;
+      padding-top: 14px; border-top: 1px solid var(--sb-border);
+    }
+    .home-grid .tag-picker-wrap label { margin: 0; white-space: nowrap; }
+    .home-grid #search-panel #tag-picker { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; flex: 1 1 auto; }
+    .home-grid #search-panel #tag-picker .trip-tag-chip { padding: 0.35rem 1rem; min-height: 0; }
+
+    /* 新着記事：3列×2段 */
+    .home-new { margin-top: 0; min-width: 0; }
+    .home-new .home-article-card { flex: 0 0 calc((100% - 2 * 0.9rem) / 3); }
+
+    /* 右カラム：人気の記事＋徹底比較（新着記事と下端を揃える） */
+    .home-side { display: flex; flex-direction: column; min-width: 0; }
+    .home-side-block { display: flex; flex-direction: column; }
+    .home-side-block + .home-side-block { margin-top: 24px; }
+    .home-side-block--fill { flex: 1 1 auto; }
+    .home-side-title { margin-bottom: 1rem; }
+    .home-side-list {
+      display: flex; flex-direction: column; gap: 12px;
+      background: var(--sb-card); border: 1px solid var(--sb-border); border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .home-side-block--fill .home-side-list { flex: 1 1 auto; justify-content: space-between; }
+    .home-side-item {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: var(--sb-brown);
+    }
+    .home-side-item:hover .home-side-item-title { color: var(--sb-green); }
+    .home-side-thumb {
+      width: 56px; height: 56px; flex: 0 0 auto;
+      border-radius: 8px; object-fit: cover; background: var(--sb-border);
+    }
+    .home-side-item-title { font-size: 0.9rem; font-weight: 700; line-height: 1.5; }
+  }
+
 </style>
 
+<div class="home-grid">
+<div class="home-top-main">
 <section class="hero">
   <div class="hero-photo">
     <a class="hero-link" id="hero-link" href="{{ site.baseurl }}/articles/" aria-label="おすすめの島へ">
@@ -322,9 +404,12 @@ layout: default
   </div>
 </div>
 
+</div>
+<div class="home-top-map">
 <div id="trip-map"></div>
+</div>
 
-<section class="home-articles">
+<section class="home-articles home-new">
   <div class="home-articles-head">
     <h2 class="home-articles-title">新着記事</h2>
     <a class="home-articles-more" href="{{ site.baseurl }}/articles/">すべての記事を見る &rarr;</a>
@@ -354,7 +439,53 @@ layout: default
   </div>
 </section>
 
-<section class="home-articles">
+<aside class="home-side" aria-label="人気の記事と徹底比較">
+  <section class="home-side-block">
+    <h2 class="home-articles-title home-side-title">人気の記事</h2>
+    <div class="home-side-list">
+      <a class="home-side-item" href="{{ '/2026/11/27/ana-sale-tracker/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg/960px-All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">ANA国際線タイムセール履歴まとめ</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/10/31/beginner-island-roundup/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg/960px-Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">初めての離島旅行におすすめの島6選</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/10/31/clarity-island-roundup/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pulau_Redang_-_White_sandy_beach.jpg/960px-Pulau_Redang_-_White_sandy_beach.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">海の透明度で選ぶなら。抜群にきれいな島6選</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/12/01/citybase-island-roundup/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg/960px-Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">街歩きも楽しめる拠点型リゾート5選</span>
+      </a>
+    </div>
+  </section>
+  <section class="home-side-block home-side-block--fill">
+    <h2 class="home-articles-title home-side-title">徹底比較</h2>
+    <div class="home-side-list">
+      <a class="home-side-item" href="{{ '/2026/10/09/redang-vs-lipe/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pulau_Redang_-_White_sandy_beach.jpg/960px-Pulau_Redang_-_White_sandy_beach.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">レダン島×リペ島、一番海が綺麗なのはどこ？</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/10/15/lipe-access-comparison/' | relative_url }}">
+        <img class="home-side-thumb" src="{{ '/assets/images/koh-lipe-speedboats.jpg' | relative_url }}" alt="" loading="lazy">
+        <span class="home-side-item-title">リペ島はどっちから行くのが楽？タイ経由×マレーシア経由</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/11/27/ana-blackfriday-truth/' | relative_url }}">
+        <img class="home-side-thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/All_Nippon_Airways%2C_Boeing_787-8%2C_JA805A_-_NRT.jpg/960px-All_Nippon_Airways%2C_Boeing_787-8%2C_JA805A_-_NRT.jpg" alt="" loading="lazy">
+        <span class="home-side-item-title">ANAブラックフライデーは本当に安い？</span>
+      </a>
+      <a class="home-side-item" href="{{ '/2026/11/28/ana-jal-hub-compare/' | relative_url }}">
+        <img class="home-side-thumb" src="{{ '/assets/images/posts/ana-jal-hub-compare/ana-vs-jal-hero.jpg' | relative_url }}" alt="" loading="lazy">
+        <span class="home-side-item-title">ANA vs JAL、東南アジア7都市どっちが安い？</span>
+      </a>
+    </div>
+  </section>
+</aside>
+</div>
+
+<section class="home-articles home-mobile-only">
   <div class="home-articles-head">
     <h2 class="home-articles-title">まとめ記事</h2>
   </div>
@@ -418,7 +549,7 @@ layout: default
   </div>
 </section>
 
-<section class="home-articles">
+<section class="home-articles home-mobile-only">
   <div class="home-articles-head">
     <h2 class="home-articles-title">徹底比較</h2>
   </div>

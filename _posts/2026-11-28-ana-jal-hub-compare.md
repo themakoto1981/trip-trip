@@ -9,17 +9,33 @@ excerpt: "セールとは切り離して、年末年始・GW・お盆を除い�
 exclude_from_adjacent_nav: true
 ---
 
-年末年始・GW・お盆を除いた旅行需要の高い4日程（建国記念の日・海の日・敬老の日・スポーツの日）に固定して、ANAを調べました。
+「同じ日程、同じ目的地なら、ANAとJALのどちらが安いのか？」
 
-調査は2026年11月27〜28日に実施しています。四つの日程の中では、海の日を跨ぐ旅程が全都市で最安でした。
+旅行を計画するときに気になる航空券の価格。今回は東南アジア7都市を対象に、ANAとJALを比較しました。
 
-## ANA vs JAL（4つの固定日程すべてで比較）
+年末年始・GW・お盆を除いた旅行需要の高い4日程（建国記念の日・海の日・敬老の日・スポーツの日）に固定し、2026年11月27〜28日に調査しています。
 
-<div class="airline-vs-banner">
-<div class="airline-vs-side airline-vs-side-ana">ANA</div>
-<div class="airline-vs-mark">VS</div>
-<div class="airline-vs-side airline-vs-side-jal">JAL</div>
+## まずは調査結果を見てみよう
+
+<div class="airline-score-cards">
+<div class="airline-score-card airline-score-card-ana">
+<div class="airline-score-number">22勝</div>
+<div class="airline-score-label">ANA</div>
 </div>
+<div class="airline-score-card airline-score-card-jal">
+<div class="airline-score-number">6勝</div>
+<div class="airline-score-label">JAL</div>
+</div>
+</div>
+
+4日程×7都市＝28通りで比較した結果です。詳しい価格は次の章で紹介します。
+
+## いつ行くと安い？都市ごとの価格を比較
+
+- 2月：建国記念の日（2/11〜2/14）
+- 7月：海の日（7/17〜7/19）
+- 9月：敬老の日（9/18〜9/20）
+- 10月：スポーツの日（10/9〜10/11）
 
 同じ日程でJALも調べ、比較しました。太字が安い方です。
 
@@ -87,9 +103,9 @@ exclude_from_adjacent_nav: true
 
 </div>
 
-## まとめ｜ANAが24勝4敗
+## 結局、ANAとJALどちらを選ぶ？
 
-4日程×7都市＝28通りで比較した結果、**圧倒的な差でANAに軍配**が上がりました。
+4日程×7都市＝28通りで比較した結果、**22勝6敗で圧倒的な差でANAに軍配**が上がりました。
 
 四つの日程を比較すると、海の日（7/17〜7/19）前後が全都市で際立って安い結果に。建国記念の日（2月）は旧正月（春節・テト）と重なりやすく東南アジア線の需要が高まる時期、海の日のある7月中旬は現地が雨季で旅行需要が落ち着く時期にあたるため、価格が下がりやすいと考えられます。
 

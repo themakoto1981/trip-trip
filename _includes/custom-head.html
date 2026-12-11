@@ -1153,6 +1153,39 @@
     .airline-vs-mark { width: 34px; height: 34px; font-size: 0.68rem; }
   }
 
+  .airline-score-cards {
+    display: flex;
+    gap: 12px;
+    margin: 1rem 0 1.2rem;
+  }
+  .airline-score-card {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    padding: 1.3rem 0.6rem;
+    border-radius: 14px;
+  }
+  .airline-score-card-ana { background: #e7edf6; }
+  .airline-score-card-jal { background: #f8e8ea; }
+  .airline-score-number {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 800;
+    font-size: 2.1rem;
+    line-height: 1.2;
+  }
+  .airline-score-label {
+    margin-top: 0.3rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  .airline-score-card-ana .airline-score-number,
+  .airline-score-card-ana .airline-score-label { color: #00205b; }
+  .airline-score-card-jal .airline-score-number,
+  .airline-score-card-jal .airline-score-label { color: #c3002f; }
+  @media (max-width: 480px) {
+    .airline-score-number { font-size: 1.7rem; }
+  }
+
   /* Post content links / body */
   .post-content a { text-decoration: underline; }
   .post-content table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }

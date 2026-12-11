@@ -15,6 +15,12 @@ exclude_from_adjacent_nav: true
 
 ## ANA vs JAL（4つの固定日程すべてで比較）
 
+<div class="airline-vs-banner">
+<div class="airline-vs-side airline-vs-side-ana">ANA</div>
+<div class="airline-vs-mark">VS</div>
+<div class="airline-vs-side airline-vs-side-jal">JAL</div>
+</div>
+
 同じ日程でJALも調べ、比較しました。太字が安い方です。
 
 **建国記念の日（2/11〜2/14）**

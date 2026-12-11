@@ -39,7 +39,7 @@ exclude_from_adjacent_nav: true
 
 ![比較対象の東南アジア7都市（バンコク・マニラ・ホーチミン・ハノイ・シンガポール・ジャカルタ・クアラルンプール）](/assets/images/posts/ana-jal-hub-compare/sea-7-cities-map.jpg)
 
-同じ日程でJALも調べ、比較しました。太字が安い方です。
+ANAとJALを同じ日程で調べ、比較しました。太いのが安い方です。
 
 **建国記念の日（2/11〜2/14）**
 

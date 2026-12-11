@@ -14,6 +14,10 @@ layout: default
   @media screen and (min-width: 900px) {
     .hero { max-width: 760px; margin-left: auto; margin-right: auto; border-radius: 10px; }
   }
+  @media screen and (min-width: 1024px) {
+    .hero { max-width: 1040px; }
+    .hero-photo { height: 30vh; max-height: 440px; }
+  }
   .hero-photo {
     position: relative;
     height: 34vh;
@@ -94,6 +98,9 @@ layout: default
     background: #fff;
     border-radius: 14px;
     box-shadow: 0 8px 28px rgba(30,57,50,0.12);
+  }
+  @media screen and (min-width: 1024px) {
+    .search-card { max-width: 960px; }
   }
   .search-card-label {
     font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em;
@@ -209,6 +216,14 @@ layout: default
   .home-article-card-title { font-size: 0.92rem; font-weight: 700; color: var(--sb-brown); line-height: 1.4; }
   @media screen and (max-width: 480px) {
     .home-article-card { flex: 0 0 170px; }
+  }
+  @media screen and (min-width: 1024px) {
+    .home-articles-scroll {
+      flex-wrap: wrap;
+      overflow-x: visible;
+      scroll-snap-type: none;
+    }
+    .home-article-card { flex: 0 0 calc((100% - 3 * 0.9rem) / 4); }
   }
 
 </style>

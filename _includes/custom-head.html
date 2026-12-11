@@ -874,6 +874,8 @@
     object-fit: cover;
     display: block;
   }
+  /* 文字入りバナーなど、切り取ると読めなくなる画像は front matter に hero_fit: full を付けて全体を表示する */
+  .hero-photo--full img { max-height: none; object-fit: contain; }
   .hero-photo figcaption {
     font-size: 0.78rem;
     color: var(--sb-brown-soft);

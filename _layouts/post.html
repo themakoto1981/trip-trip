@@ -66,7 +66,7 @@ layout: default
   {%- assign hero_photo = page.image -%}
   {%- endif -%}
   {%- if hero_photo -%}
-  <figure class="hero-photo">
+  <figure class="hero-photo{% if page.hero_fit == "full" %} hero-photo--full{% endif %}">
     <img src="{{ hero_photo }}" alt="{{ my_destination.name | default: page.title }}" loading="lazy">
     {%- if hero_photo_credit and hero_photo_credit != "" -%}
     <figcaption><a href="{{ hero_photo_credit }}" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>

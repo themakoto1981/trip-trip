@@ -7,6 +7,7 @@ categories: [比較]
 image: "/assets/images/posts/ana-jal-hub-compare/ana-vs-jal-hero.jpg"
 excerpt: "セールとは切り離して、年末年始・GW・お盆を除いた旅行需要が高い3〜4連休4つを基準日程に固定し、東南アジア7都市へのANAとJALの実勢価格を同条件で検索・比較。ブラックフライデー期間中に調査しました。"
 exclude_from_adjacent_nav: true
+hero_fit: full
 ---
 
 「同じ日程、同じ目的地なら、ANAとJALのどちらが安いのか？」

@@ -62,6 +62,9 @@ layout: default
   {%- assign hero_photo = page.image -%}
   {%- assign hero_photo_credit = sat_fact.photo_credit_url -%}
   {%- endif -%}
+  {%- if hero_photo == nil and page.categories contains "比較" -%}
+  {%- assign hero_photo = page.image -%}
+  {%- endif -%}
   {%- if hero_photo -%}
   <figure class="hero-photo">
     <img src="{{ hero_photo }}" alt="{{ my_destination.name | default: page.title }}" loading="lazy">

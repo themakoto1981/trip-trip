@@ -4,7 +4,7 @@ title: "徹底比較｜ANA vs JAL、東南アジア7都市どっちが安い？"
 date: 2026-11-28
 last_verified: 2026-11-28
 categories: [比較]
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg/960px-All_Nippon_Airways_-_ANA_Boeing_787-8_Dreamliner_JA834A_%2822343588671%29.jpg"
+image: "/assets/images/posts/ana-jal-hub-compare/ana-vs-jal-hero.jpg"
 excerpt: "セールとは切り離して、年末年始・GW・お盆を除いた旅行需要が高い3〜4連休4つを基準日程に固定し、東南アジア7都市へのANAとJALの実勢価格を同条件で検索・比較。ブラックフライデー期間中に調査しました。"
 exclude_from_adjacent_nav: true
 ---

@@ -74,6 +74,29 @@ permalink: /season/
     color: #fff;
   }
 
+  .season-country-section { margin-bottom: 1.25rem; }
+  .season-country-picker { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .season-country-btn {
+    appearance: none;
+    border: 1px solid var(--sb-border);
+    background: var(--sb-card);
+    color: var(--sb-brown);
+    border-radius: 999px;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .season-country-btn:hover { border-color: var(--sb-green); }
+  .season-country-btn.active {
+    background: var(--sb-green-dark);
+    border-color: var(--sb-green-dark);
+    color: #fff;
+  }
+
   .season-result-summary {
     font-size: 0.88rem;
     color: var(--sb-brown-soft);
@@ -175,6 +198,11 @@ permalink: /season/
 
 <div class="month-picker" id="seasonMonthPicker"></div>
 
+<div class="season-country-section">
+  <div class="season-tag-label">どの国へ行く？</div>
+  <div class="season-country-picker" id="seasonCountryPicker"></div>
+</div>
+
 <div class="season-tag-section">
   <div class="season-tag-label">どんな旅がしたい？（任意・最大2つ）</div>
   <div class="season-tag-picker" id="seasonTagPicker"></div>
@@ -200,6 +228,11 @@ permalink: /season/
   };
   var tagOrder = ["beach","resort","island","city_base","sightseeing","relax","party","activity"];
 
+  // 国の並び順はトップページの「どの国へ行く？」と同じ
+  var countryOrder = ["タイ","インドネシア","フィリピン","ベトナム","マレーシア","カンボジア"];
+  var countryPicker = document.getElementById('seasonCountryPicker');
+  var selectedCountry = '';
+
   var monthPicker = document.getElementById('seasonMonthPicker');
   var tagPicker = document.getElementById('seasonTagPicker');
   var cardGrid = document.getElementById('seasonCardGrid');
@@ -221,6 +254,23 @@ permalink: /season/
       }(m));
       monthPicker.appendChild(btn);
     }
+  }
+
+  function renderCountryPicker() {
+    countryPicker.innerHTML = '';
+    [''].concat(countryOrder).forEach(function (c) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'season-country-btn' + (c === selectedCountry ? ' active' : '');
+      btn.textContent = c || '指定なし';
+      btn.addEventListener('click', function () { selectedCountry = c; renderAll(); });
+      countryPicker.appendChild(btn);
+    });
+  }
+
+  function visibleDestinations() {
+    if (!selectedCountry) { return destinations; }
+    return destinations.filter(function (d) { return d.country === selectedCountry; });
   }
 
   function renderTagPicker() {
@@ -247,7 +297,8 @@ permalink: /season/
   function renderCards() {
     var hasTags = selectedTags.length >= 1;
 
-    var withScores = destinations.map(function (d) {
+    var pool = visibleDestinations();
+    var withScores = pool.map(function (d) {
       var months = d.best_months || [];
       var isMonthMatch = months.indexOf(selectedMonth) !== -1;
       var tagScore = (hasTags && d.tags) ? ((d.tags[selectedTags[0]] || 0) + (d.tags[selectedTags[1]] || 0)) : null;
@@ -261,7 +312,7 @@ permalink: /season/
     });
 
     var matchCount = withScores.filter(function (x) { return x.isMonthMatch; }).length;
-    var summary = selectedMonth + '月がベストシーズンの行き先：<strong>' + matchCount + '件</strong>（全' + destinations.length + '件中）';
+    var summary = (selectedCountry ? selectedCountry + 'で' : '') + selectedMonth + '月がベストシーズンの行き先：<strong>' + matchCount + '件</strong>（全' + pool.length + '件中）';
     if (hasTags) {
       var tagNames = selectedTags.map(function (t) { return tagLabels[t]; });
       summary += '　・　条件：<strong>' + tagNames.join(' × ') + '</strong>で並び替え';
@@ -326,7 +377,7 @@ permalink: /season/
     thead += '</tr></thead>';
 
     var tbody = '<tbody>';
-    destinations.forEach(function (d) {
+    visibleDestinations().forEach(function (d) {
       var months = d.best_months || [];
       tbody += '<tr><th>' + d.name + '</th>';
       for (var m = 1; m <= 12; m++) {
@@ -342,6 +393,7 @@ permalink: /season/
 
   function renderAll() {
     renderMonthPicker();
+    renderCountryPicker();
     renderTagPicker();
     renderCards();
     renderMatrix();

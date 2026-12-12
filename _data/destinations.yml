@@ -2301,3 +2301,48 @@
   beach_underwater: 4
   beach_sand: 4
   beach_waves: "なし"
+- name: モアルボアル
+  en_name: "Moalboal, Cebu, Philippines"
+  slug: moalboal-guide
+  country: フィリピン
+  country_slug: philippines
+  description: "セブ島南西部の小さなダイビングタウン。パナグサマビーチの目の前で、ボートなしでイワシの群れと泳げる。ペスカドール島と、水の青さで有名なカワサン滝が日帰り圏内。"
+  lat: 9.9472
+  lng: 123.3966
+  flight_min: 40000
+  flight_max: 140000
+  flight_min_kansai: 45000
+  flight_max_kansai: 78000
+  hotel_min: 2500
+  hotel_max: 50000
+  transport_min: 2500
+  transport_max: 6000
+  food_min: 3000
+  food_max: 6500
+  yasu_hotel: 3000
+  yasu_transport: 2500
+  yasu_food: 3000
+  yuru_hotel: 10000
+  yuru_transport: 4000
+  yuru_food: 4500
+  ragu_hotel: 42000
+  ragu_transport: 6000
+  ragu_food: 6500
+  flight_hours: "約5時間（成田・関西直行便）＋空港から車で3〜4時間"
+  recommended_nights: "4〜5泊"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2014_11_Moalboal_21_sardine_run_%2816024303526%29.jpg/960px-2014_11_Moalboal_21_sardine_run_%2816024303526%29.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:2014_11_Moalboal_21_sardine_run_(16024303526).jpg"
+  suited_for: [couple, friends, solo]
+  best_months: [1, 2, 3, 4]
+  budget_tags:
+    yasu: [TR03, HT15]
+    yuru: [TR03, HT03]
+    ragu: [TR03, HT11]
+  url: /2026/12/12/moalboal-guide/
+  tags: { beach: 4, resort: 2, island: 2, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5 }
+  beach_name: "パナグサマビーチ"
+  beach_visibility: 5
+  beach_underwater: 5
+  beach_sand: 2
+  beach_waves: "なし"

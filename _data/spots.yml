@@ -2805,3 +2805,47 @@ kota-kinabalu-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096639"
     image: "https://pix8.agoda.net/property/30138249/0/b2f97b9e13f72fe74060e0fbabc804de.jpg?s=1024x768"
+
+moalboal-guide:
+  - name: パナグサマビーチ
+    lat: 9.9472
+    lng: 123.3966
+    desc: 岸から30mほどでイワシの大群に出会える、モアルボアルのメインビーチ。ボートなしでシュノーケリングできる
+    category: beach
+    tags: ["イワシ", "シュノーケリング"]
+  - name: ペスカドール島
+    lat: 9.8971
+    lng: 123.3885
+    desc: パナグサマビーチからボートで約15分。ウミガメとイワシの群れが見られる、モアルボアル随一のダイブスポット
+    category: beach
+    tags: ["ダイビング", "ウミガメ"]
+  - name: カワサン滝
+    lat: 9.8219
+    lng: 123.3794
+    desc: 隣町バディアンにある、エメラルドグリーンの水で知られる滝。キャニオニングツアーの起点
+    category: spot
+    tags: ["滝", "キャニオニング"]
+  - name: D-Gecko hotel
+    lat: 9.9472
+    lng: 123.3665
+    desc: "やす旅向け、パナグサマビーチ南側のゲストハウス"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2607838"
+    image: "https://pix8.agoda.net/hotelImages/2607838/0/0cb2899bffdedb3915b4d3972d0dc989.jpeg?s=1024x768"
+  - name: Marcosas Cottages Resort
+    lat: 9.9460
+    lng: 123.3958
+    desc: "ゆる旅向け、パナグサマビーチ沿いのビーチフロントリゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D240592"
+    image: "https://pix8.agoda.net/hotelImages/240/240592/240592_15071413370032261117.jpg?ca=4&ce=1&s=1024x768"
+  - name: Badian Island Wellness Resort
+    lat: 9.8751
+    lng: 123.3815
+    desc: "らぐ旅向け、バディアン島のプライベートビーチを持つ5つ星ウェルネスリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45167"
+    image: "https://pix8.agoda.net/hotelImages/45167/0/ced34465cd44aa9e7c502ab5f8d299ce.jpeg?ce=3&s=1024x768"

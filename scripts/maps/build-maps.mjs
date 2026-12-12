@@ -127,6 +127,7 @@ const ISLAND_OVERRIDES = {
   "karimunjawa-guide": { spanKm: 30, center: [-5.82, 110.46], marker: true },
   "koh-yao-noi-guide": { spanKm: 22, center: [8.10, 98.59], marker: true },
   "huahin-guide": { local: "バスターミナル→宿泊エリア：Grabカー 約10〜15分", spanKm: 45, center: [12.57, 99.96], marker: true },
+  "moalboal-guide": { spanKm: 70, center: [9.95, 123.45], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -447,6 +448,7 @@ const ROUTES = {
   "bintan-guide": { local: "港→ラゴイ地区：車 約15分", from: "成田・羽田・関西", legs: [L(P.sin, "air", "国際線 直行 約7時間"), D("boat", "高速フェリー 約1時間")] },
   "belitung-guide": { local: "空港→タンジュンクラヤン：車 約30〜40分", from: "成田", legs: [L(P.cgk, "air", "国際線 直行 約7時間50分"), D("air", "国内線 約1時間10分")], altFrom: ["関西"], altMain: { via: P.kul, label: "クアラルンプール", note: "ここで乗継", inLabel: "国際線 約7時間", outLabel: "国際線 約2時間10分" } },
   "cebu-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間")] },
+  "moalboal-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB), D("car", "車 約3〜4時間")] },
   "danang-hoian-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間40分")] },
   "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL), L(["カティクラン空港", 121.95, 11.93], "air", "国内線"), D("boat", "車＋船 合わせて1〜2時間")] },
   "phuket-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("air", "国内線 約1時間20分")] },

@@ -65,6 +65,9 @@ layout: default
   {%- if hero_photo == nil and page.categories contains "比較" -%}
   {%- assign hero_photo = page.image -%}
   {%- endif -%}
+  {%- if hero_photo == nil and page.categories contains "まとめ" -%}
+  {%- assign hero_photo = page.image -%}
+  {%- endif -%}
   {%- if hero_photo -%}
   <figure class="hero-photo{% if page.hero_fit == "full" %} hero-photo--full{% endif %}">
     <img src="{{ hero_photo }}" alt="{{ my_destination.name | default: page.title }}" loading="lazy">

@@ -4,9 +4,10 @@ title: "ANAブラックフライデーは本当に安い？実際の航空券価
 date: 2026-11-27
 last_verified: 2026-11-27
 categories: [まとめ, 航空券]
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/All_Nippon_Airways%2C_Boeing_787-8%2C_JA805A_-_NRT.jpg/960px-All_Nippon_Airways%2C_Boeing_787-8%2C_JA805A_-_NRT.jpg"
+image: "/assets/images/posts/ana-blackfriday-truth/ana-blackfriday-hero.jpg"
 excerpt: "ANAの国際線ブラックフライデーセールの公式価格は魅力的に見えますが、実際に同じ日程で検索するといくらになるのか、東南アジア7都市で調べてみました。"
 exclude_from_adjacent_nav: true
+hero_fit: full
 ---
 
 ANAでは2026年11月25日〜30日まで、国際線ブラックフライデーセールを開催しています。

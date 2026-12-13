@@ -561,3 +561,15 @@ koh-yao-yai-guide:
       order: 2
       reason: "カイ諸島へのボートツアーでの撮影に"
       status: active
+
+koh-kradan-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "ボートの乗り降りやサンゴ礁の上を歩く場面に"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "パラダイスビーチでのシュノーケリングの撮影に"
+      status: active

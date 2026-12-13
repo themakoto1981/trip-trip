@@ -2849,3 +2849,47 @@ moalboal-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45167"
     image: "https://pix8.agoda.net/hotelImages/45167/0/ced34465cd44aa9e7c502ab5f8d299ce.jpeg?ce=3&s=1024x768"
+
+koh-kradan-guide:
+  - name: パラダイスビーチ（クラダンビーチ）
+    lat: 7.3103
+    lng: 99.2560
+    desc: 島の東側に続く真っ白な砂浜。遠浅で透明度が高く、世界のベストビーチランキングにも選ばれた島随一のビーチ
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: サンセットビーチ
+    lat: 7.3085
+    lng: 99.2468
+    desc: 島の西側にある夕日の名所。パラダイスビーチに比べて人が少なく静か
+    category: beach
+    tags: ["夕日", "静か"]
+  - name: アオパイ
+    lat: 7.3175
+    lng: 99.2505
+    desc: 島の北側にある小さなビーチ。サンゴ礁はないが静かに過ごしたい時におすすめ
+    category: spot
+    tags: ["静か"]
+  - name: "Kradan Beach Resort"
+    lat: 7.3103
+    lng: 99.2563
+    desc: "やす旅向け、ビーチフロントの2つ星リゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D234444"
+    image: "https://pix8.agoda.net/hotelImages/234444/0/f295e979573f69e811034d919ab9da6f.jpeg?ce=3&s=1024x768"
+  - name: "Paradise Lost Resort"
+    lat: 7.3080
+    lng: 99.2555
+    desc: "ゆる旅向け、クチコミ評価9.2の3つ星リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D14439027"
+    image: "https://pix8.agoda.net/hotelImages/144/14439027/14439027_20041915550090031460.jpg?ca=11&ce=1&s=1024x768"
+  - name: "The Sevenseas Resort"
+    lat: 7.3110
+    lng: 99.2570
+    desc: "らぐ旅向け、プライベートビーチとビーチフロントプールを備えた4つ星リゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108207"
+    image: "https://pix8.agoda.net/hotelImages/108207/0/94c0df5b619a3b92bb970daa83ee4c72.jpeg?ce=3&s=1024x768"

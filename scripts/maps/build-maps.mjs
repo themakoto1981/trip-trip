@@ -128,6 +128,7 @@ const ISLAND_OVERRIDES = {
   "koh-yao-noi-guide": { spanKm: 22, center: [8.10, 98.59], marker: true },
   "huahin-guide": { local: "バスターミナル→宿泊エリア：Grabカー 約10〜15分", spanKm: 45, center: [12.57, 99.96], marker: true },
   "moalboal-guide": { spanKm: 70, center: [9.95, 123.45], marker: true },
+  "koh-kradan-guide": { spanKm: 10, center: [7.3103, 99.2524], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -495,6 +496,7 @@ const ROUTES = {
   "koh-yao-noi-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間20分", "ここで前泊"), L(["バンロン桟橋", 98.416, 8.0497], "car", "車 約30分"), D("boat", "高速ボート 約30分")] },
   "koh-yao-yai-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間20分", "ここで前泊"), L(["ラッサダ桟橋", 98.4148, 7.8729], "car", "車 約50分"), D("boat", "高速ボート 約30分〜1時間")] },
   "huahin-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("car", "直行ミニバン 約3時間〜3時間30分")] },
+  "koh-kradan-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分", "ここで前泊"), D("car", "送迎バン＋フェリー 約1時間30分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

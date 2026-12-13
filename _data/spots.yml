@@ -321,8 +321,8 @@ koh-phiphi-guide:
     lat: 7.7365
     lng: 98.7749
     desc: プーケットからのフェリーが発着する、ピピ島の玄関口
-    category: spot
-    tags: ["港"]
+    type: port
+    letter: "⚓︎"
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tonsai_Pier.jpg/960px-Tonsai_Pier.jpg"
   - name: ラッサダ桟橋（プーケット）
     lat: 7.8728

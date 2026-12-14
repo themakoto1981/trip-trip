@@ -1014,9 +1014,9 @@ function renderSatelliteRoute(slug, osm, sp = false) {
 // thai-malaysia-season-compare 用。記事の「エリア別｜どの島がいつベストか」の
 // グルーピングと月表記（◎の月）をそのまま写したもの。記事の月表記を変えたらここも直すこと。
 const SEASON_SPOTS = [
-  { name: ["アンダマン海側", "(プーケット〜トラン)"], months: "12〜2月", lng: 98.7, lat: 7.6, pos: "t" },
+  { name: ["アンダマン海側", "(プーケット〜トラン)"], months: "12〜2月", lng: 98.7, lat: 7.6, pos: "l" },
   { name: ["タイ東部", "(パタヤ・サメットなど)"], months: "11〜2月", lng: 101.2, lat: 12.85, pos: "r" },
-  { name: ["タイ湾:タオ島・パンガン島"], months: "12〜2月", lng: 99.9, lat: 9.95, pos: "l" },
+  { name: ["タイ湾:タオ島・パンガン島"], months: "12〜2月", lng: 99.9, lat: 10.35, pos: "l" },
   { name: ["サムイ島"], months: "2〜4月・9月", lng: 100.02, lat: 9.5, pos: "r" },
   { name: ["ランカウイ島"], months: "12〜2月", lng: 99.75, lat: 6.35, pos: "b" },
   { name: ["マレーシア東海岸", "(レダン・ティオマン・ペルヘンティアン)"], months: "5〜8月", lng: 103.3, lat: 4.5, pos: "r" },
@@ -1024,18 +1024,18 @@ const SEASON_SPOTS = [
 ];
 
 function renderSeasonOverview(countries) {
-  const W = 1200, H = 1000;
+  const W = 1500, H = 1250;
   const bounds = { west: 95.5, east: 119, south: -2, north: 21.5 };
-  const base = renderBase(bounds, W, H, { countries, cities: [], showSeas: true, showCountries: true });
+  const base = renderBase(bounds, W, H, { countries, cities: [], showSeas: true, showCountries: true, scale: 1.25 });
   let g = base.body;
   g += `<g id="season-spots">`;
   for (const s of SEASON_SPOTS) {
     const [x, y] = base.proj([s.lng, s.lat]);
-    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="8" fill="${C.dest}" fill-opacity="0.2"/>`;
-    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="5.5" fill="${C.dest}" stroke="#fff" stroke-width="1.8"/>`;
+    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="10" fill="${C.dest}" fill-opacity="0.2"/>`;
+    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="7" fill="${C.dest}" stroke="#fff" stroke-width="2.2"/>`;
     const lines = s.name;
-    const nameSize = 19, monthSize = 17, lead = nameSize * 1.22;
-    const off = 15;
+    const nameSize = 26, monthSize = 23, lead = nameSize * 1.22;
+    const off = 19;
     let anchor, bx, by0;
     if (s.pos === "l") { anchor = "end"; bx = x - off; by0 = y - ((lines.length - 1) * lead) / 2 + nameSize * 0.35; }
     else if (s.pos === "r") { anchor = "start"; bx = x + off; by0 = y - ((lines.length - 1) * lead) / 2 + nameSize * 0.35; }

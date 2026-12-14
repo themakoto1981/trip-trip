@@ -1015,7 +1015,7 @@ function renderSatelliteRoute(slug, osm, sp = false) {
 // グルーピングと月表記（◎の月）をそのまま写したもの。記事の月表記を変えたらここも直すこと。
 const SEASON_SPOTS = [
   { name: ["アンダマン海側", "(プーケット〜トラン)"], months: "12〜2月", lng: 98.7, lat: 7.6, pos: "l" },
-  { name: ["タイ東部", "(パタヤ・サメットなど)"], months: "11〜2月", lng: 101.2, lat: 12.85, pos: "r" },
+  { name: ["タイ東部", "(パタヤ・サメットなど)"], months: "12〜2月", lng: 101.2, lat: 12.85, pos: "r" },
   { name: ["タイ湾:タオ島・パンガン島"], months: "12〜2月", lng: 99.9, lat: 10.35, pos: "l" },
   { name: ["サムイ島"], months: "2〜4月・9月", lng: 100.02, lat: 9.5, pos: "r" },
   { name: ["ランカウイ島"], months: "12〜2月", lng: 99.75, lat: 6.35, pos: "b" },
@@ -1023,28 +1023,34 @@ const SEASON_SPOTS = [
   { name: ["コタキナバル"], months: "2〜3月", lng: 116.07, lat: 5.98, pos: "r" },
 ];
 
+// 全角1文字をおよそ1em、半角文字を0.56emとして文字列の描画幅を見積もる（ボックス幅の計算用）
+const textWEst = (s, size) => [...s].reduce((a, ch) => a + (/[\x00-\x7F]/.test(ch) ? 0.56 : 1), 0) * size;
+
 function renderSeasonOverview(countries) {
-  const W = 1500, H = 1150;
-  const bounds = { west: 97, east: 119, south: 0, north: 15 };
-  const base = renderBase(bounds, W, H, { countries, cities: [], showSeas: true, showCountries: true, scale: 1.25 });
+  const W = 1300, H = 1050;
+  const bounds = { west: 90.5, east: 120.5, south: -2, north: 16.5 };
+  const base = renderBase(bounds, W, H, { countries, cities: [], showSeas: true, showCountries: true, scale: 1.15 });
   let g = base.body;
+  const nameSize = 21, monthSize = 19, padX = 12, padY = 9, lead = nameSize * 1.2, gap = 14, rx = 10;
   g += `<g id="season-spots">`;
   for (const s of SEASON_SPOTS) {
     const [x, y] = base.proj([s.lng, s.lat]);
-    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="10" fill="${C.dest}" fill-opacity="0.2"/>`;
-    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="7" fill="${C.dest}" stroke="#fff" stroke-width="2.2"/>`;
     const lines = s.name;
-    const nameSize = 26, monthSize = 23, lead = nameSize * 1.22;
-    const off = 19;
-    let anchor, bx, by0;
-    if (s.pos === "l") { anchor = "end"; bx = x - off; by0 = y - ((lines.length - 1) * lead) / 2 + nameSize * 0.35; }
-    else if (s.pos === "r") { anchor = "start"; bx = x + off; by0 = y - ((lines.length - 1) * lead) / 2 + nameSize * 0.35; }
-    else if (s.pos === "t") { anchor = "middle"; bx = x; by0 = y - off - (lines.length - 1) * lead; }
-    else { anchor = "middle"; bx = x; by0 = y + off + nameSize; }
-    lines.forEach((ln, i) => {
-      g += text(bx, by0 + i * lead, ln, { size: nameSize, fill: C.islandText, font: SERIF, weight: 700, anchor, halo: "rgba(255,255,255,0.92)" });
-    });
-    g += text(bx, by0 + lines.length * lead, s.months, { size: monthSize, fill: "#00704A", weight: 700, anchor, halo: "rgba(255,255,255,0.92)" });
+    const boxW = Math.max(...lines.map((l) => textWEst(l, nameSize)), textWEst(s.months, monthSize)) + padX * 2;
+    const boxH = lines.length * lead + monthSize * 1.3 + padY * 2;
+    let bx, by, lx1, ly1;
+    if (s.pos === "l") { bx = x - gap - boxW; by = y - boxH / 2; lx1 = x - gap; ly1 = y; }
+    else if (s.pos === "r") { bx = x + gap; by = y - boxH / 2; lx1 = x + gap; ly1 = y; }
+    else if (s.pos === "t") { bx = x - boxW / 2; by = y - gap - boxH; lx1 = x; ly1 = y - gap; }
+    else { bx = x - boxW / 2; by = y + gap; lx1 = x; ly1 = y + gap; }
+    const bcx = bx + boxW / 2;
+    g += `<line x1="${fmt(x)}" y1="${fmt(y)}" x2="${fmt(lx1)}" y2="${fmt(ly1)}" stroke="${C.dest}" stroke-width="1.6"/>`;
+    g += `<rect x="${fmt(bx)}" y="${fmt(by)}" width="${fmt(boxW)}" height="${fmt(boxH)}" rx="${rx}" fill="#fff" stroke="${C.islandEdge}" stroke-width="1.3"/>`;
+    let ty = by + padY + nameSize * 0.82;
+    for (const ln of lines) { g += text(bcx, ty, ln, { size: nameSize, fill: C.islandText, font: SERIF, weight: 700, anchor: "middle" }); ty += lead; }
+    g += text(bcx, by + boxH - padY - monthSize * 0.28, s.months, { size: monthSize, fill: "#00704A", weight: 700, anchor: "middle" });
+    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="8" fill="${C.dest}" fill-opacity="0.22"/>`;
+    g += `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="5.5" fill="${C.dest}" stroke="#fff" stroke-width="2"/>`;
   }
   g += `</g>`;
   return svgDoc(W, H, g, { title: "タイ・マレーシアの島 エリア別ベストシーズン", credit: "地図データ: Natural Earth" });

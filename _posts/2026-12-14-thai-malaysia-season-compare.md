@@ -20,7 +20,7 @@ exclude_from_adjacent_nav: true
 
 <figure class="route-map">
   <a href="/assets/images/maps/overview/thai-malaysia-season.svg" target="_blank" rel="noopener">
-    <img src="/assets/images/maps/overview/thai-malaysia-season.svg" alt="タイ・マレーシアの島 エリア別ベストシーズンの地図" width="1500" height="1150" decoding="async">
+    <img src="/assets/images/maps/overview/thai-malaysia-season.svg" alt="タイ・マレーシアの島 エリア別ベストシーズンの地図" width="1300" height="1050" decoding="async">
   </a>
 </figure>
 

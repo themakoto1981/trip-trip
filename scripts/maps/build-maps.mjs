@@ -1024,8 +1024,8 @@ const SEASON_SPOTS = [
 ];
 
 function renderSeasonOverview(countries) {
-  const W = 1500, H = 1250;
-  const bounds = { west: 95.5, east: 119, south: -2, north: 21.5 };
+  const W = 1500, H = 1150;
+  const bounds = { west: 97, east: 119, south: 0, north: 15 };
   const base = renderBase(bounds, W, H, { countries, cities: [], showSeas: true, showCountries: true, scale: 1.25 });
   let g = base.body;
   g += `<g id="season-spots">`;

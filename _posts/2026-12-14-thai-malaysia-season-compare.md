@@ -31,6 +31,12 @@ exclude_from_adjacent_nav: true
 
 島ごとのベスト・避けたい月を、エリアで分けて並べました。島名から各ガイドに飛べます。
 
+<figure class="route-map">
+  <a href="/assets/images/maps/overview/thai-malaysia-season.svg" target="_blank" rel="noopener">
+    <img src="/assets/images/maps/overview/thai-malaysia-season.svg" alt="タイ・マレーシアの島 エリア別ベストシーズンの地図" width="1200" height="1000" decoding="async">
+  </a>
+</figure>
+
 **アンダマン海側（プーケット〜トラン周辺）**
 
 | 島 | ◎の月 | ×の月 |

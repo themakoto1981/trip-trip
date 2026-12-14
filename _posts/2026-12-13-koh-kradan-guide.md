@@ -51,8 +51,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 17:00　成田発（ZIPAIR ZG51、約6時間40分）
 - 21:40　バンコク（スワンナプーム空港）着
-- 空港からエアポートレールリンクで市内（パヤタイ）へ（約30分）
-- バンコク市内のホテルに1泊
+- 空港からエアポートレールリンクでマッカサン駅へ（約25分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - タクシーでドンムアン空港へ移動（約30〜60分）
@@ -85,8 +86,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 08:55　関空発（タイベトジェットVZ821、約6時間35分）
 - 13:30　バンコク（スワンナプーム空港）着
-- 空港からエアポートレールリンクで市内（パヤタイ）へ（約30分）
-- バンコク市内のホテルに1泊
+- 空港からエアポートレールリンクでマッカサン駅へ（約25分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - タクシーでドンムアン空港へ移動（約30〜60分）
@@ -119,8 +121,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 10:50　羽田発（ANA NH847、約6時間40分）
 - 15:30　バンコク（スワンナプーム空港）着
-- 空港からエアポートレールリンクで市内（パヤタイ）へ（約30分）
-- バンコク市内のホテルに1泊
+- 空港からエアポートレールリンクでマッカサン駅へ（約25分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - タクシーでドンムアン空港へ移動（約30〜60分）
@@ -152,8 +155,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 11:45　関空発（タイ国際航空TG623、約5時間50分）
 - 15:35　バンコク（スワンナプーム空港）着
-- 空港からエアポートレールリンクで市内（パヤタイ）へ（約30分）
-- バンコク市内のホテルに1泊
+- 空港からエアポートレールリンクでマッカサン駅へ（約25分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - タクシーでドンムアン空港へ移動（約30〜60分）
@@ -185,8 +189,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 10:50　羽田発（ANA NH847、約6時間40分）
 - 15:30　バンコク（スワンナプーム空港）着
-- 専用車で市内のホテルへ（約30〜60分）
-- バンコク市内のホテルに1泊
+- 専用車でマッカサン駅周辺のホテルへ（約30〜60分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - 専用車でドンムアン空港へ移動（約30〜60分）
@@ -218,8 +223,9 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
 **1日目（バンコク泊）**
 - 11:45　関空発（タイ国際航空TG623、約5時間50分）
 - 15:35　バンコク（スワンナプーム空港）着
-- 専用車で市内のホテルへ（約30〜60分）
-- バンコク市内のホテルに1泊
+- 専用車でマッカサン駅周辺のホテルへ（約30〜60分）
+- [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
 - 専用車でドンムアン空港へ移動（約30〜60分）

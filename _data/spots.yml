@@ -2893,3 +2893,17 @@ koh-kradan-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108207"
     image: "https://pix8.agoda.net/hotelImages/108207/0/94c0df5b619a3b92bb970daa83ee4c72.jpeg?ce=3&s=1024x768"
+
+bantayan-guide:
+  - name: サンタフェ港
+    lat: 11.1651
+    lng: 123.8066
+    desc: ハグナヤ港からのフェリーが着くバンタヤン島の玄関口。港の周辺からサンタフェのビーチへ歩いて行ける
+    category: spot
+    tags: ["フェリー", "玄関口"]
+  - name: サンタフェの町（コタビーチ周辺）
+    lat: 11.1538
+    lng: 123.8069
+    desc: 白砂のコタビーチ、シュガービーチなど、島の主要ビーチが集まるエリア（ピンは町の中心点で、ビーチそのものの位置ではありません）
+    category: beach
+    tags: ["ビーチ", "砂州"]

@@ -14,10 +14,10 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 成田からマクタン・セブ国際空港へ直行便で約5時間です（関西からはセブパシフィック航空の直行便で約4時間25分）。バンタヤン島に直接降りる定期便は確認できていないため、**セブ空港から陸路でハグナヤ港へ行き、フェリーでサンタフェ港に渡ります**。
 
-- **空港からハグナヤ港**：車の所要時間は情報源により1時間50分〜4.5時間と幅があり、この記事では**余裕をみて4〜4.5時間**で旅程を組みました。北バスターミナルからの路線バス（約3時間、運賃₱300〜400台）という情報もあります。
+- **空港からハグナヤ港**：車の所要時間は情報源により1時間50分〜4.5時間と幅があり、この記事では**余裕をみて4〜4.5時間**で旅程を組みました。途中のボゴ市（ハグナヤ港の手前、車で15〜20分）に1泊するルートにしています。北バスターミナルからの路線バス（約3時間、運賃₱300〜400台）という情報もあります。
 - **フェリー（ハグナヤ港⇔サンタフェ港）**：所要約1〜1.5時間。運航会社は2社あり、日中頻発しています。運賃・時刻は変動するため、最新情報は下記からご確認ください。<br><a class="schedule-tag" href="https://12go.asia/en/travel/cebu/bantayan?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
 
-セブ空港への到着が昼過ぎになる便が多いため、**初日は無理せずセブ（マクタン島）で1泊し、翌日に島へ渡る**日程を組みました。最終便に間に合わせようと当日中に渡るのは、車移動の見込み時間（4〜4.5時間）とのバランスで現実的ではないためです。
+セブ空港への到着が昼過ぎになる便が多いため、当日中にハグナヤ港まで渡り切るのは現実的ではありません。この記事では、**初日はハグナヤ港の手前にあるボゴ市で1泊し、翌朝港まで15〜20分で移動して早いフェリーに乗る**日程を組みました。空港近くで1泊するより移動の負担が小さく、2日目の午前中から島で過ごせます。
 
 {% include route-map.html %}
 
@@ -52,16 +52,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（やす旅向け／直行便・5泊6日の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 08:55　成田発（セブパシフィック航空 5J5063、約5時間40分）
 - 13:35　セブ着
-- 14:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 14:00頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 18:00頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Yooneek Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164)にチェックイン（サンタフェの海沿いのビーチリゾート。ファンルームからエアコン・バルコニー付きまで部屋タイプが分かれる）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてコタビーチで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Yooneek Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164)にチェックイン（サンタフェの海沿いのビーチリゾート。ファンルームからエアコン・バルコニー付きまで部屋タイプが分かれる）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/299164/-1/e1925f84057b01add715ed30e4344d83.jpg?ca=7&ce=1&s=1024x768" alt="Yooneek Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**
@@ -85,16 +88,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（やす旅向け・関西発／直行便・5泊6日（うち機内1泊）の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 09:15　関空発（セブパシフィック航空、約4時間25分）
 - 12:40　セブ着
-- 13:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 13:30頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 17:30頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Yooneek Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164)にチェックイン（サンタフェの海沿いのビーチリゾート。ファンルームからエアコン・バルコニー付きまで部屋タイプが分かれる）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてコタビーチで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Yooneek Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164)にチェックイン（サンタフェの海沿いのビーチリゾート。ファンルームからエアコン・バルコニー付きまで部屋タイプが分かれる）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299164" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/299164/-1/e1925f84057b01add715ed30e4344d83.jpg?ca=7&ce=1&s=1024x768" alt="Yooneek Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**
@@ -117,16 +123,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（ゆる旅向け／直行便・5泊6日の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 08:55　成田発（セブパシフィック航空 5J5063、約5時間40分）
 - 13:35　セブ着
-- 14:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 14:00頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 18:00頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Kota Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173)にチェックイン（白砂のコタビーチ沿いのリゾート）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてコタビーチで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Kota Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173)にチェックイン（白砂のコタビーチ沿いのリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/299/299173/299173_17101122430057687805.jpg?ca=6&ce=1&s=1024x768" alt="Kota Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**
@@ -150,16 +159,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（ゆる旅向け・関西発／直行便・5泊6日（うち機内1泊）の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 09:15　関空発（セブパシフィック航空、約4時間25分）
 - 12:40　セブ着
-- 13:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 13:30頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 17:30頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Kota Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173)にチェックイン（白砂のコタビーチ沿いのリゾート）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてコタビーチで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Kota Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173)にチェックイン（白砂のコタビーチ沿いのリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D299173" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/299/299173/299173_17101122430057687805.jpg?ca=6&ce=1&s=1024x768" alt="Kota Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**
@@ -182,16 +194,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（らぐ旅向け／直行便・5泊6日の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 08:55　成田発（セブパシフィック航空 5J5063、約5時間40分）
 - 13:35　セブ着
-- 14:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 14:00頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 18:00頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Anika Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175)にチェックイン（サンタフェ中心部近くのビーチフロントリゾート。島では上位の選択肢の一つ）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてビーチフロントで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Anika Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175)にチェックイン（サンタフェ中心部近くのビーチフロントリゾート。島では上位の選択肢の一つ）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/303/303175/303175_14112019090023510993.jpg?ca=3&ce=1&s=1024x768" alt="Anika Island Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**
@@ -215,16 +230,19 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 ## おすすめ旅程（らぐ旅向け・関西発／直行便・5泊6日（うち機内1泊）の例）
 
-**1日目（セブ島泊）**
+**1日目（ボゴ市泊）**
 - 09:15　関空発（セブパシフィック航空、約4時間25分）
 - 12:40　セブ着
-- 13:30頃　空港発、マクタン島内のホテルにチェックイン（空港近くの宿でOK）
+- 13:30頃　空港発、車でボゴ市へ（ハグナヤ港の手前の町。目安4時間前後）
+- 17:30頃　[Prince Express Inn Bogo City Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392)にチェックイン（ハグナヤ港まで車で15〜20分の町なかのホテル。無料駐車場・24時間チェックイン）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D37484392" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/37484392/698384113/db4105711f3b93410c551c14a09f8cda.jpg?ce=3&s=1024x768" alt="Prince Express Inn Bogo City Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（バンタヤン島泊）**
-- 07:00頃　ホテル発、車でハグナヤ港へ（約4〜4.5時間）
-- 11:30　ハグナヤ港発（フェリー、所要約1〜1.5時間）
-- 13:00頃　サンタフェ港着
-- 14:00頃　[Anika Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175)にチェックイン（サンタフェ中心部近くのビーチフロントリゾート。島では上位の選択肢の一つ）
+- 06:30頃　ホテル発、車でハグナヤ港へ（15〜20分）
+- 07:00　ハグナヤ港発（フェリー、所要約1〜1.5時間）
+- 08:30頃　サンタフェ港着
+- 午前中　荷物を預けてビーチフロントで海水浴（正式チェックインは15:00頃）
+- 15:00頃　[Anika Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175)にチェックイン（サンタフェ中心部近くのビーチフロントリゾート。島では上位の選択肢の一つ）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D303175" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/303/303175/303175_14112019090023510993.jpg?ca=3&ce=1&s=1024x768" alt="Anika Island Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **3日目（終日フリー）**

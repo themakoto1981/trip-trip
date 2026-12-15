@@ -3,14 +3,12 @@ layout: post
 title: "バンタヤン島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-12-15
 last_verified: 2026-12-15
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kota_Sandbar.jpg/960px-Kota_Sandbar.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Sugar_Beach_Bantayan.jpg/960px-Sugar_Beach_Bantayan.jpg"
 categories: [フィリピン, 島]
 excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタフェの白砂ビーチと、干潮に現れるコタ砂州が主役の、のんびり型の島です。ハグナヤ港からのフェリー時刻・運賃（2026年3月時点）、車移動の見込み時間、予算をまとめました。"
 ---
 
 セブ島の北に浮かぶ**バンタヤン島**は、[セブ島](/2026/10/15/cebu-guide/)の北端ハグナヤ港からフェリーで渡る、小さな島です。玄関口のサンタフェには白砂のビーチが続き、干潮時には沖に砂州が現れる**コタビーチ**が名所。波が穏やかで浅い海が多いため、泳ぎが得意でない人や子ども連れにも向いたのんびり型のビーチ島です。
-
-その分、ここは**行き方に手間がかかる**島です。セブ空港から車で港までが長く、フェリーで約1〜1.5時間、合計では半日がかり。この記事では、船の時刻・運賃の実データと、無理のない日程の組み方を中心にまとめました。
 
 ## 行き方
 

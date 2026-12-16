@@ -2447,10 +2447,10 @@
   description: "ドゥマゲテ沖、マラタパイ港から船で渡る小さな火山島。1986年から続く地元主導の海洋保護区で、ウミガメと泳げる透明度の高い海が名物。宿は島内に数軒のみの素朴なホームステイ・ダイブロッジ。"
   lat: 9.0790
   lng: 123.2710
-  flight_min: 58000
-  flight_max: 160000
-  flight_min_kansai: 63000
-  flight_max_kansai: 115000
+  flight_min: 55000
+  flight_max: 140000
+  flight_min_kansai: 60000
+  flight_max_kansai: 110000
   hotel_min: 2100
   hotel_max: 30000
   transport_min: 1500
@@ -2466,8 +2466,8 @@
   ragu_hotel: 20000
   ragu_transport: 6000
   ragu_food: 5000
-  flight_hours: "約5時間（成田・関西〜マニラ直行）＋マニラで乗継＋国内線約1.5時間（マニラ〜ドゥマゲテ）＋空港からマラタパイ港まで車で約45分〜1時間＋ボート約30分〜1時間"
-  recommended_nights: "3〜4泊"
+  flight_hours: "約5時間（成田・関西〜マニラ直行）＋マニラで乗継＋国内線約1時間20〜35分（マニラ〜ドゥマゲテ）＋空港からマラタパイ港まで車で約45分〜1時間＋ボート約30分〜1時間"
+  recommended_nights: "4〜5泊"
   visa: "不要（30日以内）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Sea_Turtle_in_Apo_Island.jpg/960px-Sea_Turtle_in_Apo_Island.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg"

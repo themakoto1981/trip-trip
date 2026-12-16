@@ -2907,3 +2907,46 @@ bantayan-guide:
     desc: 白砂のコタビーチ、シュガービーチなど、島の主要ビーチが集まるエリア（ピンは町の中心点で、ビーチそのものの位置ではありません）
     category: beach
     tags: ["ビーチ", "砂州"]
+
+apo-guide:
+  - name: タートルポイント
+    lat: 9.0810
+    lng: 123.2695
+    desc: ウミガメと泳げる、アポ島を代表するシュノーケリング・ダイビングスポット（島がごく小さいため、ピンは目安の位置です）
+    category: spot
+    tags: ["シュノーケリング", "ダイビング"]
+  - name: 灯台への散策路
+    lat: 9.0760
+    lng: 123.2718
+    desc: 集落から約369段の階段を登ると、島と周辺の海を見渡せる（ピンは目安の位置です）
+    category: spot
+    tags: ["自然", "絶景"]
+  - name: ダウイン（本土）
+    lat: 9.1911
+    lng: 123.2655
+    desc: アポ島への拠点となる対岸の町。上位ダイブリゾートが集まり、日帰りツアーの起点になる
+    category: spot
+    tags: ["拠点"]
+  - name: "Ling Ling Homestay"
+    lat: 9.0790
+    lng: 123.2710
+    desc: "やす旅向け、島内で口コミ評価が最も高い素朴なホームステイ"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65496716"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max500/653928452.jpg?k=115d31cd6a2b07c1c291c5c211522087d1d05053f86b2cbb73cfd6d5611fb31d"
+  - name: "Mario's Scuba Diving and Homestay"
+    lat: 9.0795
+    lng: 123.2705
+    desc: "ゆる旅向け、ダイブショップ併設のロッジ"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D47638953"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max500/675048102.jpg?k=da07697352a0ba0029861d4b375d11dbb9a744a818ad506110c5b7cf640bf4a8"
+  - name: "Atmosphere Resorts & Spa"
+    lat: 9.1519
+    lng: 123.2364
+    desc: "らぐ旅向け、対岸ダウインの上位ダイブリゾート。アポ島への日帰りボートツアーを主催"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D212802"

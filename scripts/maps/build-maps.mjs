@@ -130,6 +130,7 @@ const ISLAND_OVERRIDES = {
   "moalboal-guide": { spanKm: 70, center: [9.95, 123.45], marker: true },
   "koh-kradan-guide": { spanKm: 10, center: [7.3103, 99.2524], marker: true },
   "bantayan-guide": { spanKm: 45, center: [11.21, 123.75], marker: true },
+  "apo-guide": { local: "マラタパイ港→アポ島：ボート 約30分〜1時間", spanKm: 15, center: [9.079, 123.271], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -499,6 +500,7 @@ const ROUTES = {
   "huahin-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("car", "直行ミニバン 約3時間〜3時間30分")] },
   "koh-kradan-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分", "ここで前泊"), D("car", "送迎バン＋フェリー 約1時間30分")] },
   "bantayan-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["ハグナヤ港", 123.9455, 11.0933], "car", "車 約4〜4.5時間（目安）"), D("boat", "フェリー 約1〜1.5時間")] },
+  "apo-guide": { from: "成田・関西", legs: [L(P.mnl, "air", INTL_MNL, "ここで1泊"), L(["ドゥマゲテ", 123.3011, 9.3342], "air", "国内線 約1時間20分〜1時間30分"), L(["マラタパイ港", 123.2196, 9.1342], "car", "車 約45分〜1時間"), D("boat", "ボート 約30分〜1時間")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

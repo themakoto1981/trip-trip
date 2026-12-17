@@ -2484,3 +2484,49 @@
   beach_underwater: 5
   beach_sand: 2
   beach_waves: "なし"
+
+- name: ガイ島
+  en_name: "Koh Ngai, Krabi, Thailand"
+  slug: koh-ngai-guide
+  country: タイ
+  country_slug: thailand
+  description: "クラビ県、ムーコーランタ国立公園に属する小島。島の東岸に約2.5kmの白砂ビーチが続き、サンゴが島を取り囲む。公的な休業期間はないが、雨季（6〜9月頃）はフェリーの運休が多い。"
+  lat: 7.4111
+  lng: 99.2042
+  flight_min: 55000
+  flight_max: 190000
+  flight_min_kansai: 50000
+  flight_max_kansai: 170000
+  hotel_min: 8000
+  hotel_max: 35000
+  transport_min: 7000
+  transport_max: 14000
+  food_min: 3000
+  food_max: 7000
+  yasu_hotel: 8000
+  yasu_transport: 7000
+  yasu_food: 3000
+  yuru_hotel: 20000
+  yuru_transport: 10000
+  yuru_food: 4500
+  ragu_hotel: 26000
+  ragu_transport: 14000
+  ragu_food: 7000
+  flight_hours: "約6〜6.5時間（バンコク経由）＋バンコク1泊を挟みトラン空港へ国内線で約1時間20分〜1時間35分、空港から専用車とロングテールボートで合計約1時間30分"
+  recommended_nights: "3泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Koh-Hai-Strand-Thailand.jpg/960px-Koh-Hai-Strand-Thailand.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Koh-Hai-Strand-Thailand.jpg"
+  suited_for: [couple, friends, solo]
+  best_months: [12, 1, 2, 3]
+  budget_tags:
+    yasu: [TR02, SC03, HT03]
+    yuru: [TR01, SC03, HT03]
+    ragu: [TR01, SC03, HT11]
+  url: /2026/12/17/koh-ngai-guide/
+  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  beach_name: "ガイ島ビーチ（アオ・ナ・コー）"
+  beach_visibility: 4
+  beach_underwater: 5
+  beach_sand: 5
+  beach_waves: "なし"

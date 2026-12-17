@@ -2950,3 +2950,41 @@ apo-guide:
     type: hotel
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D212802"
+
+koh-ngai-guide:
+  - name: ガイ島ビーチ（アオ・ナ・コー）
+    lat: 7.4100
+    lng: 99.2100
+    desc: 島の東岸に約2.5km続く白砂のビーチ。サンゴが島を取り囲み、沖合までシュノーケリングで楽しめる（ピンはリゾートが集まる東岸エリアの目安の位置です）
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: パクメン桟橋
+    lat: 7.5070097
+    lng: 99.312213
+    desc: トラン本土側の玄関口。ここから専用車＋ロングテールボートでガイ島へ渡る
+    category: spot
+    tags: ["玄関口"]
+  - name: "Koh Hai Fantasy Resort and Spa"
+    lat: 7.409069
+    lng: 99.2121211
+    desc: "やす旅向け、4つ星宿泊施設のなかで最安クラスの人気リゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48394"
+    image: "https://pix8.agoda.net/hotelImages/48394/0/d1a959c91cb211c8848977869f8d6c66.jpeg?ce=3"
+  - name: "Koh Ngai Cliff Beach Resort"
+    lat: 7.4238679
+    lng: 99.2050084
+    desc: "ゆる旅向け、クチコミ評価8.1の3.5つ星リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84312"
+    image: "https://pix8.agoda.net/hotelImages/843/84312/84312_16080209490045114080.jpg?ca=6&ce=1"
+  - name: "Koh Ngai Paradise Beach Resort"
+    lat: 7.403461
+    lng: 99.2059301
+    desc: "らぐ旅向け、クチコミ評価8.6（非常に満足）のビーチフロントリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1730459"
+    image: "https://pix8.agoda.net/hotelImages/1730459/0/f4f23cf065136c229d006de86048f4cb.jpeg?ce=3"

@@ -2894,6 +2894,44 @@ koh-kradan-guide:
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108207"
     image: "https://pix8.agoda.net/hotelImages/108207/0/94c0df5b619a3b92bb970daa83ee4c72.jpeg?ce=3&s=1024x768"
 
+koh-mook-guide:
+  - name: エメラルドケーブ（タムモラコット）
+    lat: 7.3694254
+    lng: 99.2835707
+    desc: 海から泳いで入る洞窟の先に広がるエメラルド色の隠れ入江。満潮・干潮時は入口が塞がるため、潮位に合わせた時間帯での訪問が必須
+    category: spot
+    tags: ["洞窟", "シュノーケリング"]
+  - name: ファラン（チャーリー）ビーチ
+    lat: 7.3601
+    lng: 99.2947
+    desc: 島の西岸、石灰岩の岩山に挟まれた白砂のビーチ。カヤックレンタルの拠点でエメラルドケーブへもここから向かう（ピンはビーチ一帯の目安の位置です）
+    category: beach
+    tags: ["ビーチ", "カヤック"]
+  - name: "Smile Resort Koh Mook"
+    lat: 7.3756861
+    lng: 99.3050226
+    desc: "やす旅向け、クチコミ評価8.7の2.5つ星リゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9374390"
+    image: "https://pix8.agoda.net/hotelImages/9374390/0/9cee1204d64f4d80ea446582093e4103.jpg?ce=3&s=1024x768"
+  - name: "Koh Mook Riviera Beach Resort"
+    lat: 7.3719877
+    lng: 99.3096768
+    desc: "ゆる旅向け、3つ星リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D247955"
+    image: "https://pix8.agoda.net/hotelImages/247955/0/15b95b779eb5a6582c48781c23a96273.jpeg?s=1024x768"
+  - name: "Koh Mook Sivalai Beach Resort"
+    lat: 7.3739069
+    lng: 99.3134821
+    desc: "らぐ旅向け、クチコミ評価8.8（非常に満足）のプライベートビーチ付き4つ星リゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D74390"
+    image: "https://pix8.agoda.net/hotelImages/74390/0/8f0461cbaa26dcef72e8884332bcfaca.jpg?ce=4&s=1024x768"
+
 bantayan-guide:
   - name: サンタフェ港
     lat: 11.1651

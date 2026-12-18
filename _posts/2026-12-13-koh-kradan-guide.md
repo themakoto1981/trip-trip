@@ -56,7 +56,7 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
-- タクシーでドンムアン空港へ移動（約30〜60分）
+- MRTでプッチャブリー駅からバンスー駅へ、SRTダークレッドラインに乗り継いでドンムアン空港へ（約45分〜1時間、運賃33バーツ〜）
 - 08:10　ドンムアン空港発（タイ・エアアジア、約1時間35分）
 - 09:45　トラン空港着
 - 11:30　トラン空港発、送迎バン＋フェリーでクラダン島へ（約1時間30分）
@@ -91,7 +91,7 @@ excerpt: "世界のベストビーチにも選ばれる透明度を誇る、タ�
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（クラダン島泊）**
-- タクシーでドンムアン空港へ移動（約30〜60分）
+- MRTでプッチャブリー駅からバンスー駅へ、SRTダークレッドラインに乗り継いでドンムアン空港へ（約45分〜1時間、運賃33バーツ〜）
 - 08:10　ドンムアン空港発（タイ・エアアジア、約1時間35分）
 - 09:45　トラン空港着
 - 11:30　トラン空港発、送迎バン＋フェリーでクラダン島へ（約1時間30分）

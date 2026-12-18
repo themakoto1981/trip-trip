@@ -56,10 +56,10 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ガイ島泊）**
-- タクシーでドンムアン空港へ移動（約30〜60分）
+- MRTでプッチャブリー駅からバンスー駅へ、SRTダークレッドラインに乗り継いでドンムアン空港へ（約45分〜1時間、運賃33バーツ〜）
 - 08:10　ドンムアン空港発（タイ・エアアジア、約1時間35分）
 - 09:45　トラン空港着
-- 専用車でパクメン桟橋へ（約45分）
+- グラブでパクメン桟橋へ（約45分）
 - ロングテールボートでガイ島へ（約45分）
 - 12:00頃　[Koh Hai Fantasy Resort and Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48394)にチェックイン（4つ星宿泊施設のなかで最安クラスの人気リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48394" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/48394/0/d1a959c91cb211c8848977869f8d6c66.jpeg?ce=3" alt="Koh Hai Fantasy Resort and Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -72,7 +72,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 
 **5日目**
 - 午前　チェックアウト、ロングテールボートでパクメン桟橋へ（約45分）
-- 専用車でトラン空港へ（約45分）
+- グラブでトラン空港へ（約45分）
 - 18:40　トラン空港発（タイ・エアアジア、約1時間25分）
 - 20:05　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）
@@ -92,10 +92,10 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ガイ島泊）**
-- タクシーでドンムアン空港へ移動（約30〜60分）
+- MRTでプッチャブリー駅からバンスー駅へ、SRTダークレッドラインに乗り継いでドンムアン空港へ（約45分〜1時間、運賃33バーツ〜）
 - 08:10　ドンムアン空港発（タイ・エアアジア、約1時間35分）
 - 09:45　トラン空港着
-- 専用車でパクメン桟橋へ（約45分）
+- グラブでパクメン桟橋へ（約45分）
 - ロングテールボートでガイ島へ（約45分）
 - 12:00頃　[Koh Hai Fantasy Resort and Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48394)にチェックイン
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48394" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/48394/0/d1a959c91cb211c8848977869f8d6c66.jpeg?ce=3" alt="Koh Hai Fantasy Resort and Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -108,7 +108,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 
 **5日目**
 - 午前　チェックアウト、ロングテールボートでパクメン桟橋へ
-- 専用車でトラン空港へ
+- グラブでトラン空港へ
 - 18:40　トラン空港発（タイ・エアアジア、約1時間25分）
 - 20:05　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）
@@ -131,7 +131,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 - タクシーでドンムアン空港へ移動（約30〜60分）
 - 08:05　ドンムアン空港発（タイ・ライオンエア、約1時間20分）
 - 09:25　トラン空港着
-- 専用車でパクメン桟橋へ（約45分）
+- グラブでパクメン桟橋へ（約45分）
 - ロングテールボートでガイ島へ（約45分）
 - 11:40頃　[Koh Ngai Cliff Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84312)にチェックイン（クチコミ評価8.1の3.5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84312" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/843/84312/84312_16080209490045114080.jpg?ca=6&ce=1" alt="Koh Ngai Cliff Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -144,7 +144,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 
 **5日目**
 - 午前　チェックアウト、ロングテールボートでパクメン桟橋へ
-- 専用車でトラン空港へ
+- グラブでトラン空港へ
 - 17:30　トラン空港発（タイ・ライオンエア、約1時間25分）
 - 18:55　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）
@@ -166,7 +166,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 - タクシーでドンムアン空港へ移動（約30〜60分）
 - 08:05　ドンムアン空港発（タイ・ライオンエア、約1時間20分）
 - 09:25　トラン空港着
-- 専用車でパクメン桟橋へ（約45分）
+- グラブでパクメン桟橋へ（約45分）
 - ロングテールボートでガイ島へ（約45分）
 - 11:40頃　[Koh Ngai Cliff Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84312)にチェックイン
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84312" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/843/84312/84312_16080209490045114080.jpg?ca=6&ce=1" alt="Koh Ngai Cliff Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -179,7 +179,7 @@ excerpt: "タイ・クラビ県、ムーコーランタ国立公園のガイ島�
 
 **5日目**
 - 午前　チェックアウト、ロングテールボートでパクメン桟橋へ
-- 専用車でトラン空港へ
+- グラブでトラン空港へ
 - 17:30　トラン空港発（タイ・ライオンエア、約1時間25分）
 - 18:55　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）

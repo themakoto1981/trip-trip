@@ -2894,6 +2894,44 @@ koh-kradan-guide:
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108207"
     image: "https://pix8.agoda.net/hotelImages/108207/0/94c0df5b619a3b92bb970daa83ee4c72.jpeg?ce=3&s=1024x768"
 
+koh-payam-guide:
+  - name: バッファローベイ（アオカオクワイ）
+    lat: 9.7537265
+    lng: 98.4043928
+    desc: 島の北東岸、島内で最も水の透明度が高いとされる入江。遠浅で穏やかだが満潮時の方が泳ぎやすい（ピンは湾一帯の目安の位置です）
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: アオヤイ（ロングビーチ）
+    lat: 9.7222789
+    lng: 98.3939613
+    desc: 島の南西岸に約2km続く砂浜。サーフスポットとしても知られ波が立つことがあり、バッファローベイとは対照的な表情（ピンはビーチ一帯の目安の位置です）
+    category: beach
+    tags: ["ビーチ", "サーフィン"]
+  - name: "Rabbit Bungalow"
+    lat: 9.742348
+    lng: 98.4066834
+    desc: "やす旅向け、クチコミ評価8.7の3.5つ星バンガロー"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D557883"
+    image: "https://pix8.agoda.net/hotelImages/557/557883/557883_16122110460049839925.jpg?ca=6&ce=1&s=1024x768"
+  - name: "The Blue Sky Resort @ Koh Payam"
+    lat: 9.7365721
+    lng: 98.4223512
+    desc: "ゆる旅向け、クチコミ評価8.6の3.5つ星リゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D247745"
+    image: "https://pix8.agoda.net/hotelImages/247745/0/dca5119f12193dd2190da58594c194e4.jpeg"
+  - name: "Phayamas Private Beach Resort – Adults Only"
+    lat: 9.7529745
+    lng: 98.4163475
+    desc: "らぐ旅向け、クチコミ評価9.0（最高！）のプライベートビーチ付きアダルトオンリーリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984594"
+    image: "https://pix8.agoda.net/hotelImages/4984594/0/4d954fde618f72f2a2c6dfad10ee61f3.jpg?ce=2&s=1024x768"
+
 koh-mook-guide:
   - name: エメラルドケーブ（タムモラコット）
     lat: 7.3694254

@@ -133,6 +133,7 @@ const ISLAND_OVERRIDES = {
   "apo-guide": { local: "マラタパイ港→アポ島：ボート 約30分〜1時間", spanKm: 15, center: [9.079, 123.271], marker: true },
   "koh-ngai-guide": { local: "パクメン桟橋→ガイ島：ロングテールボート 約45分", spanKm: 12, center: [7.4111, 99.2042], marker: true },
   "koh-mook-guide": { spanKm: 9, center: [7.370857, 99.297964], marker: true },
+  "koh-payam-guide": { spanKm: 10, center: [9.74, 98.415], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -505,6 +506,7 @@ const ROUTES = {
   "apo-guide": { from: "成田・関西", legs: [L(P.mnl, "air", INTL_MNL, "ここで1泊"), L(["ドゥマゲテ", 123.3011, 9.3342], "air", "国内線 約1時間20分〜1時間30分"), L(["マラタパイ港", 123.2196, 9.1342], "car", "車 約45分〜1時間"), D("boat", "ボート 約30分〜1時間")] },
   "koh-ngai-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分"), L(["パクメン桟橋", 99.312213, 7.5070097], "car", "車 約45分"), D("boat", "ロングテールボート 約45分")] },
   "koh-mook-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分"), D("car", "送迎バン＋フェリー 約1時間30分")] },
+  "koh-payam-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["ラノーン空港", 98.5855, 9.7776], "air", "国内線 約1時間20分"), L(["サパンプラー桟橋", 98.5988, 9.9475], "car", "車 約25分"), D("boat", "スピードボート 約40分〜2時間")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

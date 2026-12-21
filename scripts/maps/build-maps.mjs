@@ -134,6 +134,7 @@ const ISLAND_OVERRIDES = {
   "koh-ngai-guide": { local: "パクメン桟橋→ガイ島：ロングテールボート 約45分", spanKm: 12, center: [7.4111, 99.2042], marker: true },
   "koh-mook-guide": { spanKm: 9, center: [7.370857, 99.297964], marker: true },
   "koh-payam-guide": { spanKm: 10, center: [9.74, 98.415], marker: true },
+  "camotes-islands-guide": { spanKm: 25, center: [10.62, 124.31], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -507,6 +508,7 @@ const ROUTES = {
   "koh-ngai-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分"), L(["パクメン桟橋", 99.312213, 7.5070097], "car", "車 約45分"), D("boat", "ロングテールボート 約45分")] },
   "koh-mook-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分"), D("car", "送迎バン＋フェリー 約1時間30分")] },
   "koh-payam-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["ラノーン空港", 98.5855, 9.7776], "air", "国内線 約1時間20分"), L(["サパンプラー桟橋", 98.5988, 9.9475], "car", "車 約25分"), D("boat", "スピードボート 約40分〜2時間")] },
+  "camotes-islands-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["ダナオ港", 124.029715, 10.5206391], "car", "車 約1時間5〜10分"), D("boat", "フェリー 約2.5〜3時間")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

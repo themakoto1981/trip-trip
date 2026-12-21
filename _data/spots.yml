@@ -2932,6 +2932,50 @@ koh-payam-guide:
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984594"
     image: "https://pix8.agoda.net/hotelImages/4984594/0/4d954fde618f72f2a2c6dfad10ee61f3.jpg?ce=2&s=1024x768"
 
+camotes-islands-guide:
+  - name: サンティアゴベイ
+    lat: 10.5887748
+    lng: 124.3063958
+    desc: 島内随一の人気ビーチ。白く細かい砂浜が続き、満潮時は透明度の高い遠浅の海で泳げる（干潮時は遠浅になりすぎるため満潮の時間帯がおすすめ。ピンはビーチ一帯の目安の位置です）
+    category: beach
+    tags: ["ビーチ", "ファミリー向け"]
+  - name: マンゴドロンの奇岩
+    lat: 10.6168536
+    lng: 124.2831846
+    desc: 海沿いの岩場が造る独特の地形が広がるエリア。白砂のプライベートビーチとシュノーケリングスポットがあり、サンティアゴベイとは対照的な景観
+    category: spot
+    tags: ["奇岩", "シュノーケリング"]
+  - name: ダナオ湖
+    lat: 10.674756
+    lng: 124.3449153
+    desc: ポロ島にある淡水の火口湖。カヤックや水上コテージで楽しめる、ビーチとは違う魅力を持つ島内の人気スポット
+    category: spot
+    tags: ["湖", "カヤック"]
+  - name: "Santiago Bay Garden and Resort"
+    lat: 10.589967727661133
+    lng: 124.30415344238281
+    desc: "やす旅向け、クチコミ評価8.5の3つ星ビーチリゾート"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227"
+    image: "https://pix8.agoda.net/hotelImages/529227/0/3ac6f17e8b53d8c778db02634964385f.jpeg?s=1024x768"
+  - name: "Mangodlong Paradise Beach Resort"
+    lat: 10.6169815
+    lng: 124.28337
+    desc: "ゆる旅向け、クチコミ評価8.7の3.5つ星ビーチリゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496"
+    image: "https://pix8.agoda.net/hotelImages/675496/0/6d79a5a00d0cfbbf771dd45a67bfb85d.jpeg?ce=3&s=1024x768"
+  - name: "Casa Verde Cliff Resort & Spa"
+    lat: 10.602739747629597
+    lng: 124.32680828788192
+    desc: "らぐ旅向け、クチコミ評価9.3（最高！）のクリフトップリゾート＆スパ"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913"
+    image: "https://pix8.agoda.net/hotelImages/62152913/0/5e5ac03cffc5cc99dd7d25612ee98c08.jpeg?ce=3&s=1024x768"
+
 koh-mook-guide:
   - name: エメラルドケーブ（タムモラコット）
     lat: 7.3694254

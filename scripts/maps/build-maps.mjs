@@ -135,6 +135,7 @@ const ISLAND_OVERRIDES = {
   "koh-mook-guide": { spanKm: 9, center: [7.370857, 99.297964], marker: true },
   "koh-payam-guide": { spanKm: 10, center: [9.74, 98.415], marker: true },
   "camotes-islands-guide": { spanKm: 25, center: [10.62, 124.31], marker: true },
+  "dinagat-islands-guide": { local: "サンホセ⇔周辺ビーチ：トライシクル／ハバルハバル 約10〜20分", spanKm: 35, center: [10.00, 125.50], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -509,6 +510,7 @@ const ROUTES = {
   "koh-mook-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6167, 7.5086], "air", "国内線 約1時間20分〜1時間35分"), D("car", "送迎バン＋フェリー 約1時間30分")] },
   "koh-payam-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["ラノーン空港", 98.5855, 9.7776], "air", "国内線 約1時間20分"), L(["サパンプラー桟橋", 98.5988, 9.9475], "car", "車 約25分"), D("boat", "スピードボート 約40分〜2時間")] },
   "camotes-islands-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["ダナオ港", 124.029715, 10.5206391], "car", "車 約1時間5〜10分"), D("boat", "フェリー 約2.5〜3時間")] },
+  "dinagat-islands-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["スリガオ空港", 125.4812908, 9.7608264], "air", "国内線 約55分〜1時間"), D("boat", "フェリー 約1〜1時間15分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

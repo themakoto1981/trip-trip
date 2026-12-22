@@ -2668,3 +2668,49 @@
   beach_underwater: 5
   beach_sand: 5
   beach_waves: "なし"
+
+- name: ディナガット諸島
+  en_name: "Dinagat Islands, Philippines"
+  slug: dinagat-islands-guide
+  country: フィリピン
+  country_slug: philippines
+  description: "ミンダナオ島の北、スリガオ沖に浮かぶ島嶼州。セブ経由でスリガオへ飛び、フェリーで渡る、観光開発がまだほとんど進んでいない素朴な島。サンホセ近郊にはサンタクルーズビーチやビタオッグビーチなど白砂のビーチが点在し、奇岩の多いパグカワサン・ビーチも見どころ。"
+  lat: 10.01
+  lng: 125.58
+  flight_min: 73000
+  flight_max: 140000
+  flight_min_kansai: 74000
+  flight_max_kansai: 154000
+  hotel_min: 3700
+  hotel_max: 5500
+  transport_min: 2000
+  transport_max: 10000
+  food_min: 3000
+  food_max: 7000
+  yasu_hotel: 3729
+  yasu_transport: 2000
+  yasu_food: 3000
+  yuru_hotel: 4256
+  yuru_transport: 3000
+  yuru_food: 4500
+  ragu_hotel: 5401
+  ragu_transport: 8000
+  ragu_food: 7000
+  flight_hours: "約5〜6.5時間（成田・関西発、直行便または経由便）＋セブで1泊＋セブ空港から国内線でスリガオ空港へ約55分〜1時間＋スリガオ市街からフェリーでディナガット諸島（サンホセ港）へ約1〜1時間15分"
+  recommended_nights: "5泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/The_hidden_paradise_of_Dinagat_Island.jpg/960px-The_hidden_paradise_of_Dinagat_Island.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:The_hidden_paradise_of_Dinagat_Island.jpg"
+  suited_for: [couple, friends, solo]
+  best_months: [1, 2, 3, 4, 5]
+  budget_tags:
+    yasu: [TR02, SC03, HT03]
+    yuru: [TR04, SC03, HT03]
+    ragu: [TR03, SC03, HT10]
+  url: /2026/12/22/dinagat-islands-guide/
+  tags: { beach: 4, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 3, party: 1, activity: 3 }
+  beach_name: "サンタクルーズビーチ"
+  beach_visibility: 3
+  beach_underwater: 3
+  beach_sand: 4
+  beach_waves: "なし"

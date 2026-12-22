@@ -2976,6 +2976,50 @@ camotes-islands-guide:
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913"
     image: "https://pix8.agoda.net/hotelImages/62152913/0/5e5ac03cffc5cc99dd7d25612ee98c08.jpeg?ce=3&s=1024x768"
 
+dinagat-islands-guide:
+  - name: サンタクルーズビーチ
+    lat: 10.0238415
+    lng: 125.5749361
+    desc: サンホセの町から最も近くアクセスしやすいビーチ。白砂と珊瑚混じりの砂が特徴（ピンはビーチ一帯の目安の位置です）
+    category: beach
+    tags: ["ビーチ", "アクセス良好"]
+  - name: ビタオッグビーチ
+    lat: 10.0103123
+    lng: 125.5267811
+    desc: 対岸のウニブ島にある白砂ビーチ。サンホセから船で渡る、島内屈指の美しさといわれるビーチ
+    category: beach
+    tags: ["ビーチ", "離島"]
+  - name: パグカワサン・ガーデン・ビーチ・リゾート
+    lat: 10.0095374
+    lng: 125.5334986
+    desc: 透明度の高い水と静かな雰囲気で評価の高い日帰りビーチスポット（クチコミ評価4.7）。コテージあり
+    category: spot
+    tags: ["ビーチ", "日帰り"]
+  - name: "Engil's Studio in San Jose Dinagat Islands Philippines"
+    lat: 10.007182291269528
+    lng: 125.58731281198837
+    desc: "やす旅向け、サンホセ島内の一棟貸しスタジオ（クチコミ評価9.6、レビュー数は少数）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D88134318"
+    image: "https://pix8.agoda.net/hotelImages/88134318/0/f115bdfe591729813e4d5cc4d15070ed.jpg?ce=3&s=1024x768"
+  - name: "Chill Kove"
+    lat: 10.01776123046875
+    lng: 125.57073974609375
+    desc: "ゆる旅向け、サンタクルーズビーチ近くの新規宿泊施設（新規掲載のためクチコミ評価はまだありません）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D100327403"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/945843397.jpg?k=41554c9ebf8c52ad5fde51bda90bc1b171923a2788d168336638d6507662613b&o="
+  - name: "Surigao Royal Regency Suites"
+    lat: 9.788314
+    lng: 125.4908
+    desc: "らぐ旅向け、スリガオ市街の拠点ホテル（クチコミ評価8.8）。ディナガット諸島には現時点で高級リゾートが無いため、スリガオを拠点に専用ボートで島へ日帰りする構成にしています"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D67449563"
+    image: "https://pix8.agoda.net/hotelImages/67449563/0/74bd40b388eff2515f45024a7598b1ed.jpeg?ce=3&s=1024x768"
+
 koh-mook-guide:
   - name: エメラルドケーブ（タムモラコット）
     lat: 7.3694254

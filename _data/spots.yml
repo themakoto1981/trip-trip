@@ -3152,3 +3152,54 @@ koh-ngai-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1730459"
     image: "https://pix8.agoda.net/hotelImages/1730459/0/f4f23cf065136c229d006de86048f4cb.jpeg?ce=3"
+
+raja-ampat-guide:
+  - name: ピアニモ
+    lat: -0.5642076
+    lng: 130.2708139
+    desc: 緑の岩山がエメラルド色の入り江に点在する、ラジャアンパットを代表する絶景。階段を登った展望台から島々を見下ろせる
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg/960px-Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg"
+    category: spot
+    tags: ["絶景", "展望台"]
+  - name: アルボレク島
+    lat: -0.5636454
+    lng: 130.5188277
+    desc: 小さな村のある島。桟橋の下や周りの浅瀬にも魚の群れが集まり、シュノーケリングで気軽にサンゴ礁を楽しめる（ピンは桟橋の位置です）
+    category: beach
+    tags: ["シュノーケリング", "離島"]
+  - name: WTCビーチ
+    lat: -0.4284785
+    lng: 130.8219783
+    desc: ワイサイの町から近い海岸。ツアーに出ない日の散歩や夕暮れ時に立ち寄りやすい
+    category: beach
+    tags: ["ビーチ", "アクセス良好"]
+  - name: ワイサイ港
+    lat: -0.4317451
+    lng: 130.8049527
+    desc: ソロンからの高速フェリーが着く、ラジャアンパットの玄関口。島々への日帰りツアーもここから出発する
+    category: spot
+    tags: ["玄関口"]
+  - name: "Raja Ampat Family Guest House"
+    lat: -0.4270989
+    lng: 130.8305315
+    desc: "やす旅向け、ワイサイの町なかのゲストハウス（クチコミ評価9.1）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59902169"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/596293395.jpg?k=9ce576a8b2647b26f25036ae25a0c3da867c936392607575a842d3f12acd1deb&o="
+  - name: "Waisai Beach Hotel"
+    lat: -0.4281731
+    lng: 130.8199415
+    desc: "ゆる旅向け、WTCビーチのすぐそばにある星3つのホテル（クチコミ評価7.6）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D86727911"
+    image: "https://pix8.agoda.net/hotelImages/86727911/0/5e165fef93628732f49d366da127d1b9.jpg?ce=3&s=1024x768"
+  - name: "メリディアン アドベンチャー マリナ クラブ&リゾート"
+    lat: -0.4341882
+    lng: 130.8081566
+    desc: "らぐ旅向け、ワイサイ港からすぐの星5つのリゾート（クチコミ評価8.8）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2992596"
+    image: "https://pix8.agoda.net/hotelImages/2992596/-1/0dc3a45d36fe54394c2f17550c84af31.jpg?ca=9&ce=1&s=1024x768"

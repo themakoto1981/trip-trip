@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, ".cache", "gshhs-f.json")
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
-m = Basemap(llcrnrlon=92, llcrnrlat=-12, urcrnrlon=130, urcrnrlat=22,
+m = Basemap(llcrnrlon=92, llcrnrlat=-12, urcrnrlon=132, urcrnrlat=22,
             projection="cyl", resolution="f")
 polys = []
 for (xs, ys), t in zip(m.coastpolygons, m.coastpolygontypes):

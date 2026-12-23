@@ -2714,3 +2714,49 @@
   beach_underwater: 3
   beach_sand: 4
   beach_waves: "なし"
+
+- name: ラジャアンパット諸島
+  en_name: "Raja Ampat, Indonesia"
+  slug: raja-ampat-guide
+  country: インドネシア
+  country_slug: indonesia
+  description: "インドネシア最東部、西パプアの沖に浮かぶ島々。世界有数のサンゴ礁の海で知られ、ジャカルタから夜行便でソロンへ飛び、フェリーで玄関口のワイサイへ渡る。岩山が入り江に点在するピアニモの絶景や、魚影の濃いアルボレク島が見どころ。"
+  lat: -0.43
+  lng: 130.81
+  flight_min: 185000
+  flight_max: 255000
+  flight_min_kansai: 199000
+  flight_max_kansai: 296000
+  hotel_min: 3700
+  hotel_max: 47600
+  transport_min: 4000
+  transport_max: 10000
+  food_min: 2000
+  food_max: 6000
+  yasu_hotel: 3700
+  yasu_transport: 4000
+  yasu_food: 2000
+  yuru_hotel: 5300
+  yuru_transport: 4500
+  yuru_food: 3500
+  ragu_hotel: 38000
+  ragu_transport: 10000
+  ragu_food: 6000
+  flight_hours: "約8〜12時間（成田・関西発、ジャカルタまで直行便または経由便）＋ジャカルタから夜行便でソロンへ約4時間＋ソロンからフェリーでワイサイへ約1時間30分〜2時間"
+  recommended_nights: "6泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg/960px-Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Piaynemo,_Raja_Ampat_(39660320633).jpg"
+  suited_for: [couple, friends, solo]
+  best_months: [11, 12, 1, 2, 3]
+  budget_tags:
+    yasu: [TR02, TR05, HT15]
+    yuru: [TR10, TR04, HT06]
+    ragu: [TR10, TR04, HT11]
+  url: /2026/12/23/raja-ampat-guide/
+  tags: { beach: 4, resort: 2, island: 5, city_base: 0, sightseeing: 4, relax: 3, party: 0, activity: 5 }
+  beach_name: "アルボレク島"
+  beach_visibility: 4
+  beach_underwater: 5
+  beach_sand: 4
+  beach_waves: "なし"

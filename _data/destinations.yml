@@ -2760,3 +2760,48 @@
   beach_underwater: 5
   beach_sand: 4
   beach_waves: "なし"
+- name: パンコール島
+  en_name: "Pangkor Island, Malaysia"
+  slug: pangkor-guide
+  country: マレーシア
+  country_slug: malaysia
+  description: "マレーシア半島の西海岸、マラッカ海峡に浮かぶ漁村の残る素朴な島。クアラルンプールからバスとフェリーで半日、東海岸の島々が休業する冬でも渡れる。遠浅のテルク・ニパや沖のギアム島でのシュノーケリング、17世紀のオランダ砦が見どころ。"
+  lat: 4.22
+  lng: 100.56
+  flight_min: 91000
+  flight_max: 170000
+  flight_min_kansai: 87000
+  flight_max_kansai: 188000
+  hotel_min: 3300
+  hotel_max: 50400
+  transport_min: 1500
+  transport_max: 8000
+  food_min: 2000
+  food_max: 6000
+  yasu_hotel: 3700
+  yasu_transport: 1500
+  yasu_food: 2000
+  yuru_hotel: 11400
+  yuru_transport: 2500
+  yuru_food: 3500
+  ragu_hotel: 38700
+  ragu_transport: 8000
+  ragu_food: 6000
+  flight_hours: "約7〜8時間（成田・関西発、クアラルンプールまで直行便）＋長距離バスでルムッへ約3時間20分〜5時間15分＋マリーナ島からフェリー約15分"
+  recommended_nights: "5泊以上"
+  visa: "不要（90日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Teluk_Nipah.jpg/960px-Teluk_Nipah.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Teluk_Nipah.jpg"
+  suited_for: [couple, friends, family]
+  best_months: [1, 2, 3]
+  budget_tags:
+    yasu: [TR02, TR03, HT15]
+    yuru: [TR03, HT03, HT01]
+    ragu: [TR03, HT11, HT14]
+  url: /2026/12/24/pangkor-guide/
+  tags: { beach: 3, resort: 3, island: 4, city_base: 1, sightseeing: 3, relax: 5, party: 0, activity: 3 }
+  beach_name: "テルク・ニパ"
+  beach_visibility: 2
+  beach_underwater: 2
+  beach_sand: 3
+  beach_waves: "なし"

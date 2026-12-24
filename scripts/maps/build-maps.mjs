@@ -137,6 +137,7 @@ const ISLAND_OVERRIDES = {
   "camotes-islands-guide": { spanKm: 25, center: [10.62, 124.31], marker: true },
   "dinagat-islands-guide": { local: "サンホセ⇔周辺ビーチ：トライシクル／ハバルハバル 約10〜20分", spanKm: 35, center: [10.00, 125.50], marker: true },
   "raja-ampat-guide": { spanKm: 120, center: [-0.50, 130.60], marker: true },
+  "pangkor-guide": { local: "パンコール桟橋→各ビーチ：乗り合いタクシー 約10〜15分", spanKm: 20, center: [4.24, 100.575] },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -513,6 +514,7 @@ const ROUTES = {
   "camotes-islands-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["ダナオ港", 124.029715, 10.5206391], "car", "車 約1時間5〜10分"), D("boat", "フェリー 約2.5〜3時間")] },
   "dinagat-islands-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB, "ここで1泊"), L(["スリガオ空港", 125.4812908, 9.7608264], "air", "国内線 約55分〜1時間"), D("boat", "フェリー 約1〜1時間15分")] },
   "raja-ampat-guide": { from: "成田・関西", legs: [L(P.cgk, "air", "国際線 約8〜12時間（直行便または経由便）"), L(["ソロン空港", 131.2870152, -0.8931468], "air", "国内線 夜行便 約4時間"), D("boat", "フェリー 約1時間30分〜2時間")] },
+  "pangkor-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), L(["マリーナ島の桟橋", 100.6035, 4.2098], "car", "長距離バス 約3時間20分〜5時間15分"), D("boat", "フェリー 約15分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

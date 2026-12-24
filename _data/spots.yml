@@ -3203,3 +3203,59 @@ raja-ampat-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2992596"
     image: "https://pix8.agoda.net/hotelImages/2992596/-1/0dc3a45d36fe54394c2f17550c84af31.jpg?ca=9&ce=1&s=1024x768"
+pangkor-guide:
+  - name: テルク・ニパ
+    lat: 4.2292359
+    lng: 100.5449919
+    desc: 島の西側にある、宿と食堂が集まる遠浅のビーチ。沖のギアム島へは小舟で渡れる
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Teluk_Nipah.jpg/960px-Teluk_Nipah.jpg"
+    category: beach
+    tags: ["ビーチ", "シュノーケリング"]
+  - name: コーラルビーチ
+    lat: 4.2413085
+    lng: 100.5422836
+    desc: テルク・ニパの北隣にある小さな入り江のビーチ
+    category: beach
+    tags: ["ビーチ"]
+  - name: パシール・ボガック
+    lat: 4.2130720
+    lng: 100.5536216
+    desc: パンコール桟橋から最も近い西側のビーチ。リゾートホテルが並ぶ
+    category: beach
+    tags: ["ビーチ", "アクセス良好"]
+  - name: オランダ砦
+    lat: 4.2004938
+    lng: 100.5759618
+    desc: 17世紀にオランダが築いた砦の跡。島の東側の漁村の近くにある
+    category: spot
+    tags: ["歴史"]
+  - name: パンコール桟橋
+    lat: 4.2133456
+    lng: 100.5767346
+    desc: マリーナ島からのフェリーが着く、パンコール島の玄関口。乗り合いタクシーもここから出る
+    category: spot
+    tags: ["玄関口"]
+  - name: "Pangkor Guesthouse SPK"
+    lat: 4.2269332
+    lng: 100.5750502
+    desc: "やす旅向け、パンコール桟橋から車で約5分のゲストハウス（クチコミ評価8.4）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D393654"
+    image: "https://pix8.agoda.net/hotelImages/393/393654/393654_17102616570058358367.jpg?ca=6&ce=1&s=1024x768"
+  - name: "AVI Pangkor Beach Resort"
+    lat: 4.2123701
+    lng: 100.5556711
+    desc: "ゆる旅向け、パシール・ボガックのビーチ沿いにある星3つのリゾート（クチコミ評価9.0）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10608973"
+    image: "https://pix8.agoda.net/hotelImages/106/10608973/10608973_20012309430087411447.jpg?ca=10&ce=1&s=1024x768"
+  - name: "Pangkor Laut Resort"
+    lat: 4.1988331
+    lng: 100.5465421
+    desc: "らぐ旅向け、パンコール島の南西沖のプライベートアイランドにある高級ヴィラリゾート（クチコミ評価8.7）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096658"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/322129548.jpg?k=2ef122b007a9bd28b5b5e83989d21a20c7bf48a6d3fef9922ee52bb9346f20cb&o="

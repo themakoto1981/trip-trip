@@ -1,0 +1,158 @@
+# 公開時にそのまま追記するデータ（_drafts/andaman-havelock-guide.md 用）
+# ※インドはサイト初の国。公開には「インド」の国ページ（_countries/india.md）の新設が必要なため、
+#   公開前にユーザーの確認を取ること（下の country_page: が国ページの下書き）。
+# 公開手順：
+#   0. 本文の「※要再確認」箇所（外国人の入域許可（RAP）免除の期限）を再確認し、注記を外す
+#   1. _drafts/andaman-havelock-guide.md → _posts/YYYY-MM-DD-andaman-havelock-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. country_page: の中身を _countries/india.md として作成
+#   3. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   4. ruby scripts/validate_destinations.rb を実行
+#   5. 地図SVG（assets/images/maps/islands/andaman-havelock-guide.svg・routes/andaman-havelock-guide*.svg）と build-maps.mjs のエントリは作成済み
+#   6. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-02-09〜16 の片道検索値の合計：国際線＋デリー⇔ポートブレア）
+#   - hotel_*（Agoda 2027-02-09〜15。2月のデリーのホテルは高め：ibis Aerocity ¥30,363（3月は¥21,852）、Novotel Aerocity ¥59,093）
+#   - Rest Nest Neighbourhoods は2026年開業でクチコミ11件のみ
+#   - transport_*（フェリー以外のタクシー代は未確認のため目安）
+#   - RAP免除：2026-03-05の通知で2027-12-31まで（waytoindia.com・andaman-islands.com の2026年版の記載。公式告示は未確認）
+
+country_page: |
+  ---
+  title: インド
+  flag: "🇮🇳"
+  excerpt: "ベンガル湾に浮かぶアンダマン諸島は、インド本土とはまったく違う南の島。森に縁取られた白い砂浜と、観光客の少ない静かな海が待っています。"
+  description: "ベンガル湾に浮かぶアンダマン諸島は、インド本土とはまったく違う南の島。森に縁取られた白い砂浜と、観光客の少ない静かな海が待っています。"
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg"
+  ---
+
+  **インド**の島旅といえば、ベンガル湾に浮かぶアンダマン諸島です。ミャンマーの南西に連なる島々で、ハヴロック島（スワラージ・ドウィープ）のラダナガル・ビーチをはじめ、森に縁取られた白い砂浜が続きます。
+
+  ## 基本情報
+
+  | 項目 | 内容 |
+  |---|---|
+  | 言語 | ヒンディー語、英語（アンダマン諸島ではベンガル語・タミル語なども話されます） |
+  | 通貨 | インドルピー（INR） |
+  | 時差 | 日本より3時間30分遅れ |
+  | ビザ | 必要（観光用の電子ビザ（e-Visa）をオンラインで取得できます） |
+
+  ## 気候
+
+  アンダマン諸島は12〜4月が乾季でベストシーズンです。5月中旬〜9月中旬は南西モンスーンの雨季で、雨が多くフェリーが欠航することもあります。
+
+  ## 旅行時の注意点
+
+  日本からの直行便はアンダマン諸島には無く、デリーやチェンナイなどで国内線に乗り継ぎます。国内線やフェリーは遅れることがあるため、乗り継ぎには余裕を持たせておくと安心です。
+
+destinations: |
+  - name: アンダマン諸島（ハヴロック島）
+    en_name: "Havelock Island (Swaraj Dweep), Andaman Islands, India"
+    slug: andaman-havelock-guide
+    country: インド
+    country_slug: india
+    description: "ベンガル湾に浮かぶインド領の島々。ポートブレアから高速フェリーで約1時間30分のハヴロック島には、森に縁取られた白砂のラダナガル・ビーチが続き、ダイビングやシュノーケリングの拠点にもなっている。"
+    lat: 11.99
+    lng: 92.98
+    flight_min: 179000
+    flight_max: 200000
+    flight_min_kansai: 178000
+    flight_max_kansai: 200000
+    hotel_min: 2100
+    hotel_max: 90500
+    transport_min: 1500
+    transport_max: 3300
+    food_min: 2000
+    food_max: 7000
+    yasu_hotel: 9700
+    yasu_transport: 2000
+    yasu_food: 2000
+    yuru_hotel: 19700
+    yuru_transport: 2500
+    yuru_food: 3500
+    ragu_hotel: 73800
+    ragu_transport: 3300
+    ragu_food: 7000
+    flight_hours: "成田・関西からバンコク経由でデリーまで約13〜15時間（ここで1泊）＋国内線でポートブレアへ約3時間45分＋高速フェリー約1時間30分〜2時間30分"
+    recommended_nights: "7泊以上"
+    visa: "必要（電子ビザ(e-Visa)、30日間25米ドル）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Havelock_Island,_Radhanagar_Beach_before_sunset,_Andaman_Islands.jpg"
+    suited_for: [couple, friends, solo]
+    best_months: [12, 1, 2, 3, 4]
+    budget_tags:
+      yasu: [TR02, TR04, SC03, HT15]
+      yuru: [TR04, SC03, HT03]
+      ragu: [TR04, SC03, HT11]
+    url: /2026/12/28/andaman-havelock-guide/
+    tags: { beach: 5, resort: 3, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 1, activity: 4 }
+    beach_name: "ラダナガル・ビーチ"
+    beach_visibility: 4
+    beach_underwater: 3
+    beach_sand: 5
+    beach_waves: "あり"
+    beach_note: "外海に面した長い白砂のビーチで、日によって波が入る。サンゴはエレファント・ビーチなど別の場所が中心"
+
+spots: |
+  andaman-havelock-guide:
+    - name: ラダナガル・ビーチ
+      lat: 11.9844552
+      lng: 92.9508454
+      desc: ハヴロック島の西海岸に弧を描く白砂のビーチ。森に縁取られた砂浜に夕日が沈む
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg"
+      category: beach
+      tags: ["ビーチ", "夕日"]
+    - name: エレファント・ビーチ
+      lat: 12.0081083
+      lng: 92.9416061
+      desc: ラダナガル・ビーチの北にある、シュノーケリングで人気のビーチ。ボートで渡るのが一般的
+      category: beach
+      tags: ["シュノーケリング"]
+    - name: カーラーパッタル・ビーチ
+      lat: 12.0006111
+      lng: 93.0070952
+      desc: 島の東海岸にある、黒い岩と白い砂浜が印象的なビーチ。朝日の名所
+      category: beach
+      tags: ["ビーチ", "朝日"]
+    - name: ハヴロック島の桟橋
+      lat: 12.0429471
+      lng: 92.9835984
+      desc: ポートブレアからの高速フェリーが着く島の玄関口
+      category: spot
+      tags: ["玄関口"]
+    - name: "The Forest Elephant"
+      lat: 11.9778683
+      lng: 93.0149538
+      desc: "やす旅向け、カーラーパッタル・ビーチまで車で約5分の森の中のロッジ（クチコミ評価7.7）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1389047"
+      image: "https://pix8.agoda.net/hotelImages/1389047/0/ecf670e94ed1e6251a91cfe528ebb659.jpeg?s=1024x768"
+    - name: "SilverSand Village Resort Havelock"
+      lat: 11.9607601
+      lng: 93.0181237
+      desc: "ゆる旅向け、島の東海岸のビーチ沿いにある星5つのリゾート（クチコミ評価8.0）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D23113846"
+      image: "https://pix8.agoda.net/hotelImages/23113846/0/155cf54ba60a3a7c89d2e2771ba64285.jpeg?ce=3&s=1024x768"
+    - name: "Taj Exotica Resort & Spa, Andamans"
+      lat: 11.983837
+      lng: 92.9559842
+      desc: "らぐ旅向け、ラダナガル・ビーチのすぐそばに建つ星5つのリゾート（クチコミ評価9.3）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D64197208"
+      image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/474921972.jpg?k=0ddbb85feaf3afb159675ada6b027a78cd197aef1d8662e4db8b8cf6a7a50153&o="
+
+article_products: |
+  andaman-havelock-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "エレファント・ビーチへ渡るボートの乗り降りや、カーラーパッタル・ビーチの岩場に"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "高速フェリーの甲板や、シュノーケリング中の撮影に"
+        status: active

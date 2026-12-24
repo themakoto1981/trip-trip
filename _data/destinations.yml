@@ -423,7 +423,7 @@
   ragu_food: 5000
   flight_hours: "約7〜8時間（ジャカルタ直行便）、パリ島へは日帰りでアンチョール港からフェリー約1〜1.5時間"
   recommended_nights: "2泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Pantai_Perawan_Pulau_Pari_Kepulauan_Seribu.jpg/960px-Pantai_Perawan_Pulau_Pari_Kepulauan_Seribu.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Pantai_Perawan_Pulau_Pari_Kepulauan_Seribu.jpg"
   suited_for: [couple, friends, solo]
@@ -694,7 +694,7 @@
   ragu_food: 6500
   flight_hours: "約7〜8時間（デンパサール直行便）、サヌールから高速ボートで約30〜45分"
   recommended_nights: "3泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kelingking_Beach_%282022%29.jpg/960px-Kelingking_Beach_%282022%29.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(2022).jpg"
   suited_for: [couple, friends, solo]
@@ -874,7 +874,7 @@
   ragu_food: 6000
   flight_hours: "約7〜8時間（デンパサール直行便）、サヌールから高速ボートで約30分"
   recommended_nights: "3泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg/960px-Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg"
   suited_for: [couple, friends, solo]
@@ -1551,7 +1551,7 @@
   ragu_food: 7500
   flight_hours: "成田からデンパサール（バリ）まで直行約7〜8時間、デンパサールから国内線でラブアンバジョへ約1時間15分（乗継時間を含めデンパサールで1泊するのが安心）"
   recommended_nights: "4泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg/960px-Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg"
   suited_for: [friends, solo, couple]
@@ -2099,7 +2099,7 @@
   ragu_food: 5000
   flight_hours: "約13〜16時間（ジャカルタ経由、スマラン乗り継ぎ）＋陸路・フェリーで約3時間（ジュパラ経由）"
   recommended_nights: "6泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Karimunjawa_Beach.jpg"
   suited_for: [solo, friends, couple]
@@ -2744,7 +2744,7 @@
   ragu_food: 6000
   flight_hours: "約8〜12時間（成田・関西発、ジャカルタまで直行便または経由便）＋ジャカルタから夜行便でソロンへ約4時間＋ソロンからフェリーでワイサイへ約1時間30分〜2時間"
   recommended_nights: "6泊以上"
-  visa: "不要（30日以内）"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg/960px-Piaynemo%2C_Raja_Ampat_%2839660320633%29.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Piaynemo,_Raja_Ampat_(39660320633).jpg"
   suited_for: [couple, friends, solo]

@@ -1,0 +1,113 @@
+# 公開時にそのまま追記するデータ（_drafts/koh-libong-guide.md 用）
+# 公開手順：
+#   0. トラン空港10:00発・リボン島12:00発の乗り合いバン＋ボートを12go.asiaで公開日に近い日付で再確認する
+#   1. _drafts/koh-libong-guide.md → _posts/YYYY-MM-DD-koh-libong-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-01-13〜18）、hotel_*（Agoda 2027-01-13〜17）
+#   - ジュゴン探しのボートツアー料金（Lonely Planetに1,000〜2,000バーツとあるが本文には書いていない）
+# 共有情報の差分メモ：koh-mook-guide の ZIPAIR（成田17:00→21:40／23:10→07:30）・TG623（関空11:45→15:35）の時刻は、
+#   2027-01のGoogleフライトでは ZIPAIR 17:00→22:15／23:45→07:30、タイ国際航空 関空11:00→15:30 に変わっていた（koh-mook・koh-kradan・koh-ngai 側の見直しが必要）
+
+destinations: |
+  - name: リボン島
+    en_name: "Koh Libong, Thailand"
+    slug: koh-libong-guide
+    country: タイ
+    country_slug: thailand
+    description: "トラン県でいちばん大きな島。周りの浅瀬にはジュゴンが暮らす海草の藻場が広がり、宿のボートツアーでジュゴン探しができる。南西岸のラーンカオ・ビーチに宿が集まる静かな島。"
+    lat: 7.25
+    lng: 99.40
+    flight_min: 113000
+    flight_max: 163000
+    flight_min_kansai: 96000
+    flight_max_kansai: 139000
+    hotel_min: 5300
+    hotel_max: 10500
+    transport_min: 1500
+    transport_max: 3000
+    food_min: 1500
+    food_max: 3500
+    yasu_hotel: 5600
+    yasu_transport: 1500
+    yasu_food: 1500
+    yuru_hotel: 7700
+    yuru_transport: 2000
+    yuru_food: 2500
+    ragu_hotel: 9400
+    ragu_transport: 3000
+    ragu_food: 3500
+    flight_hours: "約6時間30分〜7時間30分（成田・羽田・関西からバンコクまで直行便）＋バンコク1泊を挟みトラン空港へ国内線で約1時間20〜35分、空港から乗り合いバン＋ロングテールボートで約2時間40分"
+    recommended_nights: "5泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Ko_Libong,_Kantang_District,_Trang,_Thailand_-_panoramio_(13).jpg"
+    suited_for: [couple, solo, family]
+    best_months: [12, 1, 2]
+    budget_tags:
+      yasu: [TR02, TR04, SC03, HT05]
+      yuru: [TR04, SC03, HT05]
+      ragu: [TR04, SC03, HT03]
+    url: /2027/01/01/koh-libong-guide/
+    tags: { beach: 3, resort: 1, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 0, activity: 3 }
+    beach_name: "ラーンカオ・ビーチ"
+    beach_visibility: 3
+    beach_underwater: 2
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  koh-libong-guide:
+    - name: ラーンカオ・ビーチ
+      lat: 7.2191286
+      lng: 99.368692
+      desc: 島の南西岸にある、宿が集まる砂浜。夕日が海に沈む
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
+      category: beach
+      tags: ["ビーチ", "夕日"]
+    - name: バーンプラーオ桟橋
+      lat: 7.2594261
+      lng: 99.397992
+      desc: 本土のハートヤーオ港からのロングテールボートが着く島の桟橋
+      category: spot
+      tags: ["玄関口"]
+    - name: "Libong Beach Resort"
+      lat: 7.2265406
+      lng: 99.3660626
+      desc: "やす旅向け、島の南西岸のビーチ沿いのバンガロー（クチコミ評価7.8）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503011"
+      image: "https://pix8.agoda.net/hotelImages/503011/0/0a5047e8752937f313d874cdec8ababd.jpeg?ce=3&s=1024x768"
+    - name: "Ban Slow life koh libong"
+      lat: 7.22085
+      lng: 99.3684006
+      desc: "ゆる旅向け、ラーンカオ・ビーチ近くの宿（クチコミ評価9.1）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D72083891"
+      image: "https://pix8.agoda.net/hotelImages/72083891/0/0155f63bbb114d4db714092cbcefeb6c.jpeg?s=1024x768"
+    - name: "Le Dugong Libong Resort"
+      lat: 7.2280503
+      lng: 99.3666755
+      desc: "らぐ旅向け、ビーチ沿いの星3つのリゾート"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D58289676"
+      image: "https://pix8.agoda.net/hotelImages/58289676/0/9668ac73e9592fa371988c221363c5f6.jpeg?ce=3&s=1024x768"
+
+article_products: |
+  koh-libong-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "ロングテールボートの乗り降りで足が濡れる場面に"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ジュゴン探しのボートツアーで、水しぶきから守りながら撮影するのに"
+        status: active

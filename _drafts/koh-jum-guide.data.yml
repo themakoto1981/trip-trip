@@ -1,0 +1,130 @@
+# 公開時にそのまま追記するデータ（_drafts/koh-jum-guide.md 用）
+# 公開手順：
+#   0. 本文のボート時刻（クラビ空港10:10発・13:30発、ムトゥ桟橋13:30発）を12go.asiaで公開日に近い日付で再確認する
+#   1. _drafts/koh-jum-guide.md → _posts/YYYY-MM-DD-koh-jum-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVG（assets/images/maps/islands/koh-jum-guide.svg・routes/koh-jum-guide*.svg）と build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-01-13〜18 の片道検索値の合計：国際線＋バンコク⇔クラビ）
+#   - hotel_*（Agoda 2027-01-13〜17。Koh Jum Beach Villasは¥98,839と高額、Mountain View Hostel Krabiは★2・7.6）
+#   - 雨季（5〜10月）の休業・ボート時刻（12go.asiaでは7月・9月も10:10・13:30の便が表示されたが、宿の休業は宿ごとに確認が必要）
+
+destinations: |
+  - name: ジャム島
+    en_name: "Koh Jum (Koh Pu), Thailand"
+    slug: koh-jum-guide
+    country: タイ
+    country_slug: thailand
+    description: "クラビとランタ島のあいだに浮かぶ、漁村が点在する静かな島。クラビ空港からバンとロングテールボートで約1時間45分。ゴールデンパール・ビーチやルーボア・ビーチにバンガロー風の宿が点在する。"
+    lat: 7.82
+    lng: 98.97
+    flight_min: 101000
+    flight_max: 154000
+    flight_min_kansai: 96000
+    flight_max_kansai: 166000
+    hotel_min: 5300
+    hotel_max: 98800
+    transport_min: 1500
+    transport_max: 3000
+    food_min: 2000
+    food_max: 6000
+    yasu_hotel: 9900
+    yasu_transport: 2000
+    yasu_food: 2000
+    yuru_hotel: 16200
+    yuru_transport: 2500
+    yuru_food: 3500
+    ragu_hotel: 76000
+    ragu_transport: 3000
+    ragu_food: 6000
+    flight_hours: "約6時間30分〜7時間30分（成田・関西からバンコクまで直行便）＋国内線でクラビへ約1時間30分（クラビで1泊）＋乗り合いバンとロングテールボートで約1時間45分"
+    recommended_nights: "5泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Ko_Jum_from_sea.jpg"
+    suited_for: [couple, solo, friends]
+    best_months: [12, 1, 2, 3]
+    budget_tags:
+      yasu: [TR02, TR04, SC03, HT05]
+      yuru: [TR04, SC03, HT03]
+      ragu: [TR04, SC03, HT14]
+    url: /2026/12/31/koh-jum-guide/
+    tags: { beach: 3, resort: 3, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 0, activity: 2 }
+    beach_name: "ゴールデンパール・ビーチ"
+    beach_visibility: 3
+    beach_underwater: 2
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  koh-jum-guide:
+    - name: ゴールデンパール・ビーチ
+      lat: 7.805854
+      lng: 98.9703187
+      desc: 島の西海岸にあるビーチ。バンガロー風の宿が並ぶ
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
+      category: beach
+      tags: ["ビーチ"]
+    - name: ルーボア・ビーチ
+      lat: 7.7961783
+      lng: 98.9854788
+      desc: 島の南西にある静かなビーチ
+      category: beach
+      tags: ["ビーチ"]
+    - name: ティンライ湾
+      lat: 7.8271017
+      lng: 98.9551399
+      desc: 島の北西にある穏やかな入り江
+      category: beach
+      tags: ["ビーチ"]
+    - name: プー山の展望ポイント
+      lat: 7.8401601
+      lng: 98.9521197
+      desc: 島の北にある山の展望ポイント。島と周りの海を見渡せる
+      category: spot
+      tags: ["絶景"]
+    - name: ムトゥ桟橋
+      lat: 7.8103254
+      lng: 98.9811972
+      desc: クラビ空港への帰りのボートが出る桟橋
+      category: spot
+      tags: ["玄関口"]
+    - name: "Horizon Beach Resort Koh Jum"
+      lat: 7.8106675
+      lng: 98.9690677
+      desc: "やす旅向け、ゴールデンパール・ビーチ沿いのバンガロー（クチコミ評価8.7）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488"
+      image: "https://pix8.agoda.net/hotelImages/10946488/0/6c956c4cd59a30cbab47d3146a72bee2.jpeg?s=1024x768"
+    - name: "Koh Jum Resort"
+      lat: 7.8263022
+      lng: 98.9561656
+      desc: "ゆる旅向け、島の北西のティンライ湾に面したリゾート（クチコミ評価8.0）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350"
+      image: "https://pix8.agoda.net/hotelImages/237350/0/7de32b59b89fd416bac5f32c9f5d7b5a.jpeg?ce=3&s=1024x768"
+    - name: "Koh Jum Beach Villas"
+      lat: 7.8032373
+      lng: 98.9723048
+      desc: "らぐ旅向け、プールのある星5つのヴィラリゾート（クチコミ評価9.2）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782"
+      image: "https://pix8.agoda.net/hotelImages/528782/-1/7a87db1902b826cfcff59985adb9b13a.jpg?ca=23&ce=0&s=1024x768"
+
+article_products: |
+  koh-jum-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "ロングテールボートの乗り降りで足が濡れる場面に"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ロングテールボートでの移動中や、ビーチでの撮影に"
+        status: active

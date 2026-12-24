@@ -1,0 +1,136 @@
+# 公開時にそのまま追記するデータ（_drafts/puerto-galera-guide.md 用）
+# 公開手順：
+#   0. マニラ⇔バタンガス港のバス（マニラ06:00発・バタンガス港10:00発）と高速船（バタンガス09:45発・バラテロ08:15発）を12go.asiaで公開日に近い日付で再確認する
+#   1. _drafts/puerto-galera-guide.md → _posts/YYYY-MM-DD-puerto-galera-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-02-09・02-13の片道検索値）、hotel_*（Agoda 2027-02-09〜13、らぐ旅のInfinity Resortは2〜3月満室のため2027-04-14の値）
+#   - らぐ旅の専用車（マニラ⇔バタンガス港、Googleマップでは渋滞なしで約1時間35分。本文は渋滞を見込んで約2時間〜2時間30分）の料金は未確認
+#   - マニラのホテル（Go Hotels Manila Airport Road・Belmont Hotel Manila・Hilton Manila）は coron/el-nido 等の既存記事と共通
+
+destinations: |
+  - name: プエルトガレラ
+    en_name: "Puerto Galera, Philippines"
+    slug: puerto-galera-guide
+    country: フィリピン
+    country_slug: philippines
+    description: "マニラからバスと高速船で半日ほどの、ミンドロ島北端のビーチリゾート。白い砂浜のホワイトビーチと、岸から入ってシュノーケリングができるサバン周辺のビーチが楽しめる。"
+    lat: 13.51
+    lng: 120.94
+    flight_min: 78000
+    flight_max: 100000
+    flight_min_kansai: 57000
+    flight_max_kansai: 70000
+    hotel_min: 3500
+    hotel_max: 46400
+    transport_min: 1500
+    transport_max: 6000
+    food_min: 2000
+    food_max: 5000
+    yasu_hotel: 6400
+    yasu_transport: 2000
+    yasu_food: 2000
+    yuru_hotel: 11700
+    yuru_transport: 2500
+    yuru_food: 3000
+    ragu_hotel: 34700
+    ragu_transport: 6000
+    ragu_food: 5000
+    flight_hours: "約4時間30分〜5時間30分（成田・関西からマニラまで直行便、マニラで1泊）＋長距離バスでバタンガス港へ約2時間＋高速船約45分"
+    recommended_nights: "4泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/White_Beach_in_San_Isidro_near_Puerto_Galera.jpg/960px-White_Beach_in_San_Isidro_near_Puerto_Galera.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:White_Beach_in_San_Isidro_near_Puerto_Galera.jpg"
+    suited_for: [friends, couple, solo]
+    best_months: [1, 2, 3, 4]
+    budget_tags:
+      yasu: [TR02, TR03, SC03, HT05]
+      yuru: [TR03, SC03, HT03]
+      ragu: [TR03, SC03, HT03]
+    url: /2027/01/02/puerto-galera-guide/
+    tags: { beach: 4, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 3, activity: 4 }
+    beach_name: "ホワイトビーチ"
+    beach_visibility: 3
+    beach_underwater: 3
+    beach_sand: 4
+    beach_waves: "なし"
+
+spots: |
+  puerto-galera-guide:
+    - name: ホワイトビーチ
+      lat: 13.5048082
+      lng: 120.9020127
+      desc: 島の西側に続く白い砂浜。宿や食堂が並び、夕日が海に沈む
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/White_Beach_in_San_Isidro_near_Puerto_Galera.jpg/960px-White_Beach_in_San_Isidro_near_Puerto_Galera.jpg"
+      category: beach
+      tags: ["ビーチ", "夕日"]
+    - name: サバン・ビーチ
+      lat: 13.5206262
+      lng: 120.9755101
+      desc: ダイビングショップが集まるビーチ
+      category: beach
+      tags: ["ダイビング"]
+    - name: ビッグ・ララグーナ・ビーチ
+      lat: 13.5250364
+      lng: 120.9674206
+      desc: サバンのとなりの小さなビーチ。岸からシュノーケリングができる
+      category: beach
+      tags: ["シュノーケリング"]
+    - name: アニヌアン・ビーチ
+      lat: 13.4996416
+      lng: 120.8951964
+      desc: ホワイトビーチの西にある静かな砂浜
+      category: beach
+      tags: ["ビーチ"]
+    - name: タマラウ滝
+      lat: 13.4501474
+      lng: 120.9911006
+      desc: プエルトガレラの南の道路沿いにある滝
+      category: spot
+      tags: ["自然"]
+    - name: バラテロ港
+      lat: 13.5066562
+      lng: 120.933397
+      desc: バタンガス港からの高速船が着く港
+      category: spot
+      tags: ["玄関口"]
+    - name: "Summer Connection"
+      lat: 13.5044279
+      lng: 120.9019213
+      desc: "やす旅向け、ホワイトビーチ沿いのリゾート（クチコミ評価8.4）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956"
+      image: "https://pix8.agoda.net/hotelImages/292956/0/c8cfdd8f120f45681ffcb9c8518d060c.jpeg?ce=3&s=1024x768"
+    - name: "Steps Garden Resort"
+      lat: 13.5202236
+      lng: 120.9736955
+      desc: "ゆる旅向け、サバン・ビーチのそばの星4つのリゾート（クチコミ評価8.6）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494"
+      image: "https://pix8.agoda.net/hotelImages/2416494/0/0aa3dd80fa46288ddc9281a05f2aa0be.jpeg?ce=3&s=1024x768"
+    - name: "Infinity Resort"
+      lat: 13.4984458
+      lng: 120.8867409
+      desc: "らぐ旅向け、アニヌアン・ビーチ近くの星4つのリゾート（クチコミ評価9.0）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D486933"
+      image: "https://pix8.agoda.net/hotelImages/486933/0/03cd60324b7c1bb17a0cad010c047c14.jpeg?ce=3&s=1024x768"
+
+article_products: |
+  puerto-galera-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "高速船の乗り降りや、岩場のあるビーチで"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "高速船の甲板や、ビッグ・ララグーナ・ビーチでのシュノーケリング中の撮影に"
+        status: active

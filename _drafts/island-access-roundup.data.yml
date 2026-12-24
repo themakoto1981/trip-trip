@@ -1,0 +1,8 @@
+# 公開時の手順（_drafts/island-access-roundup.md 用。横断記事のため destinations.yml・spots.yml への追加は無し）
+#   1. 表は2026-12-24時点の destinations.yml（61件）の flight_hours・recommended_nights をそのまま転記したもの。
+#      公開日までに新しく公開された完全ガイド（スンバ島・フークイ島・澎湖諸島・アンダマン諸島など）があれば、
+#      該当するグループの表に1行ずつ追加し、本文・excerptの「完全ガイド61本」の数字も合わせて直す。
+#      グループの目安：スンバ島＝⑤（デンパサール1泊）、フークイ島＝⑤（ホーチミン・ファンティエットで1泊ずつ）、
+#      澎湖諸島＝③（台北松山・高雄で国内線に乗り継ぎ、当日着）、アンダマン諸島＝⑤（デリー1泊）
+#   2. _drafts/island-access-roundup.md → _posts/YYYY-MM-DD-island-access-roundup.md にリネームし、front matterの date も同じ日付にする
+#   3. このファイルを削除してコミット・push

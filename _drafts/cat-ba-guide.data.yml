@@ -1,0 +1,129 @@
+# 公開時にそのまま追記するデータ（_drafts/cat-ba-guide.md 用）
+# 公開手順：
+#   0. ノイバイ空港14:15発・カットバ島09:15発のバス＋フェリー（スピードボート）を12go.asiaで公開日に近い日付で再確認する
+#   1. _drafts/cat-ba-guide.md → _posts/YYYY-MM-DD-cat-ba-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-04-14・04-19の片道検索値）、hotel_*（Agoda 2027-04-14〜18）
+#   - ランハ湾のボートツアー料金は未確認（本文に金額は書いていない）
+
+destinations: |
+  - name: カットバ島
+    en_name: "Cat Ba Island, Vietnam"
+    slug: cat-ba-guide
+    country: ベトナム
+    country_slug: vietnam
+    description: "ハロン湾の南に浮かぶ、島の多くが国立公園の森に覆われた島。ハノイの空港からバスとフェリーで約4時間30分。石灰岩の小島が並ぶランハ湾のボートツアーや、カットコー1ビーチ、グーラム山の森歩きが楽しめる。"
+    lat: 20.76
+    lng: 107.00
+    flight_min: 74000
+    flight_max: 116000
+    flight_min_kansai: 68000
+    flight_max_kansai: 158000
+    hotel_min: 3100
+    hotel_max: 19800
+    transport_min: 1500
+    transport_max: 4000
+    food_min: 1500
+    food_max: 4000
+    yasu_hotel: 3200
+    yasu_transport: 1500
+    yasu_food: 1500
+    yuru_hotel: 13500
+    yuru_transport: 2500
+    yuru_food: 2500
+    ragu_hotel: 19700
+    ragu_transport: 4000
+    ragu_food: 4000
+    flight_hours: "約5時間〜5時間40分（成田・関西からハノイまで直行便）＋空港からバス＋フェリーで約4時間30分（当日着）"
+    recommended_nights: "4泊以上"
+    visa: "不要（45日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg/960px-Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+    suited_for: [friends, couple, solo, family]
+    best_months: [5, 6]
+    budget_tags:
+      yasu: [TR02, TR03, SC01, HT16]
+      yuru: [TR03, SC01, HT03]
+      ragu: [TR03, SC01, HT11]
+    url: /2027/01/04/cat-ba-guide/
+    tags: { beach: 3, resort: 3, island: 5, city_base: 2, sightseeing: 5, relax: 3, party: 2, activity: 5 }
+    beach_name: "カットコー1ビーチ"
+    beach_visibility: 2
+    beach_underwater: 2
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  cat-ba-guide:
+    - name: ランハ湾
+      lat: 20.7237207
+      lng: 107.0465615
+      desc: 石灰岩の小島が並ぶ湾。ボートツアーでカヤックや海水浴が楽しめる
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg/960px-Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+      category: beach
+      tags: ["絶景", "カヤック"]
+    - name: カットコー1ビーチ
+      lat: 20.7177766
+      lng: 107.0527438
+      desc: 町の近くにある砂浜。リゾートが並ぶ
+      category: beach
+      tags: ["ビーチ"]
+    - name: キャノン砦
+      lat: 20.7212836
+      lng: 107.0537112
+      desc: 町の近くの丘の上にある旧砲台。町と湾を見下ろせる
+      category: spot
+      tags: ["絶景", "歴史"]
+    - name: グーラム山（カットバ国立公園）
+      lat: 20.7933929
+      lng: 106.9989653
+      desc: 国立公園の森の中の山。展望台から森と山並みを見渡せる
+      category: spot
+      tags: ["自然", "トレッキング"]
+    - name: モンキー島
+      lat: 20.7279523
+      lng: 107.0794128
+      desc: 町の沖にある小島。ボートで渡る
+      category: beach
+      tags: ["離島"]
+    - name: "Catba Buffalo Hostel"
+      lat: 20.7439387
+      lng: 107.0293626
+      desc: "やす旅向け、町の北西のランハ湾側にあるホステル（クチコミ評価9.1）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15889966"
+      image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/604314607.jpg?k=8a8f90bb44e0f44090de7e4bfd4c22d25cdda56314ad8997dc14c879f06331a3&o="
+    - name: "Flamingo Cat Ba Sea & Sand Resort"
+      lat: 20.7184694
+      lng: 107.0527976
+      desc: "ゆる旅向け、カットコー1ビーチ沿いの星4つのリゾート（クチコミ評価8.4）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D92198935"
+      image: "https://pix8.agoda.net/hotelImages/92198935/0/0d2f2e9d4231e3fa5ebd181de7442df3.jpg?ce=3&s=1024x768"
+    - name: "Flamingo Cat Ba Resort"
+      lat: 20.7193634
+      lng: 107.0541541
+      desc: "らぐ旅向け、カットコー1ビーチ沿いの星5つのリゾート（クチコミ評価8.5）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21971824"
+      image: "https://pix8.agoda.net/hotelImages/21971824/0/8a29485797b011f2ce2e71e197236997.jpg?ce=4&s=1024x768"
+
+article_products: |
+  cat-ba-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "ランハ湾のカヤックや、ボートの乗り降りで"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ランハ湾のボートツアーやカヤック中の撮影に"
+        status: active

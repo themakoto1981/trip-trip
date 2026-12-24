@@ -145,6 +145,7 @@ const ISLAND_OVERRIDES = {
   "koh-jum-guide": { local: "クラビ空港→各宿：乗り合いバン＋ロングテールボート 約1時間45分", spanKm: 14, center: [7.82, 98.97] },
   "koh-libong-guide": { local: "トラン空港→各宿：乗り合いバン＋ロングテールボート 約2時間40分", spanKm: 20, center: [7.25, 99.40] },
   "puerto-galera-guide": { local: "バラテロ港→各ビーチ：トライシクル 約12〜19分", spanKm: 16, center: [13.505, 120.935] },
+  "port-barton-guide": { local: "バスターミナル→各宿：徒歩 約7〜8分", spanKm: 14, center: [10.42, 119.172], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -529,6 +530,7 @@ const ROUTES = {
   "koh-jum-guide": { from: "成田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["クラビ空港", 98.9832, 8.0993], "air", "国内線 約1時間30分", "ここで1泊"), D("boat", "バン＋ロングテールボート 約1時間45分")] },
   "koh-libong-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["トラン空港", 99.6178, 7.5046], "air", "国内線 約1時間20〜35分"), D("boat", "バン＋ロングテールボート 約2時間40分")] },
   "puerto-galera-guide": { from: "成田・関西", legs: [L(P.mnl, "air", "国際線 直行 約4時間30分〜5時間30分", "ここで1泊"), L(["バタンガス港", 121.0435, 13.7596], "car", "長距離バス 約2時間"), D("boat", "高速船 約45分")] },
+  "port-barton-guide": { from: "成田・関西", legs: [L(P.mnl, "air", "国際線 直行 約4時間30分〜5時間30分"), L(["プエルトプリンセサ", 118.7575, 9.7428], "air", "国内線 約1時間20分", "ここで1泊"), D("car", "乗り合いバン 約3時間30分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

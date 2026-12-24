@@ -1,0 +1,136 @@
+# 公開時にそのまま追記するデータ（_drafts/port-barton-guide.md 用）
+# 公開手順：
+#   0. プエルトプリンセサ08:00発（ホテル送迎）・ポートバートン10:00発の乗り合いバン、マニラ⇔プエルトプリンセサの国内線を、公開日に近い日付で12go.asia・Googleフライトで再確認する
+#   1. _drafts/port-barton-guide.md → _posts/YYYY-MM-DD-port-barton-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*（Googleフライト 2027-02-10・14・15の片道検索値）、hotel_*（Agoda 2027-02-10〜14。Parrots Boutique Resortは2月満室のため2027-03-11の値）
+#   - アイランドホッピングのツアー料金は未確認（本文に金額は書いていない）
+#   - マニラのホテルは puerto-galera・coron 等と共通
+
+destinations: |
+  - name: ポートバートン
+    en_name: "Port Barton, Palawan, Philippines"
+    slug: port-barton-guide
+    country: フィリピン
+    country_slug: philippines
+    description: "パラワン島の西海岸にある、湾に面した小さな港町。プエルトプリンセサから乗り合いバンで約3時間30分。沖のツインリーフのサンゴ礁や白砂のジャーマン島を巡るアイランドホッピングが楽しめる。"
+    lat: 10.411
+    lng: 119.178
+    flight_min: 84000
+    flight_max: 118000
+    flight_min_kansai: 86000
+    flight_max_kansai: 90000
+    hotel_min: 3500
+    hotel_max: 46400
+    transport_min: 1500
+    transport_max: 4000
+    food_min: 1500
+    food_max: 4000
+    yasu_hotel: 5800
+    yasu_transport: 1500
+    yasu_food: 1500
+    yuru_hotel: 13500
+    yuru_transport: 2000
+    yuru_food: 2500
+    ragu_hotel: 21400
+    ragu_transport: 4000
+    ragu_food: 4000
+    flight_hours: "約4時間30分〜5時間30分（成田・関西からマニラまで直行便）＋国内線でプエルトプリンセサへ約1時間20分（ここで1泊）＋乗り合いバン約3時間30分"
+    recommended_nights: "5泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg/960px-Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Port_Barton_Beach,_Palawan,_Philippines.jpg"
+    suited_for: [solo, friends, couple]
+    best_months: [1, 2, 3, 12]
+    budget_tags:
+      yasu: [TR02, TR04, SC03, HT15]
+      yuru: [TR04, SC03, HT05]
+      ragu: [TR04, SC03, HT03]
+    url: /2027/01/03/port-barton-guide/
+    tags: { beach: 4, resort: 2, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 1, activity: 4 }
+    beach_name: "ポートバートン・ビーチ"
+    beach_visibility: 3
+    beach_underwater: 2
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  port-barton-guide:
+    - name: ポートバートン・ビーチ
+      lat: 10.4159782
+      lng: 119.1784933
+      desc: 港町の前に続く砂浜。夕日が湾の向こうに沈む
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg/960px-Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg"
+      category: beach
+      tags: ["ビーチ", "夕日"]
+    - name: ツインリーフ
+      lat: 10.44246
+      lng: 119.1650314
+      desc: 沖にあるサンゴ礁。アイランドホッピングで立ち寄るシュノーケリングスポット
+      category: beach
+      tags: ["シュノーケリング"]
+    - name: ジャーマン島（イノラドーン島）
+      lat: 10.4635974
+      lng: 119.1503307
+      desc: 白砂のビーチがある小島
+      category: beach
+      tags: ["離島", "ビーチ"]
+    - name: ホワイトビーチ
+      lat: 10.405532
+      lng: 119.154942
+      desc: 町の西にある静かな砂浜
+      category: beach
+      tags: ["ビーチ"]
+    - name: パムアヤン滝
+      lat: 10.4167918
+      lng: 119.202385
+      desc: 町から歩いて約1時間の森の中の小さな滝
+      category: spot
+      tags: ["自然"]
+    - name: ポートバートンのバスターミナル
+      lat: 10.4091125
+      lng: 119.1779219
+      desc: プエルトプリンセサからの乗り合いバンが着く
+      category: spot
+      tags: ["玄関口"]
+    - name: "Hashtag Tourist Inn"
+      lat: 10.4130702
+      lng: 119.1791477
+      desc: "やす旅向け、港町の中心にある小さな宿（クチコミ評価8.5）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D83160677"
+      image: "https://pix8.agoda.net/hotelImages/83160677/0/02918bcc471cf1693244707d51477966.jpg?ce=3&s=1024x768"
+    - name: "Bing Vice Tourist Inn"
+      lat: 10.4122023
+      lng: 119.1790607
+      desc: "ゆる旅向け、港町の中心にある星3つの宿（クチコミ評価9.4）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D97687111"
+      image: "https://pix8.agoda.net/hotelImages/97687111/0/e46e01102aaf2c3a29b6024954fe8433.jpg?ce=3&s=1024x768"
+    - name: "Parrots Boutique Resort"
+      lat: 10.407727
+      lng: 119.173926
+      desc: "らぐ旅向け、ポートバートン・ビーチ沿いの星4つのリゾート（クチコミ評価9.1）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D11282358"
+      image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/817041614.jpg?k=26263cf14e97fb30a768507ccbe7578f2cd26c88ff0743a254b8168340eacf4c&o="
+
+article_products: |
+  port-barton-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "アイランドホッピングのボートの乗り降りや、パムアヤン滝までの山道で"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ツインリーフでのシュノーケリング中や、ボートの上での撮影に"
+        status: active

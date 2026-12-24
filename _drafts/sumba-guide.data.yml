@@ -1,10 +1,11 @@
 # 公開時にそのまま追記するデータ（_drafts/sumba-guide.md 用）
 # 公開手順：
+#   0. 本文の「※要再確認」箇所（車チャーター料金・到着ビザ手数料）を再確認し、注記を外して最新の値に直す
 #   1. _drafts/sumba-guide.md → _posts/YYYY-MM-DD-sumba-guide.md にリネームし、front matterの date も同じ日付にする
 #   2. 下の destinations: の中身を _data/destinations.yml の末尾に、spots: の中身を _data/spots.yml の末尾に、
 #      article_products: の中身を _data/article_products.yml の末尾に追記し、url の日付を公開日に合わせる
 #   3. ruby scripts/validate_destinations.rb を実行
-#   4. 地図SVG（assets/maps/islands/sumba-guide.svg・routes/sumba-guide*.svg）と build-maps.mjs のエントリは作成済み（再生成は不要）
+#   4. 地図SVG（assets/images/maps/islands/sumba-guide.svg・routes/sumba-guide*.svg）と build-maps.mjs のエントリは作成済み（再生成は不要）
 #   5. このファイルを削除してコミット・push
 # 要再確認（価格変動あり）：flight_*・hotel_*・transport_*（車チャーター1日約110万ルピアは単独情報源）
 

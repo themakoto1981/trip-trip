@@ -150,6 +150,7 @@ const ISLAND_OVERRIDES = {
   "quy-nhon-guide": { local: "フーカット空港→市街地：車 約50分", spanKm: 50, center: [13.82, 109.17], marker: true },
   "samal-guide": { local: "ダバオ空港→ササ埠頭：車 約13分＋フェリー 約30分", spanKm: 40, center: [7.06, 125.69], marker: true },
   "xiaoliuqiu-guide": { local: "白沙尾港→各宿：電動アシスト自転車 約5分", spanKm: 8, center: [22.342, 120.372], marker: true },
+  "koh-si-chang-guide": { local: "シーラチャー→島：フェリー 約45分", spanKm: 18, center: [13.165, 100.86], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -539,6 +540,7 @@ const ROUTES = {
   "quy-nhon-guide": { from: "成田・関西", legs: [L(P.sgn, "air", "国際線 直行 約6〜7時間", "ここで1泊"), D("air", "国内線 約1時間10分")] },
   "samal-guide": { from: "成田・関西", legs: [L(P.ceb, "air", "国際線 直行 約4〜5時間30分"), L(["ダバオ", 125.6435, 7.1249], "air", "国内線 約1時間15分", "ここで1泊"), D("boat", "フェリー 約30分")] },
   "xiaoliuqiu-guide": { from: "成田・関西", legs: [L(["高雄", 120.3471, 22.5749], "air", "国際線 直行 約3時間30分〜4時間40分"), L(["東港", 120.4452, 22.4685], "car", "タクシー 約35分"), D("boat", "船 約15〜20分")] },
+  "koh-si-chang-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK, "ここで1泊"), L(["シーラチャー", 100.9197, 13.1754], "car", "バス 約3時間10分"), D("boat", "フェリー 約45分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

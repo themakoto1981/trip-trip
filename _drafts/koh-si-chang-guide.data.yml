@@ -1,0 +1,124 @@
+# 公開時にそのまま追記するデータ（_drafts/koh-si-chang-guide.md 用）
+# 公開手順：
+#   0. 公開日に近い日付で再確認する
+#      - バス：12go.asia（Sriracha Tour）エカマイ09:00→シーラチャー12:10、シーラチャー14:20→スワンナプーム空港17:00（2027-02-10・02-14で確認）
+#      - フェリー：コーロイ桟橋⇔シーチャン島は毎時1便・約45分。島発の最終18:00は複数情報源で一致、シーラチャー発の最終は17:00説と20:00説で割れている（本文は13:00発・島発12:00/15:00のみ使用）。運賃50〜60バーツも情報源で割れている
+#      - 国際線・バンコク泊（FXホテル メトロリンク マッカサン）は koh-libong-guide と共通（共有情報。時刻を直すときは両方直す）
+#   1. _drafts/koh-si-chang-guide.md → _posts/YYYY-MM-DD-koh-si-chang-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*：バンコク直行便の範囲（koh-samet-guide・pattaya-guide と同じ値）
+#   - hotel_*：Agoda 2027-02-11から2泊で検索した1泊の目安（Sawasdee Sichang 4,350／De' Anchor 11,085／Novotel Koh Si Chang 11,883）
+#   - 専用車：マッカサン→コーロイ桟橋 約1時間25分、コーロイ桟橋→スワンナプーム空港 約1時間16分（Googleマップ）。料金は未確認
+#   - 島内の所要（サムロー）はGoogleマップの車ルート
+
+destinations: |
+  - name: シーチャン島
+    en_name: "Koh Si Chang, Thailand"
+    slug: koh-si-chang-guide
+    country: タイ
+    country_slug: thailand
+    description: "タイ湾の奥、シーラチャーの沖に浮かぶ小さな島。ラーマ5世の離宮跡や岩山の中国寺院、小さなビーチがあり、バンコクからバスとフェリーで約4時間。タイ人に人気の週末の島。"
+    lat: 13.1600
+    lng: 100.8080
+    flight_min: 45000
+    flight_max: 170000
+    flight_min_kansai: 40000
+    flight_max_kansai: 150000
+    hotel_min: 4400
+    hotel_max: 11900
+    transport_min: 1500
+    transport_max: 4500
+    food_min: 2000
+    food_max: 4500
+    yasu_hotel: 4400
+    yasu_transport: 1500
+    yasu_food: 2000
+    yuru_hotel: 11100
+    yuru_transport: 2000
+    yuru_food: 3000
+    ragu_hotel: 11900
+    ragu_transport: 4500
+    ragu_food: 4500
+    flight_hours: "約6時間30分〜7時間15分（成田・羽田・関西からバンコクまで直行便）＋バンコク1泊を挟みバス約3時間10分、フェリー約45分"
+    recommended_nights: "4泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Ko_Sichang_District.jpg/960px-Ko_Sichang_District.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Ko_Sichang_District.jpg"
+    suited_for: [couple, friends, solo, family]
+    best_months: [11, 12, 1, 2]
+    budget_tags:
+      yasu: [TR02, TR03, SC03, HT15]
+      yuru: [TR03, SC03, HT06]
+      ragu: [TR03, SC03, HT06, HT03]
+    url: /2027/01/07/koh-si-chang-guide/
+    tags: { beach: 2, resort: 2, island: 4, city_base: 2, sightseeing: 4, relax: 4, party: 1, activity: 2 }
+    beach_name: "タムパン・ビーチ"
+    beach_visibility: 2
+    beach_underwater: 2
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  koh-si-chang-guide:
+    - name: チュタートゥット宮殿
+      lat: 13.1485252
+      lng: 100.8175994
+      desc: ラーマ5世の夏の離宮跡。復元された木造の建物や庭園を散策できる
+      category: spot
+      tags: ["歴史"]
+    - name: タムパン・ビーチ
+      lat: 13.1455084
+      lng: 100.8065832
+      desc: 島の西側の小さな砂浜。夕日も眺められる
+      category: beach
+      tags: ["夕日"]
+    - name: チャオポー・カオヤイ廟
+      lat: 13.1682022
+      lng: 100.8066827
+      desc: 岩山に建つ中国寺院。高台から港とシーラチャーの海を見渡せる
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ko_Sichang_03.JPG/960px-Ko_Sichang_03.JPG"
+      category: spot
+      tags: ["絶景", "寺院"]
+    - name: ター・ラン桟橋
+      lat: 13.1619134
+      lng: 100.8105231
+      desc: フェリーが着く島の玄関口。海鮮の食堂が並ぶ
+      category: spot
+      tags: ["グルメ"]
+    - name: "Sawasdee Sichang"
+      lat: 13.1542625
+      lng: 100.8099137
+      desc: "やす旅向け、港から歩ける小さな宿（クチコミ評価8.9）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D38039328"
+      image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/464390019.jpg?k=2aed487d186f4d6e8af9e0c63c2dc8546b349adde677e157ece03cb54fd2fedc&o="
+    - name: "De' Anchor"
+      lat: 13.1577501
+      lng: 100.811989
+      desc: "ゆる旅向け、港から歩いて約11分の宿（クチコミ評価9.4）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5910020"
+      image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/218431654.jpg?k=6871bb412179b1c556cf5f2af9fcca82e8aa05d39e84d587838c0be49916a68f&o="
+    - name: "Novotel Koh Si Chang"
+      lat: 13.1755037
+      lng: 100.8069687
+      desc: "らぐ旅向け、島の北側に建つ星4つのリゾート（クチコミ評価8.9）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D55335029"
+      image: "https://pix8.agoda.net/hotelImages/55335029/0/28cd002a0b8fea764b555d683f51a14f.jpeg?s=1024x768"
+
+article_products: |
+  koh-si-chang-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "タムパン・ビーチの岩の多い浜辺で"
+        status: active

@@ -2805,3 +2805,49 @@
   beach_underwater: 2
   beach_sand: 3
   beach_waves: "なし"
+- name: スンバ島
+  en_name: "Sumba Island, Indonesia"
+  slug: sumba-guide
+  country: インドネシア
+  country_slug: indonesia
+  description: "バリ島から国内線で約1時間10分、観光地化がほとんど進んでいない素朴な島。透明な塩水湖ウェエクリ・ラグーン、岩のアーチが突き出たンバワナ・ビーチ、高い茅葺き屋根の伝統村ラトゥンガロが見どころ。"
+  lat: -9.65
+  lng: 119.25
+  flight_min: 94000
+  flight_max: 240000
+  flight_min_kansai: 111000
+  flight_max_kansai: 180000
+  hotel_min: 2100
+  hotel_max: 20400
+  transport_min: 1500
+  transport_max: 10500
+  food_min: 2000
+  food_max: 6000
+  yasu_hotel: 5500
+  yasu_transport: 3000
+  yasu_food: 2000
+  yuru_hotel: 11500
+  yuru_transport: 6000
+  yuru_food: 3500
+  ragu_hotel: 18500
+  ragu_transport: 10500
+  ragu_food: 6000
+  flight_hours: "成田からデンパサール（バリ）まで直行約7時間25分（関西発は経由便）、デンパサールで1泊して国内線でタンボラカへ約1時間10分"
+  recommended_nights: "6泊以上"
+  visa: "必要（到着ビザ(VOA)、約50万ルピア）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Danau_Weekuri%2C_Sumba_Barat_Daya.jpg/960px-Danau_Weekuri%2C_Sumba_Barat_Daya.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Danau_Weekuri,_Sumba_Barat_Daya.jpg"
+  suited_for: [couple, friends, solo]
+  best_months: [5, 6, 7, 8]
+  budget_tags:
+    yasu: [TR02, TR04, SC03, HT05]
+    yuru: [TR04, SC03, HT03]
+    ragu: [TR04, SC03, HT14]
+  url: /2026/12/25/sumba-guide/
+  tags: { beach: 4, resort: 3, island: 5, city_base: 0, sightseeing: 4, relax: 4, party: 0, activity: 3 }
+  beach_name: "ウェエクリ・ラグーン"
+  beach_visibility: 5
+  beach_underwater: 3
+  beach_sand: 2
+  beach_waves: "なし"
+  beach_note: "外海とつながった天然の塩水湖。砂浜ではなく岩場に囲まれているため砂の評価は低め"

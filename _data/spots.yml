@@ -3259,3 +3259,71 @@ pangkor-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3096658"
     image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/322129548.jpg?k=2ef122b007a9bd28b5b5e83989d21a20c7bf48a6d3fef9922ee52bb9346f20cb&o="
+sumba-guide:
+  - name: ウェエクリ・ラグーン
+    lat: -9.4909691
+    lng: 118.9598404
+    desc: 外海の水が岩の隙間から流れ込む、透明な塩水湖。波がなく泳ぎやすい
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Danau_Weekuri%2C_Sumba_Barat_Daya.jpg/960px-Danau_Weekuri%2C_Sumba_Barat_Daya.jpg"
+    category: beach
+    tags: ["ラグーン", "絶景"]
+  - name: マンドラック・ビーチ
+    lat: -9.4985436
+    lng: 118.9547031
+    desc: ウェエクリ・ラグーンのすぐ隣にある、崖に囲まれた小さな白砂のビーチ
+    category: beach
+    tags: ["ビーチ"]
+  - name: ンバワナ・ビーチ
+    lat: -9.6997131
+    lng: 119.0681311
+    desc: 岩のアーチが海に突き出た入り江。崖の上から見下ろす景色が人気
+    category: beach
+    tags: ["ビーチ", "絶景"]
+  - name: ラトゥンガロ村
+    lat: -9.6276359
+    lng: 119.002832
+    desc: 高い茅葺き屋根の伝統家屋と巨石墓が並ぶ村
+    category: spot
+    tags: ["伝統文化"]
+  - name: マロシ・ビーチ
+    lat: -9.7621423
+    lng: 119.3144131
+    desc: 島の南西岸に続く長い砂浜。サーフィンの名所
+    category: beach
+    tags: ["ビーチ", "サーフィン"]
+  - name: ラポプの滝
+    lat: -9.6787759
+    lng: 119.4927235
+    desc: 段々に流れ落ちる滝。滝つぼで水遊びができる
+    category: spot
+    tags: ["自然"]
+  - name: タンボラカ空港
+    lat: -9.4122602
+    lng: 119.2458204
+    desc: スンバ島西部の玄関口。デンパサールからバティック・エアの直行便が発着する
+    category: spot
+    tags: ["玄関口"]
+  - name: "Mario Hotel & Cafe"
+    lat: -9.3585658
+    lng: 119.2948611
+    desc: "やす旅向け、タンボラカの海沿いにある星3つのホテル（クチコミ評価8.4）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3631036"
+    image: "https://pix8.agoda.net/hotelImages/3631036/0/9afe06d5b5a8528f97240558f0d7a7a9.jpeg?ce=3&s=1024x768"
+  - name: "Sumba Nautil Resort"
+    lat: -9.7497128
+    lng: 119.3212273
+    desc: "ゆる旅向け、島の南西岸、マロシ・ビーチ近くにある星4つのリゾート"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D64865233"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/637933490.jpg?k=04e94c040595a1ccba28243becea16d4b31d30d46889e66003613dfad96ab68f&o="
+  - name: "Lelewatu Resort Sumba"
+    lat: -9.7911026
+    lng: 119.3807849
+    desc: "らぐ旅向け、島の南岸ワノカカの海沿いにある星5つのプールヴィラリゾート（クチコミ評価8.0）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9590328"
+    image: "https://pix8.agoda.net/hotelImages/9590328/0/50536d6c575bf9a3f68732b743b7e48f.jpeg?ce=3&s=1024x768"

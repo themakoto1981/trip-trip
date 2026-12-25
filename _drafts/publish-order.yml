@@ -2,7 +2,6 @@
 # 方針（ユーザー、2026-12-24）：個別ガイド（ベース記事）を優先し、横断記事は個別ガイドの合間か後ろに回す。
 # 公開した行はこのファイルから削除する。日付が空欄の行は、前の行の翌日に順送りで割り当てる。
 # 国ページの新設（taiwan・india）はユーザー承認済み。
-- { date: 2026-12-25, slug: sumba-guide }
 - { date: 2026-12-26, slug: phu-quy-guide }
 - { date: 2026-12-27, slug: penghu-guide }
 - { date: 2026-12-28, slug: andaman-havelock-guide }

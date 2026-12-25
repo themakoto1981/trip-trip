@@ -2,7 +2,7 @@
 layout: post
 title: "ヤオ・ノイ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-12-03
-last_verified: 2026-12-03
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg/960px-Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg"
 categories: [タイ, 島]
 excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静かな島。ムスリムの漁村が多く残り、ナイトライフはほぼ無く高級リゾートが中心。何もしない贅沢を求める旅行者やハネムーナーに人気です。"
@@ -12,7 +12,7 @@ excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静か�
 
 ## 行き方
 
-日本からの直行便は無いため、バンコク経由でプーケットへ向かうのが基本です（国内線で約1時間20分、総移動時間9〜11時間ほど）。プーケット空港からボート乗り場のバンロン桟橋までは車で約30分、そこから高速ボートでヤオ・ノイ島（マノー桟橋）へ約30分<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでボートチケットを予約</a>。<br>ボートは早朝から夕方までの運航のため、プーケット着が夜になる便を使う場合は空港近くで1泊してから翌朝渡ります。関西空港からもバンコクへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
+日本からの直行便は無いため、バンコク経由でプーケットへ向かうのが基本です（国内線で約1時間20分、総移動時間9〜11時間ほど）。プーケット空港からボート乗り場のバンロン桟橋までは車で約25分、そこから高速ボートでヤオ・ノイ島（マノー桟橋）へ約30分<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでボートチケットを予約</a>。<br>ボートは早朝から夕方までの運航のため、プーケット着が夜になる便を使う場合は空港近くで1泊してから翌朝渡ります。関西空港からもバンコクへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
 
 {% include route-map.html %}
 
@@ -44,92 +44,110 @@ excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静か�
 ## おすすめ旅程（やす旅向け／LCC利用・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 08:55　成田発（Vietjet Air、約7時間35分）
+- 08:55　成田発（タイ・ベトジェット・エア、直行、約7時間35分）
 - 14:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:30　ドンムアン空港発（Thai AirAsia、約1時間25分）
-- 20:55　プーケット着
-- 21:30頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:45　バンコク発（タイ・ベトジェット・エア、国内線、約1時間40分）
+- 20:25　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（マノー桟橋、約30分）
-- 09:30頃　ヤオ・ノイ着。[Leam Sai Bungalows Koh Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175)にチェックイン（ビーチ沿いの格安バンガロー）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Leam Sai Bungalows Koh Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175)へ（約8分）、チェックイン（ビーチ沿いの格安バンガロー）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/63137175/0/7acb63a04976e3a1c976634575bcfe2c.jpg?va=1&ce=0&s=1024x768" alt="Leam Sai Bungalows Koh Yao Noi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　レンタサイクルで島内一周（約40km、ター・カオ・ベイで休憩）
+- 09:00　レンタサイクルで島内を一周（約40km、ター・カオ・ベイで休憩）
+- 15:00　宿に戻ってのんびり
 
 **4日目（終日フリー）**
-- 終日　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 09:00　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 15:00　宿に戻ってのんびり
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（Thai AirAsia、所要約1時間20分）
-- ドンムアン空港着
-- 17:30頃　スワンナプーム空港着。空港内で夕食や休憩をとりながら出発まで待機
+- 10:30　チェックアウトし、車でマノー桟橋へ（約8分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 15:25　プーケット発（タイ・ベトジェット・エア、国内線、約1時間30分）
+- 16:55　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
 - 23:50　バンコク発（タイ・ベトジェット・エア、直行、約6時間5分）
 
 **6日目（帰国日）**
 - 07:55　成田着
 
-## おすすめ旅程（やす旅向け・関西発／LCC利用・5泊6日の例）
+## おすすめ旅程（やす旅向け・関西発／LCC利用・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
+- 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
 - 13:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:30　ドンムアン空港発（Thai AirAsia、約1時間25分）
-- 20:55　プーケット着
-- 21:30頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:45　バンコク発（タイ・ベトジェット・エア、国内線、約1時間40分）
+- 20:25　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（約30分）
-- 09:30頃　ヤオ・ノイ着。[Leam Sai Bungalows Koh Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175)にチェックイン（ビーチ沿いの格安バンガロー）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Leam Sai Bungalows Koh Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175)へ（約8分）、チェックイン（ビーチ沿いの格安バンガロー）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63137175" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/63137175/0/7acb63a04976e3a1c976634575bcfe2c.jpg?va=1&ce=0&s=1024x768" alt="Leam Sai Bungalows Koh Yao Noi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　レンタサイクルで島内一周（約40km、ター・カオ・ベイで休憩）
+- 09:00　レンタサイクルで島内を一周（約40km、ター・カオ・ベイで休憩）
+- 15:00　宿に戻ってのんびり
 
 **4日目（終日フリー）**
-- 終日　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 09:00　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 15:00　宿に戻ってのんびり
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（Thai AirAsia、所要約1時間20分）
-- ドンムアン空港着
-- 17:30頃　スワンナプーム空港着。空港内で夕食や休憩をとりながら出発まで待機
+- 10:30　チェックアウトし、車でマノー桟橋へ（約8分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 15:25　プーケット発（タイ・ベトジェット・エア、国内線、約1時間30分）
+- 16:55　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
+- 00:25　バンコク発（タイ・ベトジェット・エア、直行、約5時間30分）
 
 **6日目（帰国日）**
-- 00:25　バンコク発（タイベトジェットVZ820、約5時間30分）
 - 07:55　関空着
 
 ## おすすめ旅程（ゆる旅向け／空路ルート・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 11:05　羽田発（ANA NH847、所要6〜7時間）
+- 11:05　羽田発（ANA、直行、約7時間15分）
 - 16:20　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズPG279）
-- 21:15　プーケット着
-- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:30　バンコク発（タイ国際航空、国内線、約1時間30分）
+- 20:00　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（約30分）
-- 09:30頃　ヤオ・ノイ着。[Koyao Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396)にチェックイン（島内で選びやすい中級リゾート）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Koyao Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396)へ（約15分）、チェックイン（島内で選びやすい中級リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/48396/0/b699c65b2a525490b517ebf8b281df78.jpg?va=1&ce=2&s=1024x768" alt="Koyao Island Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　レンタサイクルで島内一周、ター・カオ・ベイのシーフードレストランでランチ
+- 09:00　レンタサイクルで島内を一周（約40km、ター・カオ・ベイで休憩）
+- 15:00　リゾートに戻ってのんびり
 
 **4日目（終日フリー）**
-- 終日　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 09:00　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 15:00　リゾートに戻ってのんびり
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
-- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 22:25　バンコク発（ANA夜行 NH850、約5時間40分）
+- 10:30　チェックアウトし、車でマノー桟橋へ（約15分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 16:05　プーケット発（タイ国際航空、国内線、約1時間30分）
+- 17:35　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
 - 06:05　羽田着
@@ -139,26 +157,34 @@ excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静か�
 **1日目（プーケット泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
 - 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズPG279）
-- 21:15　プーケット着
-- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:30　バンコク発（タイ国際航空、国内線、約1時間30分）
+- 20:00　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（約30分）
-- 09:30頃　ヤオ・ノイ着。[Koyao Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396)にチェックイン（島内で選びやすい中級リゾート）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Koyao Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396)へ（約15分）、チェックイン（島内で選びやすい中級リゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48396" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/48396/0/b699c65b2a525490b517ebf8b281df78.jpg?va=1&ce=2&s=1024x768" alt="Koyao Island Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　レンタサイクルで島内一周、ター・カオ・ベイのシーフードレストランでランチ
+- 09:00　レンタサイクルで島内を一周（約40km、ター・カオ・ベイで休憩）
+- 15:00　リゾートに戻ってのんびり
 
 **4日目（終日フリー）**
-- 終日　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 09:00　ホン島へのボートツアー（満潮時のみ入れるラグーンを探索）
+- 15:00　リゾートに戻ってのんびり
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
-- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+- 10:30　チェックアウトし、車でマノー桟橋へ（約15分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 16:05　プーケット発（タイ国際航空、国内線、約1時間30分）
+- 17:35　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着
@@ -166,30 +192,36 @@ excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静か�
 ## おすすめ旅程（らぐ旅向け／空路ルート・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 11:05　羽田発（ANA NH847、所要6〜7時間）
+- 11:05　羽田発（ANA、直行、約7時間15分）
 - 16:20　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズPG279）
-- 21:15　プーケット着
-- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:30　バンコク発（タイ国際航空、国内線、約1時間30分）
+- 20:00　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（約30分）
-- 09:30頃　ヤオ・ノイ着。[Six Senses Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532)にチェックイン（島を代表するラグジュアリーリゾート）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Six Senses Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532)へ（約17分）、チェックイン（島を代表するラグジュアリーリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/21979532/1332576222/502f30aefa4e01a70997e49573f2624d.jpeg?va=1&ce=3&s=1024x768" alt="Six Senses Yao Noi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　リゾート内のプールとスパでのんびり
+- 09:00　リゾートのスパでトリートメント
+- 14:00　リゾート内のプールでのんびり
 
 **4日目（終日フリー）**
-- 終日　プライベートボートでホン島ツアー、夕方はノック島で夕日観賞
+- 09:00　プライベートボートでホン島ツアー
+- 17:30　ノック島で夕日を眺める
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
-- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 22:25　バンコク発（ANA夜行 NH850、約5時間40分）
+- 10:30　チェックアウトし、車でマノー桟橋へ（約17分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 16:05　プーケット発（タイ国際航空、国内線、約1時間30分）
+- 17:35　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
 - 06:05　羽田着
@@ -199,26 +231,34 @@ excerpt: "プーケットとクラビの間、パンガー湾に浮かぶ静か�
 **1日目（プーケット泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
 - 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズPG279）
-- 21:15　プーケット着
-- 21:45頃　[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)にチェックイン（バンロン桟橋への送迎あり）
+- 18:30　バンコク発（タイ国際航空、国内線、約1時間30分）
+- 20:00　プーケット着。車で[Snooze Inn Phuket](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486)へ（約23分）、1泊（バンロン桟橋まで車で約3分）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D26091486" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/26091486/0/c2f000c7d262ffd4b41d410e55709043.jpeg?va=1&s=1024x768" alt="Snooze Inn Phuket" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ヤオ・ノイ泊）**
-- 09:00頃　バンロン桟橋発、高速ボートでヤオ・ノイ島へ（約30分）
-- 09:30頃　ヤオ・ノイ着。[Six Senses Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532)にチェックイン（島を代表するラグジュアリーリゾート）
+- 10:00　ホテルの近くで朝食をとって、のんびり過ごす
+- 12:30　チェックアウトし、車でバンロン桟橋へ（約3分）
+- 13:30　バンロン桟橋から高速ボートでヤオ・ノイ島のマノー桟橋へ（約30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bang-rong-pier/koh-yao-noi?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 14:00　マノー桟橋に着いたら、車で[Six Senses Yao Noi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532)へ（約17分）、チェックイン（島を代表するラグジュアリーリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21979532" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/21979532/1332576222/502f30aefa4e01a70997e49573f2624d.jpeg?va=1&ce=3&s=1024x768" alt="Six Senses Yao Noi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　リゾート内のプールとスパでのんびり
+- 09:00　リゾートのスパでトリートメント
+- 14:00　リゾート内のプールでのんびり
 
 **4日目（終日フリー）**
-- 終日　プライベートボートでホン島ツアー、夕方はノック島で夕日観賞
+- 09:00　プライベートボートでホン島ツアー
+- 17:30　ノック島で夕日を眺める
 
 **5日目**
-- 10:00頃　ヤオ・ノイ発、高速ボートでバンロン桟橋へ（約30分）
-- 10:30頃　バンロン桟橋着。車でプーケット空港へ移動（約30分）
-- 14:00頃　プーケット発（バンコクエアウェイズ、所要約1時間20分）
-- 15:20頃　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+- 10:30　チェックアウトし、車でマノー桟橋へ（約17分）
+- 11:30　高速ボートでバンロン桟橋へ（約30分）
+- 12:00　バンロン桟橋に着いたら、車でプーケット空港へ（約25分）
+- 13:00　空港で昼食
+- 16:05　プーケット発（タイ国際航空、国内線、約1時間30分）
+- 17:35　バンコク（スワンナプーム空港）着。空港内で夕食をとって出発まで過ごす
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着

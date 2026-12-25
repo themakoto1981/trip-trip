@@ -1,0 +1,142 @@
+# 公開時にそのまま追記するデータ（_drafts/xiaoliuqiu-guide.md 用）
+# 公開手順：
+#   0. 公開日に近い日付で、Googleフライトの以下の便を再確認する（いずれも2027-03-10発・03-14帰の検索で確認、すべて直行）
+#      - ジェットスター 成田09:25→KHH13:00／KHH15:10→成田19:40、ピーチ 関空10:35→KHH13:20／KHH14:20→関空18:05
+#      - チャイナエアライン 成田13:20→KHH16:50／KHH13:05→成田17:25、関空11:45→KHH14:35／KHH15:25→関空19:10
+#      - 東港⇔小琉球の船（聯營）：東港発 07:00/09:00/10:00/10:45/11:30/12:36/15:00/16:30、小琉球発 07:40/09:00/10:30/12:00/14:00/15:00/16:00/17:20（yam 2026-12-04更新。末班は小琉球17:15とする情報もある）
+#   1. _drafts/xiaoliuqiu-guide.md → _posts/YYYY-MM-DD-xiaoliuqiu-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み。country_slug: taiwan の国ページは澎湖諸島の公開時に新設される（澎湖より先に公開しないこと）
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*：Googleフライト片道×2の合計。東京 ジェットスター 27,610＋27,736／チャイナ 41,310＋48,700、関西 ピーチ 24,630＋29,144／チャイナ 41,280＋50,388
+#   - hotel_*：Agoda 2027-03-11から3泊で検索した1泊の目安（Loju Castle Inn 7,352／lojuseaview 12,922／Ocean Pearl Resort 15,419）。高雄泊はHotel Dua 17,392／Kaohsiung Marriott 24,533（2027-03-10の1泊）
+#   - 船：往復NT$450・片道250（yam 2026-12-04、tripool）。12go.asiaは東港→小琉球が0件のため予約リンクなし
+#   - タクシー：高雄空港→東港碼頭 535〜600台湾ドル（tripool）、所要はGoogleマップ（約35分）
+#   - 島内の所要時間はGoogleマップの自転車ルート（Loju Castle Inn起点）。電動アシスト自転車のレンタル料金は未確認（本文に金額なし）
+#   - beach_*：蛤板灣の評価は写真・情報からの暫定値
+
+destinations: |
+  - name: 小琉球
+    en_name: "Xiaoliuqiu (Lambai Island), Taiwan"
+    slug: xiaoliuqiu-guide
+    country: 台湾
+    country_slug: taiwan
+    description: "台湾南部・高雄の沖に浮かぶ、隆起サンゴ礁でできた1周約12kmの島。高雄空港からタクシーと船で約1時間、ウミガメが泳ぐ海でのシュノーケルや花瓶岩、夕日の名所を自転車で巡れる。"
+    lat: 22.3420
+    lng: 120.3720
+    flight_min: 55000
+    flight_max: 90000
+    flight_min_kansai: 54000
+    flight_max_kansai: 92000
+    hotel_min: 7400
+    hotel_max: 15400
+    transport_min: 2500
+    transport_max: 3500
+    food_min: 2000
+    food_max: 4500
+    yasu_hotel: 7400
+    yasu_transport: 2500
+    yasu_food: 2000
+    yuru_hotel: 12900
+    yuru_transport: 3000
+    yuru_food: 3000
+    ragu_hotel: 15400
+    ragu_transport: 3500
+    ragu_food: 4500
+    flight_hours: "約3時間30分〜4時間40分（高雄直行便）＋タクシー約35分＋船約15〜20分"
+    recommended_nights: "3泊以上"
+    visa: "不要（90日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vase_Rock%2C_Lamay_Island_2015-10-09.jpg/960px-Vase_Rock%2C_Lamay_Island_2015-10-09.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Vase_Rock,_Lamay_Island_2015-10-09.jpg"
+    suited_for: [couple, friends, solo, family]
+    best_months: [4, 5, 10]
+    budget_tags:
+      yasu: [TR02, TR03, SC01, HT17]
+      yuru: [TR03, SC02, HT06, HT17]
+      ragu: [TR03, SC02, HT06, HT03]
+    url: /2027/01/06/xiaoliuqiu-guide/
+    tags: { beach: 3, resort: 2, island: 5, city_base: 2, sightseeing: 4, relax: 4, party: 1, activity: 4 }
+    beach_name: "蛤板灣"
+    beach_visibility: 4
+    beach_underwater: 4
+    beach_sand: 3
+    beach_waves: "なし"
+
+spots: |
+  xiaoliuqiu-guide:
+    - name: 花瓶岩
+      lat: 22.3556592
+      lng: 120.3807358
+      desc: 白沙尾港のそばに立つキノコ形の岩。小琉球のシンボル
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vase_Rock%2C_Lamay_Island_2015-10-09.jpg/960px-Vase_Rock%2C_Lamay_Island_2015-10-09.jpg"
+      category: spot
+      tags: ["絶景"]
+    - name: 蛤板灣
+      lat: 22.3350409
+      lng: 120.360828
+      desc: 島の西側、貝殻やサンゴのかけらが混じった砂浜。前の海でシュノーケル
+      category: beach
+      tags: ["シュノーケル", "ウミガメ"]
+    - name: 中澳沙灘
+      lat: 22.3511193
+      lng: 120.3869769
+      desc: 港の南に続く砂浜
+      category: beach
+      tags: ["散策"]
+    - name: 美人洞
+      lat: 22.3533389
+      lng: 120.3725716
+      desc: 隆起したサンゴ礁の岩場を歩く遊歩道
+      category: spot
+      tags: ["自然"]
+    - name: 山豬溝
+      lat: 22.3386206
+      lng: 120.3624652
+      desc: ガジュマルの根が絡む森の中の遊歩道
+      category: spot
+      tags: ["自然"]
+    - name: 落日亭
+      lat: 22.3250065
+      lng: 120.3534326
+      desc: 島の南西、海に沈む夕日を眺められる展望所
+      category: spot
+      tags: ["夕日"]
+    - name: "Loju Castle Inn"
+      lat: 22.346565
+      lng: 120.37622
+      desc: "やす旅向け、港から自転車で5分ほどの宿（クチコミ評価9.2）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D55493879"
+      image: "https://pix8.agoda.net/hotelImages/55493879/0/a5e14c7dbc877b2b0f382aeae2fb4ab6.jpeg?s=1024x768"
+    - name: "lojuseaview"
+      lat: 22.3419228
+      lng: 120.3846817
+      desc: "ゆる旅向け、海の見える宿（クチコミ評価9.0）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4850784"
+      image: "https://pix8.agoda.net/hotelImages/4850784/0/6d4518431cf58a7aefa36a09ff3f729b.jpeg?s=1024x768"
+    - name: "Ocean Pearl Resort"
+      lat: 22.3473911
+      lng: 120.3704605
+      desc: "らぐ旅向け、島の西側に建つ星5つの宿（クチコミ評価9.0）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D734448"
+      image: "https://pix8.agoda.net/hotelImages/734448/0/0b04b04a8b1b5d766cd34f0a453e964d.jpeg?s=1024x768"
+
+article_products: |
+  xiaoliuqiu-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "サンゴ礁の岩場や花瓶岩の前の潮だまりを歩くときに"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ウミガメに出会えるシュノーケル中の撮影に"
+        status: active

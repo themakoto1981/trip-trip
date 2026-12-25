@@ -693,7 +693,7 @@
   ragu_transport: 10000
   ragu_food: 6500
   flight_hours: "約7〜8時間（デンパサール直行便）、サヌールから高速ボートで約30〜45分"
-  recommended_nights: "3泊以上"
+  recommended_nights: "4泊以上"
   visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kelingking_Beach_%282022%29.jpg/960px-Kelingking_Beach_%282022%29.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Kelingking_Beach_(2022).jpg"
@@ -738,7 +738,7 @@
   ragu_transport: 15000
   ragu_food: 7000
   flight_hours: "約7〜8時間（デンパサール直行便）、パダンバイから高速ボートで約1時間半"
-  recommended_nights: "3泊以上"
+  recommended_nights: "5泊以上"
   visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sunset_at_Gili_Trawangan_%2816950551546%29.jpg/960px-Sunset_at_Gili_Trawangan_%2816950551546%29.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Sunset_at_Gili_Trawangan_(16950551546).jpg"
@@ -873,7 +873,7 @@
   ragu_transport: 10000
   ragu_food: 6000
   flight_hours: "約7〜8時間（デンパサール直行便）、サヌールから高速ボートで約30分"
-  recommended_nights: "3泊以上"
+  recommended_nights: "4泊以上"
   visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg/960px-Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Nusa_Lembongan_-_aqua_waters_of_Mushroom_Bay.jpg"
@@ -1550,7 +1550,7 @@
   ragu_transport: 42000
   ragu_food: 7500
   flight_hours: "成田からデンパサール（バリ）まで直行約7〜8時間、デンパサールから国内線でラブアンバジョへ約1時間15分（乗継時間を含めデンパサールで1泊するのが安心）"
-  recommended_nights: "4泊以上"
+  recommended_nights: "5泊以上"
   visa: "必要（到着ビザ(VOA)、約50万ルピア）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg/960px-Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg"
@@ -2513,7 +2513,7 @@
   ragu_transport: 10000
   ragu_food: 6000
   flight_hours: "約5時間（成田・関西直行便）＋空港から車で港まで約4〜4.5時間（目安）＋フェリー約1〜1.5時間"
-  recommended_nights: "4〜5泊"
+  recommended_nights: "5泊以上"
   visa: "不要（30日以内）"
   photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Sugar_Beach_Bantayan.jpg/960px-Sugar_Beach_Bantayan.jpg"
   photo_credit_url: "https://commons.wikimedia.org/wiki/File:Sugar_Beach_Bantayan.jpg"

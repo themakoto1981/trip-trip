@@ -3,4 +3,9 @@
 #   2. _drafts/ana-jal-price-change.md → _posts/YYYY-MM-DD-ana-jal-price-change.md にリネームし、front matter の date も同じ日付にする
 #   3. ベースライン記事 _posts/2026-11-28-ana-jal-hub-compare.md の末尾（ANAタイムセール履歴へのリンクの段落の前）に、
 #      「1か月後（12月25日）に同じ条件で調べ直した結果は[ANA vs JAL、1か月で運賃はどう変わった？](/YYYY/MM/DD/ana-jal-price-change/)にまとめています。」を1行追加する（双方向リンク）
-#   4. このファイルを削除してコミット・push
+#   4. _layouts/explore.html の「徹底比較」欄（home-side-list）の末尾、ana-jal-hub-compare の <a> の直後に次の項目を追加する（ユーザー承認済み 2026-12-25）：
+#        <a class="home-side-item" href="{{ '/YYYY/MM/DD/ana-jal-price-change/' | relative_url }}">
+#          <img class="home-side-thumb" src="{{ '/assets/images/posts/ana-jal-hub-compare/ana-vs-jal-hero.jpg' | relative_url }}" alt="" loading="lazy">
+#          <span class="home-side-item-title">ANA vs JAL、1か月で運賃はどう変わった？</span>
+#        </a>
+#   5. このファイルを削除してコミット・push

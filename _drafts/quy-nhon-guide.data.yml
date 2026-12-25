@@ -1,0 +1,141 @@
+# 公開時にそのまま追記するデータ（_drafts/quy-nhon-guide.md 用）
+# 公開手順：
+#   0. 公開日に近い日付で、Googleフライトの以下の便を再確認する（いずれも2027-03-10・03-13の検索で確認）
+#      - 国際線：VJ 成田08:55→SGN13:55／関空09:30→13:30、VN 成田09:30→14:10／関空10:00→13:50、JAL 成田17:45→22:25
+#                帰り VJ SGN23:55→成田07:35／SGN01:20→関空08:30、VN SGN00:25→成田07:45／SGN00:05→関空07:00、JAL SGN23:45→羽田06:55
+#      - 国内線：SGN→UIH VJ 11:15→12:25、VN 12:10→13:20／UIH→SGN VJ 18:00→19:05、VN 15:20→16:30
+#   1. _drafts/quy-nhon-guide.md → _posts/YYYY-MM-DD-quy-nhon-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*：Googleフライト往復（2027-03-09〜03-13、国際線）＋国内線片道×2の合計。東京 VJ 111,224＋約10,000／VN 112,850＋約17,000／JAL 130,930＋約17,000、関西 VJ 85,810＋約10,000／VN 96,020＋約17,000
+#   - hotel_*：Agoda 2027-03-10から3泊で検索した1泊の目安（Haven 4,438／Seagull 5,670／Anantara 34,536）
+#   - transport_*：Grabカー・ホテル送迎の料金は未確認の目安（本文に金額は書いていない）
+#   - キーコー・エオジオの1日ツアー：市内ホテル送迎・7:30〜8:00出発・カヌー＋シュノーケル＋昼食（Expedia/Pelago掲載の内容）。料金は業者で差が大きく本文に書いていない
+#   - beach_*：キーコー・ビーチの評価は写真・ツアー情報からの暫定値
+
+destinations: |
+  - name: クイニョン
+    en_name: "Quy Nhon, Vietnam"
+    slug: quy-nhon-guide
+    country: ベトナム
+    country_slug: vietnam
+    description: "ベトナム中部の港町。崖に囲まれた入り江のキーコー・ビーチや海沿いの遊歩道エオジオがあり、ニャチャンやダナンより観光客が少なく落ち着いたビーチタウン。ホーチミンで1泊して国内線で入る。"
+    lat: 13.7587
+    lng: 109.2208
+    flight_min: 121000
+    flight_max: 148000
+    flight_min_kansai: 96000
+    flight_max_kansai: 113000
+    hotel_min: 4400
+    hotel_max: 34500
+    transport_min: 2500
+    transport_max: 6000
+    food_min: 2000
+    food_max: 5500
+    yasu_hotel: 4400
+    yasu_transport: 2500
+    yasu_food: 2000
+    yuru_hotel: 5700
+    yuru_transport: 3500
+    yuru_food: 3500
+    ragu_hotel: 34500
+    ragu_transport: 6000
+    ragu_food: 5500
+    flight_hours: "約8〜9時間（ホーチミン直行便 約6〜7時間＋国内線 約1時間10分、ホーチミンで1泊）"
+    recommended_nights: "5泊以上"
+    visa: "不要（45日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Ky_Co_beach%2C_Quy_Nhon_city%2C_Binh_Dinh_province%2C_Vietnam.jpg/960px-Ky_Co_beach%2C_Quy_Nhon_city%2C_Binh_Dinh_province%2C_Vietnam.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Ky_Co_beach,_Quy_Nhon_city,_Binh_Dinh_province,_Vietnam.jpg"
+    suited_for: [couple, friends, solo, family]
+    best_months: [3, 4, 5, 6]
+    budget_tags:
+      yasu: [TR02, TR03, SC03, HT12]
+      yuru: [TR03, SC03, HT01, HT10]
+      ragu: [TR10, TR03, SC03, HT11, HT14]
+    url: /2027/01/03/quy-nhon-guide/
+    tags: { beach: 4, resort: 4, island: 1, city_base: 4, sightseeing: 4, relax: 4, party: 1, activity: 3 }
+    beach_name: "キーコー・ビーチ"
+    beach_visibility: 4
+    beach_underwater: 3
+    beach_sand: 4
+    beach_waves: "なし"
+
+spots: |
+  quy-nhon-guide:
+    - name: キーコー・ビーチ
+      lat: 13.8499207
+      lng: 109.291844
+      desc: ニョンリー半島の先、崖に囲まれた入り江の砂浜。ツアーではカヌーで渡る
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Ky_Co_beach%2C_Quy_Nhon_city%2C_Binh_Dinh_province%2C_Vietnam.jpg/960px-Ky_Co_beach%2C_Quy_Nhon_city%2C_Binh_Dinh_province%2C_Vietnam.jpg"
+      category: beach
+      tags: ["絶景", "シュノーケル"]
+    - name: エオジオ
+      lat: 13.8861996
+      lng: 109.2908942
+      desc: 岩場の海沿いに遊歩道が続く景勝地。朝日の名所
+      category: spot
+      tags: ["絶景"]
+    - name: クイニョン・ビーチ
+      lat: 13.7586724
+      lng: 109.2208112
+      desc: 市街地に沿って続く砂浜。ホテルやレストランが並ぶ
+      category: beach
+      tags: ["ビーチ"]
+    - name: ゲンラン・ティエンサ（卵ビーチ）
+      lat: 13.7423125
+      lng: 109.2158125
+      desc: 市街地の南、丸い石が並ぶ小さな浜がある岬
+      category: spot
+      tags: ["絶景"]
+    - name: バイセップ
+      lat: 13.6931923
+      lng: 109.2229397
+      desc: 市街地の南にある小さな漁村と砂浜
+      category: beach
+      tags: ["ビーチ"]
+    - name: ツインタワー（タップドイ）
+      lat: 13.785957
+      lng: 109.2110267
+      desc: 市内にある12世紀のチャム遺跡
+      category: spot
+      tags: ["歴史"]
+    - name: "Haven Boutique Hotel Quy Nhon"
+      lat: 13.6858004
+      lng: 109.2312713
+      desc: "やす旅向け、漁村バイセップのビーチ沿いにある宿（クチコミ評価9.1）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D72125679"
+      image: "https://pix8.agoda.net/hotelImages/72125679/0/cdf97b53a82f406e8d3f8b5d333d6863.jpeg?s=1024x768"
+    - name: "Seagull Hotel"
+      lat: 13.7565997
+      lng: 109.2187585
+      desc: "ゆる旅向け、クイニョン・ビーチ沿いの星4つのホテル（クチコミ評価8.5）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D43382"
+      image: "https://pix8.agoda.net/hotelImages/43382/0/e8b162cf4b53136c5c80e93b87fe8da4.jpeg?ce=3&s=1024x768"
+    - name: "Anantara Quy Nhon Villas"
+      lat: 13.6805115
+      lng: 109.2326423
+      desc: "らぐ旅向け、プライベートプール付きヴィラの星5つのリゾート（クチコミ評価9.2）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5869073"
+      image: "https://pix8.agoda.net/hotelImages/5869073/-1/5d72491f3df02147edd03a1b78859bca.jpg?ca=7&ce=1&s=1024x768"
+
+article_products: |
+  quy-nhon-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "キーコー・ビーチへ渡るカヌーの乗り降りや、岩場の多いゲンラン・ティエンサで"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "キーコー・ビーチのカヌーやシュノーケル中の撮影に"
+        status: active

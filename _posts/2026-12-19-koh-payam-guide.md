@@ -51,8 +51,8 @@ excerpt: "ミャンマー国境に近いタイ・ラノーン県の小島パヤ�
 ## おすすめ旅程（やす旅向け／バンコク1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（バンコク泊）**
-- 17:00　成田発（ZIPAIR ZG51、約6時間40分）
-- 21:40　バンコク（スワンナプーム空港）着
+- 17:00　成田発（ZIPAIR、直行、約7時間15分）
+- 22:15　バンコク（スワンナプーム空港）着
 - 空港からエアポートレールリンクでマッカサン駅へ（約25分）
 - [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -78,7 +78,7 @@ excerpt: "ミャンマー国境に近いタイ・ラノーン県の小島パヤ�
 - 18:50　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）
 - 空港内で夕食や休憩をとりながら出発まで待機
-- 23:10　バンコク発（ZIPAIR ZG52、約6時間20分）
+- 23:45　バンコク発（ZIPAIR、直行、約5時間45分）
 
 **6日目（帰国日）**
 - 07:30　成田着

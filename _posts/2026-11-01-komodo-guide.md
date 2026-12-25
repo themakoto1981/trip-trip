@@ -2,7 +2,7 @@
 layout: post
 title: "コモド諸島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-01
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg/960px-Padar_Island%2C_Komodo_National_Park%2C_Indonesia%2C_20250822_0929_2659.jpg"
 categories: [インドネシア, 島]
 excerpt: "世界最大のトカゲ、コモドドラゴンが野生で暮らす世界遺産の島々。3色に見える入江を見下ろすパダール島の絶景と、珊瑚片でピンクに染まったビーチが魅力のコモド諸島の基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "世界最大のトカゲ、コモドドラゴンが野生で暮らす�
 
 ## 行き方
 
-成田からガルーダ・インドネシア航空でデンパサール（バリ）へ直行約7〜8時間。ラブアンバジョには直行便がなく、デンパサールから国内線で約1時間15分かかります。同日乗り継ぎは時間が足りないため**デンパサールで1泊**してから向かうのが基本です。関西発は直行便がないため、クアラルンプール乗継が基本です。下記の予算プランは東京発・関西発を切り替えて確認できます
+成田からガルーダ・インドネシア航空でデンパサール（バリ）へ直行約7時間25分。ラブアンバジョには直行便がなく、デンパサールから国内線で約1時間10〜15分かかります。日本からの便はデンパサールに夕方から夜に着くため、**デンパサールで1泊**してから向かうのが基本です。関西発はシンガポールなどでの乗り継ぎになります。下記の予算プランは東京発・関西発を切り替えて確認できます
 
 - **島内の移動**：ラブアンバジョの空港から町なかまで車で約10分。パダール島やピンクビーチなどコモド国立公園内のスポットへは、町の港から出るスピードボートツアーが唯一の移動手段です。
 
@@ -41,217 +41,229 @@ excerpt: "世界最大のトカゲ、コモドドラゴンが野生で暮らす�
 
 ラブアンバジョまでは乗り継ぎがあり移動だけで実質2日がかりになるため、現地をしっかり楽しむなら**4泊以上**がおすすめです。
 
-- **やす旅**：AirAsiaでクアラルンプール経由｜デンパサールで1泊して国内線でラブアンバジョへ｜移動費を抑えて島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：スクート（関西発はシンガポール航空）でバリへ｜デンパサールで1泊して国内線でラブアンバジョへ｜移動費を抑えて島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：ガルーダ航空でデンパサールへ直行｜1泊して翌朝の国内線でラブアンバジョへ｜乗継の疲れをためずに世界遺産の島へ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：ガルーダ航空でデンパサールへ直行｜空港直結ホテルで快適に1泊｜世界遺産の島を贅沢に満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（デンパサール泊）**
-- 23:50頃　羽田発（AirAsia X、クアラルンプール経由、約7時間）
-- 翌07:00頃　クアラルンプール着。乗継エリアで待機（スルーチェックインのため再入国審査は不要）
-- 12:00頃　クアラルンプール発（AirAsia、約3時間）
-- 15:00頃　デンパサール着
-- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)にチェックイン（空港から約11分のカプセルホステル）
+- 08:20　成田発（スクート、経由シンガポール、計11時間55分）
+- 19:15　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)に1泊（空港から約11分のカプセルホステル）
 
 **2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（Batik Air、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- 車で町なかへ、[Kokomodo Kostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009)にチェックイン（町なかの安宿）
+- 05:30　チェックアウトし、車で空港へ
+- 07:05　デンパサール発（インドネシア・エアアジア、直行、約1時間10分）
+- 08:15　ラブアンバジョ着。車で町なかの[Kokomodo Kostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009)へ（約10分）、荷物を預ける（町なかの安宿）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/60615009/0/b406597c9a184a7acf51174ed814c502.jpg?va=1&ce=3&s=1024x768" alt="Kokomodo Kostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ラブアンバジョの町を散策、夕方は港周辺でサンセットを鑑賞
+- 14:00　チェックイン
+- 17:30　港の周りを散歩して、夕日を眺める
 
 **3日目**
-- 05:30頃　港発（乗合スピードボートの日帰りツアー）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング
-- 17:00頃　港着、ホテルへ
+- 05:30　港から乗合スピードボートの1日ツアーに出発（出発時刻はツアー会社による）
+- 07:00　パダール島で展望台までトレッキング
+- 10:00　ピンクビーチでシュノーケリング
+- 13:00　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　港に戻る
 
-**4日目**
-- 終日　町なかでのんびり（グアバトゥチェルミン鍾乳洞、カンポンアイル水上集落など）、または近場のビーチで休憩
+**4日目（終日フリー）**
+- 09:00　バトゥチェルミン鍾乳洞を見学
+- 12:00　町なかの食堂で昼食
+- 15:00　港の近くのカフェでのんびり
 
-**5日目（帰国日）**
-- 16:00頃　ラブアンバジョ発（Batik Air、約1時間15分）
-- 17:15頃　デンパサール着。空港で乗継待機
+**5日目**
+- 10:00　チェックアウトし、車で空港へ（約10分）
+- 13:05　ラブアンバジョ発（インドネシア・エアアジア、直行、約1時間15分）
+- 14:20　デンパサール着。国際線の出発まで空港で過ごす
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間30分）
 
 **6日目（帰国日）**
-- 00:50　デンパサール発（AirAsia、約3時間）
-- 03:50頃　クアラルンプール着。空港で乗継待機（接続便の間隔が長く1泊になることがあります）
-- 13:00頃　クアラルンプール発（AirAsia X、約7時間）
-- 20:00頃　成田着
+- 08:00　成田着
 
-## おすすめ旅程（やす旅向け・関西発／クアラルンプール経由・デンパサール1泊・5泊6日の例）
+## おすすめ旅程（やす旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（デンパサール泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着
-- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)にチェックイン（空港から約11分のカプセルホステル）
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)に1泊（空港から約11分のカプセルホステル）
 
 **2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（Batik Air、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- 車で町なかへ、[Kokomodo Kostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009)にチェックイン（町なかの安宿）
+- 05:30　チェックアウトし、車で空港へ
+- 07:05　デンパサール発（インドネシア・エアアジア、直行、約1時間10分）
+- 08:15　ラブアンバジョ着。車で町なかの[Kokomodo Kostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009)へ（約10分）、荷物を預ける（町なかの安宿）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D60615009" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/60615009/0/b406597c9a184a7acf51174ed814c502.jpg?va=1&ce=3&s=1024x768" alt="Kokomodo Kostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ラブアンバジョの町を散策、夕方は港周辺でサンセットを鑑賞
+- 14:00　チェックイン
+- 17:30　港の周りを散歩して、夕日を眺める
 
 **3日目**
-- 05:30頃　港発（乗合スピードボートの日帰りツアー）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング
-- 17:00頃　港着、ホテルへ
+- 05:30　港から乗合スピードボートの1日ツアーに出発（出発時刻はツアー会社による）
+- 07:00　パダール島で展望台までトレッキング
+- 10:00　ピンクビーチでシュノーケリング
+- 13:00　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　港に戻る
 
-**4日目**
-- 終日　町なかでのんびり（グアバトゥチェルミン鍾乳洞、カンポンアイル水上集落など）、または近場のビーチで休憩
+**4日目（終日フリー）**
+- 09:00　バトゥチェルミン鍾乳洞を見学
+- 12:00　町なかの食堂で昼食
+- 15:00　港の近くのカフェでのんびり
 
 **5日目**
-- 16:00頃　ラブアンバジョ発（Batik Air、約1時間15分）
-- 17:15頃　デンパサール着。空港で乗継待機
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に仮眠のみ
+- 10:00　チェックアウトし、車で空港へ（約10分）
+- 13:05　ラブアンバジョ発（インドネシア・エアアジア、直行、約1時間15分）
+- 14:20　デンパサール着。国際線の出発まで空港で過ごす
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間20分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 07:50　関空着
 
-## おすすめ旅程（ゆる旅向け／デンパサール1泊・4泊6日の例）
+## おすすめ旅程（ゆる旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（デンパサール泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、所要7〜8時間）
-- 17:25　デンパサール着（現地時間、時差-1時間）
-- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)にチェックイン（空港から約5分の4つ星ホテル）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着
+- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)に1泊（空港から約5分の4つ星ホテル）
 
 **2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- 車で町なかへ、[Loccal Collection Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836)にチェックイン（町の中心部まで徒歩圏内のデザインホテル）
+- 06:00　チェックアウトし、車で空港へ
+- 07:55　デンパサール発（バティック・エア、直行、約1時間15分）
+- 09:10　ラブアンバジョ着。車で[Loccal Collection Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836)へ（約10分）、荷物を預ける（町の中心部まで徒歩圏内のデザインホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/22216836/0/73b430482336734bad8baacd08851344.jpeg?va=1&ce=2&s=1024x768" alt="Loccal Collection Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 夕方　港周辺を散策。日没前後には無数のオオコウモリが群れで飛び立つ姿が見られます
+- 14:00　チェックイン
+- 17:30　港の周りを散策。日没前後には、オオコウモリが群れで飛び立つ姿が見られる
 
 **3日目**
-- 05:30頃　港発（少人数の混載スピードボートツアー、昼食付き）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング
-- 17:00頃　港着
+- 05:30　港から少人数の混載スピードボートの1日ツアーに出発（出発時刻はツアー会社による）
+- 07:00　パダール島で展望台までトレッキング
+- 10:00　ピンクビーチでシュノーケリング
+- 13:00　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　港に戻る
 
 **4日目**
-- 07:00頃　港発（カナワ島・マンタポイントを回るシュノーケリングツアー）
-- 終日　透明度の高い海でシュノーケリング
-- 16:00頃　港着、ホテルでのんびり
+- 07:00　港からシュノーケリングツアーに出発（カナワ島・マンタポイント）
+- 16:00　港に戻り、ホテルでのんびり
 
-**5日目（帰国日）**
-- 16:00頃　ラブアンバジョ発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 17:15頃　デンパサール着。空港で乗継待機
+**5日目**
+- 11:00　チェックアウトし、車で空港へ（約10分）
+- 13:40　ラブアンバジョ発（バティック・エア、直行、約1時間10分）
+- 14:50　デンパサール着。車でジンバランへ（約20分）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 00:50　デンパサール発（ガルーダ・インドネシア航空、約7時間30分）
-- 08:20頃　成田着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／クアラルンプール経由・デンパサール1泊・5泊6日の例）
-
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。デンパサールからラブアンバジョへの国内線はガルーダのまま利用できます。
+## おすすめ旅程（ゆる旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（デンパサール泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着
-- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)にチェックイン（空港から約5分の4つ星ホテル）
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着
+- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)に1泊（空港から約5分の4つ星ホテル）
 
 **2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- 車で町なかへ、[Loccal Collection Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836)にチェックイン（町の中心部まで徒歩圏内のデザインホテル）
+- 06:00　チェックアウトし、車で空港へ
+- 07:55　デンパサール発（バティック・エア、直行、約1時間15分）
+- 09:10　ラブアンバジョ着。車で[Loccal Collection Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836)へ（約10分）、荷物を預ける（町の中心部まで徒歩圏内のデザインホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22216836" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/22216836/0/73b430482336734bad8baacd08851344.jpeg?va=1&ce=2&s=1024x768" alt="Loccal Collection Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 夕方　港周辺を散策。日没前後には無数のオオコウモリが群れで飛び立つ姿が見られます
+- 14:00　チェックイン
+- 17:30　港の周りを散策。日没前後には、オオコウモリが群れで飛び立つ姿が見られる
 
 **3日目**
-- 05:30頃　港発（少人数の混載スピードボートツアー、昼食付き）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング
-- 17:00頃　港着
+- 05:30　港から少人数の混載スピードボートの1日ツアーに出発（出発時刻はツアー会社による）
+- 07:00　パダール島で展望台までトレッキング
+- 10:00　ピンクビーチでシュノーケリング
+- 13:00　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　港に戻る
 
 **4日目**
-- 07:00頃　港発（カナワ島・マンタポイントを回るシュノーケリングツアー）
-- 終日　透明度の高い海でシュノーケリング
-- 16:00頃　港着、ホテルでのんびり
+- 07:00　港からシュノーケリングツアーに出発（カナワ島・マンタポイント）
+- 16:00　港に戻り、ホテルでのんびり
 
 **5日目**
-- 16:00頃　ラブアンバジョ発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 17:15頃　デンパサール着。空港で乗継待機
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に仮眠のみ
+- 11:00　チェックアウトし、車で空港へ（約10分）
+- 13:40　ラブアンバジョ発（バティック・エア、直行、約1時間10分）
+- 14:50　デンパサール着。車でジンバランへ（約20分）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 08:50　関空着
 
-## おすすめ旅程（らぐ旅向け／デンパサール1泊・4泊6日の例）
-
-**1日目（デンパサール泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、所要7〜8時間）
-- 17:25　デンパサール着（現地時間、時差-1時間）
-- 徒歩すぐ、[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)にチェックイン（空港直結の4つ星ホテル）
-
-**2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- リゾート送迎（空港から約7分）で[Katamaran Hotel & Resort Komodo](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811)へ（ワエチチュビーチの5つ星リゾート）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/59823811/0/d5ec343c2b4073acb9a66c1fcec2c972.jpeg?va=1&ce=2&s=1024x768" alt="Katamaran Hotel & Resort Komodo" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　プライベートビーチ・プールでのんびり
-
-**3日目**
-- 06:00頃　リゾート発（貸切スピードボート）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング（プライベートガイド・船上ランチ付き）
-- 17:00頃　リゾート着
-
-**4日目**
-- 終日　貸切ボートでカナワ島・マンタポイントへ、または静かなビーチを独り占めできる穴場の島を周遊
-- 夕方　リゾートのスパでトリートメント
-
-**5日目（帰国日）**
-- 16:00頃　リゾート発、空港へ（約7分）
-- 16:30頃　ラブアンバジョ発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 17:45頃　デンパサール着。空港で乗継待機
-
-**6日目（帰国日）**
-- 00:50　デンパサール発（ガルーダ・インドネシア航空、約7時間30分）
-- 08:20頃　成田着
-
-## おすすめ旅程（らぐ旅向け・関西発／クアラルンプール経由・デンパサール1泊・5泊6日の例）
-
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。デンパサールからラブアンバジョへの国内線はガルーダのまま利用できます。
+## おすすめ旅程（らぐ旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（デンパサール泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着
-- 徒歩すぐ、[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)にチェックイン（空港直結の4つ星ホテル）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着
+- 空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)に1泊
 
 **2日目（ラブアンバジョ泊）**
-- 07:00頃　デンパサール発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 08:15頃　ラブアンバジョ着
-- リゾート送迎（空港から約7分）で[Katamaran Hotel & Resort Komodo](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811)へ（ワエチチュビーチの5つ星リゾート）
+- 06:00　チェックアウトし、空港の出発ロビーへ
+- 07:55　デンパサール発（バティック・エア、直行、約1時間15分）
+- 09:10　ラブアンバジョ着。リゾートの送迎で[Katamaran Hotel & Resort Komodo](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811)へ（約7分）、チェックイン（ワエチチュビーチの5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/59823811/0/d5ec343c2b4073acb9a66c1fcec2c972.jpeg?va=1&ce=2&s=1024x768" alt="Katamaran Hotel & Resort Komodo" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　プライベートビーチ・プールでのんびり
+- 14:00　プライベートビーチとプールでのんびり
 
 **3日目**
-- 06:00頃　リゾート発（貸切スピードボート）
-- 終日　パダール島トレッキング、ピンクビーチでシュノーケリング、コモド島でドラゴントレッキング（プライベートガイド・船上ランチ付き）
-- 17:00頃　リゾート着
+- 06:00　リゾートから貸切スピードボートで出発（プライベートガイド・船上ランチ付き）
+- 07:30　パダール島で展望台までトレッキング
+- 10:30　ピンクビーチでシュノーケリング
+- 13:30　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　リゾートに戻る
 
 **4日目**
-- 終日　貸切ボートでカナワ島・マンタポイントへ、または静かなビーチを独り占めできる穴場の島を周遊
-- 夕方　リゾートのスパでトリートメント
+- 08:00　貸切ボートでカナワ島・マンタポイントへ
+- 14:00　リゾートに戻って昼食
+- 17:00　リゾートのスパでトリートメント
 
 **5日目**
-- 16:00頃　リゾート発、空港へ（約7分）
-- 16:30頃　ラブアンバジョ発（ガルーダ・インドネシア航空の国内線、約1時間15分）
-- 17:45頃　デンパサール着。空港で乗継待機
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に仮眠のみ
+- 11:00　チェックアウトし、リゾートの送迎で空港へ（約7分）
+- 13:40　ラブアンバジョ発（バティック・エア、直行、約1時間10分）
+- 14:50　デンパサール着。車でジンバランへ（約20分）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
+
+## おすすめ旅程（らぐ旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
+
+**1日目（デンパサール泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着
+- 空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)に1泊
+
+**2日目（ラブアンバジョ泊）**
+- 06:00　チェックアウトし、空港の出発ロビーへ
+- 07:55　デンパサール発（バティック・エア、直行、約1時間15分）
+- 09:10　ラブアンバジョ着。リゾートの送迎で[Katamaran Hotel & Resort Komodo](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811)へ（約7分）、チェックイン（ワエチチュビーチの5つ星リゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59823811" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/59823811/0/d5ec343c2b4073acb9a66c1fcec2c972.jpeg?va=1&ce=2&s=1024x768" alt="Katamaran Hotel & Resort Komodo" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　プライベートビーチとプールでのんびり
+
+**3日目**
+- 06:00　リゾートから貸切スピードボートで出発（プライベートガイド・船上ランチ付き）
+- 07:30　パダール島で展望台までトレッキング
+- 10:30　ピンクビーチでシュノーケリング
+- 13:30　コモド島でコモドドラゴンを見るトレッキング
+- 17:00　リゾートに戻る
+
+**4日目**
+- 08:00　貸切ボートでカナワ島・マンタポイントへ
+- 14:00　リゾートに戻って昼食
+- 17:00　リゾートのスパでトリートメント
+
+**5日目**
+- 11:00　チェックアウトし、リゾートの送迎で空港へ（約7分）
+- 13:40　ラブアンバジョ発（バティック・エア、直行、約1時間10分）
+- 14:50　デンパサール着。車でジンバランへ（約20分）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
+
+**6日目（帰国日）**
+- 08:50　関空着
 
 ## おすすめビーチ・スポット
 

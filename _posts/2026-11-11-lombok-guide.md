@@ -2,7 +2,7 @@
 layout: post
 title: "ロンボク島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-11
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Kuta_Beach%2C_Lombok%2C_Indonesia.jpg/960px-Kuta_Beach%2C_Lombok%2C_Indonesia.jpg"
 categories: [インドネシア, 島]
 excerpt: "バリ島の東隣、ロンボク島。南部のクタ・ロンボクを拠点に、タンジュン・アンやセロン・ブラナックの白砂ビーチ、珍しいピンク色の砂のタンシビーチまで回れる島の行き方と予算をまとめました。"
@@ -12,9 +12,9 @@ excerpt: "バリ島の東隣、ロンボク島。南部のクタ・ロンボク�
 
 ## 行き方
 
-日本からロンボク島への直行便はなく、**デンパサール（バリ島）経由**が基本です。成田からはJAL＝ガルーダ・インドネシア航空運航便でデンパサールへ直行（約7時間55分）。デンパサール空港は国際線・国内線ターミナルが同じ敷地内にあり、入国審査を終えたらそのまま国内線に乗り継いでロンボク国際空港（LOP）へ飛べます（約45分）。LOPはクタ・ロンボクから車で約25分と近く、**ギリ3島のようにバリ側で前泊する必要がありません**。関西発はデンパサール直行便が無いためクアラルンプール乗継が基本で、到着が深夜になるため空港直結のホテルで1泊してから翌朝の国内線に乗ります。
+日本からロンボク島への直行便はなく、**デンパサール（バリ島）経由**が基本です。成田からはガルーダ・インドネシア航空の直行便でデンパサールへ（約7時間25分）、関西からはシンガポールなどでの乗り継ぎになります。日本からの便はデンパサールに夕方から夜に着き、その日のロンボク行きの最終便（18:15発）には間に合わないため、**デンパサールで1泊して翌朝の国内線でロンボク国際空港（LOP）へ**飛びます（約40〜50分）。LOPからクタ・ロンボクまでは車で約30分です。
 
-- **国内線**：デンパサール⇔ロンボクはTransNusa・Wings Air・Super Air Jetなどが運航、便数が多く時刻は日によって異なります<br><a class="schedule-tag" href="https://12go.asia/en/flights/bali/lombok?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
+- **国内線**：デンパサール⇔ロンボクはトランスヌサ・ウイングス・エアなどが1日10便以上運航しています（デンパサール発は07:15〜18:15）<br><a class="schedule-tag" href="https://12go.asia/en/flights/bali/lombok?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
 - **島内の移動**：クタ・ロンボクを拠点に、ビーチ巡りは車チャーターかレンタルバイクが基本。配車アプリのGrabも使えます。
 
 {% include route-map.html %}
@@ -41,179 +41,225 @@ excerpt: "バリ島の東隣、ロンボク島。南部のクタ・ロンボク�
 ## 予算の目安
 デンパサールから国内線で当日中にロンボクへ入れるため、**3泊4日**から十分に楽しめます（やす旅はクアラルンプール乗継のため5泊6日が目安です）。
 
-- **やす旅**：LCCでクアラルンプール経由｜国内線でロンボクへ直接着｜移動費を抑えて島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：JAL＝ガルーダ運航でデンパサールへ直行｜国内線で当日中にロンボクへ｜前泊なしで島に着ける<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：JAL＝ガルーダ運航でデンパサールへ直行｜専用車とオーシャンビューリゾート｜南部ビーチを贅沢に満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：スクート（関西発はシンガポール航空）でバリへ｜バリで1泊して朝の国内線でロンボクへ｜移動費を抑えて島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：ガルーダ・インドネシア航空でデンパサールへ直行｜バリで1泊して翌朝の国内線でロンボクへ｜マンダリカのビーチリゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：ガルーダ・インドネシア航空でデンパサールへ直行｜専用車とオーシャンビューリゾート｜南部ビーチを贅沢に満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・クアラルンプール経由・5泊6日の例）
+## おすすめ旅程（やす旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
-**1日目（機内泊）**
-- 23:50　羽田発（AirAsia X D7523、クアラルンプール行き、約7時間20分）
+**1日目（デンパサール泊）**
+- 08:20　成田発（スクート、経由シンガポール、計11時間55分）
+- 19:15　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)に1泊（空港から約11分のカプセルホステル）
 
 **2日目（クタ・ロンボク泊）**
-- 06:10　クアラルンプール着。乗継エリアで待機
-- 10:50　クアラルンプール発（AirAsia AK371、約3時間5分）
-- 13:55　デンパサール着。入国審査と荷物受取を終えたら国内線ターミナルへ
-- 15:30頃　デンパサール発（ロンボクへの国内線、約45分）
-- 16:15頃　ロンボク国際空港着。車でクタ・ロンボクへ（約25分）
-- 16:45頃　[Mad Monkey Kuta Lombok](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600)にチェックイン
+- 06:30　チェックアウトし、国内線のターミナルへ
+- 08:05　デンパサール発（ウイングス・エア、直行、約50分）
+- 08:55　ロンボク国際空港着。車で[Mad Monkey Kuta Lombok](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600)へ（約32分）、荷物を預ける（クタ・ロンボクの町なかのホステル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/28187600/0/5c505ab9d36d15228cbd2e77f7c35860.png?ce=3&s=1024x768" alt="Mad Monkey Kuta Lombok" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　チェックイン
+- 16:00　車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　レンタルバイクかGrabでタンジュン・アン（車で約10分）とセロン・ブラナックビーチ（車で約45分）を回る
+- 09:00　レンタルバイクかGrabでセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　宿へ戻ってのんびり
 
 **4日目（終日フリー）**
-- 終日　乗合ツアーでタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
+- 07:30　乗合ツアーで島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　宿へ戻る
 
-**5日目（帰国日／クアラルンプール泊）**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- 14:30頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:15頃　デンパサール着
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に1泊
+**5日目**
+- 09:30　チェックアウト
+- 10:00　車でロンボク国際空港へ（約32分）
+- 11:30　ロンボク発（トランスヌサ、直行、約40分）
+- 12:10　デンパサール着。国際線の出発まで空港で過ごす
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間30分）
 
 **6日目（帰国日）**
-- 14:10　クアラルンプール発（AirAsia X D7522、約6時間50分）
-- 22:00　羽田着
+- 08:00　成田着
 
-## おすすめ旅程（やす旅向け・関西発／LCC利用・クアラルンプール経由・4泊5日の例）
+## おすすめ旅程（やす旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
-関空発はクアラルンプールまで日中便で早く着きますが、デンパサール到着が22:30頃と遅く、ロンボクへの国内線はこの時間は運航していません。空港直結のホテルで1泊してから翌朝の国内線に乗るため、結果的に羽田発と同じ日数になります。
-
-**1日目（デンパサール空港泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)にチェックイン
+**1日目（デンパサール泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[Fora Capsule Hostel Tuban Kuta Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D46417057)に1泊（空港から約11分のカプセルホステル）
 
 **2日目（クタ・ロンボク泊）**
-- 10:30頃　デンパサール発（ロンボクへの国内線、約45分）
-- 11:15頃　ロンボク国際空港着。車でクタ・ロンボクへ（約25分）
-- 11:45頃　[Mad Monkey Kuta Lombok](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/28187600/0/5c505ab9d36d15228cbd2e77f7c35860.png?va=1&ce=3&s=1024x768" alt="Mad Monkey Kuta Lombok" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　タンジュン・アン（車で約10分）でのんびり過ごす
+- 06:30　チェックアウトし、国内線のターミナルへ
+- 08:05　デンパサール発（ウイングス・エア、直行、約50分）
+- 08:55　ロンボク国際空港着。車で[Mad Monkey Kuta Lombok](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600)へ（約32分）、荷物を預ける（クタ・ロンボクの町なかのホステル）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D28187600" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/28187600/0/5c505ab9d36d15228cbd2e77f7c35860.png?ce=3&s=1024x768" alt="Mad Monkey Kuta Lombok" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　チェックイン
+- 16:00　車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　乗合ツアーでタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
+- 09:00　レンタルバイクかGrabでセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　宿へ戻ってのんびり
 
-**4日目（帰国日／クアラルンプール泊）**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- 15:00頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:45頃　デンパサール着
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に1泊
+**4日目（終日フリー）**
+- 07:30　乗合ツアーで島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　宿へ戻る
 
-**5日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+**5日目**
+- 09:30　チェックアウト
+- 10:00　車でロンボク国際空港へ（約32分）
+- 11:30　ロンボク発（トランスヌサ、直行、約40分）
+- 12:10　デンパサール着。国際線の出発まで空港で過ごす
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間20分）
 
-## おすすめ旅程（ゆる旅向け／直行便・3泊4日の例）
+**6日目（帰国日）**
+- 07:50　関空着
 
-**1日目（クタ・ロンボク泊）**
-- 11:00　成田発（JAL＝ガルーダ・インドネシア航空運航／GA881、約7時間55分）
-- 17:55　デンパサール着。入国審査と荷物受取を終えたら国内線ターミナルへ
-- 19:45頃　デンパサール発（ロンボクへの国内線、約45分）
-- 20:30頃　ロンボク国際空港着。車でクタ・ロンボクへ（約25分）
-- 21:00頃　[Novotel Lombok Resort and Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372)にチェックイン
+## おすすめ旅程（ゆる旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
+
+**1日目（デンパサール泊）**
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)に1泊（空港から約5分の4つ星ホテル）
+
+**2日目（クタ・ロンボク泊）**
+- 08:00　チェックアウトし、国内線のターミナルへ
+- 09:55　デンパサール発（トランスヌサ、直行、約45分）
+- 10:40　ロンボク国際空港着。車で[Novotel Lombok Resort and Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372)へ（約34分）、荷物を預ける（マンダリカのビーチ沿いのリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/934427055.jpg?k=9356f0b5ffa3d70e2fb1abbfdf1e9f72f970c52a93ee6e5ac89a8c45adc5d190&o=" alt="Novotel Lombok Resort and Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**2日目（終日フリー）**
-- 終日　Grabか送迎でタンジュン・アン（車で約10分）とセロン・ブラナックビーチ（車で約45分）を回る
+- 14:00　チェックイン
+- 16:00　車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　送迎付きツアーでタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
+- 09:00　車でセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　リゾートへ戻ってプールでのんびり
 
-**4日目（帰国日）**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- 15:00頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:45頃　デンパサール着。身軽に過ごしながら深夜便に備える
-- 00:30　デンパサール発（JAL＝ガルーダ・インドネシア航空運航／GA880、約7時間10分）
-- 08:40　成田着
+**4日目（終日フリー）**
+- 07:30　車をチャーターで島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　リゾートへ戻る
 
-## おすすめ旅程（ゆる旅向け・関西発／クアラルンプール経由・4泊5日の例）
+**5日目**
+- 12:00　チェックアウト（荷物を預けて、ビーチでのんびり）
+- 15:30　車でロンボク国際空港へ（約34分）
+- 17:05　ロンボク発（トランスヌサ、直行、約40分）
+- 17:45　デンパサール着
+- 18:30　車でジンバランへ（約20分）、浜辺でシーフードディナー
+- 21:30　車で空港へ（約20分）
 
-JAL＝ガルーダ運航便に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。デンパサール到着が深夜になるため、空港直結のホテルで1泊してから翌朝の国内線に乗ります。
+**6日目（帰国日）**
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-**1日目（デンパサール空港泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)にチェックイン
+## おすすめ旅程（ゆる旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
+
+**1日目（デンパサール泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 車で空港周辺へ、[HARRIS Hotel Kuta Tuban Bali](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48690)に1泊（空港から約5分の4つ星ホテル）
 
 **2日目（クタ・ロンボク泊）**
-- 10:30頃　デンパサール発（ロンボクへの国内線、約45分）
-- 11:15頃　ロンボク国際空港着。車でクタ・ロンボクへ（約25分）
-- 11:45頃　[Novotel Lombok Resort and Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372)にチェックイン
+- 08:00　チェックアウトし、国内線のターミナルへ
+- 09:55　デンパサール発（トランスヌサ、直行、約45分）
+- 10:40　ロンボク国際空港着。車で[Novotel Lombok Resort and Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372)へ（約34分）、荷物を預ける（マンダリカのビーチ沿いのリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10372" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/934427055.jpg?k=9356f0b5ffa3d70e2fb1abbfdf1e9f72f970c52a93ee6e5ac89a8c45adc5d190&o=" alt="Novotel Lombok Resort and Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　タンジュン・アン（車で約10分）でのんびり過ごす
+- 14:00　チェックイン
+- 16:00　車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　送迎付きツアーでタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
+- 09:00　車でセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　リゾートへ戻ってプールでのんびり
 
-**4日目（帰国日／クアラルンプール泊）**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- 15:00頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:45頃　デンパサール着
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に1泊
+**4日目（終日フリー）**
+- 07:30　車をチャーターで島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　リゾートへ戻る
 
-**5日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+**5日目**
+- 12:00　チェックアウト（荷物を預けて、ビーチでのんびり）
+- 15:30　車でロンボク国際空港へ（約34分）
+- 17:05　ロンボク発（トランスヌサ、直行、約40分）
+- 17:45　デンパサール着
+- 18:30　空港で夕食
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
-## おすすめ旅程（らぐ旅向け／直行便・3泊4日の例）
+**6日目（帰国日）**
+- 08:50　関空着
 
-**1日目（クタ・ロンボク泊）**
-- 11:00　成田発（JAL＝ガルーダ・インドネシア航空運航／GA881、約7時間55分）
-- 17:55　デンパサール着。入国審査と荷物受取を終えたら国内線ターミナルへ
-- 19:45頃　デンパサール発（ロンボクへの国内線、約45分）
-- 20:30頃　ロンボク国際空港着。専用車でクタ・ロンボクへ（約25分）
-- 21:00頃　[Pullman Lombok Merujani Mandalika Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/914990933.jpg?k=33ced10acbd11f578a0976e8cd5274aeda3242374cd128f937c218fb2b4fd9c8&o=" alt="Pullman Lombok Merujani Mandalika Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+## おすすめ旅程（らぐ旅向け／デンパサール1泊・5泊6日（うち機内1泊）の例）
 
-**2日目（終日フリー）**
-- 終日　専用車でタンジュン・アンとセロン・ブラナックビーチを巡る
-
-**3日目（終日フリー）**
-- 終日　専用車でタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
-
-**4日目（帰国日）**
-- 午前　リゾートでのんびり朝食、チェックアウト
-- 15:00頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:45頃　デンパサール着。身軽に過ごしながら深夜便に備える
-- 00:30　デンパサール発（JAL＝ガルーダ・インドネシア航空運航／GA880、約7時間10分）
-- 08:40　成田着
-
-## おすすめ旅程（らぐ旅向け・関西発／クアラルンプール経由・4泊5日の例）
-
-JAL＝ガルーダ運航便に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。デンパサール到着が深夜になるため、空港直結のホテルで1泊してから翌朝の国内線に乗ります。
-
-**1日目（デンパサール空港泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)にチェックイン
+**1日目（デンパサール泊）**
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)に1泊
 
 **2日目（クタ・ロンボク泊）**
-- 10:30頃　デンパサール発（ロンボクへの国内線、約45分）
-- 11:15頃　ロンボク国際空港着。専用車でクタ・ロンボクへ（約25分）
-- 11:45頃　[Pullman Lombok Merujani Mandalika Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827)にチェックイン
+- 08:00　チェックアウトし、国内線のターミナルへ
+- 09:55　デンパサール発（トランスヌサ、直行、約45分）
+- 10:40　ロンボク国際空港着。専用車で[Pullman Lombok Merujani Mandalika Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827)へ（約34分）、荷物を預ける（マンダリカのビーチ沿いの5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/914990933.jpg?k=33ced10acbd11f578a0976e8cd5274aeda3242374cd128f937c218fb2b4fd9c8&o=" alt="Pullman Lombok Merujani Mandalika Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　専用車でタンジュン・アンへ
+- 14:00　チェックイン
+- 16:00　専用車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
 
 **3日目（終日フリー）**
-- 終日　専用車でタンシビーチ（ピンクビーチ）へ日帰り（片道1.5〜2時間）
+- 09:00　専用車でセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　リゾートへ戻ってプールでのんびり
 
-**4日目（帰国日／クアラルンプール泊）**
-- 午前　リゾートでのんびり朝食、チェックアウト
-- 15:00頃　ロンボク国際空港発（デンパサールへの国内線、約45分）
-- 15:45頃　デンパサール着
-- 19:45　デンパサール発（AirAsia AK379、約3時間5分）
-- 22:50　クアラルンプール着。空港周辺の[Tune Hotel KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)に1泊
+**4日目（終日フリー）**
+- 07:30　専用車で島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　リゾートへ戻る
 
-**5日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+**5日目**
+- 12:00　チェックアウト（荷物を預けて、ビーチでのんびり）
+- 15:30　専用車でロンボク国際空港へ（約34分）
+- 17:05　ロンボク発（トランスヌサ、直行、約40分）
+- 17:45　デンパサール着
+- 18:30　車でジンバランへ（約20分）、浜辺でシーフードディナー
+- 21:30　車で空港へ（約20分）
+
+**6日目（帰国日）**
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
+
+## おすすめ旅程（らぐ旅向け・関西発／デンパサール1泊・5泊6日（うち機内1泊）の例）
+
+**1日目（デンパサール泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 空港直結の[Novotel Bali Ngurah Rai Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120757)に1泊
+
+**2日目（クタ・ロンボク泊）**
+- 08:00　チェックアウトし、国内線のターミナルへ
+- 09:55　デンパサール発（トランスヌサ、直行、約45分）
+- 10:40　ロンボク国際空港着。専用車で[Pullman Lombok Merujani Mandalika Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827)へ（約34分）、荷物を預ける（マンダリカのビーチ沿いの5つ星リゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D29494827" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/914990933.jpg?k=33ced10acbd11f578a0976e8cd5274aeda3242374cd128f937c218fb2b4fd9c8&o=" alt="Pullman Lombok Merujani Mandalika Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　チェックイン
+- 16:00　専用車でタンジュン・アンへ（約13分）、夕方のビーチでのんびり
+
+**3日目（終日フリー）**
+- 09:00　専用車でセロン・ブラナックビーチへ（約35分）、遠浅の海でサーフィンレッスンか海水浴
+- 13:00　ビーチ沿いのカフェで昼食
+- 16:00　リゾートへ戻ってプールでのんびり
+
+**4日目（終日フリー）**
+- 07:30　専用車で島の南東のタンシビーチ（ピンクビーチ）へ（約1時間20分）
+- 10:00　ピンク色の砂浜でシュノーケリング
+- 16:00　リゾートへ戻る
+
+**5日目**
+- 12:00　チェックアウト（荷物を預けて、ビーチでのんびり）
+- 15:30　専用車でロンボク国際空港へ（約34分）
+- 17:05　ロンボク発（トランスヌサ、直行、約40分）
+- 17:45　デンパサール着
+- 18:30　空港で夕食
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
+
+**6日目（帰国日）**
+- 08:50　関空着
 
 ## おすすめビーチ・スポット
 

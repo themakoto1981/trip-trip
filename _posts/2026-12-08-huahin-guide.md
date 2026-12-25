@@ -121,16 +121,16 @@ excerpt: "バンコクから車で約3時間。タイ王室の避暑地として
 **4日目**
 - 昼過ぎまで　ビーチ・プールでのんびり
 - 15:30　チェックアウト、専用車または空港送迎サービスでスワンナプーム空港へ（所要約3時間〜3時間30分）
-- 21:35　バンコク発（ANA NH850、約6時間25分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **5日目（帰国日）**
-- 06:00　羽田着
+- 06:05　羽田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（ホアヒン泊）**
-- 11:45　関空発（タイ国際航空TG623、約5時間50分）
-- 15:35　バンコク（スワンナプーム空港）着
+- 11:00　関空発（タイ国際航空、直行、約6時間30分）
+- 15:30　バンコク（スワンナプーム空港）着
 - Grabで空港発の直行ミニバン乗り場へ、ミニバンでホアヒンへ（所要約3時間〜3時間30分）
 - 19:00頃　ホアヒン着。Grabで宿泊エリアへ移動
 - 19:30頃　[Hilton Hua Hin Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10770)にチェックイン（ビーチフロントのラグーンプールが人気の5つ星リゾート）
@@ -168,16 +168,16 @@ excerpt: "バンコクから車で約3時間。タイ王室の避暑地として
 **4日目**
 - 昼過ぎまで　リゾートのビーチ・プールでのんびり
 - 15:30　チェックアウト、空港送迎サービスの専用車でスワンナプーム空港へ（所要約3時間）
-- 21:35　バンコク発（ANA NH850、約6時間25分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **5日目（帰国日）**
-- 06:00　羽田着
+- 06:05　羽田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（ホアヒン泊）**
-- 11:45　関空発（タイ国際航空TG623、約5時間50分）
-- 15:35　バンコク（スワンナプーム空港）着
+- 11:00　関空発（タイ国際航空、直行、約6時間30分）
+- 15:30　バンコク（スワンナプーム空港）着
 - 空港送迎サービスの専用車でホアヒンへ（乗り換えなしでホテルまで直接、所要約3時間）
 - 18:30頃　ホアヒン着。[InterContinental Hua Hin Resort By IHG](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D165399)にチェックイン（ビーチフロントの5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D165399" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/165399/0/0cce1549ab96ffc14b38365fe6606083.jpeg?s=1024x768" alt="InterContinental Hua Hin Resort By IHG" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>

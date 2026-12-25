@@ -147,16 +147,16 @@ excerpt: "ミャンマー国境に近いタイ・ラノーン県の小島パヤ�
 - 17:30　ラノーン空港発（タイ・エアアジア、約1時間20分）
 - 18:50　ドンムアン空港着
 - タクシーでスワンナプーム空港へ移動（約40〜60分）
-- 21:35　バンコク発（ANA NH850、約6時間25分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
-- 06:00　羽田着
+- 06:05　羽田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（バンコク泊）**
-- 11:45　関空発（タイ国際航空TG623、約5時間50分）
-- 15:35　バンコク（スワンナプーム空港）着
+- 11:00　関空発（タイ国際航空、直行、約6時間30分）
+- 15:30　バンコク（スワンナプーム空港）着
 - 空港からエアポートレールリンクでマッカサン駅へ（約25分）
 - [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -215,16 +215,16 @@ excerpt: "ミャンマー国境に近いタイ・ラノーン県の小島パヤ�
 - 17:30　ラノーン空港発（タイ・エアアジア、約1時間20分）
 - 18:50　ドンムアン空港着
 - 専用車でスワンナプーム空港へ移動（約40〜60分）
-- 21:35　バンコク発（ANA NH850、約6時間25分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
-- 06:00　羽田着
+- 06:05　羽田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（バンコク泊）**
-- 11:45　関空発（タイ国際航空TG623、約5時間50分）
-- 15:35　バンコク（スワンナプーム空港）着
+- 11:00　関空発（タイ国際航空、直行、約6時間30分）
+- 15:30　バンコク（スワンナプーム空港）着
 - 専用車でマッカサン駅周辺のホテルへ（約30〜60分）
 - [FXホテル メトロリンク マッカサン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541)にチェックイン（マッカサン駅直結、空港アクセス良好）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294541" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294541/0/3f124d45c9f8c84d9cb8dbf8b566c80f.jpeg?ce=2&s=1024x768" alt="FXホテル メトロリンク マッカサン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>

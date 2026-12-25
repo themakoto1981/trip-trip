@@ -2,7 +2,7 @@
 layout: post
 title: "シキホール島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-26
-last_verified: 2026-11-26
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Paliton_Beach%2C_Siquijor%2C_Philippines.JPG/960px-Paliton_Beach%2C_Siquijor%2C_Philippines.JPG"
 categories: [フィリピン, 島]
 excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂のビーチと滝つぼのブランコ、夕日の名所パリトンビーチまで、セブから高速船で渡る小さな島の行き方と予算をまとめました。"
@@ -12,10 +12,10 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 
 ## 行き方
 
-日本からの直行便はなく、**セブ経由で高速船**に乗ります。成田・関西からセブへ直行便で約4時間半〜5時間40分、そのあとセブ市内のピア1港からOceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。セブ到着が午後になるため、**セブで1泊してから島へ渡す**のが現実的です。
+日本からの直行便はなく、**セブ経由で高速船**に乗ります。成田・関西からセブへ直行便で約4時間半〜5時間40分、そのあとセブ市内のピア1港からOceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間）。セブ到着が午後から夜になるため、**セブで1泊してから島へ渡る**のが現実的です。
 
-- **フェリー**：セブ発は朝と昼過ぎの2便、シキホール発も朝と午後の2便（日によって異なります）<br><a class="schedule-tag" href="https://12go.asia/en/travel/cebu/siquijor/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
-- **島内の移動**：ラレナ港から主要リゾートのあるサンファン地区まで車で約45分。島内はトライシクルのチャーターかホテル手配のバン・専用車が基本です。配車アプリGrabは玄関口のセブ市内で使います。
+- **フェリー**：セブのピア1からOceanJetの高速船が1日2往復（セブ発05:10・13:00、シキホール発08:20・14:30、ボホール島のタグビラン経由で約5時間）。島ではシキホール港に着きます<br><a class="schedule-tag" href="https://12go.asia/en/travel/cebu/siquijor/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
+- **島内の移動**：シキホール港から主要リゾートのあるサンファン地区まで車で約15〜30分。島内はトライシクルのチャーターかホテル手配のバン・専用車が基本です。配車アプリGrabは玄関口のセブ市内で使います。
 
 {% include route-map.html %}
 
@@ -41,231 +41,231 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 ## 予算の目安
 セブで前泊・後泊を挟み、島では丸2日使える**5泊6日**がおすすめです。
 
-- **やす旅**：LCCでセブ経由｜朝5:10発の高速船で午前中に島へ・ホステル泊｜移動費を抑えて島に丸2日<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：LCCでセブ経由｜朝05:10発の高速船で午前中に島へ・ホステル泊｜移動費を抑えて島に丸2日<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：直行便でセブ経由｜前泊は空港近くのビーチリゾート・午後の高速船で島へ｜疲れをためずに島へ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：直行便でセブ経由｜前後泊も島も高級リゾート・専用車で島を一周｜移動の手間なく優雅に<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／セブ経由・LCC・朝便フェリー・5泊6日の例）
+## おすすめ旅程（やす旅向け／セブ経由・LCC・朝便フェリー・5泊6日（うち機内1泊）の例）
 
 **1日目（セブ泊）**
-- 08:55　成田発（セブパシフィック航空 5J5063、約5時間40分）
-- 13:35　セブ着。[Grab](/grab/)でホテルへ移動し、[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)にチェックイン（空港から1km）
-- 午後　近くのビーチでのんびり、早めに就寝
+- 08:55　成田発（セブパシフィック航空、直行、約5時間35分）
+- 13:30　セブ着。[Grab](/grab/)で[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)へ（約6分）、チェックイン（空港から1km）
+- 15:00　近くのショッピングモールで夕食の買い出し。翌朝が早いので早めに寝る
 
 **2日目（シキホール泊）**
-- 03:45頃　[Grab](/grab/)でセブ市内のピア1港へ（約40分）
-- 05:10　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 10:00頃　ラレナ港着。トライシクルかバンでサンファン地区へ移動（約45分）
-- 11:00頃　[Apo Diver Beach Accommodation](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4914567)に荷物を預け、近くのビーチで過ごす
-- 14:00頃　チェックイン
+- 04:00　[Grab](/grab/)でセブ市内のピア1へ（約15分）
+- 05:10　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 10:30　シキホール港着。トライシクルで[Apo Diver Beach Accommodation](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4914567)へ（車で約16分）。荷物を預けて、近くのビーチで過ごす（サンファン地区の小さな宿）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 08:00　トライシクルをチャーターして島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　パリトンビーチでサンセット
+- 08:00　トライシクルをチャーターして島の南東のカンブガハイ滝へ（車で約39分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　宿へ戻る（車で約2分）
 
 **4日目（終日フリー）**
-- 09:00　トライシクルをチャーターして東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　ホテルのビーチでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　トライシクルをチャーターして島の東側のサラグドゥーンビーチへ（車で約32分）。崖からの飛び込みスポット
+- 13:00　宿へ戻って昼食
+- 15:00　宿の近くのビーチでのんびり
 
 **5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、ラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食後　[Grab](/grab/)で[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)へ移動し、チェックイン（空港から1km）
+- 09:00　宿の近くのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　トライシクルでシキホール港へ（車で約16分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。セブ市内で夕食
+- 22:30　[Grab](/grab/)で空港へ（約26分）
 
 **6日目（帰国日）**
-- 12:30頃　[Grab](/grab/)で空港へ移動（出発2〜3時間前を目安に）
-- 15:25　セブ発（セブパシフィック航空 5J5064、約4時間45分）
-- 21:10　成田着
+- 02:05　セブ発（セブパシフィック航空、直行、約4時間50分）
+- 07:55　成田着
 
 ## おすすめ旅程（やす旅向け・関西発／セブ経由・LCC・朝便フェリー・5泊6日（うち機内1泊）の例）
 
 **1日目（セブ泊）**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着。[Grab](/grab/)でホテルへ移動し、[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)にチェックイン（空港から1km）
-- 午後　近くのビーチでのんびり、早めに就寝
+- 09:15　関空発（セブパシフィック航空、直行、約4時間55分）
+- 13:10　セブ着。[Grab](/grab/)で[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)へ（約6分）、チェックイン（空港から1km）
+- 15:00　近くのショッピングモールで夕食の買い出し。翌朝が早いので早めに寝る
 
 **2日目（シキホール泊）**
-- 03:45頃　[Grab](/grab/)でセブ市内のピア1港へ（約40分）
-- 05:10　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 10:00頃　ラレナ港着。トライシクルかバンでサンファン地区へ移動（約45分）
-- 11:00頃　[Apo Diver Beach Accommodation](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4914567)に荷物を預け、近くのビーチで過ごす
-- 14:00頃　チェックイン
+- 04:00　[Grab](/grab/)でセブ市内のピア1へ（約15分）
+- 05:10　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 10:30　シキホール港着。トライシクルで[Apo Diver Beach Accommodation](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4914567)へ（車で約16分）。荷物を預けて、近くのビーチで過ごす（サンファン地区の小さな宿）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 08:00　トライシクルをチャーターして島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　パリトンビーチでサンセット
+- 08:00　トライシクルをチャーターして島の南東のカンブガハイ滝へ（車で約39分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　宿へ戻る（車で約2分）
 
 **4日目（終日フリー）**
-- 09:00　トライシクルをチャーターして東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　ホテルのビーチでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　トライシクルをチャーターして島の東側のサラグドゥーンビーチへ（車で約32分）。崖からの飛び込みスポット
+- 13:00　宿へ戻って昼食
+- 15:00　宿の近くのビーチでのんびり
 
 **5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、ラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食　セブ市内で食事をして過ごす
-- 22:00頃　[Grab](/grab/)で空港へ移動（出発2〜3時間前を目安に）
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
+- 09:00　宿の近くのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　トライシクルでシキホール港へ（車で約16分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。セブ市内で夕食
+- 23:30　[Grab](/grab/)で空港へ（約26分）
 
 **6日目（帰国日）**
+- 03:00　セブ発（セブパシフィック航空、直行、約4時間15分）
 - 08:15　関空着
 
 ## おすすめ旅程（ゆる旅向け／セブ経由・直行便・午後便フェリー・5泊6日の例）
 
 **1日目（セブ泊）**
-- 15:20　成田発（フィリピン航空 PR433、約5時間15分）
-- 19:35　セブ着。[Grab](/grab/)でホテルへ移動し、[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン（マクタン島のビーチフロントリゾート）
+- 14:45　成田発（フィリピン航空、直行、約5時間40分）
+- 19:25　セブ着。[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、チェックイン（マクタン島のビーチフロントリゾート）
 
 **2日目（シキホール泊）**
-- 午前　ホテルのビーチでのんびり
-- 11:00頃　チェックアウト
-- 11:30頃　[Grab](/grab/)でセブ市内のピア1港へ（約45分）
-- 13:00　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 17:30頃　ラレナ港着。トライシクルかバンでサンファン地区へ移動（約45分）
-- 18:30頃　[Salamangka Beach and Dive Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62077463)にチェックイン（サンファン地区のビーチサイドリゾート、ダイビングも充実）
+- 09:00　ホテルのビーチでのんびり
+- 11:00　チェックアウト
+- 11:30　[Grab](/grab/)でセブ市内のピア1へ（約30分）
+- 13:00　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 18:20　シキホール港着。ホテル手配のバンで[Salamangka Beach and Dive Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62077463)へ（車で約27分）、チェックイン（サンファン地区のビーチサイドリゾート、ダイビングも充実）
 
 **3日目（終日フリー）**
-- 08:00　ホテル手配のバン（ドライバー付き）で島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　パリトンビーチでサンセット
+- 08:00　ホテル手配のバン（ドライバー付き）で島の南東のカンブガハイ滝へ（車で約28分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　ホテルへ戻る（車で約19分）
 
 **4日目（終日フリー）**
-- 09:00　ホテル手配のバンで東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　ホテルのビーチでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　ホテル手配のバン（ドライバー付き）で島の東側のサラグドゥーンビーチへ（車で約21分）。崖からの飛び込みスポット
+- 13:00　ホテルへ戻って昼食
+- 15:00　ホテルのビーチでのんびり
 
 **5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、ラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食後　[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ移動し、チェックイン
+- 09:00　ホテルのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　ホテル手配のバンでシキホール港へ（車で約27分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約29分）、1泊
 
 **6日目（帰国日）**
-- 06:00頃　ホテル発、空港へ
-- 08:05　セブ発（フィリピン航空 PR434、約4時間30分）
+- 05:30　[Grab](/grab/)で空港へ（約18分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
 - 13:35　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／セブ経由・直行便・午後便フェリー・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（ゆる旅向け・関西発／セブ経由・直行便・午後便フェリー・5泊6日の例）
 
 **1日目（セブ泊）**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着。[Grab](/grab/)でホテルへ移動し、[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン（マクタン島のビーチフロントリゾート）
+- 14:35　関空発（フィリピン航空、直行、約5時間）
+- 18:35　セブ着。[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、チェックイン（マクタン島のビーチフロントリゾート）
 
 **2日目（シキホール泊）**
-- 午前　ホテルのビーチでのんびり
-- 11:00頃　チェックアウト
-- 11:30頃　[Grab](/grab/)でセブ市内のピア1港へ（約45分）
-- 13:00　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 17:30頃　ラレナ港着。トライシクルかバンでサンファン地区へ移動（約45分）
-- 18:30頃　[Salamangka Beach and Dive Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62077463)にチェックイン（サンファン地区のビーチサイドリゾート、ダイビングも充実）
+- 09:00　ホテルのビーチでのんびり
+- 11:00　チェックアウト
+- 11:30　[Grab](/grab/)でセブ市内のピア1へ（約30分）
+- 13:00　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 18:20　シキホール港着。ホテル手配のバンで[Salamangka Beach and Dive Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62077463)へ（車で約27分）、チェックイン（サンファン地区のビーチサイドリゾート、ダイビングも充実）
 
 **3日目（終日フリー）**
-- 08:00　ホテル手配のバン（ドライバー付き）で島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　パリトンビーチでサンセット
+- 08:00　ホテル手配のバン（ドライバー付き）で島の南東のカンブガハイ滝へ（車で約28分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　ホテルへ戻る（車で約19分）
 
 **4日目（終日フリー）**
-- 09:00　ホテル手配のバンで東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　ホテルのビーチでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　ホテル手配のバン（ドライバー付き）で島の東側のサラグドゥーンビーチへ（車で約21分）。崖からの飛び込みスポット
+- 13:00　ホテルへ戻って昼食
+- 15:00　ホテルのビーチでのんびり
 
 **5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、ラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食　セブ市内で食事をして過ごす
-- 22:00頃　[Grab](/grab/)で空港へ移動（出発2〜3時間前を目安に）
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
+- 09:00　ホテルのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　ホテル手配のバンでシキホール港へ（車で約27分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約29分）、1泊
 
 **6日目（帰国日）**
-- 08:15　関空着
+- 05:30　[Grab](/grab/)で空港へ（約18分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
 
 ## おすすめ旅程（らぐ旅向け／セブ経由・直行便・リゾート連泊・5泊6日の例）
 
 **1日目（セブ泊）**
-- 15:20　成田発（フィリピン航空 PR433、約5時間15分）
-- 19:35　セブ着。[Grab](/grab/)でホテルへ移動し、[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)にチェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+- 14:45　成田発（フィリピン航空、直行、約5時間40分）
+- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
 
 **2日目（シキホール泊）**
-- 午前　ホテル目の前の魚保護区でシュノーケリング
-- 11:00頃　チェックアウト
-- 11:30頃　[Grab](/grab/)でセブ市内のピア1港へ（約45分）
-- 13:00　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 17:30頃　ラレナ港着。ホテル手配の専用車でサンファン地区へ移動（約45分）
-- 18:30頃　[Coco Grove Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503130)にチェックイン（白砂のビーチに面した静かな高級リゾート）
+- 09:00　ホテル目の前の魚保護区でシュノーケリング
+- 11:00　チェックアウト
+- 11:30　[Grab](/grab/)でセブ市内のピア1へ（約30分）
+- 13:00　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 18:20　シキホール港着。ホテル手配の専用車で[Coco Grove Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503130)へ（車で約17分）、チェックイン（白砂のビーチに面した静かな高級リゾート）
 
 **3日目（終日フリー）**
-- 08:00　専用車（ドライバー付き）で島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　リゾートに戻り、目の前の夕日を眺める
+- 08:00　専用車（ドライバー付き）で島の南東のカンブガハイ滝へ（車で約31分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　リゾートへ戻る（車で約10分）
 
 **4日目（終日フリー）**
-- 09:00　専用車で東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　リゾートのスパでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　専用車（ドライバー付き）で島の東側のサラグドゥーンビーチへ（車で約24分）。崖からの飛び込みスポット
+- 13:00　リゾートへ戻って昼食
+- 15:00　リゾートのスパでのんびり
 
 **5日目**
-- 午前　リゾートのビーチでのんびり
-- 12:30頃　チェックアウトし、専用車でラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食後　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ移動し、チェックイン
+- 09:00　リゾートのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　専用車でシキホール港へ（車で約17分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約29分）、1泊
 
 **6日目（帰国日）**
-- 06:00頃　ホテル発、空港へ
-- 08:05　セブ発（フィリピン航空 PR434、約4時間30分）
+- 05:30　[Grab](/grab/)で空港へ（約15分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
 - 13:35　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／セブ経由・直行便・リゾート連泊・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（らぐ旅向け・関西発／セブ経由・直行便・リゾート連泊・5泊6日の例）
 
 **1日目（セブ泊）**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着。[Grab](/grab/)でホテルへ移動し、[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)にチェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+- 14:35　関空発（フィリピン航空、直行、約5時間）
+- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
 
 **2日目（シキホール泊）**
-- 午前　ホテル目の前の魚保護区でシュノーケリング
-- 11:00頃　チェックアウト
-- 11:30頃　[Grab](/grab/)でセブ市内のピア1港へ（約45分）
-- 13:00　OceanJetの高速船でシキホール島のラレナ港へ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 17:30頃　ラレナ港着。ホテル手配の専用車でサンファン地区へ移動（約45分）
-- 18:30頃　[Coco Grove Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503130)にチェックイン（白砂のビーチに面した静かな高級リゾート）
+- 09:00　ホテル目の前の魚保護区でシュノーケリング
+- 11:00　チェックアウト
+- 11:30　[Grab](/grab/)でセブ市内のピア1へ（約30分）
+- 13:00　OceanJetの高速船でシキホール港へ（ボホール島のタグビラン経由、約5時間20分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
+- 18:20　シキホール港着。ホテル手配の専用車で[Coco Grove Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503130)へ（車で約17分）、チェックイン（白砂のビーチに面した静かな高級リゾート）
 
 **3日目（終日フリー）**
-- 08:00　専用車（ドライバー付き）で島の南側へ。まずはカンブガハイ滝（朝イチが空いている）で滝つぼのブランコジャンプ
-- 昼　ラジ教会（サンイシドロ・ラブラドール教区教会）を見学
-- 午後　樹齢数百年といわれるエンチャンテッド・バレテの木へ
-- 夕方　リゾートに戻り、目の前の夕日を眺める
+- 08:00　専用車（ドライバー付き）で島の南東のカンブガハイ滝へ（車で約31分）。朝の空いている時間に、滝つぼのブランコジャンプ
+- 11:00　近くのラジ教会（サンイシドロ・ラブラドール教区教会）を見学（車で約5分）
+- 13:00　島の西側へ移動し（車で約33分）、樹齢数百年といわれるエンチャンテッド・バレテの木へ
+- 15:00　パリトンビーチへ（車で約8分）。白砂の浜でのんびりして、夕日を眺める
+- 18:30　リゾートへ戻る（車で約10分）
 
 **4日目（終日フリー）**
-- 09:00　専用車で東側のサラグドゥーンビーチへ（崖からの飛び込みスポット）
-- 午後　リゾートのスパでのんびり
-- 夕方　パリトンビーチで夕日を眺める
+- 09:00　専用車（ドライバー付き）で島の東側のサラグドゥーンビーチへ（車で約24分）。崖からの飛び込みスポット
+- 13:00　リゾートへ戻って昼食
+- 15:00　リゾートのスパでのんびり
 
 **5日目**
-- 午前　リゾートのビーチでのんびり
-- 12:30頃　チェックアウトし、専用車でラレナ港へ（約45分）
-- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4〜5時間）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/cebu/siquijor/?z=17114820)
-- 19:00頃　セブ・ピア1港着
-- 夕食　セブ市内で食事をして過ごす
-- 22:00頃　[Grab](/grab/)で空港へ移動（出発2〜3時間前を目安に）
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
+- 09:00　リゾートのビーチでのんびり
+- 12:00　チェックアウト
+- 13:30　専用車でシキホール港へ（車で約17分）
+- 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約29分）、1泊
 
 **6日目（帰国日）**
-- 08:15　関空着
+- 05:30　[Grab](/grab/)で空港へ（約15分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
 
 ## おすすめビーチ・スポット
 

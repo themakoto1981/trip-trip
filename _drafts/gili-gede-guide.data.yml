@@ -1,0 +1,127 @@
+# 公開時にそのまま追記するデータ（_drafts/gili-gede-guide.md 用）
+# 公開手順：
+#   0. 公開日に近い日付で再確認する
+#      - 高速船：12go.asia（Gili Getaway）セランガン08:00→ギリ・グデ（ココモの桟橋）10:15、ギリ・グデ14:15→セランガン16:15（2027-05-12/15、07-14/18で毎日運航を確認、¥9,038）
+#      - 国際線・バリ泊（Fora Capsule／HARRIS Kuta Tuban／Novotel Ngurah Rai Airport）は sumba-guide と共通（共有情報。時刻を直すときは両方直す）
+#   1. _drafts/gili-gede-guide.md → _posts/YYYY-MM-DD-gili-gede-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み。ヒーロー画像は assets/images/posts/gili-gede-guide/gili-gede-sunset.jpg（Wikimedia Commons、CC BY-SA 2.0、Globetrotteur17 の写真の額縁と透かしを切り取ったもの）
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*：バリ直行・経由便の範囲（bali-guide と同じ値）
+#   - hotel_*：Agoda 2027-05-12から3泊で検索した1泊の目安（Thamarind 2,233／Yut Inn 4,667／Kokomo 11,675）。Thamarindはクチコミ50件と少なめ
+#   - 周りの小島へのボート：宿で手配（料金は未確認、本文に金額なし）
+#   - beach_*：写真・情報からの暫定値
+
+destinations: |
+  - name: ギリ・グデ
+    en_name: "Gili Gede, Indonesia"
+    slug: gili-gede-guide
+    country: インドネシア
+    country_slug: indonesia
+    description: "ロンボク島南西の「シークレット・ギリ」でいちばん大きな島。バリのセランガン港から高速船で約2時間15分、車の走らない静かな島から周りの小島へシュノーケルに出かけられる。"
+    lat: -8.7446
+    lng: 115.9232
+    flight_min: 57000
+    flight_max: 165000
+    flight_min_kansai: 88000
+    flight_max_kansai: 210000
+    hotel_min: 2200
+    hotel_max: 11700
+    transport_min: 2000
+    transport_max: 4000
+    food_min: 1500
+    food_max: 4500
+    yasu_hotel: 2200
+    yasu_transport: 2000
+    yasu_food: 1500
+    yuru_hotel: 4700
+    yuru_transport: 3000
+    yuru_food: 3000
+    ragu_hotel: 11700
+    ragu_transport: 4000
+    ragu_food: 4500
+    flight_hours: "成田からデンパサール（バリ）まで直行約7時間25分（関西発は経由便）、バリで1泊して高速船で約2時間15分"
+    recommended_nights: "5泊以上"
+    visa: "必要（到着ビザ(VOA)、約50万ルピア）"
+    photo: "/assets/images/posts/gili-gede-guide/gili-gede-sunset.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Coucher_de_soleil_sur_Gili_Gede-_Sud-Ouest_de_Lombok-_Indon%C3%A9sie-_Indonesia_-_Flickr_-_Globetrotteur17..._Ici,_l%C3%A0-bas_ou_ailleurs....jpg"
+    suited_for: [couple, friends, solo]
+    best_months: [5, 6, 9]
+    budget_tags:
+      yasu: [TR02, TR04, SC03, HT03]
+      yuru: [TR03, SC03, HT03]
+      ragu: [TR03, SC03, HT03, HT06]
+    url: /2027/01/08/gili-gede-guide/
+    tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+    beach_name: "ココモ・リゾート前のビーチ"
+    beach_visibility: 4
+    beach_underwater: 3
+    beach_sand: 4
+    beach_waves: "なし"
+
+spots: |
+  gili-gede-guide:
+    - name: ココモ・リゾート前のビーチ
+      lat: -8.741003
+      lng: 115.925018
+      desc: 高速船が着く桟橋の近くの白砂のビーチ
+      category: beach
+      tags: ["白砂"]
+    - name: ギリ・ラヤール
+      lat: -8.7268895
+      lng: 115.9059353
+      desc: ギリ・グデの北西の小島。周りの海でシュノーケル
+      category: beach
+      tags: ["シュノーケル"]
+    - name: ギリ・レンギッ
+      lat: -8.7177974
+      lng: 115.9155492
+      desc: ギリ・グデの北の小島。白砂の浜が続く
+      category: beach
+      tags: ["白砂"]
+    - name: ギリ・アサハン
+      lat: -8.7385028
+      lng: 115.8866843
+      desc: ギリ・グデの西の小島。静かなビーチとシュノーケルスポット
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Coast_of_Gili_Asahan_-_May_2025.jpg/960px-The_Coast_of_Gili_Asahan_-_May_2025.jpg"
+      category: beach
+      tags: ["シュノーケル"]
+    - name: "Thamarind Resort Gili Gede"
+      lat: -8.7499628
+      lng: 115.9301845
+      desc: "やす旅向け、島の南側の静かな宿（クチコミ評価8.8）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D59703829"
+      image: "https://pix8.agoda.net/hotelImages/59703829/0/a8e8cb7f822b3b0feaa10f7eb7c7f659.jpg?s=1024x768"
+    - name: "Gili Gede Island - Yut Inn Flower Paradise"
+      lat: -8.7394986
+      lng: 115.9243216
+      desc: "ゆる旅向け、桟橋のそばの宿（クチコミ評価8.8）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2735441"
+      image: "https://pix8.agoda.net/hotelImages/2735441/-1/1279a55e37f8885c400e4098cfde8fd0.jpg?ca=0&ce=1&s=1024x768"
+    - name: "Kokomo Resort Gili Gede"
+      lat: -8.741003
+      lng: 115.925018
+      desc: "らぐ旅向け、白砂のビーチに面した星4.5つのリゾート（クチコミ評価9.3）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1161968"
+      image: "https://pix8.agoda.net/hotelImages/1161968/0/73deafeec9247eeb3bee18e9963cbfca.jpeg?s=1024x768"
+
+article_products: |
+  gili-gede-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "サンゴのかけらが多い浜辺や、ボートの乗り降りに"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "周りの小島へのボートやシュノーケル中の撮影に"
+        status: active

@@ -20,6 +20,15 @@ excerpt: "「マレーシアで一番美しい海」とも称される透明度�
 </a>
 </div>
 <div>
+<a class="experience-card" href="/2026/11/23/hawaii-vs-sea/">
+  <img src="/assets/images/posts/hawaii-vs-sea/kailua-beach.jpg" alt="ハワイ×東南アジア 徹底比較">
+  <div class="experience-card-body">
+    <span class="experience-card-label">徹底比較記事</span>
+    <span class="experience-card-title">徹底比較｜ハワイと東南アジア、旅行で選ぶならどっちがいい？</span>
+  </div>
+</a>
+</div>
+<div>
 <a class="experience-card" href="/2026/10/31/clarity-island-roundup/">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pulau_Redang_-_White_sandy_beach.jpg/960px-Pulau_Redang_-_White_sandy_beach.jpg" alt="海の透明度で選ぶおすすめの島6選">
   <div class="experience-card-body">

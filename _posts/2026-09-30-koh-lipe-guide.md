@@ -28,6 +28,15 @@ excerpt: "「タイ最後の楽園」と呼ばれる透明度抜群の秘境リ�
   </div>
 </a>
 </div>
+<div>
+<a class="experience-card" href="/2026/11/23/hawaii-vs-sea/">
+  <img src="/assets/images/posts/hawaii-vs-sea/kailua-beach.jpg" alt="ハワイ×東南アジア 徹底比較">
+  <div class="experience-card-body">
+    <span class="experience-card-label">徹底比較記事</span>
+    <span class="experience-card-title">徹底比較｜ハワイと東南アジア、旅行で選ぶならどっちがいい？</span>
+  </div>
+</a>
+</div>
 
 <div>
 <a class="experience-card" href="/2026/10/31/clarity-island-roundup/">

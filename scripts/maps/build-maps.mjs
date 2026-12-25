@@ -148,6 +148,7 @@ const ISLAND_OVERRIDES = {
   "port-barton-guide": { local: "バスターミナル→各宿：徒歩 約7〜8分", spanKm: 14, center: [10.42, 119.172], marker: true },
   "cat-ba-guide": { local: "カットバの町→各宿：タクシー 約4〜9分", spanKm: 30, center: [20.76, 107.02] },
   "quy-nhon-guide": { local: "フーカット空港→市街地：車 約50分", spanKm: 50, center: [13.82, 109.17], marker: true },
+  "samal-guide": { local: "ダバオ空港→ササ埠頭：車 約13分＋フェリー 約30分", spanKm: 40, center: [7.06, 125.69], marker: true },
 };
 // 島マップのラベル（長い名前を短く）
 const SHORT_NAMES = {
@@ -535,6 +536,7 @@ const ROUTES = {
   "port-barton-guide": { from: "成田・関西", legs: [L(P.mnl, "air", "国際線 直行 約4時間30分〜5時間30分"), L(["プエルトプリンセサ", 118.7575, 9.7428], "air", "国内線 約1時間20分", "ここで1泊"), D("car", "乗り合いバン 約3時間30分")] },
   "cat-ba-guide": { from: "成田・関西", legs: [L(["ハノイ（ノイバイ空港）", 105.8026, 21.2178], "air", "国際線 直行 約5時間〜5時間40分"), D("car", "バス＋フェリー 約4時間30分")] },
   "quy-nhon-guide": { from: "成田・関西", legs: [L(P.sgn, "air", "国際線 直行 約6〜7時間", "ここで1泊"), D("air", "国内線 約1時間10分")] },
+  "samal-guide": { from: "成田・関西", legs: [L(P.ceb, "air", "国際線 直行 約4〜5時間30分"), L(["ダバオ", 125.6435, 7.1249], "air", "国内線 約1時間15分", "ここで1泊"), D("boat", "フェリー 約30分")] },
 };
 
 // 日本語を表示幅（全角=1、半角=0.55）で折り返す。「、」「）」の直後か「（」の直前を優先し、

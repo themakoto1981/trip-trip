@@ -1,0 +1,137 @@
+# 公開時にそのまま追記するデータ（_drafts/samal-guide.md 用）
+# 公開手順：
+#   0. 公開日に近い日付で、Googleフライトの以下の便を再確認する（いずれも2027-02-10発・02-14／02-15帰の検索で確認）
+#      - 往路：5J5055 成田12:50→MNL17:20＋5J981 MNL19:25→DVO21:35／PR433 成田14:45→CEB19:25＋PR2343 CEB21:10→DVO22:25
+#              PR409 関空14:35→CEB18:35＋PR2343
+#      - 復路：5J982 DVO23:25→MNL01:30＋5J5054 MNL06:15→成田11:35／PR2824 DVO23:30→MNL01:15＋PR440 MNL03:20→関空07:55
+#              PR2344 DVO05:45→CEB06:50＋PR434 CEB08:05→成田13:35／PR410 CEB08:25→関空13:35
+#   1. _drafts/samal-guide.md → _posts/YYYY-MM-DD-samal-guide.md にリネームし、front matterの date も同じ日付にする
+#   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
+#   3. ruby scripts/validate_destinations.rb を実行
+#   4. 地図SVGと build-maps.mjs のエントリは作成済み
+#   5. このファイルを削除してコミット・push
+# 要再確認（価格変動あり）：
+#   - flight_*：Googleフライト片道×2の合計。東京 やす 40,360＋30,411／ゆる・らぐ 94,170＋73,307、関西 やす 47,840＋42,110／ゆる・らぐ 47,840＋50,894
+#   - hotel_*：Agoda 2027-02-11から3泊で検索した1泊の目安（Paradise 9,599／Chema's 21,354／Pearl Farm 63,437）。ダバオ泊はGo Hotels Lanang 3,611／Seda Abreeza 16,230／Dusit Thani Residence 21,451（2027-02-10の1泊）
+#   - フェリー：ササ埠頭⇔ババック港、24時間運航・25ペソ（samalguide.com 2026-05-25更新）。12go.asiaに路線が無いため予約リンクなし。所要「待ち時間込み約30分」はDPWHの説明（橋なら5分、フェリーなら約30分）による
+#   - パールファームの専用ボート：マリーナ発14:00・リゾート発08:30は複数の予約サイトで一致。もう1便（マリーナ発10:00/11:00、リゾート発12:00/13:00）は情報が割れているため本文に書いていない。ボート代は未確認
+#   - ダバオ・サマル橋：2028年9月完成予定（DPWH）。開通したら行き方を書き直す
+#   - beach_*：カプティアン・ビーチの評価は写真からの暫定値
+
+destinations: |
+  - name: サマル島
+    en_name: "Samal Island, Philippines"
+    slug: samal-guide
+    country: フィリピン
+    country_slug: philippines
+    description: "ミンダナオ島ダバオの目の前に浮かぶ島。ダバオ市内の埠頭から24時間運航のフェリーで渡れ、干潮時だけ現れる砂州バニッシング島、コウモリの洞窟、滝などを巡れる。日本からはマニラかセブ乗り継ぎで当日夜にダバオ着。"
+    lat: 7.0950
+    lng: 125.7100
+    flight_min: 71000
+    flight_max: 168000
+    flight_min_kansai: 90000
+    flight_max_kansai: 99000
+    hotel_min: 9600
+    hotel_max: 63400
+    transport_min: 1500
+    transport_max: 5000
+    food_min: 2000
+    food_max: 6000
+    yasu_hotel: 9600
+    yasu_transport: 1500
+    yasu_food: 2000
+    yuru_hotel: 21400
+    yuru_transport: 2500
+    yuru_food: 3500
+    ragu_hotel: 63400
+    ragu_transport: 5000
+    ragu_food: 6000
+    flight_hours: "約8時間30分〜10時間（マニラまたはセブで国内線に乗り継ぎ、当日夜にダバオ着）"
+    recommended_nights: "5泊以上"
+    visa: "不要（30日以内）"
+    photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Samal_beach_1.jpg/960px-Samal_beach_1.jpg"
+    photo_credit_url: "https://commons.wikimedia.org/wiki/File:Samal_beach_1.jpg"
+    suited_for: [couple, friends, solo, family]
+    best_months: [1, 2, 3, 12]
+    budget_tags:
+      yasu: [TR02, TR04, SC01, HT03]
+      yuru: [TR04, SC01, HT03, HT06]
+      ragu: [TR04, SC01, HT11, HT06]
+    url: /2027/01/05/samal-guide/
+    tags: { beach: 4, resort: 4, island: 4, city_base: 2, sightseeing: 3, relax: 5, party: 1, activity: 3 }
+    beach_name: "カプティアン・ビーチ"
+    beach_visibility: 4
+    beach_underwater: 3
+    beach_sand: 4
+    beach_waves: "なし"
+
+spots: |
+  samal-guide:
+    - name: バニッシング島
+      lat: 7.1591083
+      lng: 125.6821453
+      desc: ババック港の沖、干潮のときだけ現れる砂州。周りは海洋保護区
+      category: beach
+      tags: ["絶景", "シュノーケル"]
+    - name: カプティアン・ビーチ
+      lat: 6.9650894
+      lng: 125.7229007
+      desc: 島の南東部、白い砂浜が続くビーチ
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Samal_beach_1.jpg/960px-Samal_beach_1.jpg"
+      category: beach
+      tags: ["白砂"]
+    - name: モンフォート・コウモリ保護区
+      lat: 7.1655368
+      lng: 125.6927417
+      desc: 約230万匹のフルーツバットが暮らす洞窟。柵越しに見学できる
+      category: spot
+      tags: ["自然"]
+    - name: ハギミット滝
+      lat: 7.0666419
+      lng: 125.7230055
+      desc: 島の東部、段々に流れ落ちる滝。滝つぼで水遊びができる
+      category: spot
+      tags: ["自然"]
+    - name: イスラレタ・ビーチ（タリクド島）
+      lat: 6.9372962
+      lng: 125.7206622
+      desc: サマル島の南に浮かぶタリクド島の白い砂浜
+      category: beach
+      tags: ["白砂"]
+    - name: "Paradise Island Park & Beach Resort"
+      lat: 7.102388
+      lng: 125.6637694
+      desc: "やす旅向け、フェリー乗り場に近いビーチリゾート（クチコミ評価8.7）"
+      type: hotel
+      letter: "や"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D305371"
+      image: "https://pix8.agoda.net/hotelImages/305371/0/bdd83f2632ab9eba1b13a949c6cac311.jpeg?s=1024x768"
+    - name: "Chema's by the Sea Beach Resort"
+      lat: 7.0949438
+      lng: 125.6641719
+      desc: "ゆる旅向け、島の西海岸の海沿いのリゾート（クチコミ評価8.5）"
+      type: hotel
+      letter: "ゆ"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D298249"
+      image: "https://pix8.agoda.net/hotelImages/298249/0/45467d4ec8daf31630cdfcd783cd999a.jpeg?s=1024x768"
+    - name: "Pearl Farm Beach Resort"
+      lat: 7.0049986
+      lng: 125.7276718
+      desc: "らぐ旅向け、真珠の養殖場の跡に建つ星5つのリゾート（クチコミ評価8.9）"
+      type: hotel
+      letter: "ら"
+      url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D421"
+      image: "https://pix8.agoda.net/hotelImages/421/0/cd57e1245529ef0ab42929f99f097464.jpeg?s=1024x768"
+
+article_products: |
+  samal-guide:
+    heading: "持っていくと便利なもの"
+    items:
+      - product_id: water-shoes
+        order: 1
+        reason: "干潮の砂州バニッシング島や、サンゴのかけらが多い浜辺で"
+        status: active
+      - product_id: waterproof-phone-case
+        order: 2
+        reason: "ボートの移動中や砂州での撮影に"
+        status: active

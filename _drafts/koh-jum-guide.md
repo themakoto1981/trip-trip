@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ジャム島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2026-12-31
+date: 2026-12-30
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
 categories: [タイ, 島]

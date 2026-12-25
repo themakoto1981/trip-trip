@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "澎湖諸島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2026-12-27
+date: 2026-12-28
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg/960px-%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg"
 categories: [台湾, 島]

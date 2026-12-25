@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "アンダマン諸島（ハヴロック島）完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2026-12-28
+date: 2026-12-29
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg"
 categories: [インド, 島]

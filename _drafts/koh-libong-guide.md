@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "リボン島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-01
+date: 2026-12-31
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
 categories: [タイ, 島]

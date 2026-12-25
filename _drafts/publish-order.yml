@@ -3,10 +3,11 @@
 # 公開した行はこのファイルから削除する。日付が空欄の行は、前の行の翌日に順送りで割り当てる。
 # 国ページの新設（taiwan・india）はユーザー承認済み。
 - { date: 2026-12-26, slug: phu-quy-guide }
-- { date: 2026-12-27, slug: penghu-guide }
-- { date: 2026-12-28, slug: andaman-havelock-guide }
-- { date: 2026-12-29, slug: koh-jum-guide }
-- { date: 2026-12-30, slug: koh-libong-guide }
+- { date: 2026-12-27, slug: ana-jal-price-change }
+- { date: 2026-12-28, slug: penghu-guide }
+- { date: 2026-12-29, slug: andaman-havelock-guide }
+- { date: 2026-12-30, slug: koh-jum-guide }
+- { date: 2026-12-31, slug: koh-libong-guide }
 - { date: , slug: puerto-galera-guide }
 - { date: , slug: port-barton-guide }
 - { date: , slug: cat-ba-guide }

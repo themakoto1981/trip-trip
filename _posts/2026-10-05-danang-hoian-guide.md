@@ -38,6 +38,15 @@ excerpt: "成田から直行便で約6時間、東南アジアの中でも飛行
   </div>
 </a>
 </div>
+<div>
+<a class="experience-card" href="/2026/12/01/citybase-island-roundup/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg/960px-Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg" alt="街歩きも楽しめる拠点型リゾート5選">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜ビーチだけじゃない。街歩きも楽しめる拠点型リゾート5選</span>
+  </div>
+</a>
+</div>
 
 
 ## 行き方

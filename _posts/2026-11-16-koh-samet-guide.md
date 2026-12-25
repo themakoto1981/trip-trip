@@ -19,6 +19,15 @@ excerpt: "バンコクから日帰りも可能な距離にありながら、国�
   </div>
 </a>
 </div>
+<div>
+<a class="experience-card" href="/2026/11/15/pattaya-islands-roundup/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Pattaya_beach_on_a_sunny_day_in_june_2017.jpg" alt="パタヤを拠点に行ける島3選">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜パタヤを拠点に行ける島3選｜日帰りのラン島、拠点にするチャン島とサメット島</span>
+  </div>
+</a>
+</div>
 
 ## 行き方
 

@@ -10,16 +10,6 @@ excerpt: "マレーシア屈指のリゾートアイランド、ランカウイ�
 
 マレーシア北西部、アンダマン海に浮かぶ**ランカウイ島**は、99の島々からなる群島の中心地。石灰岩の断崖や原生林のジャングル、静かなビーチが共存し、島全体が免税エリアという珍しいリゾートです。
 
-<div>
-<a class="experience-card" href="/2026/10/15/lipe-access-comparison/">
-  <img src="/assets/images/koh-lipe-speedboats.jpg" alt="リペ島への行き方 徹底比較">
-  <div class="experience-card-body">
-    <span class="experience-card-label">徹底比較記事</span>
-    <span class="experience-card-title">徹底比較｜結局リペ島はどっちから行くのが楽？タイ経由×マレーシア経由</span>
-  </div>
-</a>
-</div>
-
 ## 行き方
 
 日本からの直行便はなく、クアラルンプール経由が基本です（国内線で約1時間15分、総移動時間10〜12時間ほど）。対岸のペナン島から高速フェリー（約2時間45分〜3時間、70〜90リンギット程度（約2,700〜3,400円）、1日1〜2便）でもアクセスできます<br><a class="schedule-tag" href="https://12go.asia/jp/travel/penang/langkawi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。関西空港からもエアアジアXの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます

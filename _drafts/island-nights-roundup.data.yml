@@ -4,4 +4,5 @@
 #      （スンバ島＝6泊以上、フークイ島＝6泊以上、澎湖諸島＝4泊以上、アンダマン諸島＝7泊以上→「6泊以上ほしい島」に入れる）
 #   2. 本文中のアクセス比較記事へのリンク（/2026/12/29/island-access-roundup/）が実際の公開URLと一致しているか確認する
 #   3. _drafts/island-nights-roundup.md → _posts/YYYY-MM-DD-island-nights-roundup.md にリネームし、front matterの date も同じ日付にする
-#   4. このファイルを削除してコミット・push
+#   4. 手書きの experience-card がある完全ガイド（danang-hoian-guide・pulau-pari-guide・koh-lipe-guide）は related_guides の自動カードが表示されないため、この記事へのカード（ラベル「まとめ記事」）を手で1枚ずつ追加する（2026-12-26の横繋ぎ監査で判明）
+#   5. このファイルを削除してコミット・push

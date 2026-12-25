@@ -39,6 +39,24 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
   </div>
 </a>
 </div>
+<div>
+<a class="experience-card" href="/2026/11/15/pattaya-islands-roundup/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Pattaya_beach_on_a_sunny_day_in_june_2017.jpg" alt="パタヤを拠点に行ける島3選">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜パタヤを拠点に行ける島3選｜日帰りのラン島、拠点にするチャン島とサメット島</span>
+  </div>
+</a>
+</div>
+<div>
+<a class="experience-card" href="/2026/12/01/citybase-island-roundup/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg/960px-Kuta_Beach%2C_Bali%2C_20220825_1706_0864.jpg" alt="街歩きも楽しめる拠点型リゾート5選">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜ビーチだけじゃない。街歩きも楽しめる拠点型リゾート5選</span>
+  </div>
+</a>
+</div>
 
 ## 行き方
 

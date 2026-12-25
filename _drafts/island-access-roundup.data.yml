@@ -5,4 +5,5 @@
 #      グループの目安：スンバ島＝⑤（デンパサール1泊）、フークイ島＝⑤（ホーチミン・ファンティエットで1泊ずつ）、
 #      澎湖諸島＝③（台北松山・高雄で国内線に乗り継ぎ、当日着）、アンダマン諸島＝⑤（デリー1泊）
 #   2. _drafts/island-access-roundup.md → _posts/YYYY-MM-DD-island-access-roundup.md にリネームし、front matterの date も同じ日付にする
-#   3. このファイルを削除してコミット・push
+#   3. 手書きの experience-card がある完全ガイド（danang-hoian-guide・koh-lipe-guide）は related_guides の自動カードが表示されないため、この記事へのカード（ラベル「まとめ記事」）を手で1枚ずつ追加する（2026-12-26の横繋ぎ監査で判明）
+#   4. このファイルを削除してコミット・push

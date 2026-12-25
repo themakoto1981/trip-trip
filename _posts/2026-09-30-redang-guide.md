@@ -37,6 +37,24 @@ excerpt: "「マレーシアで一番美しい海」とも称される透明度�
   </div>
 </a>
 </div>
+<div>
+<a class="experience-card" href="/2026/12/14/thai-malaysia-season-compare/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Patong_Beach_Phuket_November_2012.jpg/960px-Patong_Beach_Phuket_November_2012.jpg" alt="タイ・マレーシアの島のベストシーズン早見比較">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜タイ・マレーシアの島は何月に行く？ベストシーズン早見比較</span>
+  </div>
+</a>
+</div>
+<div>
+<a class="experience-card" href="/2026/11/22/honeymoon-island-roundup/">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kelingking_Beach_%282022%29.jpg/960px-Kelingking_Beach_%282022%29.jpg" alt="ハネムーン・カップル旅行におすすめの島6選">
+  <div class="experience-card-body">
+    <span class="experience-card-label">まとめ記事</span>
+    <span class="experience-card-title">まとめ｜ハネムーン・カップル旅行におすすめの島6選</span>
+  </div>
+</a>
+</div>
 
 
 ## 行き方

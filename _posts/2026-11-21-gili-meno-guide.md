@@ -2,7 +2,7 @@
 layout: post
 title: "ギリ・メノ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-21
-last_verified: 2026-11-21
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Gili_Meno_Beach.jpg/960px-Gili_Meno_Beach.jpg"
 categories: [インドネシア, 島]
 excerpt: "ギリ・トラワンガン島、ギリ・アイール島と並ぶギリ3島の一つで、人口わずか400人ほど。3島の中で最も静かなギリ・メノ島には、ウミガメの保護施設や海中アートスポットがあります。"
@@ -12,7 +12,7 @@ excerpt: "ギリ・トラワンガン島、ギリ・アイール島と並ぶギ�
 
 ## 行き方
 
-日本からバリ島へは直行便で約7〜8時間。バリ島のパダンバイ港から高速ボートでギリ・メノ島へ約2時間です。関西発は直行便がないため、クアラルンプール乗継が基本です。下記の予算プランは東京発・関西発を切り替えて確認できます
+日本からバリ島へは、成田からガルーダ・インドネシア航空の直行便で約7時間25分。バリ島のパダンバイ港から高速ボートでギリ・メノ島へ約2時間です。関西発はシンガポールなどでの乗り継ぎになります。空港からパダンバイ港までは車で約1時間15分〜2時間30分かかるため、着いた日はパダンバイで1泊します。下記の予算プランは東京発・関西発を切り替えて確認できます
 
 {% include route-map.html %}
 
@@ -44,206 +44,208 @@ excerpt: "ギリ・トラワンガン島、ギリ・アイール島と並ぶギ�
 ## おすすめ旅程（やす旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ANA＝ガルーダ・インドネシア航空運航、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
+- 08:20　成田発（スクート、経由シンガポール、計11時間55分）
+- 19:15　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 20:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/538732/0/9203bb99a0868d55944f7d561fd5870e.jpeg?ce=3&s=1024x768" alt="Topi Inn" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[The Rabbit Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173)にチェックイン（港・ビーチへ徒歩圏、バー付きの人気ホステル）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[The Rabbit Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173)へ。荷物を預けて、ビーチでのんびり（港・ビーチへ徒歩圏、バー付きの人気ホステル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/362379826.jpg?k=5e6902df414b79c6f4006cf02ba6d9813795784e567f84f35a10675bbf3218e2&o=" alt="The Rabbit Tree Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ビーチでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、島一周の散策路を歩く
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ホテルのハンモックでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　宿のハンモックでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ANA＝ガルーダ・インドネシア航空運航、約7時間10分）
+- 10:15　チェックアウト
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車で空港へ（約1時間10分〜2時間）
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間30分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 08:00　成田着
 
-## おすすめ旅程（やす旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（やす旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/538732/0/9203bb99a0868d55944f7d561fd5870e.jpeg?ce=3&s=1024x768" alt="Topi Inn" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 00:30頃　[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿、仮眠のみ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/538732/0/9203bb99a0868d55944f7d561fd5870e.jpeg?ce=3&s=1024x768" alt="Topi Inn" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[The Rabbit Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173)にチェックイン（港・ビーチへ徒歩圏、バー付きの人気ホステル）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[The Rabbit Tree Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173)へ。荷物を預けて、ビーチでのんびり（港・ビーチへ徒歩圏、バー付きの人気ホステル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1767173" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/362379826.jpg?k=5e6902df414b79c6f4006cf02ba6d9813795784e567f84f35a10675bbf3218e2&o=" alt="The Rabbit Tree Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ビーチでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、島一周の散策路を歩く
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ホテルのハンモックでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　宿のハンモックでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391" rel="nofollow"><img src="https://pix8.agoda.net/property/3352391/0/a952bcc40ce89b4b38d63787f97fed4f.jpeg?ce=3&s=1024x768" alt="Tune Hotel klia2" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:15　チェックアウト
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車で空港へ（約1時間10分〜2時間）
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間20分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 07:50　関空着
 
 ## おすすめ旅程（ゆる旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 18:30　車でパダンバイへ（約1時間15分〜2時間30分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[The Sunset Gecko on the Beach](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811)にチェックイン（日本人オーナーが営む、ビーチに面した小規模リゾート）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[The Sunset Gecko on the Beach](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811)へ。荷物を預けて、ビーチでのんびり（日本人オーナーが営む、ビーチに面した小規模リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/161/1617811/1617811_16120723510049521086.jpg?va=1&ca=6&ce=1&s=1024x768" alt="The Sunset Gecko on the Beach" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ビーチでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、シュノーケリングツアー
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ホテルのハンモックでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　ホテルのビーチでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ガルーダ・インドネシア航空、約7時間10分）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（ゆる旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 00:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ、仮眠のみ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[The Sunset Gecko on the Beach](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811)にチェックイン（日本人オーナーが営む、ビーチに面した小規模リゾート）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[The Sunset Gecko on the Beach](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811)へ。荷物を預けて、ビーチでのんびり（日本人オーナーが営む、ビーチに面した小規模リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1617811" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/161/1617811/1617811_16120723510049521086.jpg?va=1&ca=6&ce=1&s=1024x768" alt="The Sunset Gecko on the Beach" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ビーチでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、シュノーケリングツアー
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ホテルのハンモックでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　ホテルのビーチでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391" rel="nofollow"><img src="https://pix8.agoda.net/property/3352391/0/a952bcc40ce89b4b38d63787f97fed4f.jpeg?ce=3&s=1024x768" alt="Tune Hotel klia2" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 08:50　関空着
 
 ## おすすめ旅程（らぐ旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 18:30　車でパダンバイへ（約1時間15分〜2時間30分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[MAHAMAYA Resort Gili Meno](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068)にチェックイン（プール付きヴィラが並ぶ、島最高クラスのブティックリゾート）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[MAHAMAYA Resort Gili Meno](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068)へ。荷物を預けて、ビーチでのんびり（プール付きヴィラが並ぶ、島最高クラスのブティックリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/276068/0/5a6da6b6314386c22ced5d3ac6225ef0.jpeg?va=1&ce=3&s=1024x768" alt="MAHAMAYA Resort Gili Meno" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ヴィラのプールでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、ヴィラでスパ
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ヴィラのプールでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　ヴィラのプールでのんびり
 
 **5日目**
-- 11:00　ヴィラをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ガルーダ・インドネシア航空、約7時間10分）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（らぐ旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ギリ・メノ泊）**
-- 00:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ、仮眠のみ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/351009079.jpg?k=055731da0d9982f3a88f3a4ce5c326f97c95e5d592dac22d2f4f106211ab7dcd&o=" alt="Bloo Lagoon Eco Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 09:30　パダンバイから高速ボートでギリ・メノ島へ（約2時間）
-- 11:30頃　[MAHAMAYA Resort Gili Meno](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068)にチェックイン（プール付きヴィラが並ぶ、島最高クラスのブティックリゾート）
+- 09:00　パダンバイから高速ボートでギリ・メノ島へ（約1時間40分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-meno?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 10:40　島に着いたら、歩いて[MAHAMAYA Resort Gili Meno](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068)へ。荷物を預けて、ビーチでのんびり（プール付きヴィラが並ぶ、島最高クラスのブティックリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D276068" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/276068/0/5a6da6b6314386c22ced5d3ac6225ef0.jpeg?va=1&ce=3&s=1024x768" alt="MAHAMAYA Resort Gili Meno" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ヴィラのプールでのんびり
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　ウミガメ保護施設（タートルサンクチュアリ）を見学、ヴィラでスパ
+- 09:00　海中アートスポットでシュノーケリング
+- 14:00　ウミガメ保護施設（タートルサンクチュアリ）を見学
+- 17:30　島の北側で、トラワンガン島に沈む夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　海中アートスポットでシュノーケリング
-- 午後　ヴィラのプールでのんびり
+- 09:00　島を一周する散策路を歩く（約90分）
+- 14:00　ヴィラのプールでのんびり
 
 **5日目**
-- 11:00　ヴィラをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391" rel="nofollow"><img src="https://pix8.agoda.net/property/3352391/0/a952bcc40ce89b4b38d63787f97fed4f.jpeg?ce=3&s=1024x768" alt="Tune Hotel klia2" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:15　高速ボートでパダンバイへ（約1時間50分）
+- 13:05　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 08:50　関空着
 
 ## おすすめビーチ・スポット
 

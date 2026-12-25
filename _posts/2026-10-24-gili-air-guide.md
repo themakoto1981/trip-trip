@@ -2,7 +2,7 @@
 layout: post
 title: "ギリ・アイール島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-24
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gili-Air-%D0%93%D0%B8%D0%BB%D0%B8-%D0%90%D0%B8%D1%80.jpg/960px-Gili-Air-%D0%93%D0%B8%D0%BB%D0%B8-%D0%90%D0%B8%D1%80.jpg"
 categories: [インドネシア, 島]
 excerpt: "車もバイクも走らない、馬車と自転車だけの静かな島。ギリ3島の中で最も落ち着いた雰囲気のギリ・アイール島の基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "車もバイクも走らない、馬車と自転車だけの静かな�
 
 ## 行き方
 
-日本からバリ島へは直行便で約7〜8時間。バリ島のパダンバイ港から高速ボートでギリ・アイール島へ約2時間です。関西発は直行便がないため、クアラルンプール乗継が基本です。下記の予算プランは東京発・関西発を切り替えて確認できます
+日本からバリ島へは、成田からガルーダ・インドネシア航空の直行便で約7時間25分。バリ島のパダンバイ港から高速ボートでギリ・アイール島へ約2時間です。関西発はシンガポールなどでの乗り継ぎになります。空港からパダンバイ港までは車で約1時間15分〜2時間30分かかるため、着いた日はパダンバイで1泊します。下記の予算プランは東京発・関西発を切り替えて確認できます
 
 {% include route-map.html %}
 
@@ -44,191 +44,196 @@ excerpt: "車もバイクも走らない、馬車と自転車だけの静かな�
 ## おすすめ旅程（やす旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ANA＝ガルーダ・インドネシア航空運航、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
+- 08:20　成田発（スクート、経由シンガポール、計11時間55分）
+- 19:15　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 20:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
 
 **2日目（ギリ・アイール泊）**
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[Captain Coconuts Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D69504338)にチェックイン（ドミトリー・個室を備えたホステル、プール付き）
-- 午後　ビーチでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[Captain Coconuts Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D69504338)へ。荷物を預けて、ビーチでのんびり（ドミトリー・個室を備えたホステル、プール付き）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングでウミガメ探し、自転車で島一周
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ホテルのプールでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　宿のプールでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ANA＝ガルーダ・インドネシア航空運航、約7時間10分）
+- 09:30　チェックアウト
+- 10:30　高速ボートでパダンバイへ（約2時間15分）
+- 12:45　パダンバイに着いたら、車で空港へ（約1時間10分〜2時間）
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間30分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 08:00　成田着
 
-## おすすめ旅程（やす旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（やす旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿）
 
 **2日目（ギリ・アイール泊）**
-- 00:30頃　[Topi Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D538732)にチェックイン（港まで徒歩圏の宿、仮眠のみ）
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[Captain Coconuts Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D69504338)にチェックイン（ドミトリー・個室を備えたホステル、プール付き）
-- 午後　ビーチでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[Captain Coconuts Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D69504338)へ。荷物を預けて、ビーチでのんびり（ドミトリー・個室を備えたホステル、プール付き）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングでウミガメ探し、自転車で島一周
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ホテルのプールでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　宿のプールでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
+- 09:30　チェックアウト
+- 10:30　高速ボートでパダンバイへ（約2時間15分）
+- 12:45　パダンバイに着いたら、車で空港へ（約1時間10分〜2時間）
+- 17:30　デンパサール発（ベトジェット・エア、経由ハノイ、計13時間20分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 07:50　関空着
 
 ## おすすめ旅程（ゆる旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 18:30　車でパダンバイへ（約1時間15分〜2時間30分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
 
 **2日目（ギリ・アイール泊）**
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[PinkCoco Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4899287)にチェックイン（サンセットサイドのビーチフロントリゾート）
-- 午後　ビーチでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[PinkCoco Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4899287)へ。荷物を預けて、ビーチでのんびり（サンセットサイドのビーチフロントリゾート）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングツアー、自転車で島一周
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ホテルのプールでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　ホテルのビーチでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ガルーダ・インドネシア航空、約7時間10分）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:50　高速ボートでパダンバイへ（約1時間50分）
+- 13:40　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（ゆる旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
 
 **2日目（ギリ・アイール泊）**
-- 00:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ、仮眠のみ）
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[PinkCoco Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4899287)にチェックイン（サンセットサイドのビーチフロントリゾート）
-- 午後　ビーチでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[PinkCoco Gili Air](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4899287)へ。荷物を預けて、ビーチでのんびり（サンセットサイドのビーチフロントリゾート）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングツアー、自転車で島一周
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ホテルのプールでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　ホテルのビーチでのんびり
 
 **5日目**
-- 11:00　ホテルをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:50　高速ボートでパダンバイへ（約1時間50分）
+- 13:40　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 08:50　関空着
 
 ## おすすめ旅程（らぐ旅向け／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（パダンバイ泊）**
-- 11:00　成田発（ガルーダ・インドネシア航空、約7時間45分）
-- 17:45　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ
-- 19:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
+- 11:00　成田発（ガルーダ・インドネシア航空、直行、約7時間25分）
+- 17:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 18:30　車でパダンバイへ（約1時間15分〜2時間30分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
 
 **2日目（ギリ・アイール泊）**
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[Villa Tokay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D34574642)にチェックイン（プール付きの高級ヴィラ）
-- 午後　ヴィラのプールでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[Villa Tokay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D34574642)へ。荷物を預けて、ビーチでのんびり（プール付きの高級ヴィラ）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングツアー、ヴィラでスパ
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ヴィラでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　ヴィラのプールでのんびり
 
 **5日目**
-- 11:00　ヴィラをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 22:50　デンパサール発（ガルーダ・インドネシア航空、約7時間10分）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:50　高速ボートでパダンバイへ（約1時間50分）
+- 13:40　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 21:30　車で空港へ（約20分）
 
 **6日目（帰国日）**
-- 07:00　成田着
+- 00:20　デンパサール発（ガルーダ・インドネシア航空、直行、約7時間30分）
+- 08:50　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／クアラルンプール経由・パダンバイ1泊・5泊6日の例）
+## おすすめ旅程（らぐ旅向け・関西発／パダンバイ1泊・5泊6日（うち機内1泊）の例）
 
-ガルーダ・インドネシア航空に関西発の直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
-
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着
-- 19:30頃　クアラルンプール発（AirAsia）
-- 22:30頃　デンパサール着。入国審査と荷物受取を終えたらGrabカーでパダンバイへ（約1.5〜2時間）
+**1日目（パダンバイ泊）**
+- 10:50　関空発（シンガポール航空、経由シンガポール、計10時間35分）
+- 20:25　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 21:30　車でパダンバイへ（約1時間15分〜2時間20分）
+- パダンバイに着いたら、[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ）
 
 **2日目（ギリ・アイール泊）**
-- 00:30頃　[Bloo Lagoon Eco Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2972663)にチェックイン（パダンバイの入り江沿いのヴィラ、仮眠のみ）
-- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）
-- 11:30頃　[Villa Tokay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D34574642)にチェックイン（プール付きの高級ヴィラ）
-- 午後　ヴィラのプールでのんびり
+- 09:30　パダンバイから高速ボートでギリ・アイール島へ（約2時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/padangbai/gili-air?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- 11:30　島に着いたら、歩いて[Villa Tokay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D34574642)へ。荷物を預けて、ビーチでのんびり（プール付きの高級ヴィラ）
+- 14:00　チェックイン
 
 **3日目（終日フリー）**
-- 終日　シュノーケリングツアー、ヴィラでスパ
+- 09:00　シュノーケリングでウミガメ探し
+- 14:00　自転車で島を一周
+- 17:30　サンセットサイドのビーチで夕日を眺める
 
 **4日目（終日フリー）**
-- 午前　サンセットサイドのビーチを散策
-- 午後　ヴィラでのんびり
+- 09:00　サンセットサイドのビーチを散策
+- 14:00　ヴィラのプールでのんびり
 
 **5日目**
-- 11:00　ヴィラをチェックアウト
-- 13:00　ボートでパダンバイへ戻る（約2時間）
-- 15:00頃　Grabカーでデンパサール空港へ
-- 19:30頃　デンパサール発（AirAsia）
-- 22:30頃　クアラルンプール着
-- 23:00頃　[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)にチェックイン（空港直結）
+- 10:00　チェックアウト（荷物を預けて、最後にビーチを散歩）
+- 11:50　高速ボートでパダンバイへ（約1時間50分）
+- 13:40　パダンバイに着いたら、車でジンバランへ（約1時間30分〜2時間）
+- 18:00　ジンバランの浜辺で夕日を眺めながらシーフードディナー
+- 19:30　車で空港へ（約20分）
+- 21:40　デンパサール発（シンガポール航空、経由シンガポール、計10時間10分）
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 09:45　関空着
+- 08:50　関空着
 
 ## おすすめビーチ・スポット
 

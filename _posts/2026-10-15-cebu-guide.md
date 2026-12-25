@@ -2,7 +2,7 @@
 layout: post
 title: "セブ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-15
-last_verified: 2026-11-05
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Mactan-beach.jpg/960px-Mactan-beach.jpg"
 categories: [フィリピン, 島]
 excerpt: "成田・関西から直行便で約5時間、空港から近いリゾートエリアとジンベイザメ・滝めぐりが魅力のセブ島。初めての東南アジアリゾートにも向いた基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "成田・関西から直行便で約5時間、空港から近いリゾ
 
 ## 行き方
 
-成田からマクタン・セブ国際空港へ直行便で約5時間です（関西からはセブパシフィック航空の直行便で約4時間25分）。総移動時間は到着ホテルまで6〜7時間ほどです。下記の予算プランは東京発・関西発を切り替えて確認できます（関西発はセブパシフィック航空の直行便のみのため、3プランとも同じ便を利用します）
+成田・関西からマクタン・セブ国際空港へ、セブパシフィック航空とフィリピン航空の直行便で約5〜5時間40分です。空港からマクタン島のホテルまではGrabで10〜20分ほどです。下記の予算プランは東京発・関西発を切り替えて確認できます
 
 - **島内の移動**：配車アプリのGrabが基本。離島へのアイランドホッピングは、マクタン島のドック（マリバゴ・プンタエンガニョ周辺）から小型ボートで出発します。
 
@@ -43,159 +43,160 @@ excerpt: "成田・関西から直行便で約5時間、空港から近いリゾ
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・3泊4日の例）
+## おすすめ旅程（やす旅向け／LCC利用・4泊5日（うち機内1泊）の例）
 
 **1日目**
-- 08:55　成田発（セブパシフィック航空 5J5063、約5時間40分）
-- 13:35　セブ着
-- Grabでホテルへ移動し、[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)にチェックイン（空港から1km）
+- 08:55　成田発（セブパシフィック航空、直行、約5時間35分）
+- 13:30　セブ着
+- 14:30　[Grab](/grab/)で[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)へ（約6分）、チェックイン（空港から1km）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1199805/-1/416580794169456dc1a2f5803d0568ef.jpg?va=1&ca=12&ce=1&s=1024x768" alt="The Stopover Hostel – Mactan" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 夕方　近くのビーチでのんびり
+- 16:00　近くのショッピングモールを散歩して夕食
 
 **2日目**
-- 04:00頃　ホテル発、車でオスロブへ（約3時間）
-- 06:00頃　オスロブでジンベイザメと泳ぐツアーに参加
-- 車でカワサン滝へ移動（約1時間半）、青い滝つぼで遊ぶ
-- 17:00頃　ホテルへ戻る（車で約3時間）
+- 03:30　ホテル発、車で南部のオスロブへ（約3時間〜4時間30分）
+- 08:00　オスロブでジンベイザメと泳ぐツアーに参加
+- 10:00　車でカワサン滝へ（約1時間30分）
+- 11:30　青い滝つぼで泳ぐ。滝の近くの食堂で昼食
+- 15:00　車でホテルへ戻る（約3時間〜4時間40分）
 
 **3日目**
-- 08:30頃　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島、シュノーケリング）
-- 午後　ホテルでのんびり過ごす
+- 08:30　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルでのんびり
 
-**4日目（帰国日）**
-- 11:00　ホテルをチェックアウト
-- 13:00頃　Grabで空港へ移動（出発2〜3時間前を目安に）
-- 15:25　セブ発（セブパシフィック航空 5J5064、約4時間45分）
-- 21:10　成田着
+**4日目**
+- 11:00　チェックアウト（荷物を預けて、最後の買い物へ）
+- 18:00　マクタン島のレストランで夕食
+- 23:00　[Grab](/grab/)で空港へ（約6分）
+
+**5日目（帰国日）**
+- 02:05　セブ発（セブパシフィック航空、直行、約4時間50分）
+- 07:55　成田着
 
 ## おすすめ旅程（やす旅向け・関西発／LCC利用・4泊5日（うち機内1泊）の例）
 
 **1日目**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着
-- Grabでホテルへ移動し、[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)にチェックイン（空港から1km）
+- 09:15　関空発（セブパシフィック航空、直行、約4時間55分）
+- 13:10　セブ着
+- 14:30　[Grab](/grab/)で[The Stopover Hostel – Mactan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805)へ（約6分）、チェックイン（空港から1km）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1199805" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1199805/-1/416580794169456dc1a2f5803d0568ef.jpg?va=1&ca=12&ce=1&s=1024x768" alt="The Stopover Hostel – Mactan" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 夕方　近くのビーチでのんびり
+- 16:00　近くのショッピングモールを散歩して夕食
 
 **2日目**
-- 04:00頃　ホテル発、車でオスロブへ（約3時間）
-- 06:00頃　オスロブでジンベイザメと泳ぐツアーに参加
-- 車でカワサン滝へ移動（約1時間半）、青い滝つぼで遊ぶ
-- 17:00頃　ホテルへ戻る（車で約3時間）
+- 03:30　ホテル発、車で南部のオスロブへ（約3時間〜4時間30分）
+- 08:00　オスロブでジンベイザメと泳ぐツアーに参加
+- 10:00　車でカワサン滝へ（約1時間30分）
+- 11:30　青い滝つぼで泳ぐ。滝の近くの食堂で昼食
+- 15:00　車でホテルへ戻る（約3時間〜4時間40分）
 
 **3日目**
-- 08:30頃　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島、シュノーケリング）
-- 午後　ホテルでのんびり過ごす
+- 08:30　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルでのんびり
 
 **4日目**
-- 11:00　ホテルをチェックアウト（荷物を預けて最後の1日を過ごす）
-- 午後　近くのビーチや最後の買い物でのんびり
-- 23:30頃　Grabで空港へ移動（出発2〜3時間前を目安に）
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
+- 11:00　チェックアウト（荷物を預けて、最後の買い物へ）
+- 18:00　マクタン島のレストランで夕食
+- 23:30　[Grab](/grab/)で空港へ（約6分）
 
 **5日目（帰国日）**
+- 03:00　セブ発（セブパシフィック航空、直行、約4時間15分）
 - 08:15　関空着
 
 ## おすすめ旅程（ゆる旅向け／直行便・3泊4日の例）
 
 **1日目**
-- 15:20　成田発（フィリピン航空 PR433、約5時間15分）
-- 19:35　セブ着
-- Grabでホテルへ移動し、[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン（マクタン島のビーチフロントリゾート）
+- 14:45　成田発（フィリピン航空、直行、約5時間40分）
+- 19:25　セブ着
+- 20:30　[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、チェックイン（マクタン島のビーチフロントリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
-- 04:00頃　ホテル発、車でオスロブへ（約3時間）
-- 06:00頃　オスロブでジンベイザメと泳ぐツアーに参加
-- 車でカワサン滝へ移動（約1時間半）、青い滝つぼで遊ぶ
-- 17:00頃　ホテルへ戻る（車で約3時間）
+- 03:30　ホテル発、車で南部のオスロブへ（約3時間〜4時間30分）
+- 08:00　オスロブでジンベイザメと泳ぐツアーに参加
+- 10:00　車でカワサン滝へ（約1時間30分）
+- 11:30　青い滝つぼで泳ぐ。滝の近くの食堂で昼食
+- 15:00　車でホテルへ戻る（約3時間〜4時間40分）
 
 **3日目**
-- 08:30頃　ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島、シュノーケリング）
-- 午後　ホテルのプールでのんびり過ごす
+- 08:30　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルのプールでのんびり
 
 **4日目（帰国日）**
-- 06:00頃　ホテル発、空港へ
-- 08:05　セブ発（フィリピン航空 PR434、約4時間30分）
+- 05:30　[Grab](/grab/)で空港へ（約18分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
 - 13:35　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／直行便・4泊5日（うち機内1泊）の例）
+## おすすめ旅程（ゆる旅向け・関西発／直行便・3泊4日の例）
 
 **1日目**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着
-- Grabでホテルへ移動し、[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン（マクタン島のビーチフロントリゾート）
+- 14:35　関空発（フィリピン航空、直行、約5時間）
+- 18:35　セブ着
+- 20:30　[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、チェックイン（マクタン島のビーチフロントリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
-- 04:00頃　ホテル発、車でオスロブへ（約3時間）
-- 06:00頃　オスロブでジンベイザメと泳ぐツアーに参加
-- 車でカワサン滝へ移動（約1時間半）、青い滝つぼで遊ぶ
-- 17:00頃　ホテルへ戻る（車で約3時間）
+- 03:30　ホテル発、車で南部のオスロブへ（約3時間〜4時間30分）
+- 08:00　オスロブでジンベイザメと泳ぐツアーに参加
+- 10:00　車でカワサン滝へ（約1時間30分）
+- 11:30　青い滝つぼで泳ぐ。滝の近くの食堂で昼食
+- 15:00　車でホテルへ戻る（約3時間〜4時間40分）
 
 **3日目**
-- 08:30頃　ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島、シュノーケリング）
-- 午後　ホテルのプールでのんびり過ごす
+- 08:30　マクタン島のドックからボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルのプールでのんびり
 
-**4日目**
-- 11:00頃　ホテルをチェックアウト（荷物を預けて最後の1日を過ごす）
-- 午後　プールやスパでのんびり
-- 23:30頃　ホテル発、空港へ
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
-
-**5日目（帰国日）**
-- 08:15　関空着
+**4日目（帰国日）**
+- 05:30　[Grab](/grab/)で空港へ（約18分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
 
 ## おすすめ旅程（らぐ旅向け／直行便・3泊4日の例）
 
 **1日目**
-- 15:20　成田発（フィリピン航空 PR433、約5時間15分）
-- 19:35　セブ着
-- Grabでホテルへ移動し、[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D85875405)にチェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D85875405" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:45　成田発（フィリピン航空、直行、約5時間40分）
+- 19:25　セブ着
+- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
-- 午前　ホテル目の前の魚保護区でシュノーケリング
-- 午後　プールでのんびり過ごす
+- 09:00　ホテルの目の前の魚保護区でシュノーケリング
+- 12:00　ホテルのレストランで昼食
+- 15:00　プールでのんびり
 
 **3日目**
-- 午前　貸切ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島）
-- 午後　ホテルのスパでのんびり過ごす
+- 08:30　マクタン島のドックから貸切ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルのスパでのんびり
 
 **4日目（帰国日）**
-- 06:00頃　ホテル発、空港へ
-- 08:05　セブ発（フィリピン航空 PR434、約4時間30分）
+- 05:30　[Grab](/grab/)で空港へ（約15分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
 - 13:35　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／直行便・4泊5日（うち機内1泊）の例）
+## おすすめ旅程（らぐ旅向け・関西発／直行便・3泊4日の例）
 
 **1日目**
-- 09:15　関空発（セブパシフィック航空、約4時間25分）
-- 12:40　セブ着
-- Grabでホテルへ移動し、[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D85875405)にチェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D85875405" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:35　関空発（フィリピン航空、直行、約5時間）
+- 18:35　セブ着
+- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
-- 午前　ホテル目の前の魚保護区でシュノーケリング
-- 午後　プールでのんびり過ごす
+- 09:00　ホテルの目の前の魚保護区でシュノーケリング
+- 12:00　ホテルのレストランで昼食
+- 15:00　プールでのんびり
 
 **3日目**
-- 午前　貸切ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島）
-- 午後　ホテルのスパでのんびり過ごす
+- 08:30　マクタン島のドックから貸切ボートでアイランドホッピング（ヒルトゥガン島・ナルスアン島でシュノーケリング、昼食付き）
+- 15:00　ホテルのスパでのんびり
 
-**4日目**
-- 11:00頃　ホテルをチェックアウト（荷物を預けて最後の1日を過ごす）
-- 午後　プールやスパでのんびり
-- 23:30頃　ホテル発、空港へ
-- 02:40　セブ発（セブパシフィック航空、約4時間35分）
-
-**5日目（帰国日）**
-- 08:15　関空着
+**4日目（帰国日）**
+- 05:30　[Grab](/grab/)で空港へ（約15分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
 
 ## おすすめビーチ・スポット
 
 - **マクタン・ニュータウン・ビーチウォーク**：マクタン島の遊歩道沿いのビーチエリア。リゾートの多くはこの周辺のプライベートビーチ
-- **オスロブ**：ジンベイザメと一緒に泳げる南部の町。早朝ツアーが中心
+- **オスロブ**：ジンベイザメと一緒に泳げる南部の町。マクタン島から車で3時間以上かかるため、早朝に出発するのが一般的
 - **カワサン滝**：バディアン地区の多段式の滝。青く透き通った滝つぼが名物
 - **ヒルトゥガン島海洋保護区**：マクタン島とオランゴ島の間にある、フィリピン最古級の海洋保護区。サンゴとウミガメに出会える
 - **ナルスアン島**：ヒルトゥガン島近くの小さな島。ランチ付きのアイランドホッピングで立ち寄ることが多い

@@ -30,6 +30,8 @@
 # beach_sand: ③砂の美しさ・白さや粒の均一さ（★1-5。null=未評価）
 # beach_waves: ④波（あり/なし。好みの違いであり優劣ではない特性）
 # beach_note: 上記評価に関する補足（任意、省略可）
+# beach_photo: 評価対象ビーチの写真URL（任意）。省略時はspots.ymlの同名スポットのWikimedia Commons写真を使い、それも無ければ写真なし
+# beach_photo_credit_url: beach_photoの出典URL（任意）。省略時はWikimedia CommonsのURLからファイルページを自動で作る
 # ------------------------------------------------------------------------------------------------
 - name: ボラカイ島
   en_name: "Boracay, Philippines"
@@ -117,6 +119,7 @@
   url: /2026/09/28/bali-guide/
   tags: { beach: 4, resort: 4, island: 3, city_base: 5, sightseeing: 5, relax: 3, party: 4, activity: 4 }
   beach_name: "クリスタルベイ（ヌサペニダ）"
+  beach_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Crystal_Bay%2C_Nusa_Penida_2017-08-20_%289%29.jpg/960px-Crystal_Bay%2C_Nusa_Penida_2017-08-20_%289%29.jpg"
   beach_visibility: 4
   beach_underwater: 4
   beach_sand: null

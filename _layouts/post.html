@@ -18,6 +18,10 @@ layout: default
   .beach-rating-detail-row-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .beach-rating-detail-label { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
   .beach-rating-detail-desc { font-size: 0.78rem; color: var(--sb-brown-soft); line-height: 1.55; }
+  .beach-rating-photo { margin: 0.2rem 0 0.7rem; }
+  .beach-rating-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+  .beach-rating-photo figcaption { font-size: 0.68rem; text-align: right; margin-top: 0.2rem; }
+  .beach-rating-photo figcaption a { color: var(--sb-brown-soft); }
   .beach-rating-note { background: var(--sb-cream); border-left: 3px solid var(--sb-gold); padding: 0.5rem 0.7rem; border-radius: 8px; font-size: 0.76rem; color: var(--sb-brown-soft); line-height: 1.6; margin-top: 0.7rem; }
 </style>
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
@@ -224,6 +228,25 @@ layout: default
       });
       return found;
     }
+    // 評価対象ビーチの写真：destinations.ymlのbeach_photoを優先し、無ければ同名スポットの
+    // Wikimedia Commons写真を使う（クレジットはファイルページへのリンク）。どちらも無ければ写真なし
+    function commonsFilePage(url) {
+      var m = /\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^\/?]+)/.exec(url || '');
+      return m ? 'https://commons.wikimedia.org/wiki/File:' + m[1] : '';
+    }
+    function beachPhotoHtml(d, matchedSpotName) {
+      var src = d.beach_photo, credit = d.beach_photo_credit_url;
+      if (!src && matchedSpotName && match) {
+        (allSpots[match.slug] || []).forEach(function (s) {
+          if (!src && s.name === matchedSpotName && s.image && /wikimedia\.org/.test(s.image)) { src = s.image; }
+        });
+      }
+      if (!src) { return ''; }
+      if (credit === undefined || credit === null) { credit = commonsFilePage(src); }
+      return '<figure class="beach-rating-photo"><img src="' + escAttr(src) + '" alt="' + escAttr(d.beach_name) + '" loading="lazy">' +
+        (credit ? '<figcaption><a href="' + escAttr(credit) + '" target="_blank" rel="noopener">写真: Wikimedia Commons</a></figcaption>' : '') +
+        '</figure>';
+    }
     function beachRatingDetailBoxHtml(d, matchedSpotName) {
       if (!d.beach_name) { return ''; }
       var beachNameHtml = matchedSpotName
@@ -242,6 +265,7 @@ layout: default
       }
       return '<div class="beach-rating-detail-box">' +
         '<div class="beach-rating-detail-box-title">ビーチ評価の詳細：' + beachNameHtml + '</div>' +
+        beachPhotoHtml(d, matchedSpotName) +
         detailHtml +
         '</div>';
     }

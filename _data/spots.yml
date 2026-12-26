@@ -2915,22 +2915,22 @@ koh-payam-guide:
     letter: "や"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D557883"
     image: "https://pix8.agoda.net/hotelImages/557/557883/557883_16122110460049839925.jpg?ca=6&ce=1&s=1024x768"
-  - name: "The Blue Sky Resort @ Koh Payam"
-    lat: 9.7365721
-    lng: 98.4223512
-    desc: "ゆる旅向け、クチコミ評価8.6の3.5つ星リゾート"
+  - name: "Starlight Beach Resort"
+    lat: 9.761919
+    lng: 98.408997
+    desc: "ゆる旅向け、クチコミ評価9.3のビーチリゾート"
     type: hotel
     letter: "ゆ"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D247745"
-    image: "https://pix8.agoda.net/hotelImages/247745/0/dca5119f12193dd2190da58594c194e4.jpeg"
-  - name: "Phayamas Private Beach Resort – Adults Only"
-    lat: 9.7529745
-    lng: 98.4163475
-    desc: "らぐ旅向け、クチコミ評価9.0（最高！）のプライベートビーチ付きアダルトオンリーリゾート"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2270194"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/98762535.jpg?k=d7b44d32867b0540b4c84e98da4f046fe64def1860f24bed8a082cc630862609&o="
+  - name: "The Blue Sky Resort @ Koh Payam"
+    lat: 9.738909
+    lng: 98.420484
+    desc: "らぐ旅向け、クチコミ評価8.6の3.5つ星リゾート"
     type: hotel
     letter: "ら"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984594"
-    image: "https://pix8.agoda.net/hotelImages/4984594/0/4d954fde618f72f2a2c6dfad10ee61f3.jpg?ce=2&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D247745"
+    image: "https://pix8.agoda.net/hotelImages/247745/0/dca5119f12193dd2190da58594c194e4.jpeg"
 
 camotes-islands-guide:
   - name: サンティアゴベイ

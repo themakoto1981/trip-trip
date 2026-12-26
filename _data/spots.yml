@@ -246,10 +246,10 @@ koh-lipe-guide:
     category: spot
     tags: ["シュノーケリング"]
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Koh_Adang_%28island%29%2C_Lagoon%2C_Colors%2C_Thailand.jpg/960px-Koh_Adang_%28island%29%2C_Lagoon%2C_Colors%2C_Thailand.jpg"
-  - name: "Forra Dive Resort Pattaya Beach"
-    lat: 6.487745
-    lng: 99.300849
-    desc: "やす旅向け、パッタヤビーチの格安バンガロー"
+  - name: "Forra Dive Resort Sunrise Beach"
+    lat: 6.491799
+    lng: 99.308283
+    desc: "やす旅向け、サンライズビーチ沿いのダイブリゾート"
     type: hotel
     letter: "や"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1120731"
@@ -262,9 +262,9 @@ koh-lipe-guide:
     letter: "ゆ"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D129587"
     image: "https://pix8.agoda.net/hotelImages/129587/0/4f257cf62efbd285181d7ca84dc806e4.jpeg?va=1&ce=3&s=1024x768"
-  - name: "Idyllic Resort Koh Lipe"
-    lat: 6.481796
-    lng: 99.310312
+  - name: "Idyllic Concept Resort"
+    lat: 6.485388
+    lng: 99.310410
     desc: "らぐ旅向け、口コミ評価トップクラスの高級リゾート"
     type: hotel
     letter: "ら"

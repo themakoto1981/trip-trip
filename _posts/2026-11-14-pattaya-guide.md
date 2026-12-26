@@ -2,7 +2,7 @@
 layout: post
 title: "パタヤビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-14
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pattaya_beach_on_a_sunny_day_in_june_2017.jpg"
 categories: [タイ, ビーチ]
 excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を離れたナーチョムティアン／ジョムティエン・ビーチエリアでのんびり過ごせる、チャン島やラン島への拠点にも便利なパタヤの基本情報をまとめました。"
@@ -60,8 +60,8 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 
 ## 行き方
 
-東京からは、成田発のZIPAIRまたは羽田発ANAで、関西から関空発のタイ国際航空またはエアアジアでバンコクへ（約6時間〜6時間30分）。
-バンコクからパタヤへは、スワンナプーム空港発の直行バスが便利です（毎時運行、所要約2時間30分、140〜190バーツ（約640〜870円））<br><a class="schedule-tag" href="https://12go.asia/jp/bus/suvarnabhumi-airport/pattaya/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のバススケジュール</a>。パタヤのバス乗り場からは、Grabで宿泊エリア（ナーチョムティアン／ジョムティエン・ビーチなど）まで移動します（車で20〜30分ほど）。
+東京からは、成田発のZIPAIRまたは羽田発ANAで、関西からは関空発のタイ国際航空またはタイ・ベトジェット・エアでバンコクへ（約6時間30分〜7時間15分）。
+バンコクからパタヤへは、スワンナプーム空港発の直行バスが便利です（Roong Reuang Coachが06:00から30分おき、約2時間）<br><a class="schedule-tag" href="https://12go.asia/jp/bus/suvarnabhumi-airport/pattaya/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のバススケジュール</a>。パタヤのバス乗り場からは、Grabで宿泊エリア（ナーチョムティアン／ジョムティエン・ビーチなど）まで移動します（車で20〜30分ほど）。
 
 - **泊まるエリアの選び方**：ウォーキングストリート周辺の中心部は歓楽街としての賑わいが目的でなければ避けたほうが無難です。少し南のナーチョムティアンやジョムティエン・ビーチ方面は、同じパタヤでも落ち着いた時間が流れるエリアです。
 
@@ -88,10 +88,10 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 
 ## 予算の目安
 
-バンコクからの移動は空港バスで約2時間半のため、**3泊4日**からがおすすめです（やす旅はバンコク1泊を挟むため5泊6日（うち機内1泊）が目安）。
+バンコクからの移動は空港バスで約2時間のため、**4泊5日（うち機内1泊）**からがおすすめです（成田発のやす旅はバンコク1泊を挟むため5泊6日（うち機内1泊）が目安）。
 
 - **やす旅**：ZIPAIRでバンコクへ｜バンコク1泊を挟んで空港バスでパタヤへ｜移動費を抑えてのんびりビーチへ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：羽田発ANAでバンコクへ直行｜同日中に空港バスで乗り継ぎバンコク泊なしで着ける｜移動の疲れをためずにビーチへ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：羽田発ANAでバンコクへ直行｜同日中にGrabタクシーでパタヤへ、バンコク泊なしで着ける｜移動の疲れをためずにビーチへ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：羽田発ANAでバンコクへ直行｜専用車でビーチフロントリゾートへ｜バンコク泊なしで到着後すぐ寛げる<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／バンコク1泊・5泊6日（うち機内1泊）の例）
@@ -99,141 +99,224 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 **1日目（バンコク泊）**
 - 17:00　成田発（ZIPAIR、直行、約7時間15分）
 - 22:15　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+- 23:15　車で[L42 Hostel Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D7471543)へ（約10〜20分）
 
 **2日目（パタヤ泊）**
-- 09:00頃　空港発の直行バスでパタヤへ（所要約2時間30分）
-- 11:30頃　パタヤ着。Grabでナーチョムティアンへ移動（約20〜30分）
-- 12:00頃　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)にチェックイン（ジョムティエン・ビーチまで徒歩約3分）
+- 08:30　チェックアウトし、車で空港へ（約10〜20分）
+- 09:00　空港発の直行バス（Roong Reuang Coach、30分おき）でパタヤへ（約2時間）
+- 11:00　パタヤ着。Grabでジョムティエンへ（約20〜30分）
+- 11:30　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)に荷物を預ける（ジョムティエン・ビーチまで徒歩約3分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/287670/0/5ac0a44cb0c40f715c77ef3754385b7a.jpeg?ce=3&s=1024x768" alt="Jomtien Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 12:00　ビーチ沿いの食堂で昼食
+- 14:00　チェックインし、ジョムティエン・ビーチでのんびり
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
 **3日目（終日フリー）**
-- 終日　ジョムティエン・ビーチの海の家でサマーベッドをレンタルしてのんびり
+- 09:00　ジョムティエン・ビーチの海の家でサマーベッドを借りてのんびり
+- 12:00　ビーチ沿いの食堂で昼食
+- 15:00　ビーチでのんびり、海水浴
+- 17:30　ジョムティエン・ビーチで夕日を眺める
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
 **4日目（終日フリー）**
-- 終日　ラン島への日帰りスピードボートツアーに参加（オプション）
+- 08:30　Grabでバリハイ桟橋へ（約20分）
+- 09:00　スピードボートでラン島へ（随時出発、約15〜20分）
+- 09:20　ラン島のタワエン・ビーチでのんびり
+- 12:00　タワエン・ビーチの食堂で昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　パタヤに戻って休憩
+- 19:00　宿の近くで夕食
 
-**5日目**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- Grabで空港直行バス乗り場へ、バスでスワンナプーム空港へ（所要約2時間30分）
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　宿の近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　Grabタクシーでスワンナプーム空港へ（約1時間20分〜2時間10分）
 - 23:45　バンコク発（ZIPAIR、直行、約5時間45分）
 
 **6日目（帰国日）**
 - 07:30　成田着
 
-## おすすめ旅程（やす旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け・関西発／当日パタヤへ・5泊6日（うち機内1泊）の例）
 
-**1日目（バンコク泊）**
-- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
+**1日目（パタヤ泊）**
+- 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
 - 13:30　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+- 14:30　空港発の直行バス（Roong Reuang Coach、30分おき）でパタヤへ（約2時間）
+- 16:30　パタヤ着。Grabでジョムティエンへ（約20〜30分）
+- 17:15　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)にチェックイン（ジョムティエン・ビーチまで徒歩約3分）
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
-**2日目（パタヤ泊）**
-- 09:00頃　空港発の直行バスでパタヤへ（所要約2時間30分）
-- 11:30頃　パタヤ着。Grabでナーチョムティアンへ移動（約20〜30分）
-- 12:00頃　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/287670/0/5ac0a44cb0c40f715c77ef3754385b7a.jpeg?va=1&ce=3&s=1024x768" alt="Jomtien Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+**2日目（終日フリー）**
+- 09:00　ジョムティエン・ビーチの海の家でサマーベッドを借りてのんびり
+- 12:00　ビーチ沿いの食堂で昼食
+- 15:00　ビーチでのんびり、海水浴
+- 17:30　ジョムティエン・ビーチで夕日を眺める
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
 **3日目（終日フリー）**
-- 終日　ジョムティエン・ビーチの海の家でサマーベッドをレンタルしてのんびり
+- 08:30　Grabでバリハイ桟橋へ（約20分）
+- 09:00　スピードボートでラン島へ（随時出発、約15〜20分）
+- 09:20　ラン島のタワエン・ビーチでのんびり
+- 12:00　タワエン・ビーチの食堂で昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　パタヤに戻って休憩
+- 19:00　宿の近くで夕食
 
 **4日目（終日フリー）**
-- 終日　ラン島への日帰りスピードボートツアーに参加（オプション）
+- 09:00　Grabでパタヤ北部のサンクチュアリ・オブ・トゥルースへ
+- 10:00　海辺に建つ木造寺院、サンクチュアリ・オブ・トゥルースを見学
+- 12:30　パタヤ・ビーチ沿いで昼食
+- 15:00　ジョムティエンに戻ってビーチでのんびり
+- 19:00　宿の近くで夕食
 
-**5日目**
-- 午前　ホテルでのんびり朝食、チェックアウト
-- Grabで空港直行バス乗り場へ、バスでスワンナプーム空港へ（所要約2時間30分）
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　宿の近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　Grabタクシーでスワンナプーム空港へ（約1時間20分〜2時間10分）
+- 23:00　空港でチェックイン
 
 **6日目（帰国日）**
-- 07:20　関空着
+- 00:25　バンコク発（タイ・ベトジェット・エア、直行、約5時間30分）
+- 07:55　関空着
 
-## おすすめ旅程（ゆる旅向け／バンコク泊なし・3泊4日の例）
+## おすすめ旅程（ゆる旅向け／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（パタヤ泊）**
 {% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
-- Grabで空港発の直行バス乗り場へ、バスでパタヤへ（所要約2時間30分）
-- 18:00頃　パタヤ着。Grabでナーチョムティアンへ移動（約20〜30分）
-- 18:30頃　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)にチェックイン（ナーチョムティアンのビーチ目の前に建つホテル。客室はコンパクトだが立地の良さが魅力）
+- 17:30　Grabタクシーでナーチョムティアンへ（約1時間30分〜2時間20分）
+- 19:30　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)にチェックイン（ナーチョムティアンのビーチ目の前に建つホテル。客室はコンパクトだが立地の良さが魅力）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2011272/0/5594b2fe44b2615f5b55c2c3f8954eb4.jpeg?s=1024x768" alt="Zand Morada Pattaya" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 20:00　ホテルのレストランで夕食
 
 **2日目（終日フリー）**
-- 終日　ビーチ沿いの海の家でサマーベッドをレンタルしてのんびり。フード・ドリンクのオーダーも可能で、夕方の日没時間帯が特に気持ちいい
+- 09:00　ジョムティエン・ビーチの海の家でサマーベッドを借りてのんびり
+- 12:00　ビーチ沿いの食堂で昼食
+- 15:00　ビーチでのんびり、海水浴
+- 17:30　ジョムティエン・ビーチで夕日を眺める
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
 **3日目（終日フリー）**
-- 終日　ラン島への日帰りスピードボートツアーに参加
+- 08:30　Grabでバリハイ桟橋へ（約20分）
+- 09:00　スピードボートでラン島へ（随時出発、約15〜20分）
+- 09:20　ラン島のタワエン・ビーチでのんびり
+- 12:00　タワエン・ビーチの食堂で昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　パタヤに戻って休憩
+- 19:00　宿の近くで夕食
 
-**4日目（帰国日）**
-- 昼過ぎまで　ビーチでのんびり
-- 16:00頃　チェックアウト
-- Grabで空港直行バス乗り場へ、バスでスワンナプーム空港へ（所要約2時間30分）
-{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="in" %}
+**4日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　ホテルの近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　Grabタクシーでスワンナプーム空港へ（約1時間20分〜2時間10分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
+
+**5日目（帰国日）**
+- 06:05　羽田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（パタヤ泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
 - 15:30　バンコク（スワンナプーム空港）着
-- Grabで空港発の直行バス乗り場へ、バスでパタヤへ（所要約2時間30分）
-- 18:30頃　パタヤ着。Grabでナーチョムティアンへ移動（約20〜30分）
-- 19:00頃　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2011272/0/5594b2fe44b2615f5b55c2c3f8954eb4.jpeg?va=1&s=1024x768" alt="Zand Morada Pattaya" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:30　Grabタクシーでナーチョムティアンへ（約1時間30分〜2時間20分）
+- 18:30　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)にチェックイン（ナーチョムティアンのビーチ目の前に建つホテル。客室はコンパクトだが立地の良さが魅力）
+- 20:00　ホテルのレストランで夕食
 
 **2日目（終日フリー）**
-- 終日　ビーチ沿いの海の家でサマーベッドをレンタルしてのんびり
+- 09:00　ジョムティエン・ビーチの海の家でサマーベッドを借りてのんびり
+- 12:00　ビーチ沿いの食堂で昼食
+- 15:00　ビーチでのんびり、海水浴
+- 17:30　ジョムティエン・ビーチで夕日を眺める
+- 19:00　ジョムティエンのナイトマーケットで夕食
 
 **3日目（終日フリー）**
-- 終日　ラン島への日帰りスピードボートツアーに参加
+- 08:30　Grabでバリハイ桟橋へ（約20分）
+- 09:00　スピードボートでラン島へ（随時出発、約15〜20分）
+- 09:20　ラン島のタワエン・ビーチでのんびり
+- 12:00　タワエン・ビーチの食堂で昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　パタヤに戻って休憩
+- 19:00　宿の近くで夕食
 
-**4日目**
-- 昼過ぎまで　ビーチでのんびり
-- 16:00頃　チェックアウト
-- Grabで空港直行バス乗り場へ、バスでスワンナプーム空港へ（所要約2時間30分）
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**4日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　ホテルの近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　Grabタクシーでスワンナプーム空港へ（約1時間20分〜2時間10分）
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **5日目（帰国日）**
 - 07:20　関空着
 
-## おすすめ旅程（らぐ旅向け／バンコク泊なし・3泊4日の例）
+## おすすめ旅程（らぐ旅向け／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（パタヤ泊）**
 {% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
-- 空港送迎サービスの専用車でパタヤへ（乗り換えなしでホテルまで直接、所要約2〜3時間）
-- 18:00頃　パタヤ着。[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)にチェックイン（ビーチ沿いのプール・ビーチクラブを備えたデザイナーズホテル）
+- 17:30　空港送迎サービスの専用車でナーチョムティアンへ（約1時間30分〜2時間20分）
+- 19:30　[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)にチェックイン（ビーチ沿いのプール・ビーチクラブを備えたデザイナーズホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/66231082/0/282560d9ab5efa87f5203ff3bf169ee8.jpeg?ce=3&s=1024x768" alt="The Standard, Pattaya Na Jomtien" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 20:00　ホテルのレストランで夕食
 
 **2日目（終日フリー）**
-- 終日　リゾートのビーチクラブやプールでのんびり
+- 09:00　ホテルのビーチクラブやプールでのんびり
+- 12:00　ホテルで昼食
+- 15:00　プールサイドでのんびり
+- 17:30　ビーチで夕日を眺める
+- 19:00　ホテルのレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　プライベートボートでラン島への日帰りツアーに参加
+- 08:30　専用車でバリハイ桟橋へ（約20分）
+- 09:00　チャーターのスピードボートでラン島へ（約15〜20分）
+- 09:30　サメー・ビーチやトンラン・ビーチで海水浴、シュノーケリング
+- 12:00　ラン島のビーチで昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　ホテルに戻ってのんびり
+- 19:00　ホテルのレストランで夕食
 
-**4日目（帰国日）**
-- 昼過ぎまで　リゾートのビーチ・プールでのんびり
-- 16:00頃　チェックアウト
-- 空港送迎サービスの専用車でスワンナプーム空港へ（所要約2〜3時間）
-{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="in" %}
+**4日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　ホテルの近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　専用車でスワンナプーム空港へ（約1時間20分〜2時間10分）
+- 22:25　バンコク発（ANA、直行、約5時間40分）
+
+**5日目（帰国日）**
+- 06:05　羽田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／バンコク泊なし・4泊5日（うち機内1泊）の例）
 
 **1日目（パタヤ泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
 - 15:30　バンコク（スワンナプーム空港）着
-- 空港送迎サービスの専用車でパタヤへ（乗り換えなしでホテルまで直接、所要約2〜3時間）
-- 18:00頃　パタヤ着。[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/66231082/0/282560d9ab5efa87f5203ff3bf169ee8.jpeg?va=1&ce=3&s=1024x768" alt="The Standard, Pattaya Na Jomtien" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:30　空港送迎サービスの専用車でナーチョムティアンへ（約1時間30分〜2時間20分）
+- 18:30　[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)にチェックイン（ビーチ沿いのプール・ビーチクラブを備えたデザイナーズホテル）
+- 20:00　ホテルのレストランで夕食
 
 **2日目（終日フリー）**
-- 終日　リゾートのビーチクラブやプールでのんびり
+- 09:00　ホテルのビーチクラブやプールでのんびり
+- 12:00　ホテルで昼食
+- 15:00　プールサイドでのんびり
+- 17:30　ビーチで夕日を眺める
+- 19:00　ホテルのレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　プライベートボートでラン島への日帰りツアーに参加
+- 08:30　専用車でバリハイ桟橋へ（約20分）
+- 09:00　チャーターのスピードボートでラン島へ（約15〜20分）
+- 09:30　サメー・ビーチやトンラン・ビーチで海水浴、シュノーケリング
+- 12:00　ラン島のビーチで昼食
+- 15:00　スピードボートでバリハイ桟橋へ戻る
+- 16:00　ホテルに戻ってのんびり
+- 19:00　ホテルのレストランで夕食
 
-**4日目**
-- 昼過ぎまで　リゾートのビーチ・プールでのんびり
-- 16:00頃　チェックアウト
-- 空港送迎サービスの専用車でスワンナプーム空港へ（所要約2〜3時間）
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**4日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 12:00　ホテルの近くで昼食
+- 14:00　[セントラル・パタヤ](https://www.centralfestivalpattayabeach.co.th/)で買い物
+- 18:00　専用車でスワンナプーム空港へ（約1時間20分〜2時間10分）
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **5日目（帰国日）**
 - 07:20　関空着

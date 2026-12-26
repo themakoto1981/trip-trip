@@ -87,9 +87,9 @@ excerpt: "「タイ最後の楽園」と呼ばれる透明度抜群の秘境リ�
 ## 予算の目安
 移動に時間がかかるうえ、パクバラ発の最終ボートが13:30発のためハジャイで1泊が必須です。現地を2日しっかり楽しむには**4泊以上**がおすすめです。
 
-- **やす旅**：ベトジェットでバンコク乗継｜ハジャイ1泊を挟んでスピードボートでリペ島へ｜移動費を抑えて島の滞在日数を確保<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：ANA・タイ国際航空でハジャイへ｜ハジャイ1泊、翌朝スピードボートで島へ｜パタヤビーチ沿いの4つ星に連泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：ANA・タイ国際航空でハジャイへ｜ハジャイの4つ星に前泊｜パタヤビーチのデザインリゾートで島時間を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／LCC利用・ハジャイ1泊・5泊6日（うち機内1泊）の例）
 

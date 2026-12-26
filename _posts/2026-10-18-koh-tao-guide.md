@@ -40,9 +40,9 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 ## 予算の目安
 チュンポン経由は夜行列車・夜行バスを使うため移動に時間がかかり、サムイ島経由はバンコクエアウェイズの直行便で移動が楽になる分、運賃が上がります。
 
-- **やす旅**：ベトジェットでバンコクへ｜夜行列車と高速船でチュンポン経由、帰りは夜行バス｜宿代を抑えてダイビングの島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：ANA・タイ国際航空でバンコクへ｜当日中にサムイ島へ飛び、翌朝の高速船でタオ島へ｜サイリービーチのダイブリゾートに連泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：ANA・タイ国際航空でバンコクへ｜サムイ島のフォーシーズンズに前泊｜サイリービーチを見下ろすプールヴィラに連泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／チュンポン経由・夜行列車と夜行バス・5泊6日（うち車中2泊）の例）
 

@@ -2,7 +2,7 @@
 layout: post
 title: "ベリトゥン島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-29
-last_verified: 2026-11-29
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Tanjung_Tinggi_Beach%2C_Belitung.jpg/960px-Tanjung_Tinggi_Beach%2C_Belitung.jpg"
 categories: [インドネシア, 島]
 excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インドネシア・ベリトゥン島。タンジュンティンギの絶景ビーチからレンクアス島の灯台、ボートで巡る離島まで、まだ知る人ぞ知るこの島への行き方と予算をまとめました。"
@@ -12,9 +12,9 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 
 ## 行き方
 
-日本からベリトゥン島への直行便はなく、**ジャカルタ乗継**が基本です。成田からはJALがジャカルタへ直行便を運航（約7時間50分）。関西発の直行便はなく、クアラルンプール経由が基本です。ジャカルタ（スカルノハッタ国際空港）からはベリトゥン島のタンジュンパンダン空港（TJQ）まで国内線で約1時間10分、空港からタンジュンクラヤン方面のビーチエリアまでは車で約30〜40分です。
+日本からベリトゥン島への直行便はなく、**ジャカルタ乗継**が基本です。成田からはJAL、羽田からはANAがジャカルタへ直行便を運航（約8時間）。関西発の直行便はなく、ANAの羽田乗継か、LCCならクアラルンプール経由になります。ジャカルタ（スカルノハッタ国際空港）からはベリトゥン島のタンジュンパンダン空港（TJQ）まで国内線で約1時間10分、空港からタンジュンパンダンの町までは車で約25〜35分、タンジュンクラヤン方面のビーチエリアまでは約45分です。
 
-- **国内線**：ジャカルタ⇔タンジュンパンダンはCitilink・スーパーエアジェット・スリウィジャヤ航空などが1日数便運航、時刻は日によって異なります<br><a class="schedule-tag" href="https://12go.asia/en/flights/jakarta/belitung?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
+- **国内線**：ジャカルタ⇔タンジュンパンダンはシティリンク・スーパー・エア・ジェット・スリウィジャヤ航空が1日7便ほど運航。フルサービスの航空会社は飛んでいないため、ゆる旅・らぐ旅でもガルーダ系のシティリンクを使います<br><a class="schedule-tag" href="https://12go.asia/en/flights/jakarta/belitung?z=17114820" target="_blank" rel="noopener noreferrer">最新のフライトスケジュール</a>
 - **ビザ**：到着ビザ（VOA）が必要（空港で取得、30日以内の滞在で約50万ルピア（約4,400円））。
 - **島内の移動**：タンジュンクラヤンを拠点に、ビーチ巡りは車チャーターかレンタルバイクが基本。離島へは桟橋から小型ボートをチャーターします。
 
@@ -40,7 +40,7 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 **狙い目は5〜6月と9月**。乾季で海が穏やかになり、離島へのボートツアーも欠航しにくい時期です。
 
 ## 予算の目安
-ジャカルタ乗継で向かうため、**5泊6日**が目安です（やす旅はクアラルンプールで1泊を挟みます）。
+ジャカルタ乗継で向かうため、**5泊6日**が目安です（やす旅は乗継地で1泊を挟みます）。
 
 - **やす旅**：LCCでクアラルンプール・ジャカルタ経由｜タンジュンパンダンの街なかホテルを拠点に身軽に周遊｜移動費を抑えてビーチを満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：JALでジャカルタへ直行｜タンジュンクラヤンのビーチフロントリゾートに連泊｜アイランドホッピングを満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
@@ -49,245 +49,268 @@ excerpt: "花崗岩の巨岩が転がる白砂のビーチが続く、インド�
 ## おすすめ旅程（やす旅向け／LCC利用・クアラルンプール＆ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（機内泊）**
-- 23:55　羽田発（AirAsia X D7523、クアラルンプール行き、約7時間55分）
+- 23:55　羽田発（エアアジアX、クアラルンプール行き、約7時間55分）
 
 **2日目（タンジュンパンダン泊）**
 - 06:50　クアラルンプール着。乗継エリアで待機
-- 11:30　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間10分）
-- 12:40　ジャカルタ（スカルノハッタ国際空港）着。国内線ターミナルへ移動
-- 14:00　ジャカルタ発（スーパーエアジェット、タンジュンパンダン行き、約1時間5分）
-- 15:05　タンジュンパンダン着。車でタンジュンクラヤン方面へ（約30分）
-- 16:00頃　[ラ ルシア ブティック ホテル バイ プラサンティ](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585)にチェックイン（タンジュンパンダン中心部、コスパの良いブティックホテル）
+- 08:35　クアラルンプール発（インドネシア・エアアジア、ジャカルタ行き、約2時間5分）
+- 09:40　ジャカルタ着。入国審査・荷物受取後、国内線ターミナルへ移動
+- 12:45　ジャカルタ発（スーパー・エア・ジェット、タンジュンパンダン行き、約1時間5分）
+- 13:50　タンジュンパンダン着。車で町の中心部へ（約25〜35分）
+- 14:30　[ラ ルシア ブティック ホテル バイ プラサンティ](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585)にチェックイン（タンジュンパンダン中心部のブティックホテル）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/4984585/0/caf451fe1a156b47d2d8f0605c0f2d3c.jpeg?va=1&ce=3&s=1024x768" alt="ラ ルシア ブティック ホテル バイ プラサンティ" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 18:30　タンジュンパンダンの町で夕食
 
 **3日目（終日フリー）**
-- 08:00　車をチャーターしてパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（カオリン採掘跡の青い湖）へ立ち寄り
-- 夕方　タンジュンパンダンに戻って夕食
+- 08:00　車をチャーターしてパンタイ・タンジュンティンギへ（約40分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　車でダナウ・カオリン（カオリン採掘跡の青い湖）へ（約40分）
+- 16:00　タンジュンパンダンに戻って休憩
+- 18:30　タンジュンパンダンの町で夕食
 
 **4日目（終日フリー）**
-- 08:00　タンジュンクラヤンの桟橋からボートをチャーターし、アイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
+- 07:30　車でタンジュンクラヤンの桟橋へ（約26分）
+- 08:00　ボートをチャーターしてアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
 - 09:00　レンクアス島で灯台に登り、透明度の高い海でシュノーケリング
 - 12:00　ボート上で昼食（手配を頼んでおくとスムーズ）
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　タンジュンクラヤンに帰着
+- 15:00　タンジュンクラヤンに戻り、車でホテルへ
+- 18:30　タンジュンパンダンの町で夕食
 
 **5日目（クアラルンプール泊）**
-- 07:50　タンジュンパンダン発（スリウィジャヤ航空、ジャカルタ行き、約1時間）
-- 08:50　ジャカルタ着。乗継エリアで待機
-- 11:40　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
-- 14:50　クアラルンプール着
-- 16:00頃　[Tune Hotel KLIA-KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)にチェックイン（空港直結、翌朝の便に便利）
+- 08:00　チェックアウトし、車で空港へ（約25〜35分）
+- 09:10　タンジュンパンダン発（スーパー・エア・ジェット、ジャカルタ行き、約1時間5分）
+- 10:15　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 13:10　ジャカルタ発（エアアジア、クアラルンプール行き、約2時間5分）
+- 16:15　クアラルンプール着。空港直結の[Tune Hotel KLIA-KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)にチェックイン
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/621161/0/0abc93ce9a5295eb45cd16d5d787799a.jpeg?va=1&ce=2&s=1024x768" alt="Tune Hotel KLIA-KLIA2" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **6日目（帰国日）**
-- 12:00頃　チェックアウト
-- 14:45　クアラルンプール発（AirAsia X、羽田行き、約6時間55分）
+- 12:00　チェックアウトし、出発ターミナルへ
+- 14:45　クアラルンプール発（エアアジアX、羽田行き、約6時間55分）
 - 22:40　羽田着
 
 ## おすすめ旅程（やす旅向け・関西発／LCC利用・クアラルンプール＆ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
-- 20:20　ジャカルタ着
-- 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（空港から無料シャトルあり、翌朝の国内線に備えて前泊）
+- 11:00　関空発（エアアジアX、クアラルンプール行き、約7時間30分）
+- 17:30　クアラルンプール着。乗継エリアで待機
+- 19:00　クアラルンプール発（エアアジア、ジャカルタ行き、約2時間20分）
+- 20:20　ジャカルタ着。入国審査後、車で[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)へ（約15〜25分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（タンジュンパンダン泊）**
-- 10:25　ジャカルタ発（Citilink、タンジュンパンダン行き、約1時間10分）
-- 11:35　タンジュンパンダン着。車でタンジュンクラヤン方面へ（約30分）
-- 12:00頃　[ラ ルシア ブティック ホテル バイ プラサンティ](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585)に荷物を預け、近くのビーチで過ごす
-- 14:00頃　チェックイン
+- 08:30　チェックアウトし、車で空港の国内線ターミナルへ
+- 10:25　ジャカルタ発（シティリンク、タンジュンパンダン行き、約1時間10分）
+- 11:35　タンジュンパンダン着。車で町の中心部へ（約25〜35分）
+- 12:15　[ラ ルシア ブティック ホテル バイ プラサンティ](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4984585)に荷物を預け、町で昼食
+- 14:00　チェックインし、町を散策
+- 18:30　タンジュンパンダンの町で夕食
 
 **3日目（終日フリー）**
-- 08:00　車をチャーターしてパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（カオリン採掘跡の青い湖）へ立ち寄り
-- 夕方　タンジュンパンダンに戻って夕食
+- 08:00　車をチャーターしてパンタイ・タンジュンティンギへ（約40分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　車でダナウ・カオリン（カオリン採掘跡の青い湖）へ（約40分）
+- 16:00　タンジュンパンダンに戻って休憩
+- 18:30　タンジュンパンダンの町で夕食
 
 **4日目（終日フリー）**
-- 08:00　タンジュンクラヤンの桟橋からボートをチャーターし、アイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
+- 07:30　車でタンジュンクラヤンの桟橋へ（約26分）
+- 08:00　ボートをチャーターしてアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
 - 09:00　レンクアス島で灯台に登り、透明度の高い海でシュノーケリング
 - 12:00　ボート上で昼食（手配を頼んでおくとスムーズ）
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　タンジュンクラヤンに帰着
+- 15:00　タンジュンクラヤンに戻り、車でホテルへ
+- 18:30　タンジュンパンダンの町で夕食
 
-**5日目**
-- 06:00頃　チェックアウトし、空港へ（約30分）
-- 07:50　タンジュンパンダン発（スリウィジャヤ航空、ジャカルタ行き、約1時間）
-- 08:50　ジャカルタ着。乗継エリアで待機
-- 11:40　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間10分）
-- 14:50　クアラルンプール着（半日クアラルンプール市内観光も可能）
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
+**5日目（機内泊）**
+- 09:00　町でのんびり朝食
+- 12:00　チェックアウトし、町で昼食
+- 13:15　車で空港へ（約25〜35分）
+- 14:30　タンジュンパンダン発（スーパー・エア・ジェット、ジャカルタ行き、約1時間5分）
+- 15:35　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 18:55　ジャカルタ発（エアアジア、クアラルンプール行き、約2時間5分）
+- 22:00　クアラルンプール着。乗継エリアで待機
 
 **6日目（帰国日）**
+- 02:15　クアラルンプール発（エアアジアX、関空行き、約6時間30分）
 - 09:45　関空着
 
 ## おすすめ旅程（ゆる旅向け／JAL直行・ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ泊）**
-- 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着
-- 18:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備えて前泊）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:45　成田発（JAL、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、車で[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
-**2日目（タンジュンパンダン泊）**
-- 10:25　ジャカルタ発（Citilink、タンジュンパンダン行き、約1時間10分）
-- 11:35　タンジュンパンダン着。車でタンジュンクラヤンへ移動（約30分）
-- 12:00頃　[ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960)にチェックイン（タンジュンクラヤン・ビーチフロント）
+**2日目（ベリトゥン島泊）**
+- 08:30　チェックアウトし、車で空港の国内線ターミナルへ
+- 10:25　ジャカルタ発（シティリンク、タンジュンパンダン行き、約1時間10分）
+- 11:35　タンジュンパンダン着。車でタンジュンクラヤン方面へ（約45分）
+- 12:30　[ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960)に荷物を預け、ホテルで昼食
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2909960/0/0abc2493aaada223ef1c4f15e47cbccc.jpeg?va=1&ce=3&s=1024x768" alt="ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ホテル目の前のビーチでのんびり
+- 14:00　チェックインし、ホテル目の前のビーチでのんびり
+- 19:00　ホテルで夕食
 
 **3日目（終日フリー）**
-- 08:00　ホテル手配の車でパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（青い湖）へ立ち寄り
-- 夕方　ホテルに戻り、ビーチで夕日を眺める
+- 08:00　ホテル手配の車でパンタイ・タンジュンティンギへ（約7分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　車でダナウ・カオリン（青い湖）へ（約40分）
+- 16:30　ホテルに戻ってプールでくつろぐ
+- 19:00　ホテルで夕食
 
 **4日目（終日フリー）**
-- 08:00　ホテル前の桟橋からボートをチャーターし、アイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
+- 07:45　車でタンジュンクラヤンの桟橋へ（約12分）
+- 08:00　ボートをチャーターしてアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
 - 09:00　レンクアス島で灯台に登り、シュノーケリング
 - 12:00　ボート上で昼食
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　ホテルに帰着し、プールでくつろぐ
+- 15:00　ホテルに戻ってビーチでのんびり
+- 19:00　ホテルで夕食
 
-**5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、空港へ（約30分）
-- 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
-- 15:35　ジャカルタ着。乗継エリアで待機
-- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
+**5日目（機内泊）**
+- 08:00　ホテルのビーチでのんびり
+- 10:15　チェックアウトし、車で空港へ（約45分）
+- 12:05　タンジュンパンダン発（シティリンク、ジャカルタ行き、約1時間15分）
+- 13:20　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:25　ジャカルタ発（JAL、成田行き、約7時間20分）
 
 **6日目（帰国日）**
-- 07:25　成田着
+- 06:45　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／クアラルンプール経由・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（ゆる旅向け・関西発／羽田乗継・5泊6日（うち機内1泊）の例）
 
-ジャカルタへの直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
+ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANAの羽田乗継になります。
 
 **1日目（ジャカルタ泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
-- 20:20　ジャカルタ着
-- 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備えて前泊）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:45　関空発（ANA、羽田行き、約1時間10分）
+- 07:55　羽田着。国際線ターミナルへ移動
+- 10:25　羽田発（ANA、ジャカルタ行き、約7時間50分）
+- 16:15　ジャカルタ着。入国審査・荷物受取後、車で[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
-**2日目（タンジュンパンダン泊）**
-- 10:25　ジャカルタ発（Citilink、タンジュンパンダン行き、約1時間10分）
-- 11:35　タンジュンパンダン着。車でタンジュンクラヤンへ移動（約30分）
-- 12:00頃　[ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2909960/0/0abc2493aaada223ef1c4f15e47cbccc.jpeg?va=1&ce=3&s=1024x768" alt="ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+**2日目（ベリトゥン島泊）**
+- 08:30　チェックアウトし、車で空港の国内線ターミナルへ
+- 10:25　ジャカルタ発（シティリンク、タンジュンパンダン行き、約1時間10分）
+- 11:35　タンジュンパンダン着。車でタンジュンクラヤン方面へ（約45分）
+- 12:30　[ホテル サンティカ プルミエール ビーチ リゾート ブリトゥン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2909960)に荷物を預け、ホテルで昼食
+- 14:00　チェックインし、ホテル目の前のビーチでのんびり
+- 19:00　ホテルで夕食
 
 **3日目（終日フリー）**
-- 08:00　ホテル手配の車でパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（青い湖）へ立ち寄り
-- 夕方　ホテルに戻り、ビーチで夕日を眺める
+- 08:00　ホテル手配の車でパンタイ・タンジュンティンギへ（約7分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　車でダナウ・カオリン（青い湖）へ（約40分）
+- 16:30　ホテルに戻ってプールでくつろぐ
+- 19:00　ホテルで夕食
 
 **4日目（終日フリー）**
-- 08:00　ホテル前の桟橋からボートをチャーターし、アイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
+- 07:45　車でタンジュンクラヤンの桟橋へ（約12分）
+- 08:00　ボートをチャーターしてアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間）
 - 09:00　レンクアス島で灯台に登り、シュノーケリング
 - 12:00　ボート上で昼食
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　ホテルに帰着し、プールでくつろぐ
+- 15:00　ホテルに戻ってビーチでのんびり
+- 19:00　ホテルで夕食
 
-**5日目**
-- 午前　ホテルのビーチでのんびり
-- 12:30頃　チェックアウトし、空港へ（約30分）
-- 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
-- 15:35　ジャカルタ着。乗継エリアで待機
-- 18:55　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間5分）
-- 22:00　クアラルンプール着（乗継時間が長めのため、空港内のラウンジやレストランで過ごす）
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
+**5日目（機内泊）**
+- 08:00　ホテルのビーチでのんびり
+- 10:15　チェックアウトし、車で空港へ（約45分）
+- 12:05　タンジュンパンダン発（シティリンク、ジャカルタ行き、約1時間15分）
+- 13:20　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:45　ジャカルタ発（ANA、羽田行き、約7時間5分）
 
 **6日目（帰国日）**
-- 09:45　関空着
+- 06:50　羽田着。国内線ターミナルへ移動
+- 08:45　羽田発（スターフライヤー運航のANA便、関西行き、約1時間30分）
+- 10:15　関空着
 
 ## おすすめ旅程（らぐ旅向け／JAL直行・ジャカルタ経由・専用ボート・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ泊）**
-- 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着
-- 18:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備え、空港近くで1泊）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:45　成田発（JAL、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、車で[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
-**2日目（タンジュンパンダン泊）**
-- 10:25　ジャカルタ発（Citilink、タンジュンパンダン行き、約1時間10分）
-- 11:35　タンジュンパンダン着。ホテルの専用車で出迎え（約30分）
-- 12:00頃　[シェラトン ブリトゥン リゾート](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268)にチェックイン（プライベートビーチを持つ高級リゾート）
+**2日目（ベリトゥン島泊）**
+- 08:30　チェックアウトし、車で空港の国内線ターミナルへ
+- 10:25　ジャカルタ発（シティリンク、タンジュンパンダン行き、約1時間10分）
+- 11:35　タンジュンパンダン着。ホテルの専用車でタンジュンクラヤン方面へ（約45分）
+- 12:30　[シェラトン ブリトゥン リゾート](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268)に荷物を預け、ホテルで昼食
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/13754268/0/9c00b918a2fdac82bd5e733c8f11fa68.jpeg?va=1&ce=3&s=1024x768" alt="シェラトン ブリトゥン リゾート" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　リゾートのプライベートビーチでのんびり
+- 14:00　チェックインし、リゾートのプライベートビーチでのんびり
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 09:00　専用車でパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（青い湖）へ立ち寄り
-- 夕方　リゾートに戻り、スパでトリートメント
+- 09:00　専用車でパンタイ・タンジュンティンギへ（約16分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　専用車でダナウ・カオリン（青い湖）へ（約40分）
+- 16:30　リゾートに戻り（約45分）、スパでトリートメント
+- 19:00　リゾートで夕食
 
 **4日目（終日フリー）**
-- 08:00　リゾート手配の専用ボートでアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間、プライベートチャーター）
+- 08:00　リゾート手配の専用ボートでアイランドホッピングへ（タンジュンクラヤンの桟橋まで車で約10分。レンクアス島・ケピアン島など、約5〜6時間のプライベートチャーター）
 - 09:00　レンクアス島で灯台に登り、シュノーケリング
 - 12:00　ボート上でシェフ同行のランチ
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　リゾートに帰着
+- 15:00　リゾートに戻ってプールサイドでのんびり
+- 19:00　リゾートで夕食
 
-**5日目**
-- 午前　リゾートのプライベートビーチでのんびり
-- 12:30頃　チェックアウトし、専用車で空港へ（約30分）
-- 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
-- 15:35　ジャカルタ着。乗継エリアで待機
-- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
+**5日目（機内泊）**
+- 08:00　リゾートのプライベートビーチでのんびり
+- 10:15　チェックアウトし、専用車で空港へ（約45分）
+- 12:05　タンジュンパンダン発（シティリンク、ジャカルタ行き、約1時間15分）
+- 13:20　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:25　ジャカルタ発（JAL、成田行き、約7時間20分）
 
 **6日目（帰国日）**
-- 07:25　成田着
+- 06:45　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／クアラルンプール経由・専用ボート・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（らぐ旅向け・関西発／羽田乗継・専用ボート・5泊6日（うち機内1泊）の例）
 
-ジャカルタへの直行便が無いため、関西発はAirAsia X・AirAsiaのクアラルンプール乗継になります。
+関西発はゆる旅同様、ANAの羽田乗継になります。
 
 **1日目（ジャカルタ泊）**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。乗継エリアで待機
-- 19:00　クアラルンプール発（AirAsia、ジャカルタ行き、約2時間20分）
-- 20:20　ジャカルタ着
-- 21:00頃　[ibis budget Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102)にチェックイン（翌朝の国内線に備え、空港近くで1泊）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2096102" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2096102/0/af0cdc5e08f0cc78cbb9e93224130de1.jpeg?va=1&ce=2&s=1024x768" alt="ibis budget Jakarta Airport" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:45　関空発（ANA、羽田行き、約1時間10分）
+- 07:55　羽田着。国際線ターミナルへ移動
+- 10:25　羽田発（ANA、ジャカルタ行き、約7時間50分）
+- 16:15　ジャカルタ着。入国審査・荷物受取後、車で[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
-**2日目（タンジュンパンダン泊）**
-- 10:25　ジャカルタ発（Citilink、タンジュンパンダン行き、約1時間10分）
-- 11:35　タンジュンパンダン着。ホテルの専用車で出迎え（約30分）
-- 12:00頃　[シェラトン ブリトゥン リゾート](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/13754268/0/9c00b918a2fdac82bd5e733c8f11fa68.jpeg?va=1&ce=3&s=1024x768" alt="シェラトン ブリトゥン リゾート" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　リゾートのプライベートビーチでのんびり
+**2日目（ベリトゥン島泊）**
+- 08:30　チェックアウトし、車で空港の国内線ターミナルへ
+- 10:25　ジャカルタ発（シティリンク、タンジュンパンダン行き、約1時間10分）
+- 11:35　タンジュンパンダン着。ホテルの専用車でタンジュンクラヤン方面へ（約45分）
+- 12:30　[シェラトン ブリトゥン リゾート](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268)に荷物を預け、ホテルで昼食
+- 14:00　チェックインし、リゾートのプライベートビーチでのんびり
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 09:00　専用車でパンタイ・タンジュンティンギへ。巨岩の間を歩いてビーチ散策
-- 13:00　近くの食堂でシーフードランチ
-- 15:00　ダナウ・カオリン（青い湖）へ立ち寄り
-- 夕方　リゾートに戻り、スパでトリートメント
+- 09:00　専用車でパンタイ・タンジュンティンギへ（約16分）。巨岩の間を歩いてビーチ散策
+- 12:00　近くの食堂でシーフードランチ
+- 14:30　専用車でダナウ・カオリン（青い湖）へ（約40分）
+- 16:30　リゾートに戻り（約45分）、スパでトリートメント
+- 19:00　リゾートで夕食
 
 **4日目（終日フリー）**
-- 08:00　リゾート手配の専用ボートでアイランドホッピングへ（レンクアス島・ケピアン島など、約5〜6時間、プライベートチャーター）
+- 08:00　リゾート手配の専用ボートでアイランドホッピングへ（タンジュンクラヤンの桟橋まで車で約10分。レンクアス島・ケピアン島など、約5〜6時間のプライベートチャーター）
 - 09:00　レンクアス島で灯台に登り、シュノーケリング
 - 12:00　ボート上でシェフ同行のランチ
 - 14:00　ケピアン島周辺でもう一度シュノーケリング
-- 16:00頃　リゾートに帰着
+- 15:00　リゾートに戻ってプールサイドでのんびり
+- 19:00　リゾートで夕食
 
-**5日目**
-- 午前　リゾートのプライベートビーチでのんびり
-- 12:30頃　チェックアウトし、専用車で空港へ（約30分）
-- 14:30　タンジュンパンダン発（スーパーエアジェット、ジャカルタ行き、約1時間5分）
-- 15:35　ジャカルタ着。乗継エリアで待機
-- 18:55　ジャカルタ発（AirAsia、クアラルンプール行き、約2時間5分）
-- 22:00　クアラルンプール着（乗継時間が長めのため、空港内のラウンジで過ごす）
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
+**5日目（機内泊）**
+- 08:00　リゾートのプライベートビーチでのんびり
+- 10:15　チェックアウトし、専用車で空港へ（約45分）
+- 12:05　タンジュンパンダン発（シティリンク、ジャカルタ行き、約1時間15分）
+- 13:20　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:45　ジャカルタ発（ANA、羽田行き、約7時間5分）
 
 **6日目（帰国日）**
-- 09:45　関空着
+- 06:50　羽田着。国内線ターミナルへ移動
+- 08:45　羽田発（スターフライヤー運航のANA便、関西行き、約1時間30分）
+- 10:15　関空着
 
 ## おすすめビーチ・スポット
 

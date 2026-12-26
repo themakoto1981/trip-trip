@@ -105,8 +105,8 @@ excerpt: "スマトラ島の北端、インドネシア最西の離島ウェ島�
 ## おすすめ旅程（ゆる旅向け／直行便・ジャカルタ経由・5泊6日の例）
 
 **1日目（ジャカルタ空港そば泊）**
-- 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港直結で移動の手間なし）
+- 10:45　成田発（JAL JL725、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港から車で約10〜18分）
 
 **2日目（ウェ島泊）**
 - 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
@@ -124,10 +124,10 @@ excerpt: "スマトラ島の北端、インドネシア最西の離島ウェ島�
 **5日目**
 - 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
 - 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
+- 21:25　ジャカルタ発（JAL JL726、成田行き、約7時間20分）
 
 **6日目（帰国日）**
-- 07:25　成田着
+- 06:45　成田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／羽田乗継・5泊6日の例）
 
@@ -137,7 +137,7 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 - 06:45　関空発（ANA、羽田行き、約1時間10分）
 - 07:55　羽田着。国内線ターミナルから国際線ターミナルへ移動
 - 10:25　羽田発（ANA NH855、約7時間50分）
-- 16:15　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港直結で移動の手間なし）
+- 16:15　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港から車で約10〜18分）
 
 **2日目（ウェ島泊）**
 - 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
@@ -166,8 +166,8 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 ## おすすめ旅程（らぐ旅向け／直行便・ジャカルタ経由・リゾート連泊・5泊6日の例）
 
 **1日目（ジャカルタ空港そば泊）**
-- 11:15　成田発（JAL JL725、ジャカルタ行き、約7時間50分）
-- 17:05　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
+- 10:45　成田発（JAL JL725、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
 
 **2日目（ウェ島泊）**
 - 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
@@ -185,10 +185,10 @@ ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANA�
 **5日目**
 - 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
 - 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 21:50　ジャカルタ発（JAL JL726、成田行き、約7時間35分）
+- 21:25　ジャカルタ発（JAL JL726、成田行き、約7時間20分）
 
 **6日目（帰国日）**
-- 07:25　成田着
+- 06:45　成田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／羽田乗継・リゾート連泊・5泊6日の例）
 

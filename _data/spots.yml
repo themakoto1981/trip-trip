@@ -1343,24 +1343,24 @@ krabi-guide:
     category: spot
     tags: ["自然"]
   - name: "Railay Phutawan Resort"
-    lat: 8.0155
-    lng: 98.8350
+    lat: 8.0146
+    lng: 98.8417
     desc: "やす旅向け、手頃な価格のライレイ東側の宿"
     type: hotel
     letter: "や"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101"
     image: "https://pix8.agoda.net/hotelImages/248101/0/aa74570b397ee73937151cf84f25e529.jpeg?va=1&ce=3&s=1024x768"
-  - name: "Anyavee Railay Resort"
-    lat: 8.0140
-    lng: 98.8355
-    desc: "ゆる旅向け、西ライレイビーチ徒歩圏のプール付き3つ星リゾート"
+  - name: "Railay Village Resort & Spa"
+    lat: 8.0112
+    lng: 98.8383
+    desc: "ゆる旅向け、ライレイ・ウェストビーチ沿いの4つ星リゾート"
     type: hotel
     letter: "ゆ"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84514"
-    image: "https://pix8.agoda.net/hotelImages/845/84514/84514_15081710300034393536.jpg?va=1&ca=5&ce=1&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44909"
+    image: "https://pix8.agoda.net/hotelImages/44909/0/97286e9ec956e3c1f8e9dd7631de3f6a.jpeg?ce=3&s=1024x768"
   - name: "Rayavadee"
-    lat: 8.0108
-    lng: 98.8378
+    lat: 8.0065
+    lng: 98.8400
     desc: "らぐ旅向け、ビーチフロントのプール付きヴィラが並ぶ5つ星リゾート"
     type: hotel
     letter: "ら"

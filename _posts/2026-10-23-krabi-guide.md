@@ -2,7 +2,7 @@
 layout: post
 title: "クラビビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-23
-last_verified: 2026-11-05
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Railay_Beach_5.jpg/960px-Railay_Beach_5.jpg"
 categories: [タイ, 島]
 excerpt: "断崖に囲まれ陸路では行けない秘境ビーチ、ライレイ。ロッククライミングの聖地としても知られるクラビの基本情報をまとめました。"
@@ -12,10 +12,10 @@ excerpt: "断崖に囲まれ陸路では行けない秘境ビーチ、ライレ�
 
 ## 行き方
 
-東京からは、成田発のZIPAIRまたは羽田発ANAで、関西から関空発のタイ国際航空またはエアアジアでバンコクへ（約6時間〜6時間30分）。
-バンコクからクラビへ国内線（約1時間20分）。クラビ空港からライレイへは、道路がないためロングテールボートでの移動が必須です。
+東京からは、成田発のZIPAIRまたは羽田発ANAで、関西からは関空発のタイ国際航空またはタイ・ベトジェット・エアでバンコクへ（約6時間30分〜7時間15分）。
+バンコクからクラビへ国内線（約1時間25分）。クラビ空港からライレイへは、道路がないためロングテールボートでの移動が必須です。
 
-- **クラビ空港からライレイへ**：空港からGrabカーかシャトルバスでアオナンマオ船着き場へ（約50分）、そこからロングテールボートでライレイへ渡ります（約20分、1人100バーツ（約460円））<br><a class="schedule-tag" href="https://12go.asia/jp/travel/krabi-airport/railay/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のボート・乗合送迎スケジュール</a>。
+- **クラビ空港からライレイへ**：空港からタクシーかシャトルバスでアオナンマオ桟橋へ（約30分〜1時間）、そこからロングテールボートでライレイへ渡ります（約20分）。乗り合いのボートは18:00発が最終で、それ以降は1隻貸切のチャーターになります<br><a class="schedule-tag" href="https://12go.asia/jp/travel/krabi-airport/railay/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のボート・乗合送迎スケジュール</a>。
 
 {% include route-map.html %}
 
@@ -41,183 +41,260 @@ excerpt: "断崖に囲まれ陸路では行けない秘境ビーチ、ライレ�
 ## 予算の目安
 
 - **やす旅**：ZIPAIRでバンコクへ｜バンコク1泊を挟んでクラビ空港からロングテールボートでライレイへ｜移動費を抑えて島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：羽田発ANAでバンコクへ直行｜同日中にPG263で乗り継ぎバンコク泊なしで着ける｜移動の疲れをためずに秘境ビーチへ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：羽田発ANAでバンコクへ直行｜ホテルの送迎ボートで5つ星リゾートへ｜バンコク泊なしで到着後すぐ寛げる<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：羽田発ANAでバンコクへ直行｜同日中にタイ国際航空の国内線へ乗り継ぎ、バンコク泊なしで着ける｜移動の疲れをためずに秘境ビーチへ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：羽田発ANAでバンコクへ直行｜チャーターのロングテールボートで5つ星リゾートへ｜バンコク泊なしで到着後すぐ寛げる<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／バンコク1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（バンコク泊）**
 - 17:00　成田発（ZIPAIR、直行、約7時間15分）
 - 22:15　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+- 23:15　車で[L42 Hostel Suvarnabhumi Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D7471543)へ（約10〜20分）
 
 **2日目（ライレイ泊）**
-- 08:30　バンコク発（バンコクエアウェイズPG261、約1時間30分）
-- 10:00　クラビ空港着
-- タクシーでアオナンマオ船着き場へ（約50分）、ロングテールボートでライレイへ（約20分）
-- [Railay Phutawan Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101)にチェックイン
+- 07:30　チェックアウトし、車で空港へ（約10〜20分）
+- 09:00　バンコク発（タイ・ベトジェット・エア、クラビ行き、約1時間30分）
+- 10:30　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 13:00　アオナンマオ桟橋発（Andaman Shuttleのロングテールボート、約20分）
+- 13:20　ライレイ・イースト着。[Railay Phutawan Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101)に荷物を預ける（ライレイ東側の手頃な宿）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/248101/0/aa74570b397ee73937151cf84f25e529.jpeg?va=1&ce=3&s=1024x768" alt="Railay Phutawan Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ライレイ・ウェストビーチでのんびり
+- 14:00　チェックインし、ライレイ・ウェストビーチでのんびり
+- 19:00　ウォーキングストリートで夕食
 
 **3日目（終日フリー）**
-- 終日　ロッククライミング体験、またはトンサイビーチ散策
+- 08:00　ロッククライミング体験（半日コース）
+- 12:00　ライレイ・ウェストビーチ沿いのレストランで昼食
+- 14:00　岩場の道を歩いてトンサイビーチへ
+- 17:30　ライレイ・ウェストビーチで夕日を眺める
+- 19:00　ウォーキングストリートで夕食
 
 **4日目（終日フリー）**
-- 午前　プラナンケーブビーチ、ダイヤモンドケーブを見学
-- 午後　ロングテールボートでピピ島への日帰りツアー（オプション）
+- 09:00　プラナンケーブビーチで海水浴
+- 11:00　ダイヤモンドケーブを見学
+- 12:30　ライレイ・イーストの食堂で昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺で夕食
 
-**5日目**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　ライレイ・イーストで昼食
+- 15:00　ライレイ発（Andaman Shuttleのスピードボート、約15分）
+- 15:15　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 19:00　クラビ発（タイ・ベトジェット・エア、バンコク行き、約1時間25分）
+- 20:25　バンコク着。国際線ターミナルへ
 - 23:45　バンコク発（ZIPAIR、直行、約5時間45分）
 
 **6日目（帰国日）**
 - 07:30　成田着
 
-## おすすめ旅程（やす旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け・関西発／バンコク乗継・5泊6日（うち機内1泊）の例）
 
-**1日目（バンコク泊）**
-- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
-- 13:30　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+**1日目（ライレイ泊）**
+- 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
+- 13:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 16:55　バンコク発（タイ・ベトジェット・エア、クラビ行き、約1時間25分）
+- 18:25　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 19:30　チャーターのロングテールボートでライレイへ（約20分。夜は乗り合い便が無いため1隻貸切、12go.asiaで予約可）
+- 20:00　[Railay Phutawan Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101)にチェックイン（ライレイ東側の手頃な宿）
 
-**2日目（ライレイ泊）**
-- 08:30　バンコク発（バンコクエアウェイズPG261、約1時間30分）
-- 10:00　クラビ空港着
-- タクシーでアオナンマオ船着き場へ（約50分）、ロングテールボートでライレイへ（約20分）
-- [Railay Phutawan Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D248101" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/248101/0/aa74570b397ee73937151cf84f25e529.jpeg?va=1&ce=3&s=1024x768" alt="Railay Phutawan Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　ライレイ・ウェストビーチでのんびり
+**2日目（終日フリー）**
+- 08:00　ロッククライミング体験（半日コース）
+- 12:00　ライレイ・ウェストビーチ沿いのレストランで昼食
+- 14:00　岩場の道を歩いてトンサイビーチへ
+- 17:30　ライレイ・ウェストビーチで夕日を眺める
+- 19:00　ウォーキングストリートで夕食
 
 **3日目（終日フリー）**
-- 終日　ロッククライミング体験、またはトンサイビーチ散策
+- 09:00　プラナンケーブビーチで海水浴
+- 11:00　ダイヤモンドケーブを見学
+- 12:30　ライレイ・イーストの食堂で昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺で夕食
 
 **4日目（終日フリー）**
-- 午前　プラナンケーブビーチ、ダイヤモンドケーブを見学
-- 午後　ロングテールボートでピピ島への日帰りツアー（オプション）
+- 08:30　ロングテールボートの4島ツアーに参加（ポダ島・チキン島など）
+- 12:00　ツアー中に島で昼食
+- 16:00　ライレイに戻ってビーチでのんびり
+- 19:00　ウォーキングストリートで夕食
 
-**5日目**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
-- 00:25　バンコク発（タイベトジェットVZ820、約5時間30分）
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　ライレイ・イーストで昼食
+- 17:00　ライレイ発（Arunsiri Travel and Tourのロングテールボート、約40分）
+- 17:40　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 20:45　クラビ発（タイ・ベトジェット・エア、バンコク行き、約1時間25分）
+- 22:10　バンコク着。国際線ターミナルへ
 
 **6日目（帰国日）**
+- 00:25　バンコク発（タイ・ベトジェット・エア、直行、約5時間30分）
 - 07:55　関空着
 
-## おすすめ旅程（ゆる旅向け／バンコク泊なし・4泊5日の例）
+## おすすめ旅程（ゆる旅向け／バンコク泊なし・5泊6日（うち機内1泊）の例）
 
 **1日目（ライレイ泊）**
 {% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
-- バンコクで乗り継ぎ（乗り継ぎ時間約2.5時間）
-- 18:00　バンコク発（バンコクエアウェイズPG263、約1時間25分）
-- 19:25　クラビ空港着
-- タクシーでアオナンマオ船着き場へ（約50分）、ロングテールボートでライレイへ（約20分、到着は20時台）
-- [Anyavee Railay Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84514)にチェックイン（西ライレイビーチ徒歩圏、プール付き）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84514" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/845/84514/84514_15081710300034393536.jpg?va=1&ca=5&ce=1&s=1024x768" alt="Anyavee Railay Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:50　国内線の乗継カウンターへ
+- 18:15　バンコク発（タイ国際航空、クラビ行き、約1時間25分）
+- 19:40　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 20:45　チャーターのロングテールボートでライレイへ（約20分。夜は乗り合い便が無いため1隻貸切、12go.asiaで予約可）
+- 21:15　[Railay Village Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44909)にチェックイン（ライレイ・ウェストビーチ沿いの4つ星リゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44909" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/44909/0/97286e9ec956e3c1f8e9dd7631de3f6a.jpeg?ce=3&s=1024x768" alt="Railay Village Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（終日フリー）**
-- 終日　ロッククライミング体験、またはトンサイビーチ散策
+- 08:00　ロッククライミング体験（半日コース）
+- 12:00　ライレイ・ウェストビーチ沿いのレストランで昼食
+- 14:00　岩場の道を歩いてトンサイビーチへ
+- 17:30　ライレイ・ウェストビーチで夕日を眺める
+- 19:00　ウォーキングストリートで夕食
 
 **3日目（終日フリー）**
-- 午前　プラナンケーブビーチ、ダイヤモンドケーブを見学
-- 午後　ホテルのプールでのんびり
+- 09:00　プラナンケーブビーチで海水浴
+- 11:00　ダイヤモンドケーブを見学
+- 12:30　ライレイ・イーストの食堂で昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺で夕食
 
 **4日目（終日フリー）**
-- 終日　ロングテールボートでピピ島への日帰りツアー（オプション）
+- 08:30　ロングテールボートの4島ツアーに参加（ポダ島・チキン島など）
+- 12:00　ツアー中に島で昼食
+- 16:00　ライレイに戻ってビーチでのんびり
+- 19:00　ウォーキングストリートで夕食
 
-**5日目（帰国日）**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
-{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="in" %}
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　ライレイ・ウェストで昼食
+- 15:00　ライレイ発（Andaman Shuttleのスピードボート、約15分）
+- 15:15　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 17:20　クラビ発（バンコク・エアウェイズ、バンコク行き、約1時間30分）
+- 18:50　バンコク着。国際線ターミナルへ
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
-## おすすめ旅程（ゆる旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
+**6日目（帰国日）**
+- 06:05　羽田着
 
-**1日目（バンコク泊）**
+## おすすめ旅程（ゆる旅向け・関西発／バンコク泊なし・5泊6日（うち機内1泊）の例）
+
+**1日目（ライレイ泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:15　バンコク発（タイ国際航空、クラビ行き、約1時間25分）
+- 19:40　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 20:45　チャーターのロングテールボートでライレイへ（約20分。夜は乗り合い便が無いため1隻貸切、12go.asiaで予約可）
+- 21:15　[Railay Village Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44909)にチェックイン（ライレイ・ウェストビーチ沿いの4つ星リゾート）
 
-**2日目（ライレイ泊）**
-- 08:30　バンコク発（バンコクエアウェイズPG261、約1時間30分）
-- 10:00　クラビ空港着
-- タクシーでアオナンマオ船着き場へ（約50分）、ロングテールボートでライレイへ（約20分）
-- [Anyavee Railay Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84514)にチェックイン（西ライレイビーチ徒歩圏、プール付き）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D84514" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/845/84514/84514_15081710300034393536.jpg?va=1&ca=5&ce=1&s=1024x768" alt="Anyavee Railay Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　プールサイドでのんびり
+**2日目（終日フリー）**
+- 08:00　ロッククライミング体験（半日コース）
+- 12:00　ライレイ・ウェストビーチ沿いのレストランで昼食
+- 14:00　岩場の道を歩いてトンサイビーチへ
+- 17:30　ライレイ・ウェストビーチで夕日を眺める
+- 19:00　ウォーキングストリートで夕食
 
 **3日目（終日フリー）**
-- 終日　ロッククライミング体験、またはトンサイビーチ散策
+- 09:00　プラナンケーブビーチで海水浴
+- 11:00　ダイヤモンドケーブを見学
+- 12:30　ライレイ・イーストの食堂で昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺で夕食
 
 **4日目（終日フリー）**
-- 午前　プラナンケーブビーチ、ダイヤモンドケーブを見学
-- 午後　ホテルのプールでのんびり
+- 08:30　ロングテールボートの4島ツアーに参加（ポダ島・チキン島など）
+- 12:00　ツアー中に島で昼食
+- 16:00　ライレイに戻ってビーチでのんびり
+- 19:00　ウォーキングストリートで夕食
 
-**5日目**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　ライレイ・ウェストで昼食
+- 17:00　ライレイ発（Arunsiri Travel and Tourのロングテールボート、約40分）
+- 17:40　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 20:20　クラビ発（タイ国際航空、バンコク行き、約1時間25分）
+- 21:45　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着
 
-## おすすめ旅程（らぐ旅向け／バンコク泊なし・4泊5日の例）
+## おすすめ旅程（らぐ旅向け／バンコク泊なし・5泊6日（うち機内1泊）の例）
 
 **1日目（ライレイ泊）**
 {% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
-- バンコクで乗り継ぎ（乗り継ぎ時間約2.5時間）
-- 18:00　バンコク発（バンコクエアウェイズPG263、約1時間25分）
-- 19:25　クラビ空港着
-- ホテルの送迎ボートでライレイへ（到着は20時台）
-- [Rayavadee](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835)にチェックイン（ライレイを代表する5つ星ビーチフロントリゾート、プール付きヴィラ）
+- 16:50　国内線の乗継カウンターへ
+- 18:15　バンコク発（タイ国際航空、クラビ行き、約1時間25分）
+- 19:40　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 20:45　チャーターのロングテールボートでライレイへ（約20分。夜は乗り合い便が無いため1隻貸切、12go.asiaで予約可）
+- 21:15　[Rayavadee](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835)にチェックイン（ライレイを代表する5つ星ビーチフロントリゾート、プール付きヴィラ）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10835/0/7c9f4c46a7feec39406d5bb213c9d19a.jpeg?va=1&s=1024x768" alt="Rayavadee" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（終日フリー）**
-- 終日　プラナンケーブビーチでのんびり、またはリゾートのスパでくつろぐ
+- 09:00　プラナンケーブビーチでのんびり
+- 12:00　リゾートで昼食
+- 15:00　リゾートのスパでトリートメント
+- 17:30　プラナンケーブビーチで夕日を眺める
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 午前　ダイヤモンドケーブを見学
-- 午後　リゾートのビーチでのんびり
+- 09:00　ダイヤモンドケーブを見学
+- 11:00　ライレイ・ウェストビーチを散歩
+- 12:30　ライレイ・ウェストで昼食
+- 15:00　プール付きヴィラでのんびり
+- 19:00　リゾートで夕食
 
 **4日目（終日フリー）**
-- 終日　ロングテールボートでピピ島への日帰りツアー（オプション）、またはリゾートでのんびり
+- 08:30　チャーターのロングテールボートで4島めぐり（ポダ島・チキン島など）
+- 12:00　島のビーチで昼食
+- 15:00　リゾートに戻ってのんびり
+- 19:00　リゾートで夕食
 
-**5日目（帰国日）**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
-{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="in" %}
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　リゾートで昼食
+- 15:00　ライレイ発（Andaman Shuttleのスピードボート、約15分）
+- 15:15　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 17:20　クラビ発（バンコク・エアウェイズ、バンコク行き、約1時間30分）
+- 18:50　バンコク着。国際線ターミナルへ
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
-## おすすめ旅程（らぐ旅向け・関西発／バンコク1泊・5泊6日（うち機内1泊）の例）
+**6日目（帰国日）**
+- 06:05　羽田着
 
-**1日目（バンコク泊）**
+## おすすめ旅程（らぐ旅向け・関西発／バンコク泊なし・5泊6日（うち機内1泊）の例）
+
+**1日目（ライレイ泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着
-- 空港周辺のホテルに1泊
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:15　バンコク発（タイ国際航空、クラビ行き、約1時間25分）
+- 19:40　クラビ空港着。タクシーでアオナンマオ桟橋へ（約30分〜1時間）
+- 20:45　チャーターのロングテールボートでライレイへ（約20分。夜は乗り合い便が無いため1隻貸切、12go.asiaで予約可）
+- 21:15　[Rayavadee](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835)にチェックイン（ライレイを代表する5つ星ビーチフロントリゾート、プール付きヴィラ）
 
-**2日目（ライレイ泊）**
-- 08:30　バンコク発（バンコクエアウェイズPG261、約1時間30分）
-- 10:00　クラビ空港着
-- ホテルの送迎ボートでライレイへ
-- [Rayavadee](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835)にチェックイン（ライレイを代表する5つ星ビーチフロントリゾート、プール付きヴィラ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10835" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10835/0/7c9f4c46a7feec39406d5bb213c9d19a.jpeg?va=1&s=1024x768" alt="Rayavadee" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 午後　リゾート内でのんびり
+**2日目（終日フリー）**
+- 09:00　プラナンケーブビーチでのんびり
+- 12:00　リゾートで昼食
+- 15:00　リゾートのスパでトリートメント
+- 17:30　プラナンケーブビーチで夕日を眺める
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 終日　プラナンケーブビーチでのんびり、またはリゾートのスパでくつろぐ
+- 09:00　ダイヤモンドケーブを見学
+- 11:00　ライレイ・ウェストビーチを散歩
+- 12:30　ライレイ・ウェストで昼食
+- 15:00　プール付きヴィラでのんびり
+- 19:00　リゾートで夕食
 
 **4日目（終日フリー）**
-- 午前　ダイヤモンドケーブを見学
-- 午後　リゾートのビーチでのんびり
+- 08:30　チャーターのロングテールボートで4島めぐり（ポダ島・チキン島など）
+- 12:00　島のビーチで昼食
+- 15:00　リゾートに戻ってのんびり
+- 19:00　リゾートで夕食
 
-**5日目**
-- 10:45　クラビ空港発（バンコクエアウェイズPG262、約1時間30分）
-- 12:15　バンコク着
-- バンコク市内でランチや買い物を楽しみ、夜まで過ごす
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**5日目（機内泊）**
+- 10:00　チェックアウト。荷物を預けてビーチでのんびり
+- 13:00　リゾートで昼食
+- 17:00　ライレイ発（Arunsiri Travel and Tourのロングテールボート、約40分）
+- 17:40　アオナンマオ桟橋着。タクシーでクラビ空港へ（約26〜50分）
+- 20:20　クラビ発（タイ国際航空、バンコク行き、約1時間25分）
+- 21:45　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着

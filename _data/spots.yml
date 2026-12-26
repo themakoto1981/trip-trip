@@ -2562,25 +2562,25 @@ karimunjawa-guide:
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Karimunjawa_Beach.jpg/960px-Karimunjawa_Beach.jpg"
     category: beach
     tags: ["シュノーケリング", "離島"]
-  - name: "The Bodhi Tree Hostel"
-    lat: -5.8192
-    lng: 110.459
+  - name: "Loyal friend hostel karimunjawa"
+    lat: -5.8811
+    lng: 110.4368
     desc: "やす旅向け、町エリアのホステル"
     type: hotel
     letter: "や"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D6853251"
-    image: "https://pix8.agoda.net/hotelImages/6853251/0/4c2cfdf61966aa6b2dc2f5af4c67066d.jpeg?va=1&ce=3&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D12532715"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/659559767.jpg?k=2c357258f38128cfa911d9e85c094eb9aab50066271d43e1272cf50e5d8833b7&o="
   - name: "d'SEASON Hotel Karimunjawa"
-    lat: -5.8192
-    lng: 110.459
-    desc: "ゆる旅向け、スタンダードクラスのホテル"
+    lat: -5.8777
+    lng: 110.4382
+    desc: "ゆる旅向け、町エリアのホテル"
     type: hotel
     letter: "ゆ"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1110397"
     image: "https://pix8.agoda.net/hotelImages/1110397/0/576cf45d2d2c795bd288f1035159883b.jpeg?va=1&ce=3&s=1024x768"
   - name: "Royal Ocean Resort Karimunjawa"
-    lat: -5.8192
-    lng: 110.459
+    lat: -5.8189
+    lng: 110.493
     desc: "らぐ旅向け、ビーチ沿いのリゾート"
     type: hotel
     letter: "ら"

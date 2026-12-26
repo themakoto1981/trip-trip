@@ -2,7 +2,7 @@
 layout: post
 title: "タオ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-18
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Koh_Tao_Sairee_Beach.jpg/960px-Koh_Tao_Sairee_Beach.jpg"
 categories: [タイ, 島]
 excerpt: "世界屈指のダイビングスポットとして知られるタイ湾の小島、タオ島。透明度の高い海と手頃なダイビングライセンス取得で人気の基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 
 ## 行き方
 
-タオ島へは日本からバンコク経由（成田・関西どちらも直行便で約6〜7時間）で向かい、本土のチュンポンかサムイ島から高速船に乗り継ぎます。チュンポン経由は運賃が安い一方で乗り継ぎが多く総移動時間16〜20時間、サムイ島経由は運賃が上がるぶん12〜14時間と短めです。
+タオ島へは日本からバンコク経由（成田・関西どちらも直行便で約6〜7時間）で向かい、本土のチュンポンかサムイ島から高速船に乗り継ぎます。チュンポン経由はバンコクから夜行列車（クルンテープ・アピワット中央駅発）と高速船を乗り継ぐため運賃が安い一方で時間がかかり、サムイ島経由はバンコク・エアウェイズの国内線を使うぶん運賃が上がりますが、日本を出た当日にサムイ島まで入れます。
 
 - チュンポン〜タオ島、サムイ島〜タオ島とも高速船が1日複数便運航しています<br><a class="schedule-tag" href="https://12go.asia/en/travel/chumphon/koh-tao?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 
@@ -38,128 +38,139 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 **狙い目は12〜2月、特に2月**。海が最も穏やかで透明度が高く、ダイビングのベストシーズンです。10〜11月は雨季でフェリーの欠航も増えるため避けるのが無難です。
 
 ## 予算の目安
-チュンポン経由は寝台列車を使うため移動に時間がかかり、サムイ島経由はバンコクエアウェイズの直行便で移動が楽になる分、運賃が上がります。
+チュンポン経由は夜行列車・夜行バスを使うため移動に時間がかかり、サムイ島経由はバンコクエアウェイズの直行便で移動が楽になる分、運賃が上がります。
 
-- **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：ベトジェットでバンコクへ｜夜行列車と高速船でチュンポン経由、帰りは夜行バス｜宿代を抑えてダイビングの島を満喫<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：ANA・タイ国際航空でバンコクへ｜当日中にサムイ島へ飛び、翌朝の高速船でタオ島へ｜サイリービーチのダイブリゾートに連泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：ANA・タイ国際航空でバンコクへ｜サムイ島のフォーシーズンズに前泊｜サイリービーチを見下ろすプールヴィラに連泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／チュンポン経由・寝台列車利用・6泊7日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け／チュンポン経由・夜行列車と夜行バス・5泊6日（うち車中2泊）の例）
 
-**1日目（チュンポン泊）**
-- 08:55　成田発（Vietjet Air、約7時間35分）
-- 14:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取を終えたら、空港地下のエアポートレイルリンクへ
-- 15:30頃　エアポートレイルリンクでマッカサン駅へ（約22分）、徒歩でMRTペッチャブリー駅に乗り換えてフアラムポーン駅へ（乗り継ぎ込みで計約1時間、運賃は合計100円未満）。駅構内で軽食を調達
-- 16:50　フアラムポーン駅発の寝台列車（2等寝台・エアコン車）でチュンポンへ<br><a class="schedule-tag" href="https://12go.asia/en/train/bangkok/chumphon?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
-- 23:55　チュンポン着。駅から徒歩圏の安宿に1泊
-
-**2日目（タオ島泊）**
-- 06:15頃　ホテルを出発、Grabカーで港へ
-- 07:00　チュンポン発の高速船（Lomprayah）でタオ島へ（所要約1時間45分、08:45着）
-- 09:00頃　[Koh Tao Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D564845)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D564845" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/564845/-1/fcd06bc06b63b7e0c5d23e3f6bd7f135.jpg?va=1&ca=7&ce=1&s=1024x768" alt="Koh Tao Garden Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 18:00　サイリービーチ周辺で夕食
-
-**3日目（終日フリー）**
-- 09:00　体験ダイビングまたはシュノーケリングツアーへ出発
-- 15:00　サイリービーチでのんびり過ごす
-- 18:00　サイリービーチ沿いのビーチバーでサンセットを眺める
-
-**4日目（終日フリー）**
-- 09:00　レンタルバイクで島内一周ツーリング（ジョントン・ビューポイントなど）
-- 13:00　マンゴーベイなど静かな入り江でシュノーケリング
-- 18:00　タオ島名物のシーフードディナー
-
-**5日目（バス車内泊）**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:15　タオ島発の高速船でチュンポンへ（所要約1時間45分、15:00着）
-- 16:00　港近くの食堂で早めの夕食、お土産探し
-- 19:00　チュンポン発の夜行VIPバスでバンコクへ<br><a class="schedule-tag" href="https://12go.asia/en/bus/chumphon/bangkok?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
-
-**6日目**
-- 01:30頃　バンコク（モーチット・バスターミナル）着。周辺の24時間営業カフェで仮眠
-- 09:00　ワット・アルンなど市内の寺院観光
-- 12:00　市内でランチ
-- 14:00　チャトゥチャック市場でお土産探し（開催は土日中心、平日は別のマーケットへ）
-- 18:00　Grabカーで空港へ移動
-- 23:50　バンコク発（タイ・ベトジェット・エア、直行、約6時間5分）
-
-**7日目（帰国日）**
-- 07:55　成田着
-
-## おすすめ旅程（やす旅向け・関西発／チュンポン経由・寝台列車利用・6泊7日（うち機内1泊）の例）
-
-**1日目（チュンポン泊）**
-- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
-- 13:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取を終えたら、空港地下のエアポートレイルリンクへ
-- 14:30頃　エアポートレイルリンクでマッカサン駅へ（約22分）、徒歩でMRTペッチャブリー駅に乗り換えてフアラムポーン駅へ（乗り継ぎ込みで計約1時間、運賃は合計100円未満）。駅構内で軽食を調達
-- 16:50　フアラムポーン駅発の寝台列車（2等寝台・エアコン車）でチュンポンへ<br><a class="schedule-tag" href="https://12go.asia/en/train/bangkok/chumphon?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
-- 23:55　チュンポン着。駅から徒歩圏の安宿に1泊
+**1日目（車中泊）**
+- 08:55　成田発（タイ・ベトジェット・エア、直行、約7時間35分）
+- 14:30　バンコク（スワンナプーム空港）着
+- 18:30　Grabタクシーでクルンテープ・アピワット中央駅へ（約30分〜1時間）
+- 20:00　駅構内で夕食
+- 22:50　クルンテープ・アピワット中央駅発の夜行列車でチュンポンへ（約6時間30分）<br><a class="schedule-tag" href="https://12go.asia/en/train/bangkok/chumphon?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 
 **2日目（タオ島泊）**
-- 06:15頃　ホテルを出発、Grabカーで港へ
-- 07:00　チュンポン発の高速船（Lomprayah）でタオ島へ（所要約1時間45分、08:45着）
-- 09:00頃　[Koh Tao Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D564845)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D564845" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/564845/-1/fcd06bc06b63b7e0c5d23e3f6bd7f135.jpg?va=1&ca=7&ce=1&s=1024x768" alt="Koh Tao Garden Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 18:00　サイリービーチ周辺で夕食
+- 05:22　チュンポン駅着
+- 06:00　駅からLomprayahの送迎バス＋高速船でタオ島へ（約2時間45分）
+- 08:45　タオ島（メーハート桟橋）着。徒歩で[The Dearly Koh Tao Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1979328)へ（メーハートのダイブリゾート併設ホステル）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1979328" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/224646503.jpg?k=fa8b91c3b38b761cdd72a055304381e6bcf2312bd6055244e056956c7ae0dcaa&o=" alt="The Dearly Koh Tao Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 09:30　荷物を預けて朝食
+- 12:00　メーハートの食堂で昼食
+- 14:00　チェックインして休憩
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　サイリー村で夕食
 
 **3日目（終日フリー）**
-- 09:00　体験ダイビングまたはシュノーケリングツアーへ出発
-- 15:00　サイリービーチでのんびり過ごす
-- 18:00　サイリービーチ沿いのビーチバーでサンセットを眺める
+- 08:00　体験ダイビングまたはシュノーケリングツアーに参加（ナンユアン島など）
+- 12:30　ツアーのボート上で昼食
+- 15:00　サイリービーチでのんびり
+- 17:30　サイリービーチのビーチバーで夕日を眺める
+- 19:30　サイリー村で夕食
 
 **4日目（終日フリー）**
-- 09:00　レンタルバイクで島内一周ツーリング（ジョントン・ビューポイントなど）
-- 13:00　マンゴーベイなど静かな入り江でシュノーケリング
-- 18:00　タオ島名物のシーフードディナー
+- 09:00　レンタルバイクで島内を巡る（ジョントン・ビューポイントなど）
+- 12:00　チャロック・バーン・カオの食堂で昼食
+- 14:00　タノート・ベイの入り江でシュノーケリング
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　メーハートの桟橋近くでシーフードの夕食
 
-**5日目（バス車内泊）**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:15　タオ島発の高速船でチュンポンへ（所要約1時間45分、15:00着）
-- 16:00　港近くの食堂で早めの夕食、お土産探し
-- 19:00　チュンポン発の夜行VIPバスでバンコクへ<br><a class="schedule-tag" href="https://12go.asia/en/bus/chumphon/bangkok?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+**5日目（車中泊）**
+- 10:00　チェックアウト。荷物を預けてサイリービーチでのんびり
+- 12:00　メーハートで昼食
+- 14:45　タオ島発（Lomprayahの高速船、約1時間45分）
+- 16:30　チュンポン着。市内で夕食
+- 21:00　チュンポン発の夜行バス（Sawadee Tour）でスワンナプーム空港へ（約9時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/chumphon/suvarnabhumi-airport?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 
-**6日目**
-- 01:30頃　バンコク（モーチット・バスターミナル）着。周辺の24時間営業カフェで仮眠
-- 09:00　ワット・アルンなど市内の寺院観光
-- 12:00　市内でランチ
-- 14:00　チャトゥチャック市場でお土産探し（開催は土日中心、平日は別のマーケットへ）
-- 18:00　Grabカーで空港へ移動
-- 00:25　バンコク発（タイベトジェットVZ820、約5時間30分）
+**6日目（帰国日）**
+- 06:00　スワンナプーム空港着
+- 09:35　バンコク発（タイ・ベトジェット・エア、直行、約5時間55分）
+- 17:30　成田着
 
-**7日目（帰国日）**
-- 07:55　関空着
+## おすすめ旅程（やす旅向け・関西発／チュンポン経由・夜行列車と夜行バス・5泊6日（うち車中2泊）の例）
+
+**1日目（車中泊）**
+- 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
+- 13:30　バンコク（スワンナプーム空港）着
+- 18:30　Grabタクシーでクルンテープ・アピワット中央駅へ（約30分〜1時間）
+- 20:00　駅構内で夕食
+- 22:50　クルンテープ・アピワット中央駅発の夜行列車でチュンポンへ（約6時間30分）<br><a class="schedule-tag" href="https://12go.asia/en/train/bangkok/chumphon?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+
+**2日目（タオ島泊）**
+- 05:22　チュンポン駅着
+- 06:00　駅からLomprayahの送迎バス＋高速船でタオ島へ（約2時間45分）
+- 08:45　タオ島（メーハート桟橋）着。徒歩で[The Dearly Koh Tao Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1979328)へ（メーハートのダイブリゾート併設ホステル）
+- 09:30　荷物を預けて朝食
+- 12:00　メーハートの食堂で昼食
+- 14:00　チェックインして休憩
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　サイリー村で夕食
+
+**3日目（終日フリー）**
+- 08:00　体験ダイビングまたはシュノーケリングツアーに参加（ナンユアン島など）
+- 12:30　ツアーのボート上で昼食
+- 15:00　サイリービーチでのんびり
+- 17:30　サイリービーチのビーチバーで夕日を眺める
+- 19:30　サイリー村で夕食
+
+**4日目（終日フリー）**
+- 09:00　レンタルバイクで島内を巡る（ジョントン・ビューポイントなど）
+- 12:00　チャロック・バーン・カオの食堂で昼食
+- 14:00　タノート・ベイの入り江でシュノーケリング
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　メーハートの桟橋近くでシーフードの夕食
+
+**5日目（車中泊）**
+- 10:00　チェックアウト。荷物を預けてサイリービーチでのんびり
+- 12:00　メーハートで昼食
+- 14:45　タオ島発（Lomprayahの高速船、約1時間45分）
+- 16:30　チュンポン着。市内で夕食
+- 21:00　チュンポン発の夜行バス（Sawadee Tour）でスワンナプーム空港へ（約9時間）<br><a class="schedule-tag" href="https://12go.asia/en/travel/chumphon/suvarnabhumi-airport?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+
+**6日目（帰国日）**
+- 06:00　スワンナプーム空港着
+- 08:15　バンコク発（タイ国際航空、直行、約5時間30分。関空行きのLCCは深夜便のみのため、帰りはタイ国際航空）
+- 15:45　関空着
 
 ## おすすめ旅程（ゆる旅向け／サムイ島経由・4泊5日（うち機内1泊）の例）
 
 **1日目（サムイ島泊）**
-- 10:50　羽田発（ANA NH847、所要6〜7時間）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:30頃　バンコク発（バンコクエアウェイズPG145、所要約1時間）
-- 18:30頃　サムイ島着
-- 19:00頃　[ibis Samui Bophut](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108285)にチェックイン（空港から近いリーズナブルなホテル）
+- 11:05　羽田発（ANA、直行、約7時間15分）
+- 16:20　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:35　バンコク発（バンコク・エアウェイズ、サムイ行き、約1時間10分）
+- 19:45　サムイ空港着。車で[ibis Samui Bophut](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108285)へ（約18〜35分）
+- 20:45　チェックインし、ホテルで夕食
 
 **2日目（タオ島泊）**
-- 08:00　サムイ島発の高速船（Lomprayah）でタオ島へ（所要約1時間30分、09:30頃着）
-- 10:00頃　[Ban's Diving Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564)にチェックイン（サイリービーチ中心部、プール複数あり）
+- 07:15　チェックアウトし、車でメナムのLomprayah桟橋へ（約18〜26分）
+- 08:00　サムイ島発（Lomprayahの高速船、約1時間30分）
+- 09:30　タオ島（メーハート桟橋）着。車で[Ban's Diving Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564)へ（サイリービーチ中心部、プール複数あり）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/300564/0/7a87ee361e1be629a38650d449a14c76.jpeg?va=1&ce=2&s=1024x768" alt="Ban's Diving Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 13:00　サイリービーチで早めのランチ
+- 10:00　荷物を預けてサイリービーチを散歩
+- 12:00　サイリー村で昼食
+- 14:00　チェックインし、ホテルのプールでのんびり
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　サイリー村で夕食
 
 **3日目（終日フリー）**
-- 09:00　体験ダイビングまたはシュノーケリングツアーへ出発
-- 13:00　レンタルバイクで島内一周ツーリング
-- 18:00　サイリービーチ沿いのビーチバーでサンセットを眺める
+- 08:00　体験ダイビングまたはシュノーケリングツアーに参加（ナンユアン島など）
+- 12:30　ツアーのボート上で昼食
+- 15:00　サイリービーチでのんびり
+- 17:30　サイリービーチのビーチバーで夕日を眺める
+- 19:30　サイリー村で夕食
 
-**4日目**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:00　タオ島発の高速船でサムイ島へ戻る（所要約1時間30分、14:30頃着）
-- 16:00頃　Grabカーで空港へ移動
-- 19:15　サムイ島発（バンコクエアウェイズPG146、約1時間）
-- 20:15　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 22:25　バンコク発（ANA夜行 NH850、約5時間40分）
+**4日目（機内泊）**
+- 08:00　チェックアウトし、サイリー村で朝食
+- 09:00　メーハート桟橋へ
+- 09:30　タオ島発（Lomprayahの高速船、約2時間）
+- 11:30　サムイ島着。島内で昼食
+- 14:30　車でサムイ空港へ（約30〜45分）
+- 16:30　サムイ発（バンコク・エアウェイズ、バンコク行き、約1時間15分）
+- 17:45　バンコク着。国際線の乗継カウンターへ
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **5日目（帰国日）**
 - 06:05　羽田着
@@ -168,30 +179,37 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 
 **1日目（サムイ島泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:30頃　バンコク発（バンコクエアウェイズPG145、所要約1時間）
-- 18:30頃　サムイ島着
-- 19:00頃　[ibis Samui Bophut](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108285)にチェックイン（空港から近いリーズナブルなホテル）
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:35　バンコク発（バンコク・エアウェイズ、サムイ行き、約1時間10分）
+- 19:45　サムイ空港着。車で[ibis Samui Bophut](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D108285)へ（約18〜35分）
+- 20:45　チェックインし、ホテルで夕食
 
 **2日目（タオ島泊）**
-- 08:00　サムイ島発の高速船（Lomprayah）でタオ島へ（所要約1時間30分、09:30頃着）
-- 10:00頃　[Ban's Diving Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564)にチェックイン（サイリービーチ中心部、プール複数あり）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/300564/0/7a87ee361e1be629a38650d449a14c76.jpeg?va=1&ce=2&s=1024x768" alt="Ban's Diving Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 13:00　サイリービーチで早めのランチ
+- 07:15　チェックアウトし、車でメナムのLomprayah桟橋へ（約18〜26分）
+- 08:00　サムイ島発（Lomprayahの高速船、約1時間30分）
+- 09:30　タオ島（メーハート桟橋）着。車で[Ban's Diving Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D300564)へ（サイリービーチ中心部、プール複数あり）
+- 10:00　荷物を預けてサイリービーチを散歩
+- 12:00　サイリー村で昼食
+- 14:00　チェックインし、ホテルのプールでのんびり
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　サイリー村で夕食
 
 **3日目（終日フリー）**
-- 09:00　体験ダイビングまたはシュノーケリングツアーへ出発
-- 13:00　レンタルバイクで島内一周ツーリング
-- 18:00　サイリービーチ沿いのビーチバーでサンセットを眺める
+- 08:00　体験ダイビングまたはシュノーケリングツアーに参加（ナンユアン島など）
+- 12:30　ツアーのボート上で昼食
+- 15:00　サイリービーチでのんびり
+- 17:30　サイリービーチのビーチバーで夕日を眺める
+- 19:30　サイリー村で夕食
 
-**4日目**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:00　タオ島発の高速船でサムイ島へ戻る（所要約1時間30分、14:30頃着）
-- 16:00頃　Grabカーで空港へ移動
-- 19:15　サムイ島発（バンコクエアウェイズPG146、約1時間）
-- 20:15　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**4日目（機内泊）**
+- 09:00　ビーチでのんびり
+- 12:00　チェックアウトし、サイリー村で昼食
+- 15:00　メーハート桟橋へ
+- 15:30　タオ島発（Lomprayahの高速船、約2時間）
+- 17:30　サムイ島着。車でサムイ空港へ（約30〜45分）
+- 20:20　サムイ発（バンコク・エアウェイズ、バンコク行き、約1時間15分）
+- 21:35　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **5日目（帰国日）**
 - 07:20　関空着
@@ -199,31 +217,39 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 ## おすすめ旅程（らぐ旅向け／サムイ島経由・4泊5日（うち機内1泊）の例）
 
 **1日目（サムイ島泊）**
-- 10:50　羽田発（ANA NH847、所要6〜7時間）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:30頃　バンコク発（バンコクエアウェイズPG145、所要約1時間）
-- 18:30頃　サムイ島着
-- 19:00頃　[Four Seasons Resort Koh Samui](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D344587)にチェックイン
+- 11:05　羽田発（ANA、直行、約7時間15分）
+- 16:20　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:35　バンコク発（バンコク・エアウェイズ、サムイ行き、約1時間10分）
+- 19:45　サムイ空港着。車で[Four Seasons Resort Koh Samui](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D344587)へ（約35分〜1時間）
+- 20:45　チェックインし、ホテルで夕食
 
 **2日目（タオ島泊）**
-- 08:00　サムイ島発の高速船（Lomprayah）でタオ島へ（所要約1時間30分、09:30頃着）
-- 10:00頃　[Phandara Luxury Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323)にチェックイン（サイリービーチを見下ろす丘の上のプール付きヴィラ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/116/1163323/1163323_17012718090050626801.jpg?va=1&ca=6&ce=1&s=1024x768" alt="Phandara Luxury Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 13:00　サイリービーチで早めのランチ
+- 07:15　チェックアウトし、車でメナムのLomprayah桟橋へ（約9分）
+- 08:00　サムイ島発（Lomprayahの高速船、約1時間30分）
+- 09:30　タオ島（メーハート桟橋）着。車で[Phandara Luxury Pool Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323)へ（サイリービーチを見下ろす丘の上のプール付きヴィラ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/116/1163323/1163323_17012718090050626801.jpg?va=1&ca=6&ce=1&s=1024x768" alt="Phandara Luxury Pool Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:00　荷物を預けてサイリービーチを散歩
+- 12:00　サイリー村で昼食
+- 14:00　チェックインし、ヴィラのプールでのんびり
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　ヴィラで夕食
 
 **3日目（終日フリー）**
-- 09:00　貸切ボートでシュノーケリングツアーへ
-- 13:00　ヴィラでのんびり過ごす
-- 18:00　サイリービーチ沿いのレストランでディナー
+- 08:00　チャーターボートでナンユアン島へ。展望台に登り、シュノーケリング
+- 12:30　ナンユアン島で昼食
+- 15:00　ヴィラに戻ってプールでのんびり
+- 17:30　ヴィラから夕日を眺める
+- 19:30　サイリー村のレストランで夕食
 
-**4日目**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:00　タオ島発の高速船でサムイ島へ戻る（所要約1時間30分、14:30頃着）
-- 16:00頃　Grabカーで空港へ移動
-- 19:15　サムイ島発（バンコクエアウェイズPG146、約1時間）
-- 20:15　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 22:25　バンコク発（ANA夜行 NH850、約5時間40分）
+**4日目（機内泊）**
+- 08:00　チェックアウトし、サイリー村で朝食
+- 09:00　メーハート桟橋へ
+- 09:30　タオ島発（Lomprayahの高速船、約2時間）
+- 11:30　サムイ島着。島内で昼食
+- 14:30　車でサムイ空港へ（約30〜45分）
+- 16:30　サムイ発（バンコク・エアウェイズ、バンコク行き、約1時間15分）
+- 17:45　バンコク着。国際線の乗継カウンターへ
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **5日目（帰国日）**
 - 06:05　羽田着
@@ -232,30 +258,37 @@ excerpt: "世界屈指のダイビングスポットとして知られるタイ�
 
 **1日目（サムイ島泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:30頃　バンコク発（バンコクエアウェイズPG145、所要約1時間）
-- 18:30頃　サムイ島着
-- 19:00頃　[Four Seasons Resort Koh Samui](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D344587)にチェックイン
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 18:35　バンコク発（バンコク・エアウェイズ、サムイ行き、約1時間10分）
+- 19:45　サムイ空港着。車で[Four Seasons Resort Koh Samui](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D344587)へ（約35分〜1時間）
+- 20:45　チェックインし、ホテルで夕食
 
 **2日目（タオ島泊）**
-- 08:00　サムイ島発の高速船（Lomprayah）でタオ島へ（所要約1時間30分、09:30頃着）
-- 10:00頃　[Phandara Luxury Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323)にチェックイン（サイリービーチを見下ろす丘の上のプール付きヴィラ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/116/1163323/1163323_17012718090050626801.jpg?va=1&ca=6&ce=1&s=1024x768" alt="Phandara Luxury Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-- 13:00　サイリービーチで早めのランチ
+- 07:15　チェックアウトし、車でメナムのLomprayah桟橋へ（約9分）
+- 08:00　サムイ島発（Lomprayahの高速船、約1時間30分）
+- 09:30　タオ島（メーハート桟橋）着。車で[Phandara Luxury Pool Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1163323)へ（サイリービーチを見下ろす丘の上のプール付きヴィラ）
+- 10:00　荷物を預けてサイリービーチを散歩
+- 12:00　サイリー村で昼食
+- 14:00　チェックインし、ヴィラのプールでのんびり
+- 17:30　サイリービーチで夕日を眺める
+- 19:30　ヴィラで夕食
 
 **3日目（終日フリー）**
-- 09:00　貸切ボートでシュノーケリングツアーへ
-- 13:00　ヴィラでのんびり過ごす
-- 18:00　サイリービーチ沿いのレストランでディナー
+- 08:00　チャーターボートでナンユアン島へ。展望台に登り、シュノーケリング
+- 12:30　ナンユアン島で昼食
+- 15:00　ヴィラに戻ってプールでのんびり
+- 17:30　ヴィラから夕日を眺める
+- 19:30　サイリー村のレストランで夕食
 
-**4日目**
-- 11:00　ホテルをチェックアウト
-- 12:30頃　港へ移動
-- 13:00　タオ島発の高速船でサムイ島へ戻る（所要約1時間30分、14:30頃着）
-- 16:00頃　Grabカーで空港へ移動
-- 19:15　サムイ島発（バンコクエアウェイズPG146、約1時間）
-- 20:15　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**4日目（機内泊）**
+- 09:00　ビーチでのんびり
+- 12:00　チェックアウトし、サイリー村で昼食
+- 15:00　メーハート桟橋へ
+- 15:30　タオ島発（Lomprayahの高速船、約2時間）
+- 17:30　サムイ島着。車でサムイ空港へ（約30〜45分）
+- 20:20　サムイ発（バンコク・エアウェイズ、バンコク行き、約1時間15分）
+- 21:35　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **5日目（帰国日）**
 - 07:20　関空着

@@ -2851,3 +2851,49 @@
   beach_sand: 2
   beach_waves: "なし"
   beach_note: "外海とつながった天然の塩水湖。砂浜ではなく岩場に囲まれているため砂の評価は低め"
+- name: フークイ島
+  en_name: "Phu Quy Island, Vietnam"
+  slug: phu-quy-guide
+  country: ベトナム
+  country_slug: vietnam
+  description: "ファンティエットの沖合約120km、高速フェリーで約2時間30分〜3時間の素朴な漁村の島。黒い溶岩の岩場に囲まれた白砂のバイニョー・ビーチや、南沖の小島ホンチャンでのシュノーケリング、カオカット山からの眺めが見どころ。"
+  lat: 10.52
+  lng: 108.94
+  flight_min: 87000
+  flight_max: 135000
+  flight_min_kansai: 76000
+  flight_max_kansai: 152000
+  hotel_min: 1900
+  hotel_max: 23800
+  transport_min: 1500
+  transport_max: 4700
+  food_min: 1500
+  food_max: 4000
+  yasu_hotel: 4400
+  yasu_transport: 2000
+  yasu_food: 1500
+  yuru_hotel: 6400
+  yuru_transport: 2500
+  yuru_food: 2500
+  ragu_hotel: 9400
+  ragu_transport: 4700
+  ragu_food: 4000
+  flight_hours: "成田・関西からホーチミンまで直行約5〜7時間＋長距離バスでファンティエットへ約3時間（ここで1泊）＋高速フェリー約2時間30分〜3時間"
+  recommended_nights: "6泊以上"
+  visa: "不要（45日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Chualinhsonphuquy.jpg/960px-Chualinhsonphuquy.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Chualinhsonphuquy.jpg"
+  suited_for: [solo, friends, couple]
+  best_months: [3, 4, 5]
+  budget_tags:
+    yasu: [TR02, TR03, HT05]
+    yuru: [TR03, HT05]
+    ragu: [TR03, HT03]
+  url: /2026/12/26/phu-quy-guide/
+  tags: { beach: 3, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 3 }
+  beach_name: "バイニョー・ビーチ"
+  beach_visibility: 4
+  beach_underwater: 3
+  beach_sand: 4
+  beach_waves: "あり"
+  beach_note: "白砂の小さなビーチだが、沖には溶岩の岩が沈んでいてうねりが入る日もある"

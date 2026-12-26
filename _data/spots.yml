@@ -3327,3 +3327,65 @@ sumba-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9590328"
     image: "https://pix8.agoda.net/hotelImages/9590328/0/50536d6c575bf9a3f68732b743b7e48f.jpeg?ce=3&s=1024x768"
+phu-quy-guide:
+  - name: バイニョー・ビーチ
+    lat: 10.512139
+    lng: 108.9664736
+    desc: 黒い溶岩の岩場に囲まれた、白砂の小さなビーチ。水が澄んでいて泳ぐのに向いている
+    category: beach
+    tags: ["ビーチ"]
+  - name: ガインハン岬
+    lat: 10.5159497
+    lng: 108.9665806
+    desc: バイニョー・ビーチの隣に続く、溶岩がつくった崖。崖沿いを散策できる
+    category: spot
+    tags: ["絶景"]
+  - name: ホンチャン島
+    lat: 10.4931987
+    lng: 108.9665664
+    desc: フークイ島の南沖に浮かぶ小島。白砂のビーチと澄んだ海でシュノーケリングが楽しめる
+    category: beach
+    tags: ["シュノーケリング", "離島"]
+  - name: カオカット山
+    lat: 10.546586
+    lng: 108.9478326
+    desc: 島の北東にある高台。山頂の観音像と霊山寺から島と海を見渡せる
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Chualinhsonphuquy.jpg/960px-Chualinhsonphuquy.jpg"
+    category: spot
+    tags: ["絶景"]
+  - name: フークイ灯台
+    lat: 10.5394275
+    lng: 108.9331116
+    desc: 島の北西の高台に立つ灯台。風力発電の風車と海を見渡せる
+    category: spot
+    tags: ["絶景"]
+  - name: フークイ港
+    lat: 10.5014541
+    lng: 108.9524518
+    desc: ファンティエットからの高速フェリーが着く島の玄関口。すぐ裏にクジラを祀るヴァンアンタイン寺がある
+    category: spot
+    tags: ["玄関口"]
+  - name: "Hướng Dương Hotel Đảo Phú Quý"
+    lat: 10.5056511
+    lng: 108.952046
+    desc: "やす旅向け、フークイ港から歩いて約15分のホテル（クチコミ評価9.3）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D14663065"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/253568705.jpg?k=f04d0562e4a3b606b9701c56decac4e72e94562b7e9c44b7bf7519546e33b071&o="
+  - name: "Babylon Hotel Phu Quy"
+    lat: 10.5046349
+    lng: 108.954038
+    desc: "ゆる旅向け、フークイ港から車で約2分の星4つのホテル（クチコミ評価8.9）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D78611498"
+    image: "https://pix8.agoda.net/hotelImages/78611498/0/3563f59b1ff6816e17f95aa7263daa54.jpeg?ce=3&s=1024x768"
+  - name: "Roman Resort Phu Quy"
+    lat: 10.5092881
+    lng: 108.9468527
+    desc: "らぐ旅向け、フークイ港から車で約3分の星5つのリゾート（クチコミ評価8.3）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D61013691"
+    image: "https://pix8.agoda.net/hotelImages/61013691/0/27681535aff535d8329a951414d70d1d.jpeg?ce=3&s=1024x768"

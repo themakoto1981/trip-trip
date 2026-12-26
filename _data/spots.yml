@@ -3041,14 +3041,14 @@ koh-mook-guide:
     letter: "や"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9374390"
     image: "https://pix8.agoda.net/hotelImages/9374390/0/9cee1204d64f4d80ea446582093e4103.jpg?ce=3&s=1024x768"
-  - name: "Koh Mook Riviera Beach Resort"
-    lat: 7.3719877
-    lng: 99.3096768
-    desc: "ゆる旅向け、3つ星リゾート"
+  - name: "Pearlix Koh mook"
+    lat: 7.363823
+    lng: 99.302328
+    desc: "ゆる旅向け、クチコミ評価9.8の3つ星リゾート"
     type: hotel
     letter: "ゆ"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D247955"
-    image: "https://pix8.agoda.net/hotelImages/247955/0/15b95b779eb5a6582c48781c23a96273.jpeg?s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D85722170"
+    image: "https://pix8.agoda.net/hotelImages/85722170/0/a10caa0e5897abd7fbec21e234efa92b.jpg?ce=4&s=1024x768"
   - name: "Koh Mook Sivalai Beach Resort"
     lat: 7.3739069
     lng: 99.3134821

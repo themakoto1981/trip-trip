@@ -2272,6 +2272,7 @@ koh-samet-guide:
     desc: 島の北東部、ナダーン桟橋から近いメインビーチ。レストランやバーが多く賑わいがある
     category: beach
     tags: ["ビーチ", "賑やか"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hat_Saikaew%2C_Koh_Samet.jpg/960px-Hat_Saikaew%2C_Koh_Samet.jpg"
   - name: アオプラオ・ビーチ
     lat: 12.5500
     lng: 101.4290
@@ -3080,6 +3081,7 @@ koh-mook-guide:
     desc: 海から泳いで入る洞窟の先に広がるエメラルド色の隠れ入江。満潮・干潮時は入口が塞がるため、潮位に合わせた時間帯での訪問が必須
     category: spot
     tags: ["洞窟", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Inside_the_emerald_cave_%288161381748%29.jpg/960px-Inside_the_emerald_cave_%288161381748%29.jpg"
   - name: ファラン（チャーリー）ビーチ
     lat: 7.3601
     lng: 99.2947

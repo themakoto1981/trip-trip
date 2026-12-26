@@ -621,6 +621,7 @@
   url: /2026/10/05/danang-hoian-guide/
   tags: { beach: 2, resort: 4, island: 1, city_base: 5, sightseeing: 5, relax: 3, party: 2, activity: 3 }
   beach_name: "バイチョン（クーラオチャム島）"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cu_Lao_Cham_Marine_Park%2C_Vietnam_%282594704519%29.jpg/960px-Cu_Lao_Cham_Marine_Park%2C_Vietnam_%282594704519%29.jpg"
   beach_visibility: 3
   beach_underwater: 3
   beach_sand: 4
@@ -941,6 +942,7 @@
   url: /2026/10/19/con-dao-guide/
   tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 4, party: 1, activity: 4 }
   beach_name: "コンダオ国立公園周辺海域"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pulo_Condore_island_beach.jpg/960px-Pulo_Condore_island_beach.jpg"
   beach_visibility: 4
   beach_underwater: 5
   beach_sand: 4
@@ -1855,6 +1857,7 @@
   url: /2026/11/16/koh-samet-guide/
   tags: { beach: 5, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 2, activity: 3 }
   beach_name: "ハートサイケオ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hat_Saikaew%2C_Koh_Samet.jpg/960px-Hat_Saikaew%2C_Koh_Samet.jpg"
   beach_visibility: 4
   beach_underwater: 3
   beach_sand: 4
@@ -2634,6 +2637,7 @@
   url: /2026/12/16/apo-guide/
   tags: { beach: 2, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 2, party: 1, activity: 5 }
   beach_name: "アポ島のメインビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Apo_Island%2C_near_Negros.JPG/960px-Apo_Island%2C_near_Negros.JPG"
   beach_visibility: 5
   beach_underwater: 5
   beach_sand: 2

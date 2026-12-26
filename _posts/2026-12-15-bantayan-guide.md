@@ -204,7 +204,7 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 **1日目（セブ泊）**
 - 14:45　成田発（フィリピン航空、直行、約5時間40分）
-- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート）
+- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート）
 
 **2日目（バンタヤン島泊）**
 - 09:00　チェックアウトし、専用車でハグナヤ港へ（約2時間30分〜3時間）
@@ -228,7 +228,7 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 - 09:30　チェックアウト
 - 10:00　トライシクルでサンタフェ港へ
 - 10:30　サンタフェ港発のフェリーでハグナヤ港へ（約1時間30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bantayan/cebu?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
-- 12:00　ハグナヤ港着。専用車で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約2時間30分〜3時間40分、時間帯による）、1泊
+- 12:00　ハグナヤ港着。専用車で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約2時間30分〜3時間40分、時間帯による）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）
@@ -239,7 +239,7 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 
 **1日目（セブ泊）**
 - 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート）
+- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート）
 
 **2日目（バンタヤン島泊）**
 - 09:00　チェックアウトし、専用車でハグナヤ港へ（約2時間30分〜3時間）
@@ -263,7 +263,7 @@ excerpt: "セブ島の北、フェリーで渡るバンタヤン島。サンタ�
 - 09:30　チェックアウト
 - 10:00　トライシクルでサンタフェ港へ
 - 10:30　サンタフェ港発のフェリーでハグナヤ港へ（約1時間30分）<br><a class="schedule-tag" href="https://12go.asia/en/travel/bantayan/cebu?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
-- 12:00　ハグナヤ港着。専用車で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約2時間30分〜3時間40分、時間帯による）、1泊
+- 12:00　ハグナヤ港着。専用車で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約2時間30分〜3時間40分、時間帯による）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）

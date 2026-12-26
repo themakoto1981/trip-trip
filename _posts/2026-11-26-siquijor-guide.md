@@ -197,7 +197,7 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 
 **1日目（セブ泊）**
 - 14:45　成田発（フィリピン航空、直行、約5時間40分）
-- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
 
 **2日目（シキホール泊）**
 - 09:00　ホテル目の前の魚保護区でシュノーケリング
@@ -223,7 +223,7 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 - 12:00　チェックアウト
 - 13:30　専用車でシキホール港へ（車で約17分）
 - 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
-- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約29分）、1泊
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約29分）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）
@@ -234,7 +234,7 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 
 **1日目（セブ泊）**
 - 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
 
 **2日目（シキホール泊）**
 - 09:00　ホテル目の前の魚保護区でシュノーケリング
@@ -260,7 +260,7 @@ excerpt: "「魔女と癒しの島」と呼ばれるシキホール島。白砂�
 - 12:00　チェックアウト
 - 13:30　専用車でシキホール港へ（車で約17分）
 - 14:30　OceanJetの高速船でセブへ（ボホール島のタグビラン経由、約4時間50分）。[12go.asiaでフェリーの最新スケジュール](https://12go.asia/en/travel/siquijor/cebu/?z=17114820)
-- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約29分）、1泊
+- 19:20　セブ・ピア1着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約29分）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）

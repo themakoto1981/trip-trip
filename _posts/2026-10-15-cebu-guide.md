@@ -154,8 +154,8 @@ excerpt: "成田・関西から直行便で約5時間、空港から近いリゾ
 **1日目**
 - 14:45　成田発（フィリピン航空、直行、約5時間40分）
 - 19:25　セブ着
-- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
 - 09:00　ホテルの目の前の魚保護区でシュノーケリング
@@ -176,8 +176,8 @@ excerpt: "成田・関西から直行便で約5時間、空港から近いリゾ
 **1日目**
 - 14:35　関空発（フィリピン航空、直行、約5時間）
 - 18:35　セブ着
-- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 20:30　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、チェックイン（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目**
 - 09:00　ホテルの目の前の魚保護区でシュノーケリング

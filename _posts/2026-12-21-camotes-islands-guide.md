@@ -2,7 +2,7 @@
 layout: post
 title: "カモテス諸島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-12-21
-last_verified: 2026-12-21
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Santiago_Beach%2C_Camotes_Islands.jpg/960px-Santiago_Beach%2C_Camotes_Islands.jpg"
 categories: [フィリピン, 島]
 excerpt: "セブ島本島の東沖に浮かぶ4つの島からなるカモテス諸島は、陸路とフェリーを乗り継いで渡る、まだ観光開発が進みすぎていない素朴なビーチアイランド。白砂のサンティアゴベイ、奇岩が連なるマンゴドロン、ポロ島の淡水湖ダナオ湖が見どころです。行き方・ベストシーズン・予算をまとめました。"
@@ -12,10 +12,10 @@ excerpt: "セブ島本島の東沖に浮かぶ4つの島からなるカモテス
 
 ## 行き方
 
-成田・関西ともマクタン・セブ国際空港（CEB）へ直行便があります（関西発フィリピン航空が直行約5時間で最安）。カモテス諸島へ定期便で直接渡る方法はないため、**セブ空港から陸路でダナオ港へ向かい、フェリーで渡ります**。
+成田・関西ともマクタン・セブ国際空港（CEB）へセブパシフィック航空・フィリピン航空の直行便があります（約5時間〜5時間40分）。カモテス諸島へ定期便で直接渡る方法はないため、**セブ空港から陸路でダナオ港へ向かい、フェリーで渡ります**。
 
-- **空港からダナオ港へ**：車で約1時間5〜10分（約29km）。カモテス諸島行きのフェリーは昼過ぎで最終便が出てしまうため、**初日はマクタン空港そばで1泊**するのが現実的です。
-- **ダナオ港⇔カモテス諸島（コンスエロ桟橋）**：運航会社Jomalia Shippingによるフェリーが1日4便（05:30・08:30・14:30・17:30発）、所要約2.5〜3時間、運賃は12go.asiaの実際の運航データで¥1,047〜であることを確認済みです<br><a class="schedule-tag" href="https://12go.asia/en/travel/danao/camotes-islands?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新の船便スケジュール</a>
+- **空港からダナオ港へ**：車で約40分〜1時間30分（時間帯による）。13時台にセブに着く便なら、当日の17:30発の最終フェリーに間に合います。夜に着く便の場合は、マクタン島で1泊して翌朝のフェリーに乗ります。
+- **ダナオ港⇔カモテス諸島（コンスエロ桟橋）**：フェリーはダナオ港発08:30・14:30・17:30など、コンスエロ桟橋発も08:30・14:30・17:30など。所要約2時間30分、12go.asiaで1人¥2,100前後です<br><a class="schedule-tag" href="https://12go.asia/en/travel/danao/camotes-islands?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新の船便スケジュール</a>
 - セブ市街の港（Pier 1など）から直接渡るフェリーも存在しますが、便数や運賃の情報が情報源ごとに大きく食い違っていたため、本記事では実際の運航データで確認できたダナオ港ルートのみを採用しています。
 
 {% include route-map.html %}
@@ -41,203 +41,291 @@ excerpt: "セブ島本島の東沖に浮かぶ4つの島からなるカモテス
 
 ## 予算の目安
 
-セブでの前泊とフェリーでの往復があるため、島でしっかり過ごすには**5泊6日（うち機内1泊）**がおすすめです。
+フェリーでの往復に半日ずつかかるため、島でしっかり過ごすには**5泊6日**がおすすめです。
 
-- **やす旅**：セブパシフィック航空で経由便｜ダナオ港からフェリーでカモテス諸島へ｜クチコミ評価8.5のビーチリゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：フィリピン航空で経由便｜ダナオ港からフェリーでカモテス諸島へ｜クチコミ評価8.7のビーチリゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **らぐ旅**：フィリピン航空で直行便｜リゾート手配の専用ボートでカモテス諸島へ｜クチコミ評価9.3（最高！）のクリフトップリゾート＆スパに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-
-※関西発は、フィリピン航空の直行便（約5時間）が最安だったため、全プラン共通の往路としています。プランによる違いは、宿泊施設と現地での移動手段（フェリー／専用ボート）に表れます。
+- **やす旅**：セブパシフィック航空の直行便｜ダナオ港からフェリーでカモテス諸島へ｜クチコミ評価8.5のビーチリゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：フィリピン航空の直行便｜ダナオ港からフェリーでカモテス諸島へ｜クチコミ評価8.7のビーチリゾートに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **らぐ旅**：フィリピン航空の直行便｜専用車とフェリーでカモテス諸島へ｜クチコミ評価9.3（最高！）のクリフトップリゾート＆スパに滞在<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
 ## おすすめ旅程（やす旅向け／5泊6日（うち機内1泊）の例）
 
-**1日目（セブ泊）**
-- 12:50　成田発（セブパシフィック航空、経由マニラ約3時間25分、計10時間30分）
-- 22:20　セブ（マクタン・セブ国際空港）着
-- 車で空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン（クチコミ評価8.1、空港から徒歩圏内）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**2日目（カモテス諸島泊）**
-- 車でダナオ港へ移動（約1時間5〜10分）
-- 08:30　ダナオ港発フェリー（Jomalia Shipping、約2.5〜3時間）
-- 11:00頃　コンスエロ桟橋着
-- 11:30頃　[Santiago Bay Garden and Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227)にチェックイン（クチコミ評価8.5のビーチリゾート）
+**1日目（カモテス諸島泊）**
+- 08:55　成田発（セブパシフィック航空、直行、約5時間35分）
+- 13:30　セブ（マクタン・セブ国際空港）着
+- 14:30　空港の食堂で昼食
+- 15:30　車でダナオ港へ（約40分〜1時間10分）
+- 17:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 20:00　コンスエロ桟橋着。バイクタクシーで宿へ（約15分）
+- 20:30　[Santiago Bay Garden and Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227)にチェックイン（クチコミ評価8.5のビーチリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/529227/0/3ac6f17e8b53d8c778db02634964385f.jpeg?s=1024x768" alt="Santiago Bay Garden and Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
+**2日目（終日フリー）**
+- 09:00　サンティアゴベイでのんびり、海水浴（満潮の時間帯が泳ぎやすい）
+- 12:00　ビーチ沿いの食堂で昼食
+- 14:00　バイクタクシーでティムボ洞窟へ（約15分）。洞窟内の地底湖で泳ぐ
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　宿のレストランで夕食
+
 **3日目（終日フリー）**
-- 終日　サンティアゴベイでのんびり（満潮の時間帯が泳ぎやすい）
+- 08:30　バイクタクシーを1日チャーターして島めぐり
+- 09:30　マンゴドロンの奇岩（ブホ・ロック）で崖から海へ飛び込み、シュノーケリング
+- 12:00　マンゴドロンのビーチ沿いで昼食
+- 14:00　ポロ島のダナオ湖へ（約40分）。湖畔を散策
+- 17:00　宿に戻って休憩
+- 19:00　宿のレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　マンゴドロンの奇岩やダナオ湖（ポロ島）を観光
+- 09:00　宿のビーチでのんびり
+- 12:00　宿のレストランで昼食
+- 14:00　バイクタクシーでブキラット洞窟へ（約30分）。天井の穴から光が差し込む洞窟を見学
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　ビーチ沿いの食堂で夕食
 
-**5日目**
-- 10:00　チェックアウト
-- 14:30　コンスエロ桟橋発フェリー（約2.5〜3時間）
-- 17:00頃　ダナオ港着、車で空港へ（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 23:00　セブ発（セブパシフィック航空、経由マニラ、計11時間35分）
+**5日目（機内泊）**
+- 09:00　サンティアゴベイで最後のひと泳ぎ
+- 11:00　チェックアウトし、ビーチ沿いの食堂で昼食
+- 13:45　バイクタクシーでコンスエロ桟橋へ（約15分）
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。車でセブ空港へ（約45分〜1時間30分）
+- 19:00　マクタン島のショッピングモールで夕食
+- 23:00　空港でチェックイン
 
 **6日目（帰国日）**
-- 11:35　成田着
+- 02:05　セブ発（セブパシフィック航空、直行、約4時間50分）
+- 07:55　成田着
 
 ## おすすめ旅程（やす旅向け・関西発／5泊6日（うち機内1泊）の例）
 
-**1日目（セブ泊）**
-- 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着
-- 車で空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**2日目（カモテス諸島泊）**
-- 車でダナオ港へ移動（約1時間5〜10分）
-- 08:30　ダナオ港発フェリー（約2.5〜3時間）
-- 11:00頃　コンスエロ桟橋着
-- 11:30頃　[Santiago Bay Garden and Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227)にチェックイン
+**1日目（カモテス諸島泊）**
+- 09:15　関空発（セブパシフィック航空、直行、約4時間55分）
+- 13:10　セブ（マクタン・セブ国際空港）着
+- 14:30　空港の食堂で昼食
+- 15:30　車でダナオ港へ（約40分〜1時間10分）
+- 17:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 20:00　コンスエロ桟橋着。バイクタクシーで宿へ（約15分）
+- 20:30　[Santiago Bay Garden and Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227)にチェックイン（クチコミ評価8.5のビーチリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D529227" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/529227/0/3ac6f17e8b53d8c778db02634964385f.jpeg?s=1024x768" alt="Santiago Bay Garden and Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
-**3日目（終日フリー）**
-- 終日　サンティアゴベイでのんびり（満潮の時間帯が泳ぎやすい）
-
-**4日目（終日フリー）**
-- 終日　マンゴドロンの奇岩やダナオ湖（ポロ島）を観光
-
-**5日目**
-- 10:00　チェックアウト
-- 14:30　コンスエロ桟橋発フェリー（約2.5〜3時間）
-- 17:00頃　ダナオ港着、車で空港へ（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 23:25　セブ発（フィリピン航空/PAL Express、経由マニラ、計13時間20分）
-
-**6日目（帰国日）**
-- 13:45　関空着
-
-## おすすめ旅程（ゆる旅向け／5泊6日（うち機内1泊）の例）
-
-**1日目（セブ泊）**
-- 09:20　成田発（フィリピン航空/PAL Express、経由マニラ約2時間40分、計9時間30分）
-- 17:50　セブ着
-- タクシーで空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**2日目（カモテス諸島泊）**
-- タクシーでダナオ港へ移動（約1時間5〜10分）
-- 08:30　ダナオ港発フェリー（約2.5〜3時間）
-- 11:00頃　コンスエロ桟橋着
-- 11:30頃　[Mangodlong Paradise Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496)にチェックイン（クチコミ評価8.7のビーチリゾート）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/675496/0/6d79a5a00d0cfbbf771dd45a67bfb85d.jpeg?ce=3&s=1024x768" alt="Mangodlong Paradise Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+**2日目（終日フリー）**
+- 09:00　サンティアゴベイでのんびり、海水浴（満潮の時間帯が泳ぎやすい）
+- 12:00　ビーチ沿いの食堂で昼食
+- 14:00　バイクタクシーでティムボ洞窟へ（約15分）。洞窟内の地底湖で泳ぐ
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　宿のレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　サンティアゴベイでのんびり（満潮の時間帯が泳ぎやすい）
+- 08:30　バイクタクシーを1日チャーターして島めぐり
+- 09:30　マンゴドロンの奇岩（ブホ・ロック）で崖から海へ飛び込み、シュノーケリング
+- 12:00　マンゴドロンのビーチ沿いで昼食
+- 14:00　ポロ島のダナオ湖へ（約40分）。湖畔を散策
+- 17:00　宿に戻って休憩
+- 19:00　宿のレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　リゾート目の前のマンゴドロンの奇岩でシュノーケリング、ダナオ湖（ポロ島）へ足を延ばす
+- 09:00　宿のビーチでのんびり
+- 12:00　宿のレストランで昼食
+- 14:00　バイクタクシーでブキラット洞窟へ（約30分）。天井の穴から光が差し込む洞窟を見学
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　ビーチ沿いの食堂で夕食
 
-**5日目**
-- 11:00　チェックアウト
-- 14:30　コンスエロ桟橋発フェリー（約2.5〜3時間）
-- 17:00頃　ダナオ港着、タクシーで空港へ（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 23:25　セブ発（フィリピン航空/PAL Express、経由マニラ、計7時間35分）
-
-**6日目（帰国日）**
-- 08:00　成田着
-
-## おすすめ旅程（ゆる旅向け・関西発／5泊6日（うち機内1泊）の例）
-
-**1日目（セブ泊）**
-- 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着
-- タクシーで空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**2日目（カモテス諸島泊）**
-- タクシーでダナオ港へ移動（約1時間5〜10分）
-- 08:30　ダナオ港発フェリー（約2.5〜3時間）
-- 11:00頃　コンスエロ桟橋着
-- 11:30頃　[Mangodlong Paradise Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/675496/0/6d79a5a00d0cfbbf771dd45a67bfb85d.jpeg?ce=3&s=1024x768" alt="Mangodlong Paradise Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
-
-**3日目（終日フリー）**
-- 終日　サンティアゴベイでのんびり（満潮の時間帯が泳ぎやすい）
-
-**4日目（終日フリー）**
-- 終日　リゾート目の前のマンゴドロンの奇岩でシュノーケリング、ダナオ湖（ポロ島）へ足を延ばす
-
-**5日目**
-- 11:00　チェックアウト
-- 14:30　コンスエロ桟橋発フェリー（約2.5〜3時間）
-- 17:00頃　ダナオ港着、タクシーで空港へ（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 21:50　セブ発（フィリピン航空、経由マニラ、計9時間5分）
+**5日目（機内泊）**
+- 09:00　サンティアゴベイで最後のひと泳ぎ
+- 11:00　チェックアウトし、ビーチ沿いの食堂で昼食
+- 13:45　バイクタクシーでコンスエロ桟橋へ（約15分）
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。車でセブ空港へ（約45分〜1時間30分）
+- 19:00　マクタン島のショッピングモールで夕食
+- 23:00　空港でチェックイン
 
 **6日目（帰国日）**
-- 07:55　関空着
+- 03:00　セブ発（セブパシフィック航空、直行、約4時間15分）
+- 08:15　関空着
 
-## おすすめ旅程（らぐ旅向け／5泊6日（うち機内1泊）の例）
+## おすすめ旅程（ゆる旅向け／セブ2泊・5泊6日の例）
 
 **1日目（セブ泊）**
 - 14:45　成田発（フィリピン航空、直行、約5時間40分）
-- 19:25　セブ着
-- 専用車で空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 19:25　セブ（マクタン・セブ国際空港）着
+- 20:30　タクシーで[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約20分）、チェックイン（マクタン島のビーチフロントリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（カモテス諸島泊）**
-- 専用車でダナオ港へ移動（約1時間5〜10分）
-- リゾート手配の専用ボートでカモテス諸島へ（公共フェリーより柔軟な時間で出発、約2〜2.5時間）
-- 11:30頃　[Casa Verde Cliff Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913)にチェックイン（クチコミ評価9.3・最高！のクリフトップリゾート＆スパ）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/62152913/0/5e5ac03cffc5cc99dd7d25612ee98c08.jpeg?ce=3&s=1024x768" alt="Casa Verde Cliff Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:45　チェックアウトし、タクシーでダナオ港へ（約40分〜1時間10分）
+- 08:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 11:00　コンスエロ桟橋着。バイクタクシーで宿へ
+- 11:45　[Mangodlong Paradise Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496)にチェックイン（クチコミ評価8.7のビーチリゾート、目の前がマンゴドロンの奇岩）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/675496/0/6d79a5a00d0cfbbf771dd45a67bfb85d.jpeg?ce=3&s=1024x768" alt="Mangodlong Paradise Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 13:00　宿で昼食
+- 15:00　宿の前の海でシュノーケリング
+- 19:00　宿のレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　リゾートのスパでトリートメント、クリフトップからの景色を堪能
+- 09:00　サンティアゴベイでのんびり、海水浴（満潮の時間帯が泳ぎやすい）
+- 12:00　ビーチ沿いの食堂で昼食
+- 14:00　バイクタクシーでティムボ洞窟へ（約15分）。洞窟内の地底湖で泳ぐ
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　宿のレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　リゾート手配の専用ボートでサンティアゴベイやマンゴドロンの奇岩を周遊
+- 08:30　バイクタクシーを1日チャーターして島めぐり
+- 09:30　マンゴドロンの奇岩（ブホ・ロック）で崖から海へ飛び込み、シュノーケリング
+- 12:00　マンゴドロンのビーチ沿いで昼食
+- 14:00　ポロ島のダナオ湖へ（約40分）。湖畔を散策
+- 17:00　宿に戻って休憩
+- 19:00　宿のレストランで夕食
 
-**5日目**
-- 14:00　チェックアウト（公共フェリーに縛られない柔軟なスケジュール）
-- リゾート手配の専用ボートでダナオ港へ（約2〜2.5時間）
-- 専用車で空港へ移動（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 23:25　セブ発（フィリピン航空/PAL Express、経由マニラ、計7時間35分）
+**5日目（セブ泊）**
+- 09:00　宿の前の海で最後のひと泳ぎ
+- 11:00　チェックアウトし、宿で昼食
+- 13:30　バイクタクシーでコンスエロ桟橋へ
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。タクシーでマクタン島へ（約45分〜1時間30分）
+- 18:30　[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン
+- 19:30　ホテル近くのシーフードレストランで夕食
 
 **6日目（帰国日）**
-- 08:00　成田着
+- 05:30　チェックアウトし、タクシーで空港へ（約20分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
+- 13:35　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／5泊6日（うち機内1泊）の例）
+## おすすめ旅程（ゆる旅向け・関西発／セブ2泊・5泊6日の例）
 
 **1日目（セブ泊）**
 - 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着
-- 専用車で空港そばのホテルへ（約15〜20分）
-- [ウォーターフロント エアポート ホテル アンド カジノ マクタン](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10534" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10534/0/ecaa44453ff562b680c24ec10859c480.jpeg?ce=2&s=1024x768" alt="ウォーターフロント エアポート ホテル アンド カジノ マクタン" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 18:35　セブ（マクタン・セブ国際空港）着
+- 19:30　タクシーで[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約20分）、チェックイン（マクタン島のビーチフロントリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（カモテス諸島泊）**
-- 専用車でダナオ港へ移動（約1時間5〜10分）
-- リゾート手配の専用ボートでカモテス諸島へ（約2〜2.5時間）
-- 11:30頃　[Casa Verde Cliff Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/62152913/0/5e5ac03cffc5cc99dd7d25612ee98c08.jpeg?ce=3&s=1024x768" alt="Casa Verde Cliff Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:45　チェックアウトし、タクシーでダナオ港へ（約40分〜1時間10分）
+- 08:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 11:00　コンスエロ桟橋着。バイクタクシーで宿へ
+- 11:45　[Mangodlong Paradise Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D675496)にチェックイン（クチコミ評価8.7のビーチリゾート、目の前がマンゴドロンの奇岩）
+- 13:00　宿で昼食
+- 15:00　宿の前の海でシュノーケリング
+- 19:00　宿のレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　リゾートのスパでトリートメント、クリフトップからの景色を堪能
+- 09:00　サンティアゴベイでのんびり、海水浴（満潮の時間帯が泳ぎやすい）
+- 12:00　ビーチ沿いの食堂で昼食
+- 14:00　バイクタクシーでティムボ洞窟へ（約15分）。洞窟内の地底湖で泳ぐ
+- 17:30　サンティアゴベイで夕日を眺める
+- 19:00　宿のレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　リゾート手配の専用ボートでサンティアゴベイやマンゴドロンの奇岩を周遊
+- 08:30　バイクタクシーを1日チャーターして島めぐり
+- 09:30　マンゴドロンの奇岩（ブホ・ロック）で崖から海へ飛び込み、シュノーケリング
+- 12:00　マンゴドロンのビーチ沿いで昼食
+- 14:00　ポロ島のダナオ湖へ（約40分）。湖畔を散策
+- 17:00　宿に戻って休憩
+- 19:00　宿のレストランで夕食
 
-**5日目**
-- 14:00　チェックアウト
-- リゾート手配の専用ボートでダナオ港へ（約2〜2.5時間）
-- 専用車で空港へ移動（約1時間5〜10分）
-- 空港で夕食や休憩をとりながら出発まで待機
-- 23:25　セブ発（フィリピン航空/PAL Express、経由マニラ、計7時間30分）
+**5日目（セブ泊）**
+- 09:00　宿の前の海で最後のひと泳ぎ
+- 11:00　チェックアウトし、宿で昼食
+- 13:30　バイクタクシーでコンスエロ桟橋へ
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。タクシーでマクタン島へ（約45分〜1時間30分）
+- 18:30　[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)にチェックイン
+- 19:30　ホテル近くのシーフードレストランで夕食
 
 **6日目（帰国日）**
-- 07:55　関空着
+- 05:30　チェックアウトし、タクシーで空港へ（約20分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
+
+## おすすめ旅程（らぐ旅向け／セブ2泊・5泊6日の例）
+
+**1日目（セブ泊）**
+- 14:45　成田発（フィリピン航空、直行、約5時間40分）
+- 19:25　セブ（マクタン・セブ国際空港）着
+- 20:30　専用車で[Shangri-La Mactan, Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約20分）、チェックイン（マクタン島の高級ビーチリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La Mactan, Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**2日目（カモテス諸島泊）**
+- 06:45　チェックアウトし、専用車でダナオ港へ（約40分〜1時間10分）
+- 08:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 11:00　コンスエロ桟橋着。リゾート手配の車で宿へ
+- 11:45　[Casa Verde Cliff Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913)にチェックイン（クチコミ評価9.3・最高！のクリフトップリゾート＆スパ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/62152913/0/5e5ac03cffc5cc99dd7d25612ee98c08.jpeg?ce=3&s=1024x768" alt="Casa Verde Cliff Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 13:00　リゾートで昼食
+- 15:00　クリフトップのプールでのんびり
+- 19:00　リゾートで夕食
+
+**3日目（終日フリー）**
+- 09:00　クリフトップのプールでのんびり
+- 12:00　リゾートで昼食
+- 15:00　リゾートのスパでトリートメント
+- 17:30　崖の上から夕日を眺める
+- 19:00　リゾートで夕食
+
+**4日目（終日フリー）**
+- 08:30　リゾート手配の車で島めぐり
+- 09:30　マンゴドロンの奇岩でシュノーケリング
+- 12:00　サンティアゴベイ沿いのレストランで昼食、海水浴
+- 15:00　ポロ島のダナオ湖へ。湖畔を散策
+- 17:30　リゾートに戻って夕日を眺める
+- 19:00　リゾートで夕食
+
+**5日目（セブ泊）**
+- 09:00　リゾートのプールでのんびり
+- 11:00　チェックアウトし、リゾートで昼食
+- 13:30　リゾート手配の車でコンスエロ桟橋へ
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。専用車でマクタン島へ（約45分〜1時間30分）
+- 18:30　[Shangri-La Mactan, Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)にチェックイン
+- 19:30　ホテルのレストランで夕食
+
+**6日目（帰国日）**
+- 05:30　チェックアウトし、専用車で空港へ（約20分）
+- 08:05　セブ発（フィリピン航空、直行、約4時間30分）
+- 13:35　成田着
+
+## おすすめ旅程（らぐ旅向け・関西発／セブ2泊・5泊6日の例）
+
+**1日目（セブ泊）**
+- 14:35　関空発（フィリピン航空、直行、約5時間）
+- 18:35　セブ（マクタン・セブ国際空港）着
+- 19:30　専用車で[Shangri-La Mactan, Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約20分）、チェックイン（マクタン島の高級ビーチリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La Mactan, Cebu" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+
+**2日目（カモテス諸島泊）**
+- 06:45　チェックアウトし、専用車でダナオ港へ（約40分〜1時間10分）
+- 08:30　ダナオ港発フェリー（約2時間30分、12go.asiaで予約可）
+- 11:00　コンスエロ桟橋着。リゾート手配の車で宿へ
+- 11:45　[Casa Verde Cliff Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D62152913)にチェックイン（クチコミ評価9.3・最高！のクリフトップリゾート＆スパ）
+- 13:00　リゾートで昼食
+- 15:00　クリフトップのプールでのんびり
+- 19:00　リゾートで夕食
+
+**3日目（終日フリー）**
+- 09:00　クリフトップのプールでのんびり
+- 12:00　リゾートで昼食
+- 15:00　リゾートのスパでトリートメント
+- 17:30　崖の上から夕日を眺める
+- 19:00　リゾートで夕食
+
+**4日目（終日フリー）**
+- 08:30　リゾート手配の車で島めぐり
+- 09:30　マンゴドロンの奇岩でシュノーケリング
+- 12:00　サンティアゴベイ沿いのレストランで昼食、海水浴
+- 15:00　ポロ島のダナオ湖へ。湖畔を散策
+- 17:30　リゾートに戻って夕日を眺める
+- 19:00　リゾートで夕食
+
+**5日目（セブ泊）**
+- 09:00　リゾートのプールでのんびり
+- 11:00　チェックアウトし、リゾートで昼食
+- 13:30　リゾート手配の車でコンスエロ桟橋へ
+- 14:30　コンスエロ桟橋発フェリー（約2時間30分）
+- 17:00　ダナオ港着。専用車でマクタン島へ（約45分〜1時間30分）
+- 18:30　[Shangri-La Mactan, Cebu](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)にチェックイン
+- 19:30　ホテルのレストランで夕食
+
+**6日目（帰国日）**
+- 05:30　チェックアウトし、専用車で空港へ（約20分）
+- 08:25　セブ発（フィリピン航空、直行、約4時間10分）
+- 13:35　関空着
 
 ## おすすめビーチ・スポット
 

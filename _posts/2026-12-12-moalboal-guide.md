@@ -161,7 +161,7 @@ excerpt: "セブ島南西部の小さなダイビングタウン、モアルボ�
 
 **1日目（セブ泊）**
 - 14:45　成田発（フィリピン航空、直行、約5時間40分）
-- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、1泊（ビーチフロントの高級リゾート）
+- 19:25　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、1泊（ビーチフロントの高級リゾート）
 
 **2日目（バディアン島泊）**
 - 09:00　チェックアウトし、専用車でバディアン島へ（約2時間30分〜3時間10分）。バディアンの船着き場からリゾートのボートで島へ
@@ -179,7 +179,7 @@ excerpt: "セブ島南西部の小さなダイビングタウン、モアルボ�
 
 **5日目（セブ泊）**
 - 11:00　チェックアウト
-- 13:00　専用車でマクタン島の[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約2時間30分〜3時間50分、時間帯による）、1泊
+- 13:00　専用車でマクタン島の[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約2時間30分〜3時間50分、時間帯による）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）
@@ -190,7 +190,7 @@ excerpt: "セブ島南西部の小さなダイビングタウン、モアルボ�
 
 **1日目（セブ泊）**
 - 14:35　関空発（フィリピン航空、直行、約5時間）
-- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約15分）、1泊（ビーチフロントの高級リゾート）
+- 18:35　セブ着。[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、1泊（ビーチフロントの高級リゾート）
 
 **2日目（バディアン島泊）**
 - 09:00　チェックアウトし、専用車でバディアン島へ（約2時間30分〜3時間10分）。バディアンの船着き場からリゾートのボートで島へ
@@ -208,7 +208,7 @@ excerpt: "セブ島南西部の小さなダイビングタウン、モアルボ�
 
 **5日目（セブ泊）**
 - 11:00　チェックアウト
-- 13:00　専用車でマクタン島の[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10531)へ（約2時間30分〜3時間50分、時間帯による）、1泊
+- 13:00　専用車でマクタン島の[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約2時間30分〜3時間50分、時間帯による）、1泊
 
 **6日目（帰国日）**
 - 05:30　[Grab](/grab/)で空港へ（約15分）

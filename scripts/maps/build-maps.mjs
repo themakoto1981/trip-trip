@@ -581,7 +581,7 @@ function renderRoute(dest, countries, osm, sp = false) {
   const shortName = SHORT_NAMES[dest.slug] || dest.name;
   // 文字・線の大きさ
   const K = sp
-    ? { pill: 25, stop: 28, stopIn: 23, pillIn: 20, dest: 24, jp: 32, from: 21, alt: 22, lw: 3.2, lwIn: 3.8, base: 1.7, short: 260 }
+    ? { pill: 23, stop: 25, stopIn: 23, pillIn: 20, dest: 24, jp: 32, from: 21, alt: 22, lw: 3.2, lwIn: 3.8, base: 1.7, short: 260 }
     : { pill: 20, stop: 22, stopIn: 24, pillIn: 20, dest: 27, jp: 22, from: 14, alt: 17, lw: 2.4, lwIn: 3, base: 1.3, short: 220 };
   const legs = route.legs.map((l) => (l[0] === null ? [shortName, dest.lng, dest.lat, ...l.slice(3)] : l));
   // 最後の飛行機の到着地点までを全体図、そこから先（車・船）を拡大図に描く
@@ -597,7 +597,8 @@ function renderRoute(dest, countries, osm, sp = false) {
   let W, H, MX, MY, MW, MH, IX, IY, IW, IH;
   if (sp) {
     W = 750; H = 1020; MX = 0; MY = 0; MW = W; MH = H;
-    IW = hasLocal ? 540 : 350; IH = hasLocal ? 460 : 300; IX = W - IW; IY = H - IH - 16;
+    // 日本まで入れた全体図に場所を残すため、拡大図は少し小さめ
+    IW = hasLocal ? 480 : 320; IH = hasLocal ? 410 : 280; IX = W - IW; IY = H - IH - 16;
   } else {
     W = 1500; H = 1000; MX = 0; MY = 0; MW = W; MH = H;
     IW = hasLocal ? 720 : 600; IH = hasLocal ? 540 : 450; IX = W - IW; IY = H - IH; // 右下に端まで寄せる（参考：宮古島の地図）
@@ -612,22 +613,54 @@ function renderRoute(dest, countries, osm, sp = false) {
   const bounds = sp
     ? { west: w - span * 0.3, east: e + span * 0.45, south: so - span * 0.18, north: n + span * 0.35 }
     : { west: w - span * 0.45, east: e + span * 0.95, south: so - span * 0.4, north: n + span * 0.3 };
+  // 日本（出発地）も全体図に入れる。東京（関西発があれば大阪も）が、ラベルを置ける余白つきで
+  // 収まるところまで東・北側だけ広げる。東南アジア側の西・南の端は上で決めた範囲のまま
+  const altFromList = Array.isArray(route.altFrom) ? route.altFrom : route.altFrom ? [route.altFrom] : [];
+  const originsAll = [route.from, ...altFromList].join("・");
+  const jpPts = [ORIGINS.tokyo.slice(1)];
+  if (/関西|大阪/.test(originsAll)) jpPts.push(ORIGINS.osaka.slice(1));
+  bounds.east = Math.max(bounds.east, ORIGINS.tokyo[1] + (sp ? 3.5 : 5));
+  bounds.north = Math.max(bounds.north, ORIGINS.tokyo[2] + (sp ? 6 : 3));
+  pts.push(...jpPts);
+  // 日本まで広げると東南アジア側が小さくなり、経由地が地図の左端・下端に張り付くので、
+  // 広げた後の範囲に合わせて西・南の余白も取り直す
+  const span2 = Math.max(bounds.east - bounds.west, bounds.north - bounds.south);
+  bounds.west = Math.min(bounds.west, w - span2 * (sp ? 0.2 : 0.08));
+  bounds.south = Math.min(bounds.south, so - span2 * (sp ? 0.1 : 0.06));
   // 重ねている要素（拡大図・タイトル・凡例）の下に経由地が隠れないよう範囲を広げる。PC・スマホ共通のロジック
   // マージンは「経由地の点」ではなく、そこに付くラベル（点より下・左右にはみ出す分）も含めて
   // 覆われないように広めに取る。スマホ版は文字が大きい分、ラベルも大きく張り出すので特に広く取る
+  // スマホ版は日本（右上）から東南アジア（左下）への対角線の横に拡大図（右下）が来るので、
+  // 拡大図の周りの余白を広く取りすぎると経由地を避けきれず、全体図が縮み続けてしまう。
+  // 拡大図そのもの＋ラベル1つ分の余白だけを避ける
   const blocked = sp
-    ? [[IX - 170, IY - 170, W, H], [0, 0, 480, 190]]
+    ? [[IX - 60, IY - 60, W, H], [0, 0, 480, 190]]
     : [[IX - 110, IY - 110, W, H], [0, 0, 460, 150]];
+  // スマホ版（縦長）は横幅で縮尺が決まるので、そのままだと上下に余白が付き、日本より北
+  // （モンゴルなど）まで描いて東南アジア側が下に押しやられる。上端を日本のすぐ北に固定し、
+  // 残りの高さは南側に使う
+  const anchorTop = () => {
+    if (!sp) return;
+    const k = MW / (rad(bounds.east) - rad(bounds.west));
+    const yTop = mercY(bounds.north), yBot = yTop - MH / k;
+    const south = (2 * Math.atan(Math.exp(yBot)) - Math.PI / 2) * 180 / Math.PI;
+    if (south <= bounds.south) bounds.south = south;
+  };
+  anchorTop();
   for (let k = 0; k < 12; k++) {
+    anchorTop();
     const pj = makeProj(bounds, MW, MH);
-    const hitRect = (r) => pts.some((q) => { const [x, y] = pj(q); return x > r[0] && x < r[2] && y > r[1] && y < r[3]; });
+    const hitRect = (r) => pts.slice(0, pts.length - jpPts.length).some((q) => { const [x, y] = pj(q); return x > r[0] && x < r[2] && y > r[1] && y < r[3]; });
     if (hitRect(blocked[0])) { bounds.east += span * 0.25; bounds.south -= span * 0.25; continue; }
     if (hitRect(blocked[1])) { bounds.west -= span * 0.15; bounds.north += span * 0.15; continue; }
     break;
   }
-  const base = renderBase(bounds, MW, MH, { countries, scale: K.base, cities: [] });
+  // 日本まで入れた引きの地図では、国名・海名が大きいと経由地のラベルとぶつかるので、スマホ版は小さめにする
+  // 国名・海名は経路のラベルを置いた後に、重ならない場所のものだけ描く（下のGEO_LABELS）
+  const base = renderBase(bounds, MW, MH, { countries, scale: K.base, cities: [], showSeas: false, showCountries: false });
   const proj = base.proj;
-  let m = base.body; // 全体図の中身（全体図の座標系）
+  const GEO_LABELS = "<!--geo-labels-->";
+  let m = base.body + GEO_LABELS; // 全体図の中身（全体図の座標系）
 
   // ---- 部品
   const arc = ([x1, y1], [x2, y2], bend) => {
@@ -671,38 +704,17 @@ function renderRoute(dest, countries, osm, sp = false) {
     return side;
   };
 
-  // ---- 全体図：日本（右上の端）→ 経由地
-  // 日本は地図の外にあるので、右上の角に「日本から」の札を置き、そこから線を出す。
-  // 出発空港によって経由地が変わる行き先（例：バリ島はKL乗継）は、「日本から」という
-  // 大枠の札ではなく「成田から／関西から」と空港名そのものを並べて区別する
-  // （関西も日本なので「日本から」と「関西から」を並べると紛らわしいため）
-  const altFromList = Array.isArray(route.altFrom) ? route.altFrom : route.altFrom ? [route.altFrom] : [];
+  // ---- 全体図：日本（東京・大阪の実際の位置）→ 経由地
+  // 出発空港によって経由地が変わる行き先（例：バリ島は羽田・関西発だとKL乗継）は、
+  // 経由地が変わる空港を別の点（東京／大阪）から線を出して区別する
   const dualOrigin = altFromList.length > 0;
-  // 直行ルート（成田）は経由地ルート（羽田・関西→KL）よりも地図上を大きく横切るので、
-  // 直行の札を一番下に置くと、線同士が交差しにくい
-  const stackY0 = sp ? 14 : 24, stackGap = sp ? 10 : 8;
-  let altY = stackY0;
-  const altBoxes = [];
-  for (const name of altFromList) {
-    const b = sp ? { w: 0, h: 50, t: 24 } : { w: 0, h: 42, t: 16 };
-    const label = `${name}から`;
-    b.w = textW(label, b.t) + 36;
-    b.x = MW - b.w - (sp ? 14 : 24);
-    b.y = altY;
-    altY += b.h + stackGap;
-    altBoxes.push({ b, label, anchor: [b.x + 14, b.y + b.h] });
-  }
-  const jb = dualOrigin
-    ? (sp ? { w: 0, h: 50, y: altY, t: 24 } : { w: 0, h: 42, y: altY, t: 16 })
-    : (sp ? { w: 0, h: 74, y: 14, t: 26, f: 19 } : { w: 0, h: 62, y: 24, t: 20, f: 14 });
-  const label1 = dualOrigin ? `${route.from}から` : null;
-  // 単一出発地（dualOriginでない）でfromの表記が長いと、バッジが際限なく広がって
-  // タイトル枠と重なるので、折り返して幅を頭打ちにする（高さ方向に逃がす）
-  const fromLines = dualOrigin ? null : wrapJa(route.from, sp ? 8 : 10);
-  jb.w = (dualOrigin ? textW(label1, jb.t) : Math.max(textW("日本から", jb.t), ...fromLines.map((t) => textW(t, jb.f)))) + 36;
-  jb.x = MW - jb.w - (sp ? 14 : 24);
-  if (!dualOrigin && fromLines.length > 1) jb.h += (fromLines.length - 1) * jb.f * 1.35;
-  const jp = [jb.x + 14, jb.y + jb.h];
+  const originOf = (name) => (/関西|大阪/.test(name) ? ORIGINS.osaka : ORIGINS.tokyo);
+  const altBoxes = altFromList.map((name) => ({ label: name, anchor: proj(originOf(name).slice(1)) }));
+  // 出発地のラベル：同じ都市から出る空港はまとめて1つのラベルにする（例：成田・羽田）
+  const originLabels = new Map();
+  const addOrigin = (city, name) => { const k = city[0]; if (!originLabels.has(k)) originLabels.set(k, { city, names: [] }); originLabels.get(k).names.push(name); };
+  if (dualOrigin) { addOrigin(originOf(route.from), route.from); for (const n of altFromList) addOrigin(originOf(n), n); }
+  const jp = proj(ORIGINS.tokyo.slice(1));
   let routeSvg = `<g id="routes" fill="none" stroke="${C.route}" stroke-linecap="round">`;
   let labelSvg = "";
   let prev = jp;
@@ -714,9 +726,9 @@ function renderRoute(dest, countries, osm, sp = false) {
   const tx0 = sp ? 20 : 24, ty0 = sp ? 20 : 24, extraOff = sp ? 28 : 22;
   const tw = extra.length ? Math.max(sp ? 380 : 330, ...extra.map((t) => textW(t, extraSize) + (sp ? 50 : 60))) : 0;
   const th = extra.length ? (sp ? 24 : 18) + extra.length * extraStep : 0;
-  const mainBoxes = [[jb.x - 6, jb.y - 6, jb.x + jb.w + 6, jb.y + jb.h + 6]];
+  // 拡大図の枠も避ける対象にする（経由地のラベルや区間ラベルが拡大図の下に隠れないように）
+  const mainBoxes = [[IX - 4, IY - 4, W, H]];
   if (extra.length) mainBoxes.push([tx0 - 6, ty0 - 6, tx0 + tw + 6, ty0 + th + 6]);
-  for (const { b } of altBoxes) mainBoxes.push([b.x - 6, b.y - 6, b.x + b.w + 6, b.y + b.h + 6]);
   mainLegs.forEach((l, i) => {
     const to = proj([l[1], l[2]]);
     const a = arc(prev, to, i === 0 ? -0.08 : -0.18);
@@ -726,16 +738,10 @@ function renderRoute(dest, countries, osm, sp = false) {
   });
   routeSvg += `</g>`;
   m += routeSvg;
-  const japanBadge = `<g id="from-japan"><rect x="${fmt(jb.x)}" y="${jb.y}" width="${fmt(jb.w)}" height="${jb.h}" rx="4" fill="#fff" fill-opacity="0.96" stroke="${C.route}" stroke-width="1.5"/>` +
-    (dualOrigin
-      ? text(jb.x + 18, jb.y + jb.h / 2 + jb.t * 0.32, label1, { size: jb.t, fill: C.cityText, weight: 700, anchor: "start" })
-      : text(jb.x + 18, jb.y + jb.t * 1.15, "日本から", { size: jb.t, fill: C.cityText, weight: 700, anchor: "start" }) +
-        fromLines.map((t, i) => text(jb.x + 18, jb.y + jb.t * 1.15 + jb.f * 1.35 * (i + 1), t, { size: jb.f, fill: C.cityText, weight: 500, anchor: "start" })).join("")
-    ) + `</g>`;
-  const altBadges = altBoxes.map(({ b, label }, i) =>
-    `<g id="from-alt-${i}"><rect x="${fmt(b.x)}" y="${b.y}" width="${fmt(b.w)}" height="${fmt(b.h)}" rx="4" fill="#fff" fill-opacity="0.96" stroke="${C.route}" stroke-width="1.5" stroke-dasharray="4 3"/>` +
-      text(b.x + 18, b.y + b.h / 2 + b.t * 0.32, label, { size: b.t, fill: C.cityText, weight: 700, anchor: "start" }) + `</g>`
-  ).join("");
+  // 白いくさびは経由地・行き先の印や名前より下に差し込む（日本まで入れた地図では、
+  // 拡大図の脇の地点の名前がくさびに重なりやすいため、経路の線の直後に置く）
+  const WEDGE = "<!--wedge-->";
+  m += WEDGE;
   // 経由地どうしが地図上で近いと、優先方向（画面端を避けるだけの左右判定）だけでは
   // 別の経由地のラベルと重なったり画面外にはみ出したりすることがあるので、
   // 上下左右の4方向から、画面内に収まり他のラベルとも重ならないものを探す
@@ -772,7 +778,28 @@ function renderRoute(dest, countries, osm, sp = false) {
         }
       }
     }
-    if (!side) { side = order.find((sd) => within(boxFor(sd))) || prefSide; gm = 1; }
+    // 4方向とも置けない時（拡大図のすぐ脇の地点など）は、近くの空き場所に名前を置いて
+    // 点まで細い引き出し線でつなぐ
+    if (!side) {
+      const hh = size * (note ? 2.3 : 1.2), cand = [];
+      for (let iy = -12; iy <= 12; iy++) for (let ix = -10; ix <= 10; ix++) {
+        const bx = x + ix * size * 1.2 - tw / 2, by = y + iy * size * 0.8 - hh / 2;
+        cand.push([Math.hypot(ix * size * 1.2, iy * size * 0.8), [bx, by, bx + tw, by + hh]]);
+      }
+      cand.sort((p, q) => p[0] - q[0]);
+      const hitB = cand.find(([, B]) => within(B) && !overlapsMain(B) && !(x > B[0] - 4 && x < B[2] + 4 && y > B[1] - 4 && y < B[3] + 4));
+      if (hitB) {
+        const B = hitB[1], ex = Math.min(Math.max(x, B[0]), B[2]), ey = Math.min(Math.max(y, B[1]), B[3]);
+        m += `<path d="M${fmt(x)} ${fmt(y)}L${fmt(ex)} ${fmt(ey)}" stroke="${C.cityText}" stroke-width="${sp ? 2 : 1.5}" fill="none"/>` +
+          `<circle cx="${fmt(x)}" cy="${fmt(y)}" r="${size * 0.36}" fill="${C.route}" stroke="#fff" stroke-width="${size * 0.085}"/>` +
+          text(B[0], B[1] + size * 0.95, label, { size, fill: C.cityText, weight: 700, anchor: "start", halo: "rgba(255,255,255,0.85)" }) +
+          (note ? text(B[0], B[1] + size * 2.05, note, { size: size * 0.72, fill: C.cityText, weight: 500, anchor: "start", halo: "rgba(255,255,255,0.85)" }) : "");
+        mainBoxes.push([x - size * 0.5, y - size * 0.5, x + size * 0.5, y + size * 0.5]);
+        mainBoxes.push(B);
+        return;
+      }
+    }
+    if (!side) { if (process.env.MAPS_DEBUG) console.warn(`OVERLAP stop ${dest.slug}${sp ? '-sp' : ''}: ${label}`); side = order.find((sd) => within(boxFor(sd))) || prefSide; gm = 1; }
     m += stopMark(x, y, label, note, size, side, gm);
     mainBoxes.push([x - size * 0.5, y - size * 0.5, x + size * 0.5, y + size * 0.5]);
     mainBoxes.push(boxFor(side, gm));
@@ -780,6 +807,13 @@ function renderRoute(dest, countries, osm, sp = false) {
   // 経由地どうしのラベルを置く前に、各経由地の座標（点そのもの）を把握しておく。
   // ラベルを置く際、自分以外の経由地の「周辺」も避けるようにする（そうしないと、
   // 先に処理された地点のラベルが、まだ処理されていない次の地点の真上まで伸びてしまう）
+  // 出発地（日本）のラベル。単一出発地なら東京の点に「日本から」＋空港名、
+  // 出発空港で経由地が変わる行き先は都市ごとに「成田・羽田から」「関西から」
+  if (dualOrigin) {
+    for (const { city, names } of originLabels.values()) { const [x, y] = proj(city.slice(1)); placeMainStop(x, y, `${names.join("・")}から`, null, K.stop); }
+  } else {
+    const [x, y] = jp; placeMainStop(x, y, "日本から", route.from, K.stop);
+  }
   const stopProj = mainLegs.map((l, i) => (i === legs.length - 1 ? null : proj([l[1], l[2]])));
   mainLegs.forEach((l, i) => {
     if (i === legs.length - 1) return;
@@ -910,8 +944,6 @@ function renderRoute(dest, countries, osm, sp = false) {
   if (hasLocal) m += `<rect x="${fmt(box[0])}" y="${fmt(box[1])}" width="${fmt(box[2])}" height="${fmt(box[3])}" fill="none" stroke="${C.route}" stroke-width="${sp ? 2 : 1.2}"/>`;
   const [dx, dy] = proj([dest.lng, dest.lat]);
   const sq = sp ? 12 : 8;
-  const WEDGE = "<!--wedge-->"; // 白いくさびは行き先の印・名前より下に差し込む
-  m += WEDGE;
   m += `<rect x="${fmt(dx - sq / 2)}" y="${fmt(dy - sq / 2)}" width="${sq}" height="${sq}" fill="${C.dest}"/>`;
   if (sp && !hasLocal) m += `<circle cx="${fmt(dx)}" cy="${fmt(dy)}" r="16" fill="none" stroke="${C.dest}" stroke-width="2.5"/>`;
   // 行き先の名前：左 → 右 → 下 → 上 の順に、経由地の名前と重ならない側へ
@@ -934,13 +966,32 @@ function renderRoute(dest, countries, osm, sp = false) {
     const wpx = textW(label, K.pill) + K.pill * 1.4, hpx = K.pill * 1.75;
     const at = (t) => [(1 - t) ** 2 * a.p0[0] + 2 * (1 - t) * t * a.c[0] + t * t * a.p2[0], (1 - t) ** 2 * a.p0[1] + 2 * (1 - t) * t * a.c[1] + t * t * a.p2[1]];
     let best = null;
-    outer: for (const d of [0, 1, -1, 2, -2]) for (const t of [0.5, 0.4, 0.6, 0.3, 0.7]) {
+    outer: for (const d of [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5]) for (const t of [0.5, 0.4, 0.6, 0.3, 0.7, 0.2, 0.8]) {
       const [px, py] = at(t);
       const cx = Math.min(Math.max(px + a.n[0] * d * hpx, wpx / 2 + 6), MW - wpx / 2 - 6), cy = py + a.n[1] * d * hpx;
       const B = [cx - wpx / 2, cy - hpx / 2, cx + wpx / 2, cy + hpx / 2];
       if (B[1] > 4 && B[3] < MH - 4 && !mainBoxes.some((Q) => B[0] < Q[2] && B[2] > Q[0] && B[1] < Q[3] && B[3] > Q[1])) { best = [cx, cy, B]; break outer; }
     }
-    if (!best) { const [px, py] = at(0.5); best = [px, py, [px - wpx / 2, py - hpx / 2, px + wpx / 2, py + hpx / 2]]; }
+    // 線の近くに置けない時（短い国内線が拡大図の脇の狭い所に来た時など）は、
+    // 近い空き場所に置いて、区間の線まで細い引き出し線でつなぐ
+    if (!best) {
+      const [mx, my] = at(0.5);
+      const cand = [];
+      for (let iy = -14; iy <= 14; iy++) for (let ix = -10; ix <= 10; ix++) {
+        const cx = Math.min(Math.max(mx + ix * wpx * 0.2, wpx / 2 + 6), MW - wpx / 2 - 6), cy = my + iy * hpx * 0.6;
+        cand.push([Math.hypot(cx - mx, cy - my), cx, cy]);
+      }
+      cand.sort((p, q) => p[0] - q[0]);
+      for (const [, cx, cy] of cand) {
+        const B = [cx - wpx / 2, cy - hpx / 2, cx + wpx / 2, cy + hpx / 2];
+        if (B[1] > 4 && B[3] < MH - 4 && !mainBoxes.some((Q) => B[0] < Q[2] && B[2] > Q[0] && B[1] < Q[3] && B[3] > Q[1])) {
+          const ex = Math.min(Math.max(mx, B[0]), B[2]), ey = Math.min(Math.max(my, B[1]), B[3]);
+          labelSvg += `<path d="M${fmt(mx)} ${fmt(my)}L${fmt(ex)} ${fmt(ey)}" stroke="${C.pill}" stroke-width="${sp ? 2 : 1.5}" fill="none"/>`;
+          best = [cx, cy, B]; break;
+        }
+      }
+    }
+    if (!best) { if (process.env.MAPS_DEBUG) console.warn(`OVERLAP pill ${dest.slug}${sp ? '-sp' : ''}: ${label}`); const [px, py] = at(0.5); best = [px, py, [px - wpx / 2, py - hpx / 2, px + wpx / 2, py + hpx / 2]]; }
     mainBoxes.push(best[2]);
     labelSvg += pill(best[0], best[1], label, null, K.pill, MW);
   }
@@ -950,7 +1001,26 @@ function renderRoute(dest, countries, osm, sp = false) {
   // 拡大図は常にこの地図の右下に埋め込む（PC・スマホ共通。別パネルには分けない）
   const fromPt = hasLocal ? [box[0] + box[2], box[1] + box[3] / 2] : [dx, dy];
   m = m.replace(WEDGE, wedge(fromPt[0], fromPt[1], IX, IY, H));
-  m += labelSvg + japanBadge + altBadges;
+  // 国名・海名：経由地・出発地のラベル、区間ラベル、補足メモ、拡大図、ほかの地名と重なるものは描かない
+  // （日本まで入れた引きの地図では、文字どうしがぶつかりやすいため）
+  {
+    const gs = sp ? 1.15 : K.base;
+    const placed = [...mainBoxes, [IX, IY, W, H]];
+    let geo = "";
+    const tryLabel = ([n, lng, lat, size], fill, sea) => {
+      const [x, y] = proj([lng, lat]);
+      const fs = size * gs, sp2 = 2 * gs, wpx = textW(n, fs) + sp2 * [...n].length;
+      const B = [x - wpx / 2 - 4, y - fs * 0.9, x + wpx / 2 + 4, y + fs * 0.3];
+      if (B[0] < 0 || B[2] > MW || B[1] < 0 || B[3] > MH) return;
+      if (placed.some((Q) => B[0] < Q[2] + 8 && B[2] > Q[0] - 8 && B[1] < Q[3] + 6 && B[3] > Q[1] - 6)) return;
+      placed.push(B);
+      geo += text(x, y, n, { size: fs, fill, font: SERIF, spacing: sp2 });
+    };
+    for (const c of COUNTRIES) tryLabel(c, C.countryText);
+    for (const c of SEAS) tryLabel(c, C.seaText);
+    m = m.replace(GEO_LABELS, `<g id="labels-geo">${geo}</g>`);
+  }
+  m += labelSvg;
 
   // ---- 組み立て（PC・スマホ共通：タイトル・凡例・拡大図を1枚の地図に重ねる。別パネル・別枠の注記は作らない）
   let g = "";

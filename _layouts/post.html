@@ -18,6 +18,14 @@ layout: default
   .beach-rating-detail-row-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .beach-rating-detail-label { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
   .beach-rating-detail-desc { font-size: 0.78rem; color: var(--sb-brown-soft); line-height: 1.55; }
+  .spot-photo-strip-title { font-family: "Noto Serif JP", serif; font-weight: 700; color: var(--sb-green-dark); font-size: 0.95rem; margin: 1rem 0 0.5rem; }
+  .spot-photo-strip ul { list-style: none; margin: 0; padding: 0 0 0.4rem; display: flex; gap: 0.7rem; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+  .spot-photo-strip ul > li.spot-photo-card { flex: 0 0 72%; max-width: 280px; scroll-snap-align: start; margin: 0; padding: 0; background: #fff; border: 1px solid var(--sb-border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .spot-photo-card button { all: unset; cursor: pointer; display: block; }
+  .spot-photo-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .spot-photo-card-name { display: block; font-weight: 700; color: var(--sb-green-dark); font-size: 0.88rem; padding: 0.55rem 0.75rem 0.15rem; }
+  .spot-photo-card-desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.76rem; color: var(--sb-brown-soft); line-height: 1.55; padding: 0 0.75rem 0.4rem; }
+  .spot-photo-card-credit { display: block; margin-top: auto; font-size: 0.64rem; color: var(--sb-brown-soft); text-align: right; padding: 0 0.75rem 0.5rem; }
   .beach-rating-photo { margin: 0.2rem 0 0.7rem; }
   .beach-rating-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
   .beach-rating-photo figcaption { font-size: 0.68rem; text-align: right; margin-top: 0.2rem; }
@@ -882,7 +890,8 @@ layout: default
         '</div>' +
         '<div id="spot-map-wrap"><div id="spot-map"></div>' +
           '<div class="spot-tier-row" id="spot-tier-row"></div>' +
-          '<div class="spot-tier-row" id="spot-category-row"></div></div>' +
+          '<div class="spot-tier-row" id="spot-category-row"></div>' +
+          '<div class="spot-photo-strip" id="spot-photo-strip"></div></div>' +
         '<div id="spot-list-wrap" hidden><ul class="spot-card-list" id="spot-card-list"></ul></div>' +
         '<div id="spot-summary-wrap" hidden></div>';
       // 元のMarkdownの箇条書き（見出し直後のul）は地図UIに置き換えるため削除する（二重表示防止）
@@ -993,7 +1002,32 @@ layout: default
         });
       }
 
+      // 地図の下に、写真付きのビーチ・スポットを横スクロールのカードで並べる（ホテルは除く）。
+      // 写真はWikimedia Commonsのものだけ使い、カードごとに出典ページへのリンクを付ける
+      function renderPhotoStrip() {
+        var el = document.getElementById('spot-photo-strip');
+        var items = visibleBeaches().filter(function (b) { return b.image && /wikimedia\.org/.test(b.image); });
+        if (!items.length) { el.innerHTML = ''; return; }
+        el.innerHTML = '<div class="spot-photo-strip-title">写真で見るビーチ・スポット</div><ul>' + items.map(function (b) {
+          var credit = commonsFilePage(b.image);
+          return '<li class="spot-photo-card"><button type="button" data-name="' + escAttr(b.name) + '">' +
+            '<img src="' + escAttr(b.image) + '" alt="' + escAttr(b.name) + '" loading="lazy">' +
+            '<span class="spot-photo-card-name">' + b.name + '</span>' +
+            (b.short || b.desc ? '<span class="spot-photo-card-desc">' + (b.short || b.desc) + '</span>' : '') +
+            '</button>' +
+            (credit ? '<a class="spot-photo-card-credit" href="' + escAttr(credit) + '" target="_blank" rel="noopener">写真: Wikimedia Commons</a>' : '') +
+            '</li>';
+        }).join('') + '</ul>';
+        el.querySelectorAll('.spot-photo-card button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            selectSpot(btn.dataset.name);
+            document.getElementById('spot-map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+      }
+
       function renderMap() {
+        renderPhotoStrip();
         if (!spotMap) {
           spotMap = new google.maps.Map(document.getElementById('spot-map'), {
             center: spotLatLng(mySpots[0]),

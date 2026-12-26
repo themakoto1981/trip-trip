@@ -874,12 +874,14 @@ cebu-guide:
     desc: ジンベイザメと一緒に泳げる南部の町、早朝ツアーが中心
     category: spot
     tags: ["アクティビティ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Whale_shark_in_Oslob%2C_Cebu_01.jpg/960px-Whale_shark_in_Oslob%2C_Cebu_01.jpg"
   - name: カワサン滝
     lat: 9.800
     lng: 123.367
     desc: バディアン地区の多段式の滝、青く透き通った滝つぼが名物
     category: spot
     tags: ["自然", "滝"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kawasan_Falls_Cebu_Island.jpg/960px-Kawasan_Falls_Cebu_Island.jpg"
   - name: ヒルトゥガン島海洋保護区
     lat: 10.20778
     lng: 123.98530
@@ -892,6 +894,7 @@ cebu-guide:
     desc: ヒルトゥガン島近くの小さな島、ランチ付きアイランドホッピングの定番
     category: beach
     tags: ["ビーチ", "アイランドホッピング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Nalusuan_dive_trip_June_2025_065.jpg/960px-Nalusuan_dive_trip_June_2025_065.jpg"
   - name: "The Stopover Hostel – Mactan"
     lat: 10.3159333
     lng: 123.9600902
@@ -990,12 +993,14 @@ nusa-lembongan-guide:
     desc: 断崖に波が打ち寄せる夕日の名所
     category: spot
     tags: ["絶景", "夕日"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Devils_tear_lembongan.jpg/960px-Devils_tear_lembongan.jpg"
   - name: 黄色い吊り橋
     lat: -8.6803
     lng: 115.4568
     desc: ヌサチェニガン島へ歩いて渡れる、島のシンボル
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Nusa_Lembongan_Yellow_Bridge_In_Bali_Indonesia_%2832969993%29.jpeg/960px-Nusa_Lembongan_Yellow_Bridge_In_Bali_Indonesia_%2832969993%29.jpeg"
   - name: ジャングットバトゥ
     lat: -8.6717
     lng: 115.4428
@@ -1126,6 +1131,7 @@ con-dao-guide:
     desc: ヴォー・ティ・サウら多くの政治犯が眠る墓地
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ngh%C4%A9a_Trang_H%C3%A0ng_D%C6%B0%C6%A1ng_V%C3%B5_Th%E1%BB%8B_S%C3%A1u_C%C3%B4n_%C4%90%E1%BA%A3o_V%C5%A9ng_T%C3%A0u_%2802-09-2014%29_-_panoramio_%282%29.jpg/960px-Ngh%C4%A9a_Trang_H%C3%A0ng_D%C6%B0%C6%A1ng_V%C3%B5_Th%E1%BB%8B_S%C3%A1u_C%C3%B4n_%C4%90%E1%BA%A3o_V%C5%A9ng_T%C3%A0u_%2802-09-2014%29_-_panoramio_%282%29.jpg"
   - name: "Con Dao Guest House"
     lat: 8.686520
     lng: 106.611309
@@ -1172,6 +1178,7 @@ siargao-guide:
     desc: 引き潮の時間だけ現れる天然プール
     category: spot
     tags: ["自然"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Magpupungko_Mystical_Rock_Formations.jpg/960px-Magpupungko_Mystical_Rock_Formations.jpg"
   - name: ネイキッドアイランド
     lat: 9.7349
     lng: 126.1259
@@ -1225,6 +1232,7 @@ camiguin-guide:
     desc: 高さ約70mの滝、滝つぼで泳げる
     category: spot
     tags: ["自然", "滝"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Katibawasan_Falls%2C_Camiguin.JPG/960px-Katibawasan_Falls%2C_Camiguin.JPG"
   - name: アーデント温泉
     lat: 9.2260
     lng: 124.6878
@@ -1277,12 +1285,14 @@ nhatrang-guide:
     desc: ホンチェ島にある遊園地・水族館・ウォーターパーク、海上ロープウェイで渡る
     category: spot
     tags: ["アクティビティ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Vinpearl_Nha_Trang_-_panoramio_%2810%29.jpg/960px-Vinpearl_Nha_Trang_-_panoramio_%2810%29.jpg"
   - name: ポーナガル・チャム塔
     lat: 12.2653
     lng: 109.1956
     desc: 8〜13世紀に建てられたチャンパ王国のヒンドゥー教寺院遺跡
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Po_Nagar%2C_Champa_Temple_%2826246968821%29.jpg/960px-Po_Nagar%2C_Champa_Temple_%2826246968821%29.jpg"
   - name: タップバー温泉
     lat: 12.2820
     lng: 109.1680
@@ -1387,6 +1397,7 @@ tioman-guide:
     desc: 北西の長いビーチ、宿と食堂が集まりシュノーケリングポイントが近い
     category: beach
     tags: ["ビーチ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Salang_Bay_1.jpg/960px-Salang_Bay_1.jpg"
   - name: ジュアラ
     lat: 2.7790
     lng: 104.2070
@@ -1484,6 +1495,7 @@ gili-meno-guide:
     desc: ウミガメの保護・ふ化施設。子ガメを間近で見られる
     category: spot
     tags: ["ウミガメ", "見学"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Turtles_point_gili_meno.jpg/960px-Turtles_point_gili_meno.jpg"
   - name: 海中アートスポット
     lat: -8.3490
     lng: 116.0490
@@ -1749,6 +1761,7 @@ koh-kood-guide:
     ways:
       - "滝つぼで水浴びする"
       - "木陰でのんびり過ごす"
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Khlong_Chao_Waterfall.jpg/960px-Khlong_Chao_Waterfall.jpg"
   - name: アオタパオビーチ
     lat: 11.6300
     lng: 102.5200
@@ -1850,6 +1863,7 @@ koh-phangan-guide:
     desc: ボートか山道でしか行けない北部の秘境ビーチ
     category: beach
     tags: ["ビーチ", "秘境"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Koh_Phangan%2C_Bottle_Beach_%286217794395%29.jpg/960px-Koh_Phangan%2C_Bottle_Beach_%286217794395%29.jpg"
   - name: "So Good Haad Rin Hostel"
     lat: 9.6775
     lng: 100.0685
@@ -1895,6 +1909,7 @@ koh-rong-guide:
     desc: 西海岸の静かなビーチ、バンガローが点在
     category: beach
     tags: ["ビーチ", "静か"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sok_San_Beach_bay_Koh_Rong.jpg/960px-Sok_San_Beach_bay_Koh_Rong.jpg"
   - name: ポリスビーチ
     lat: 10.7350
     lng: 103.2480
@@ -1907,6 +1922,7 @@ koh-rong-guide:
     desc: 隣の島の静かな入り江、日帰りツアーで行ける
     category: spot
     tags: ["絶景", "アイランドホッピング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Looking_across_Saracen_Bay_at_Koh_Rong_Sanloem.jpg/960px-Looking_across_Saracen_Bay_at_Koh_Rong_Sanloem.jpg"
   - name: "Sok San Beach Bungalows"
     lat: 10.6455
     lng: 103.1975
@@ -2108,24 +2124,28 @@ bohol-guide:
     desc: 世界最小の原始猿、フィリピンターシャの保護区。ガイド同行で間近に観察できる
     category: spot
     tags: ["野生動物"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol.jpg/960px-Philippine_tarsier_%28Carlito_syrichta_fraterculus%29_Bohol.jpg"
   - name: ロボック川
     lat: 9.7064
     lng: 124.0400
     desc: フロート型レストランでランチを楽しみながら川を下るクルーズが人気
     category: spot
     tags: ["クルーズ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Loboc_River_01.jpg/960px-Loboc_River_01.jpg"
   - name: バリカサグ島
     lat: 9.5173
     lng: 123.6844
     desc: アロナビーチから船で渡れる離島。シュノーケリングとイルカウォッチングの定番スポット
     category: beach
     tags: ["シュノーケリング", "離島"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Balicasag_Island.jpg/960px-Balicasag_Island.jpg"
   - name: ヒナグダナン鍾乳洞
     lat: 9.6255
     lng: 123.8009
     desc: 地底湖がある鍾乳洞。洞窟内で泳ぐこともできる
     category: spot
     tags: ["洞窟"]
+    image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Hinagdanan_cave%2C_Bohol.jpg"
   - name: "Alona Bohol Backpackers Hostel"
     lat: 9.5484
     lng: 123.7734
@@ -2179,6 +2199,7 @@ lombok-guide:
     desc: 珊瑚の欠片が混じり砂浜がピンク色に見える珍しいビーチ。クタからは車で1.5〜2時間ほどかかる
     category: beach
     tags: ["ビーチ", "絶景"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/View_of_Pink_Beach%2C_East_Lombok_04.jpg/960px-View_of_Pink_Beach%2C_East_Lombok_04.jpg"
   - name: センダンギレ＆ティウクレップの滝
     lat: -8.3058928
     lng: 116.4076468
@@ -2218,6 +2239,7 @@ pattaya-guide:
     desc: 約6kmにわたって砂浜が続く、パタヤ中心部より落ち着いた雰囲気のビーチ
     category: beach
     tags: ["ビーチ", "静か"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Jomtien_Beach_%2811%29.jpg/960px-Jomtien_Beach_%2811%29.jpg"
   - name: ナーチョムティアン（ドンタン・ビーチ）
     lat: 12.8560
     lng: 100.9090
@@ -2299,18 +2321,21 @@ mui-ne-guide:
     desc: 赤い砂の渓谷を小川が流れる景観、裸足で渓流を遡るのが定番
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Fairy_Stream.jpg/960px-Fairy_Stream.jpg"
   - name: ムイネー漁村
     lat: 10.9337
     lng: 108.2869
     desc: カラフルな丸いかご舟が浮かぶ昔ながらの漁村
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mui_Ne_panorama.jpg/960px-Mui_Ne_panorama.jpg"
   - name: カイトサーフィンビーチ
     lat: 10.9450
     lng: 108.2700
     desc: 世界的にも知られるカイトサーフィン・ウィンドサーフィンのスポット
     category: beach
     tags: ["ビーチ", "アクティビティ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vietnam%2C_Mui_Ne_beach%2C_Kitesurfing%2C_kiteboarding.jpg/960px-Vietnam%2C_Mui_Ne_beach%2C_Kitesurfing%2C_kiteboarding.jpg"
 koh-mak-guide:
   - name: アオカオビーチ
     lat: 11.8050
@@ -2325,6 +2350,7 @@ koh-mak-guide:
     ways:
       - "ビーチでのんびり泳ぐ"
       - "ダイビングショップでツアーに申し込む"
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Koh_Mak%2C_Ao_Kao_Beach.jpg/960px-Koh_Mak%2C_Ao_Kao_Beach.jpg"
   - name: アオスワンヤイビーチ
     lat: 11.8260
     lng: 102.4540
@@ -2417,12 +2443,14 @@ siquijor-guide:
     desc: サンゴ石と木材でつくられたバロック様式の教会
     category: spot
     tags: ["観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/San_Isidro_Labrador_Parish_Church_in_Lazi%2C_Siquijor_2.jpg/960px-San_Isidro_Labrador_Parish_Church_in_Lazi%2C_Siquijor_2.jpg"
   - name: エンチャンテッド・バレテの木
     lat: 9.1330
     lng: 123.6050
     desc: ラジにある樹齢数百年といわれるバレテの巨木。根元に小さな池がある
     category: spot
     tags: ["自然", "観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Enchanted_Balete_Tree_in_Lazi.JPG/960px-Enchanted_Balete_Tree_in_Lazi.JPG"
   - name: "Apo Diver Beach Accommodation"
     lat: 9.1520
     lng: 123.5070
@@ -2462,24 +2490,28 @@ belitung-guide:
     desc: 主要リゾートが集まるビーチエリア。島巡りボートの発着拠点
     category: beach
     tags: ["ビーチ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pantai_Tanjung_Kelayang_02.jpg/960px-Pantai_Tanjung_Kelayang_02.jpg"
   - name: レンクアス島
     lat: -2.5333
     lng: 107.6000
     desc: 白い灯台が立つ小島。周辺の海は透明度が高く、シュノーケリングの定番スポット
     category: spot
     tags: ["自然", "アクティビティ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_View_of_Lengkuas_Island_Lighthouse.jpg/960px-The_View_of_Lengkuas_Island_Lighthouse.jpg"
   - name: ケピアン島
     lat: -2.5489
     lng: 107.6509
     desc: 白砂のビーチと巨岩が織りなす景観、ボートツアーで立ち寄る離島のひとつ
     category: spot
     tags: ["自然", "ビーチ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pulau_Kepayang%2C_Belitung.jpg/960px-Pulau_Kepayang%2C_Belitung.jpg"
   - name: ダナウ・カオリン
     lat: -2.7368
     lng: 107.6819
     desc: カオリン採掘の跡地にできた人工湖。エメラルドグリーンの水面が特徴
     category: spot
     tags: ["自然", "観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Danau_Kaolin_Belitung.jpg/960px-Danau_Kaolin_Belitung.jpg"
   - name: "ラ ルシア ブティック ホテル バイ プラサンティ"
     lat: -2.7204
     lng: 107.6299
@@ -2525,6 +2557,7 @@ bintan-guide:
     desc: 高級ヴィラリゾートが面する静かなビーチ
     category: beach
     tags: ["ビーチ", "リゾート"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Trikora_Beach.jpg/960px-Trikora_Beach.jpg"
   - name: "Mayang Sari Beach Resort"
     lat: 1.1801
     lng: 104.3576
@@ -2593,18 +2626,21 @@ koh-yao-noi-guide:
     desc: 島北東部の遊泳向きビーチ。ヤオ・ノイで最も泳ぎやすい砂浜のひとつ
     category: beach
     tags: ["ビーチ", "遠浅"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Koh_Yao_Noi%2C_Limestone_formations_of_Phang_Nga_Bay%2C_Thailand.jpg/960px-Koh_Yao_Noi%2C_Limestone_formations_of_Phang_Nga_Bay%2C_Thailand.jpg"
   - name: ター・カオ・ベイ
     lat: 8.1300
     lng: 98.6221
     desc: 地元感の残る静かな入り江。シーフードレストランが並ぶ
     category: spot
     tags: ["静か", "グルメ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Koh_Yao_Noi%2C_Limestone_formations_in_Phang_Nga_Bay%2C_Thailand.jpg/960px-Koh_Yao_Noi%2C_Limestone_formations_in_Phang_Nga_Bay%2C_Thailand.jpg"
   - name: ホン島
     lat: 8.2244
     lng: 98.5006
     desc: 満潮時のみ入れる潟（ラグーン）がある離島。ボートツアーで立ち寄る定番スポット
     category: spot
     tags: ["ボートツアー", "ラグーン"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Isla_Hong%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_02.JPG/960px-Isla_Hong%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_02.JPG"
   - name: ノック島
     lat: 8.0164
     lng: 98.5617
@@ -2651,6 +2687,7 @@ koh-yao-yai-guide:
     desc: 島北東部、ヤオ・ノイ島を望む遠浅のビーチ。白い砂浜が続くが海水は濁りがち
     category: beach
     tags: ["ビーチ", "遠浅"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Koh_Yao_Yai_palms_%2832706989645%29.jpg/960px-Koh_Yao_Yai_palms_%2832706989645%29.jpg"
   - name: カイ諸島
     lat: 7.8913
     lng: 98.5152
@@ -2695,30 +2732,35 @@ huahin-guide:
     desc: 中心部から約5kmにわたって続く砂浜。遠浅で海水浴に向く
     category: beach
     tags: ["ビーチ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Beach_of_Hua_Hin.JPG/960px-Beach_of_Hua_Hin.JPG"
   - name: カオタキアブ（モンキーマウンテン）
     lat: 12.5075
     lng: 99.9661
     desc: ビーチ南端の岩山。巨大な立像仏と野生の猿、ホアヒンを一望できる展望スポット
     category: spot
     tags: ["展望", "観光"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Khao_Takiab_2018.jpg/960px-Khao_Takiab_2018.jpg"
   - name: ホアヒン・ナイトマーケット
     lat: 12.5693
     lng: 99.9583
     desc: 毎晩開催、新鮮なシーフードや屋台グルメが並ぶ定番スポット
     category: restaurant
     tags: ["ナイトマーケット", "グルメ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Hua_Hin_Night_Market_01.jpg/960px-Hua_Hin_Night_Market_01.jpg"
   - name: チチャダー市場（Cicada Market）
     lat: 12.5280
     lng: 99.9580
     desc: 週末（金〜日）限定のアート・クラフトマーケット
     category: spot
     tags: ["マーケット", "週末限定"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cicada_Hua_Hin_Night_Market.jpg/960px-Cicada_Hua_Hin_Night_Market.jpg"
   - name: サムローイヨート国立公園
     lat: 12.2186
     lng: 99.9627
     desc: 石灰岩の断崖と洞窟が広がる国立公園。プラヤー・ナコーン洞窟が名所（日帰りツアーで訪問）
     category: spot
     tags: ["国立公園", "日帰り"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Khao_Sam_Roi_Yot_Lake-01.jpg/960px-Khao_Sam_Roi_Yot_Lake-01.jpg"
   - name: The Moon Hostel Huahin
     lat: 12.5693
     lng: 99.9583
@@ -2751,12 +2793,14 @@ kota-kinabalu-guide:
     desc: トゥンク・アブドゥル・ラーマン海洋公園で最も設備が整った島。白砂のビーチとシュノーケリングスポットが広がる
     category: beach
     tags: ["ビーチ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Manukan_Island_Beach.jpg/960px-Manukan_Island_Beach.jpg"
   - name: サピ島
     lat: 6.0211
     lng: 116.0297
     desc: マヌカン島の隣、遊歩道で陸続きのガヤ島と結ばれる小島。透明度の高い海で人気のシュノーケリングスポット
     category: beach
     tags: ["ビーチ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sapi_Island_3.jpg/960px-Sapi_Island_3.jpg"
   - name: ガヤストリート（サンデーマーケット）
     lat: 5.9815
     lng: 116.0735
@@ -2781,6 +2825,7 @@ kota-kinabalu-guide:
     desc: 1905年建造、市内最古の建造物のひとつ。ガヤストリート近くの街歩きスポット
     category: spot
     tags: ["歴史", "街歩き"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Atkinson_Clock_Tower_2024.jpg/960px-Atkinson_Clock_Tower_2024.jpg"
   - name: Akinabalu Youth Hostel
     lat: 5.9820
     lng: 116.0745
@@ -2813,18 +2858,21 @@ moalboal-guide:
     desc: 岸から30mほどでイワシの大群に出会える、モアルボアルのメインビーチ。ボートなしでシュノーケリングできる
     category: beach
     tags: ["イワシ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Sea_floor_in_Panagsama_Beach%2C_Moalboal_01.jpg/960px-Sea_floor_in_Panagsama_Beach%2C_Moalboal_01.jpg"
   - name: ペスカドール島
     lat: 9.8971
     lng: 123.3885
     desc: パナグサマビーチからボートで約15分。ウミガメとイワシの群れが見られる、モアルボアル随一のダイブスポット
     category: beach
     tags: ["ダイビング", "ウミガメ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pescador_Island.JPG/960px-Pescador_Island.JPG"
   - name: カワサン滝
     lat: 9.8219
     lng: 123.3794
     desc: 隣町バディアンにある、エメラルドグリーンの水で知られる滝。キャニオニングツアーの起点
     category: spot
     tags: ["滝", "キャニオニング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kawasan_Falls_Cebu_Island.jpg/960px-Kawasan_Falls_Cebu_Island.jpg"
   - name: D-Gecko hotel
     lat: 9.9472
     lng: 123.3665
@@ -2857,12 +2905,14 @@ koh-kradan-guide:
     desc: 島の東側に続く真っ白な砂浜。遠浅で透明度が高く、世界のベストビーチランキングにも選ばれた島随一のビーチ
     category: beach
     tags: ["ビーチ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2016_Prowincja_Trang%2C_Ko_Kradan_%2802%29.jpg/960px-2016_Prowincja_Trang%2C_Ko_Kradan_%2802%29.jpg"
   - name: サンセットビーチ
     lat: 7.3085
     lng: 99.2468
     desc: 島の西側にある夕日の名所。パラダイスビーチに比べて人が少なく静か
     category: beach
     tags: ["夕日", "静か"]
+    image: "https://upload.wikimedia.org/wikipedia/commons/7/79/KohkradanTrang.jpg"
   - name: アオパイ
     lat: 7.3175
     lng: 99.2505
@@ -2907,6 +2957,7 @@ koh-payam-guide:
     desc: 島の南西岸に約2km続く砂浜。サーフスポットとしても知られ波が立つことがあり、バッファローベイとは対照的な表情（ピンはビーチ一帯の目安の位置です）
     category: beach
     tags: ["ビーチ", "サーフィン"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sunset_in_Koh_Phayam%2C_Thailand.jpg/960px-Sunset_in_Koh_Phayam%2C_Thailand.jpg"
   - name: "Rabbit Bungalow"
     lat: 9.742348
     lng: 98.4066834
@@ -2951,6 +3002,7 @@ camotes-islands-guide:
     desc: ポロ島にある淡水の火口湖。カヤックや水上コテージで楽しめる、ビーチとは違う魅力を持つ島内の人気スポット
     category: spot
     tags: ["湖", "カヤック"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lake_Danao_in_Camotes_Island.jpg/960px-Lake_Danao_in_Camotes_Island.jpg"
   - name: "Santiago Bay Garden and Resort"
     lat: 10.589967727661133
     lng: 124.30415344238281
@@ -2989,6 +3041,7 @@ dinagat-islands-guide:
     desc: 対岸のウニブ島にある白砂ビーチ。サンホセから船で渡る、島内屈指の美しさといわれるビーチ
     category: beach
     tags: ["ビーチ", "離島"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/The_hidden_paradise_of_Dinagat_Island.jpg/960px-The_hidden_paradise_of_Dinagat_Island.jpg"
   - name: パグカワサン・ガーデン・ビーチ・リゾート
     lat: 10.0095374
     lng: 125.5334986
@@ -3071,6 +3124,7 @@ bantayan-guide:
     desc: 白砂のコタビーチ、シュガービーチなど、島の主要ビーチが集まるエリア（ピンは町の中心点で、ビーチそのものの位置ではありません）
     category: beach
     tags: ["ビーチ", "砂州"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Random_beach_of_Bantayan_island_-_panoramio.jpg/960px-Random_beach_of_Bantayan_island_-_panoramio.jpg"
 
 apo-guide:
   - name: タートルポイント
@@ -3091,6 +3145,7 @@ apo-guide:
     desc: アポ島への拠点となる対岸の町。上位ダイブリゾートが集まり、日帰りツアーの起点になる
     category: spot
     tags: ["拠点"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Dauin_beach_2.jpg/960px-Dauin_beach_2.jpg"
   - name: "Ling Ling Homestay"
     lat: 9.0790
     lng: 123.2710
@@ -3122,12 +3177,14 @@ koh-ngai-guide:
     desc: 島の東岸に約2.5km続く白砂のビーチ。サンゴが島を取り囲み、沖合までシュノーケリングで楽しめる（ピンはリゾートが集まる東岸エリアの目安の位置です）
     category: beach
     tags: ["ビーチ", "シュノーケリング"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2016_Prowincja_Krabi%2C_Ko_Ngai_%2804%29.jpg/960px-2016_Prowincja_Krabi%2C_Ko_Ngai_%2804%29.jpg"
   - name: パクメン桟橋
     lat: 7.5070097
     lng: 99.312213
     desc: トラン本土側の玄関口。ここから専用車＋ロングテールボートでガイ島へ渡る
     category: spot
     tags: ["玄関口"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%A1%E0%B8%87_%E0%B8%88.%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%87_%2C_Pak_Meng_Beach_%2CTrang_-_panoramio.jpg/960px-%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%AB%E0%B8%B2%E0%B8%94%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%A1%E0%B8%87_%E0%B8%88.%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%87_%2C_Pak_Meng_Beach_%2CTrang_-_panoramio.jpg"
   - name: "Koh Hai Fantasy Resort and Spa"
     lat: 7.409069
     lng: 99.2121211
@@ -3167,6 +3224,7 @@ raja-ampat-guide:
     desc: 小さな村のある島。桟橋の下や周りの浅瀬にも魚の群れが集まり、シュノーケリングで気軽にサンゴ礁を楽しめる（ピンは桟橋の位置です）
     category: beach
     tags: ["シュノーケリング", "離島"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kampung_Arborek.jpg/960px-Kampung_Arborek.jpg"
   - name: WTCビーチ
     lat: -0.4284785
     lng: 130.8219783
@@ -3179,6 +3237,7 @@ raja-ampat-guide:
     desc: ソロンからの高速フェリーが着く、ラジャアンパットの玄関口。島々への日帰りツアーもここから出発する
     category: spot
     tags: ["玄関口"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pelabuhan_Waisai%2C_Raja_Ampat%2C_Papua_Barat.JPG/960px-Pelabuhan_Waisai%2C_Raja_Ampat%2C_Papua_Barat.JPG"
   - name: "Raja Ampat Family Guest House"
     lat: -0.4270989
     lng: 130.8305315
@@ -3229,6 +3288,7 @@ pangkor-guide:
     desc: 17世紀にオランダが築いた砦の跡。島の東側の漁村の近くにある
     category: spot
     tags: ["歴史"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Dutch_Fort_Pulau_Pangkor_2007_016_pano.jpg/960px-Dutch_Fort_Pulau_Pangkor_2007_016_pano.jpg"
   - name: パンコール桟橋
     lat: 4.2133456
     lng: 100.5767346
@@ -3273,6 +3333,7 @@ sumba-guide:
     desc: ウェエクリ・ラグーンのすぐ隣にある、崖に囲まれた小さな白砂のビーチ
     category: beach
     tags: ["ビーチ"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pantai_Mandorak%2C_Sumba_Barat_Daya.jpg/960px-Pantai_Mandorak%2C_Sumba_Barat_Daya.jpg"
   - name: ンバワナ・ビーチ
     lat: -9.6997131
     lng: 119.0681311
@@ -3285,6 +3346,7 @@ sumba-guide:
     desc: 高い茅葺き屋根の伝統家屋と巨石墓が並ぶ村
     category: spot
     tags: ["伝統文化"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rumah_Kampung_Adat_Ratenggaro_-_Sumba_Barat_Daya.jpg/960px-Rumah_Kampung_Adat_Ratenggaro_-_Sumba_Barat_Daya.jpg"
   - name: マロシ・ビーチ
     lat: -9.7621423
     lng: 119.3144131
@@ -3297,6 +3359,7 @@ sumba-guide:
     desc: 段々に流れ落ちる滝。滝つぼで水遊びができる
     category: spot
     tags: ["自然"]
+    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Air_Terjun_Lapopu%2C_Sumba_Barat.jpg/960px-Air_Terjun_Lapopu%2C_Sumba_Barat.jpg"
   - name: タンボラカ空港
     lat: -9.4122602
     lng: 119.2458204

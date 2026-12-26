@@ -166,6 +166,7 @@
   url: /2026/09/28/phuket-guide/
   tags: { beach: 5, resort: 4, island: 3, city_base: 4, sightseeing: 4, relax: 3, party: 4, activity: 4 }
   beach_name: "ナイハーン・ビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Phuket_-_Nai_Harn_Beach_003.jpg/960px-Phuket_-_Nai_Harn_Beach_003.jpg"
   beach_visibility: 4
   beach_underwater: 2
   beach_sand: 4
@@ -348,6 +349,7 @@
   url: /2026/09/30/koh-phiphi-guide/
   tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 3, relax: 2, party: 4, activity: 4 }
   beach_name: "ロダラム湾"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Loh_Dalum_Bay%2C_Ko_Phi_Phi_Don.jpg/960px-Loh_Dalum_Bay%2C_Ko_Phi_Phi_Don.jpg"
   beach_visibility: 4
   beach_underwater: 2
   beach_sand: 4
@@ -528,6 +530,7 @@
   url: /2026/10/01/koh-samui-guide/
   tags: { beach: 5, resort: 5, island: 4, city_base: 2, sightseeing: 3, relax: 3, party: 4, activity: 3 }
   beach_name: "シルバービーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Thong_Ta_Kian_Beach%2C_Koh_Samui_%2848107290923%29.jpg/960px-Thong_Ta_Kian_Beach%2C_Koh_Samui_%2848107290923%29.jpg"
   beach_visibility: 4
   beach_underwater: 3
   beach_sand: 5
@@ -664,6 +667,7 @@
   url: /2026/10/10/el-nido-guide/
   tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 4, relax: 4, party: 2, activity: 5 }
   beach_name: "ヒドゥンビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Matinloc_Island%2C_El_Nido_-_ElNido2089.jpg/960px-Matinloc_Island%2C_El_Nido_-_ElNido2089.jpg"
   beach_visibility: 5
   beach_underwater: 3
   beach_sand: 5
@@ -754,6 +758,7 @@
   url: /2026/10/14/gili-trawangan-guide/
   tags: { beach: 4, resort: 3, island: 5, city_base: 2, sightseeing: 2, relax: 5, party: 4, activity: 4 }
   beach_name: "島周辺ビーチ（西側）"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Beach_-_Gili_Trawangan_%2816950555226%29.jpg/960px-Beach_-_Gili_Trawangan_%2816950555226%29.jpg"
   beach_visibility: 4
   beach_underwater: 3
   beach_sand: 3
@@ -844,6 +849,7 @@
   url: /2026/10/15/coron-guide/
   tags: { beach: 3, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 3, party: 1, activity: 5 }
   beach_name: "バノールビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Banol_Beach_%28Coron%2C_Palawan%3B_03-17-2024%29.jpg/960px-Banol_Beach_%28Coron%2C_Palawan%3B_03-17-2024%29.jpg"
   beach_visibility: 4
   beach_underwater: 4
   beach_sand: 4
@@ -980,6 +986,7 @@
   url: /2026/10/20/siargao-guide/
   tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5 }
   beach_name: "ガヤム島"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Guyam_Island_2.jpg/960px-Guyam_Island_2.jpg"
   beach_visibility: 4
   beach_underwater: 3
   beach_sand: 4
@@ -1071,6 +1078,7 @@
   url: /2026/10/22/nhatrang-guide/
   tags: { beach: 4, resort: 4, island: 2, city_base: 4, sightseeing: 4, relax: 3, party: 2, activity: 4 }
   beach_name: "ドックレット"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Doc_Let_Beach.jpg/960px-Doc_Let_Beach.jpg"
   beach_visibility: 4
   beach_underwater: 2
   beach_sand: 4
@@ -1116,6 +1124,7 @@
   url: /2026/10/23/krabi-guide/
   tags: { beach: 5, resort: 3, island: 2, city_base: 1, sightseeing: 4, relax: 3, party: 2, activity: 5 }
   beach_name: "プラナンビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Phra_Nang_beach_24.jpg/960px-Phra_Nang_beach_24.jpg"
   beach_visibility: 3
   beach_underwater: 3
   beach_sand: 4
@@ -1206,6 +1215,7 @@
   url: /2026/10/24/gili-air-guide/
   tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
   beach_name: "島周辺ビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/20160316145630_-_Gili_Air_beach%2C_West_side%2C_towards_Lombok_%2825736339441%29.jpg/960px-20160316145630_-_Gili_Air_beach%2C_West_side%2C_towards_Lombok_%2825736339441%29.jpg"
   beach_visibility: 4
   beach_underwater: 3
   beach_sand: 4
@@ -1704,6 +1714,7 @@
   url: /2026/11/11/lombok-guide/
   tags: { beach: 5, resort: 3, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 1, activity: 4 }
   beach_name: "ピンクビーチ（タンシビーチ）"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/View_of_Pink_Beach%2C_East_Lombok_04.jpg/960px-View_of_Pink_Beach%2C_East_Lombok_04.jpg"
   beach_visibility: 4
   beach_underwater: 4
   beach_sand: null
@@ -1797,6 +1808,7 @@
   url: /2026/11/14/pattaya-guide/
   tags: { beach: 4, resort: 3, island: 2, city_base: 5, sightseeing: 2, relax: 4, party: 3, activity: 3 }
   beach_name: "パタヤビーチ"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pattaya_Bay%2C_Pattaya_Beach%2C_Boats%2C_Thailand.jpg/960px-Pattaya_Bay%2C_Pattaya_Beach%2C_Boats%2C_Thailand.jpg"
   beach_visibility: 2
   beach_underwater: 1
   beach_sand: 3
@@ -1889,6 +1901,7 @@
   url: /2026/11/17/mui-ne-guide/
   tags: { beach: 4, resort: 3, island: 1, city_base: 1, sightseeing: 5, relax: 3, party: 1, activity: 5 }
   beach_name: "ムイネー海岸"
+  beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mui_Ne_Beach.JPG/960px-Mui_Ne_Beach.JPG"
   beach_visibility: 2
   beach_underwater: 1
   beach_sand: 2

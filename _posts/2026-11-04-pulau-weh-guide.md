@@ -2,7 +2,7 @@
 layout: post
 title: "ウェ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-04
-last_verified: 2026-11-15
+last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Gapang_Beach%2C_Sabang%2C_Aceh.jpg/960px-Gapang_Beach%2C_Sabang%2C_Aceh.jpg"
 categories: [インドネシア, 島]
 excerpt: "スマトラ島の北端、インドネシア最西の離島ウェ島。透き通る海でのシュノーケリングとダイビングが目当ての、静かなビーチステイの基本情報をまとめました。"
@@ -12,9 +12,9 @@ excerpt: "スマトラ島の北端、インドネシア最西の離島ウェ島�
 
 ## 行き方
 
-日本からの直行便はなく、ジャカルタ経由でバンダアチェへ飛ぶのが基本です（関西発はクアラルンプール経由）。バンダアチェの空港から港（ウレレ港）まで車で約35分、そこからフェリーでウェ島のバロハン港へ渡ります（高速船で約1時間、普通フェリーで約2時間）。バロハン港から宿のあるイボイ・ガパンまでは車で約1時間です。総移動時間は日本から丸1日が目安で、乗継地で1泊すると無理がありません。
+日本からの直行便はなく、ジャカルタかクアラルンプール経由でバンダアチェへ飛ぶのが基本です。バンダアチェの空港から港（ウレレ港）まで車で約35分、そこからフェリーでウェ島のバロハン港へ渡ります（高速船で約1時間、普通フェリーで約2時間）。バロハン港から宿の多いスムールティガまでは車で約16〜18分、イボイ・ガパンまでは約45分です。総移動時間は日本から丸1日が目安で、乗継地で1泊すると無理がありません。
 
-- **フェリー**：バンダアチェ（ウレレ港）発の高速船と普通フェリーがあり、天候や整備で運航が変わります。時刻は日によって異なります<br><a class="schedule-tag" href="https://12go.asia/en/travel/banda-aceh/sabang?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
+- **フェリー**：Express Bahariの高速船はウレレ港発08:00・10:00・16:30、バロハン港発08:00・14:30・16:30（2026年12月の時刻）。天候や繁忙期で便が変わるため、乗船の前日に確認を<br><a class="schedule-tag" href="https://12go.asia/en/travel/banda-aceh/sabang?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaでフェリーの最新スケジュール</a>
 - **服装と飲酒**：アチェ州はイスラム法が施行されており、肌の露出を控えた服装が基本です。お酒はほとんど手に入りません。
 - **島内の移動**：レンタルバイクか、宿の送迎が基本です。
 
@@ -42,182 +42,291 @@ excerpt: "スマトラ島の北端、インドネシア最西の離島ウェ島�
 ## 予算の目安
 ジャカルタ経由で移動に丸1日かかるので、現地で2日しっかり楽しむには**5泊以上**がおすすめです。
 
-- **やす旅**：LCCでマレーシア経由｜バンダアチェへ最安クラスの乗継｜移動費を抑えて島の滞在日数を確保<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
-- **ゆる旅**：ANA・JALでジャカルタへ直行｜乗継地で1泊して翌日に島へ｜移動の疲れをためずに島へ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **やす旅**：LCCでクアラルンプール経由｜バンダアチェへ最安クラスの乗継｜移動費を抑えて島の滞在日数を確保<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
+- **ゆる旅**：ANA・JALでジャカルタへ直行｜ジャカルタで1泊して翌日に島へ｜移動の疲れをためずに島へ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：ANA・JALでジャカルタへ直行｜ビーチ目の前のリゾートに連泊｜島の静けさのなかで贅沢ステイ<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC・クアラルンプール経由・5泊6日の例）
+## おすすめ旅程（やす旅向け／LCC・クアラルンプール経由・5泊6日（うち機内1泊）の例）
 
 **1日目（クアラルンプール泊）**
-- 09:30　成田発（AirAsia X D7553、約7時間15分）
-- 16:45頃　クアラルンプール着。入国審査後、空港近くの[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)で1泊
+- 16:50　成田発（ZIPAIR、クアラルンプール行き、約7時間50分）
+- 23:40　クアラルンプール着。入国審査後、空港直結の[Tune Hotel KLIA-KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)で1泊
 
 **2日目（ウェ島泊）**
-- 08:00　クアラルンプール発（AirAsia、バンダアチェ行き、約1時間35分）
-- 09:35　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船または普通フェリーでバロハン港へ（約1〜2時間）
-- 夕方　車でイボイへ移動（約1時間）。[Iboih Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D246231)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D246231" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/246231/0/557453b65ef0dc0511f46a2959280b1e.jpeg?ce=0&s=1024x768" alt="Iboih Inn" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:30　クアラルンプール発（エアアジア、バンダアチェ行き、約1時間30分）
+- 08:00　バンダアチェ着。車でウレレ港へ（約35分）
+- 10:00　ウレレ港発（Express Bahariの高速船、約1時間）
+- 11:00　バロハン港着。車でスムールティガへ（約16〜18分）
+- 11:30　[RedDoorz Syariah @ Sumur Tiga Beach Sabang](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9360467)に荷物を預け、近くで昼食
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9360467" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/9360467/0/89d66d1593b3e27dbcc51d4c510f220b.jpeg?ce=3&s=1024x768" alt="RedDoorz Syariah @ Sumur Tiga Beach Sabang" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　チェックインし、目の前のビーチでのんびり
+- 19:00　スムールティガのレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　イボイビーチからルビア島へ渡ってシュノーケリング
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車で宿に戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　ガパンビーチまで足を延ばし、のんびり過ごす
+- 09:00　スムールティガのビーチで海水浴・シュノーケリング
+- 12:00　ビーチ沿いのカフェで昼食
+- 14:00　レンタルバイクでサバンの町を散策
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　スムールティガのレストランで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、フェリーでバンダアチェへ戻る（約1〜2時間）
-- 15:30頃　バンダアチェ発（AirAsia、クアラルンプール行き、約1時間35分）
-- 18:30頃　クアラルンプール着。乗継エリアで待機
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 15:00　車で空港へ（約30〜50分）
+- 17:45　バンダアチェ発（エアアジア、クアラルンプール行き、約1時間35分）
+- 20:20　クアラルンプール着。乗継エリアで待機
 
 **6日目（帰国日）**
-- 00:15　クアラルンプール発（AirAsia X D7552、約7時間30分）
-- 08:15　成田着
+- 01:10　クアラルンプール発（ZIPAIR、成田行き、約6時間50分）
+- 09:00　成田着
 
-## おすすめ旅程（やす旅向け・関西発／LCC・クアラルンプール経由・5泊6日の例）
+## おすすめ旅程（やす旅向け・関西発／LCC・クアラルンプール経由・5泊6日（うち機内1泊）の例）
 
-**1日目**
-- 10:55　関空発（AirAsia X D7533、約7時間）
-- 16:55頃　クアラルンプール着。入国審査後、空港近くの[Tune Hotel klia2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3352391)で1泊
+**1日目（クアラルンプール泊）**
+- 11:00　関空発（エアアジアX、クアラルンプール行き、約7時間30分）
+- 17:30　クアラルンプール着。入国審査後、空港直結の[Tune Hotel KLIA-KLIA2](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D621161)で1泊
 
 **2日目（ウェ島泊）**
-- 08:00　クアラルンプール発（AirAsia、バンダアチェ行き、約1時間35分）
-- 09:35　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船または普通フェリーでバロハン港へ（約1〜2時間）
-- 夕方　車でイボイへ移動（約1時間）。[Iboih Inn](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D246231)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D246231" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/246231/0/557453b65ef0dc0511f46a2959280b1e.jpeg?va=1&ce=0&s=1024x768" alt="Iboih Inn" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:30　クアラルンプール発（エアアジア、バンダアチェ行き、約1時間30分）
+- 08:00　バンダアチェ着。車でウレレ港へ（約35分）
+- 10:00　ウレレ港発（Express Bahariの高速船、約1時間）
+- 11:00　バロハン港着。車でスムールティガへ（約16〜18分）
+- 11:30　[RedDoorz Syariah @ Sumur Tiga Beach Sabang](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9360467)に荷物を預け、近くで昼食
+- 14:00　チェックインし、目の前のビーチでのんびり
+- 19:00　スムールティガのレストランで夕食
 
 **3日目（終日フリー）**
-- 終日　イボイビーチからルビア島へ渡ってシュノーケリング
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車で宿に戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　ガパンビーチまで足を延ばし、のんびり過ごす
+- 09:00　スムールティガのビーチで海水浴・シュノーケリング
+- 12:00　ビーチ沿いのカフェで昼食
+- 14:00　レンタルバイクでサバンの町を散策
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　スムールティガのレストランで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、フェリーでバンダアチェへ戻る（約1〜2時間）
-- 15:30頃　バンダアチェ発（AirAsia、クアラルンプール行き、約1時間35分）
-- 18:30頃　クアラルンプール着。乗継エリアで待機
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 15:00　車で空港へ（約30〜50分）
+- 17:45　バンダアチェ発（エアアジア、クアラルンプール行き、約1時間35分）
+- 20:20　クアラルンプール着。乗継エリアで待機
 
 **6日目（帰国日）**
-- 02:15　クアラルンプール発（AirAsia X D7532、約6時間30分）
-- 10:15　関空着
+- 02:15　クアラルンプール発（エアアジアX、関空行き、約6時間30分）
+- 09:45　関空着
 
-## おすすめ旅程（ゆる旅向け／直行便・ジャカルタ経由・5泊6日の例）
+## おすすめ旅程（ゆる旅向け／JAL直行・ジャカルタ経由・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ空港そば泊）**
-- 10:45　成田発（JAL JL725、ジャカルタ行き、約8時間10分）
-- 16:55　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港から車で約10〜18分）
+- 10:45　成田発（JAL、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、車で[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
 **2日目（ウェ島泊）**
-- 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
-- 10:50　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船でバロハン港へ（約1時間）
-- 夕方　車でスムールティガへ移動。[Freddie's Santai Sumur Tiga](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1654533)にチェックイン（海沿いのバンガローとレストランが人気）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1654533" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/290622536.jpg?k=1b3397269fcc250f74ef041317cdb30bb63cd31bb7ad82739ca36268ef4ab2c0&o=" alt="Freddie's Santai Sumur Tiga" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:00　チェックアウトし、車で空港の国内線ターミナルへ
+- 07:30　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
+- 10:20　バンダアチェ着。車で市内へ（約35分）
+- 11:30　バイトゥラフマン・グランドモスクを見学し、市内で昼食
+- 15:30　車でウレレ港へ
+- 16:30　ウレレ港発（Express Bahariの高速船、約1時間）
+- 17:30　バロハン港着。車でスムールティガへ（約16〜18分）。[Freddie's Santai Sumur Tiga](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D98963104)にチェックイン
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D98963104" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/98963104/0/3a657d7a65838fdb471406b57fef4715.jpg?va=1&ce=3&s=1024x768" alt="Freddie's Santai Sumur Tiga" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 19:00　宿の近くで夕食
 
 **3日目（終日フリー）**
-- 終日　スムールティガのビーチでのんびり、シュノーケリング
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車で宿に戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　バイクでイボイへ。ルビア島でシュノーケリング
+- 09:00　スムールティガのビーチで海水浴・シュノーケリング
+- 12:00　ビーチ沿いのカフェで昼食
+- 14:00　レンタルバイクでサバンの町を散策
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　スムールティガのレストランで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
-- 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 21:25　ジャカルタ発（JAL JL726、成田行き、約7時間20分）
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 14:00　車で空港へ（約30〜50分）
+- 15:40　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約3時間）
+- 18:40　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:25　ジャカルタ発（JAL、成田行き、約7時間20分）
 
 **6日目（帰国日）**
 - 06:45　成田着
 
-## おすすめ旅程（ゆる旅向け・関西発／羽田乗継・5泊6日の例）
+## おすすめ旅程（ゆる旅向け・関西発／羽田乗継・5泊6日（うち機内1泊）の例）
 
-ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANAの羽田乗継になります。東京版とほぼ同じ日程で組めます。
+ANA・JALに関西発ジャカルタ直行便が無いため、関西発はANAの羽田乗継になります。
 
 **1日目（ジャカルタ空港そば泊）**
 - 06:45　関空発（ANA、羽田行き、約1時間10分）
-- 07:55　羽田着。国内線ターミナルから国際線ターミナルへ移動
-- 10:25　羽田発（ANA NH855、約7時間50分）
-- 16:15　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（空港から車で約10〜18分）
+- 07:55　羽田着。国際線ターミナルへ移動
+- 10:25　羽田発（ANA、ジャカルタ行き、約7時間50分）
+- 16:15　ジャカルタ着。入国審査・荷物受取後、車で[FM7 Resort Hotel Jakarta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D159159)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
 **2日目（ウェ島泊）**
-- 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
-- 10:50　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船でバロハン港へ（約1時間）
-- 夕方　車でスムールティガへ移動。[Freddie's Santai Sumur Tiga](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1654533)にチェックイン（海沿いのバンガローとレストランが人気）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1654533" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/98963104/0/3a657d7a65838fdb471406b57fef4715.jpg?va=1&ce=3&s=1024x768" alt="Freddie's Santai Sumur Tiga" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:00　チェックアウトし、車で空港の国内線ターミナルへ
+- 07:30　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
+- 10:20　バンダアチェ着。車で市内へ（約35分）
+- 11:30　バイトゥラフマン・グランドモスクを見学し、市内で昼食
+- 15:30　車でウレレ港へ
+- 16:30　ウレレ港発（Express Bahariの高速船、約1時間）
+- 17:30　バロハン港着。車でスムールティガへ（約16〜18分）。[Freddie's Santai Sumur Tiga](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D98963104)にチェックイン
+- 19:00　宿の近くで夕食
 
 **3日目（終日フリー）**
-- 終日　スムールティガのビーチでのんびり、シュノーケリング
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車で宿に戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　バイクでイボイへ。ルビア島でシュノーケリング
+- 09:00　スムールティガのビーチで海水浴・シュノーケリング
+- 12:00　ビーチ沿いのカフェで昼食
+- 14:00　レンタルバイクでサバンの町を散策
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　スムールティガのレストランで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
-- 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 17:30頃　ジャカルタ着
-- 21:45　ジャカルタ発（ANA NH856、羽田行き、約7時間5分）
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 14:00　車で空港へ（約30〜50分）
+- 15:40　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約3時間）
+- 18:40　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:45　ジャカルタ発（ANA、羽田行き、約7時間5分）
 
 **6日目（帰国日）**
 - 06:50　羽田着。国内線ターミナルへ移動
 - 08:45　羽田発（スターフライヤー運航のANA便、関西行き、約1時間30分）
 - 10:15　関空着
 
-## おすすめ旅程（らぐ旅向け／直行便・ジャカルタ経由・リゾート連泊・5泊6日の例）
+## おすすめ旅程（らぐ旅向け／JAL直行・ジャカルタ経由・リゾート連泊・5泊6日（うち機内1泊）の例）
 
 **1日目（ジャカルタ空港そば泊）**
-- 10:45　成田発（JAL JL725、ジャカルタ行き、約8時間10分）
-- 16:55　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
+- 10:45　成田発（JAL、ジャカルタ行き、約8時間10分）
+- 16:55　ジャカルタ着。入国審査・荷物受取後、車で[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
 **2日目（ウェ島泊）**
-- 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
-- 10:50　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船でバロハン港へ（約1時間）
-- 夕方　車でスムールティガへ移動。[Casa Nemo Beach Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791)にチェックイン（ビーチまで徒歩すぐのリゾート）
+- 06:00　チェックアウトし、車で空港の国内線ターミナルへ
+- 07:30　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
+- 10:20　バンダアチェ着。車で市内へ（約35分）
+- 11:30　バイトゥラフマン・グランドモスクを見学し、市内で昼食
+- 15:30　車でウレレ港へ
+- 16:30　ウレレ港発（Express Bahariの高速船、約1時間）
+- 17:30　バロハン港着。車でスムールティガへ（約16〜18分）。[Casa Nemo Beach Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791)（ビーチまで徒歩すぐのリゾート）にチェックイン
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294791/0/b56bfe25fbad20994c9b311135285267.jpg?ce=3&s=1024x768" alt="Casa Nemo Beach Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 終日　ビーチとスパでのんびり
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車でリゾートに戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　チャーターボートでルビア島周辺のシュノーケリング
+- 09:00　リゾート前のビーチでのんびり
+- 12:00　リゾートで昼食
+- 14:00　リゾートのスパでトリートメント
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　リゾートで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
-- 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 21:25　ジャカルタ発（JAL JL726、成田行き、約7時間20分）
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 14:00　車で空港へ（約30〜50分）
+- 15:40　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約3時間）
+- 18:40　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:25　ジャカルタ発（JAL、成田行き、約7時間20分）
 
 **6日目（帰国日）**
 - 06:45　成田着
 
-## おすすめ旅程（らぐ旅向け・関西発／羽田乗継・リゾート連泊・5泊6日の例）
+## おすすめ旅程（らぐ旅向け・関西発／羽田乗継・リゾート連泊・5泊6日（うち機内1泊）の例）
 
 関西発はゆる旅同様、ANAの羽田乗継になります。
 
 **1日目（ジャカルタ空港そば泊）**
 - 06:45　関空発（ANA、羽田行き、約1時間10分）
-- 07:55　羽田着。国内線ターミナルから国際線ターミナルへ移動
-- 10:25　羽田発（ANA NH855、約7時間50分）
-- 16:15　ジャカルタ着。入国審査・荷物受取後、翌朝の便に備えて[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)などの空港そばの上質なホテルへ
+- 07:55　羽田着。国際線ターミナルへ移動
+- 10:25　羽田発（ANA、ジャカルタ行き、約7時間50分）
+- 16:15　ジャカルタ着。入国審査・荷物受取後、車で[Sheraton Jakarta Soekarno Hatta Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816067)へ（約10〜18分）
+- 19:00　ホテルで夕食
 
 **2日目（ウェ島泊）**
-- 08:00　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
-- 10:50　バンダアチェ着。車でウレレ港へ移動（約35分）
-- 午後　高速船でバロハン港へ（約1時間）
-- 夕方　車でスムールティガへ移動。[Casa Nemo Beach Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791)にチェックイン（ビーチまで徒歩すぐのリゾート）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/294791/0/b56bfe25fbad20994c9b311135285267.jpg?va=1&ce=3&s=1024x768" alt="Casa Nemo Beach Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 06:00　チェックアウトし、車で空港の国内線ターミナルへ
+- 07:30　ジャカルタ発（ガルーダ・インドネシア航空、バンダアチェ行き、約2時間50分）
+- 10:20　バンダアチェ着。車で市内へ（約35分）
+- 11:30　バイトゥラフマン・グランドモスクを見学し、市内で昼食
+- 15:30　車でウレレ港へ
+- 16:30　ウレレ港発（Express Bahariの高速船、約1時間）
+- 17:30　バロハン港着。車でスムールティガへ（約16〜18分）。[Casa Nemo Beach Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791)（ビーチまで徒歩すぐのリゾート）にチェックイン
+- 19:00　リゾートで夕食
 
 **3日目（終日フリー）**
-- 終日　ビーチとスパでのんびり
+- 08:30　車でイボイへ（約45分）
+- 09:30　イボイビーチから小舟でルビア島へ渡り、シュノーケリング
+- 12:30　イボイの食堂で昼食
+- 14:00　隣のガパンビーチでのんびり
+- 16:30　車でリゾートに戻る（約45分）
+- 19:00　スムールティガのレストランで夕食
 
 **4日目（終日フリー）**
-- 終日　チャーターボートでルビア島周辺のシュノーケリング
+- 09:00　リゾート前のビーチでのんびり
+- 12:00　リゾートで昼食
+- 14:00　リゾートのスパでトリートメント
+- 17:00　ビーチ沿いのカフェでのんびり
+- 19:00　リゾートで夕食
 
-**5日目**
-- 午前　車でバロハン港へ移動し、高速船でバンダアチェへ戻る（約1時間）
-- 15:30　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約2時間50分）
-- 17:30頃　ジャカルタ着
-- 21:45　ジャカルタ発（ANA NH856、羽田行き、約7時間5分）
+**5日目（機内泊）**
+- 06:30　チェックアウトし、車でバロハン港へ（約16〜18分）
+- 08:00　バロハン港発（Express Bahariの高速船、約1時間）
+- 09:00　ウレレ港着。車でバンダアチェ市内へ
+- 09:30　バイトゥラフマン・グランドモスクを見学
+- 12:00　バンダアチェ市内で昼食
+- 14:00　車で空港へ（約30〜50分）
+- 15:40　バンダアチェ発（ガルーダ・インドネシア航空、ジャカルタ行き、約3時間）
+- 18:40　ジャカルタ着。国際線ターミナルへ移動（別の航空券のため、荷物は一度受け取って預け直し）
+- 21:45　ジャカルタ発（ANA、羽田行き、約7時間5分）
 
 **6日目（帰国日）**
 - 06:50　羽田着。国内線ターミナルへ移動

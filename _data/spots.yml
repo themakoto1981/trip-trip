@@ -2063,29 +2063,29 @@ pulau-weh-guide:
     desc: 東側の静かなビーチ。海沿いのレストランが評判
     category: beach
     tags: ["ビーチ", "のんびり"]
-  - name: "Iboih Inn"
-    lat: 5.8785
-    lng: 95.2610
-    desc: "イボイビーチ沿いのバンガロー、やす旅向けの定番宿"
+  - name: "RedDoorz Syariah @ Sumur Tiga Beach Sabang"
+    lat: 5.8878
+    lng: 95.3440
+    desc: "スムールティガのビーチ近く、やす旅向けの手頃な宿"
     type: hotel
     letter: "や"
-    url: "https://www.booking.com/searchresults.html?ss=Iboih%20Inn%20Pulau%20Weh"
-    image: "https://pix8.agoda.net/hotelImages/246231/0/557453b65ef0dc0511f46a2959280b1e.jpeg?va=1&ce=0&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9360467"
+    image: "https://pix8.agoda.net/hotelImages/9360467/0/89d66d1593b3e27dbcc51d4c510f220b.jpeg?ce=3&s=1024x768"
   - name: "Freddie's Santai Sumur Tiga"
-    lat: 5.8923
-    lng: 95.3399
+    lat: 5.8909
+    lng: 95.3408
     desc: "スムールティガの海沿いバンガロー、ゆる旅向け"
     type: hotel
     letter: "ゆ"
-    url: "https://www.booking.com/searchresults.html?ss=Freddie%27s%20Santai%20Sumur%20Tiga"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D98963104"
     image: "https://pix8.agoda.net/hotelImages/98963104/0/3a657d7a65838fdb471406b57fef4715.jpg?va=1&ce=3&s=1024x768"
   - name: "Casa Nemo Beach Resort & Spa"
-    lat: 5.8923
-    lng: 95.3399
+    lat: 5.8881
+    lng: 95.3431
     desc: "スムールティガのビーチ目の前、らぐ旅向けのリゾート"
     type: hotel
     letter: "ら"
-    url: "https://www.booking.com/searchresults.html?ss=Casa%20Nemo%20Beach%20Resort%20%26%20Spa%20Sabang"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D294791"
     image: "https://pix8.agoda.net/hotelImages/294791/0/b56bfe25fbad20994c9b311135285267.jpg?va=1&ce=3&s=1024x768"
 bohol-guide:
   - name: アロナビーチ

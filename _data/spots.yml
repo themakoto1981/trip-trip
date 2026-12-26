@@ -1696,30 +1696,30 @@ perhentian-guide:
     desc: サンゴ礁が広がる無料のシュノーケルスポット
     category: spot
     tags: ["シュノーケリング"]
-  - name: "Mimpi Perhentian"
-    lat: 5.9215
-    lng: 102.7227
-    desc: "やす旅向け、ロングビーチの手頃な宿"
+  - name: "The Barat Perhentian Resort"
+    lat: 5.900296
+    lng: 102.739105
+    desc: "やす旅向け、ブサール島の手頃なリゾート"
     type: hotel
     letter: "や"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4136838"
-    image: "https://pix8.agoda.net/hotelImages/4136838/0/21011e822f64a61164536032becc949c.jpeg?va=1&ce=3&s=1024x768"
-  - name: "Senja Bay Resort"
-    lat: 5.9123
-    lng: 102.7171
-    desc: "ゆる旅向け、コーラルベイの快適なリゾート"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D864143"
+    image: "https://pix8.agoda.net/hotelImages/864143/0/34b8f0ddf4691c2927f3a2678c61f7fc.jpeg?ce=3&s=1024x768"
+  - name: "Coral View Island Resort"
+    lat: 5.900957
+    lng: 102.739723
+    desc: "ゆる旅向け、ブサール島のビーチ沿いのリゾート"
     type: hotel
     letter: "ゆ"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2078644"
-    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/92043492.jpg?k=5ccd6c88eba857c00cecf799c09951d4b51f8236896c767f473acc5dfba4bb46&o="
-  - name: "Bubu Long Beach Resort"
-    lat: 5.9211
-    lng: 102.7223
-    desc: "らぐ旅向け、ロングビーチ沿いの上質リゾート"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D446194"
+    image: "https://pix8.agoda.net/hotelImages/446194/0/ba619d81226378b82f8bf62004a53ada.jpeg?ce=2&s=1024x768"
+  - name: "Perhentian Marriott Resort & Spa"
+    lat: 5.918778
+    lng: 102.71714
+    desc: "らぐ旅向け、5つ星リゾート"
     type: hotel
     letter: "ら"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D94317936"
-    image: "https://pix8.agoda.net/property/94317936/0/655d2c5e54f7d5668c2343a65d079d72.jpeg?va=1&ce=3&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D51816061"
+    image: "https://pix8.agoda.net/hotelImages/51816061/0/082a9c8847737af5a42878d308f628f7.jpeg?ce=3&s=1024x768"
 
 koh-kood-guide:
   - name: クロンチャオビーチ

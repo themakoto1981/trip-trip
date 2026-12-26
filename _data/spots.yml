@@ -2268,15 +2268,15 @@ koh-samet-guide:
     desc: "やす旅向け、サメット村のホステル"
     type: hotel
   - name: Sai Kaew Beach Resort
-    lat: 12.5790
-    lng: 101.4500
+    lat: 12.5683
+    lng: 101.4669
     desc: "ゆる旅向け、サイケオ・ビーチ沿いのリゾート"
     type: hotel
     image: "https://pix8.agoda.net/hotelImages/1/0/dd28c2a17a21c150c8ad53a9d1c8227a.jpeg?va=1&ce=2&s=1024x768"
   - name: Paradee Resort
-    lat: 12.5500
-    lng: 101.4290
-    desc: "らぐ旅向け、アオプラオ・ビーチの高級プールヴィラリゾート"
+    lat: 12.5314
+    lng: 101.4458
+    desc: "らぐ旅向け、島南部アオ・キウの高級プールヴィラリゾート"
     type: hotel
     image: "https://pix8.agoda.net/hotelImages/52153/0/ecd43fba9b5cf664cf1075c922d12493.jpeg?va=1&s=1024x768"
 

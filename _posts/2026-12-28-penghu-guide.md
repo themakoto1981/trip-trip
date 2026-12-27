@@ -2,7 +2,7 @@
 layout: post
 title: "澎湖諸島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-12-28
-last_verified: 2026-12-24
+last_verified: 2026-12-28
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg/960px-%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg"
 categories: [台湾, 島]
 excerpt: "台湾海峡に浮かぶ90ほどの島々からなる澎湖諸島。台北・高雄から国内線で1時間足らず、ハート形の石積み「双心石滬」や柱状の玄武岩、白い砂浜が待つ、日本から乗り継ぎ当日に着ける島の行き方・ベストシーズン・予算をまとめました。"

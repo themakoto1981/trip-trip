@@ -62,6 +62,8 @@ layout: default
   .mini-season.warn { color: #B54A32; }
   .back-link { display: inline-block; margin-top: 1.5rem; }
   /* 理由文は象のマスコットが話しかける吹き出し（検索ポップアップの吹き出しと同じ角丸・色） */
+  .results-hint { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown); padding: 0.7rem 1rem; border-radius: 8px; margin: 0 0 1.25rem; font-size: 0.88rem; line-height: 1.7; }
+  .results-hint a { display: inline-block; margin-left: 0.3rem; color: var(--sb-green); font-weight: 700; text-decoration: none; }
   .result-reasons { display: flex; align-items: flex-start; gap: 0.45rem; margin: 0.5rem 0 0.7rem; }
   .result-reasons-avatar { flex: none; width: 34px; height: 34px; margin-top: 0.1rem; }
   .result-reasons-bubble { flex: 1 1 auto; min-width: 0; background: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 4px 14px 14px 14px; padding: 0.45rem 0.8rem 0.5rem; }
@@ -110,6 +112,7 @@ layout: default
 <a class="back-link" id="back-link" href="{{ '/' | relative_url }}">← 条件を変更する</a>
 
 <script src="{{ '/assets/js/recommendation-reasons.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/result-ranking.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
   var destinations = {{ site.data.destinations | jsonify }};
   document.getElementById('back-link').href = '{{ site.baseurl }}/' + window.location.search;
@@ -234,12 +237,32 @@ layout: default
 
   var inSeasonBase = wavesResult.filter(function (d) { return d.inSeason; });
   var allOffSeason = wavesResult.length > 0 && inSeasonBase.length === 0;
-  var filtered = (allOffSeason ? nightsBase : inSeasonBase).sort(function (a, b) {
+  // 選んだ気分のタグが2以下の候補は外す（全部がそうなら外さずに参考表示）
+  var moodResult = window.ResultRanking.filterWeakMatches(allOffSeason ? nightsBase : inSeasonBase, tag1, tag2);
+  var filtered = moodResult.list.sort(function (a, b) {
     if (a.tagScore !== null && b.tagScore !== null && a.tagScore !== b.tagScore) { return b.tagScore - a.tagScore; }
     if (a.matchesCompanion !== b.matchesCompanion) { return a.matchesCompanion ? -1 : 1; }
     if (a.inSeason !== b.inSeason) { return a.inSeason ? -1 : 1; }
     return a.totalMin - b.totalMin;
   });
+  if (moodResult.allWeak) {
+    var warnEl4 = document.createElement('p');
+    warnEl4.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
+    warnEl4.textContent = 'この条件では、選んだ気分に合う島が見つかりませんでした。（以下は参考情報として表示しています）';
+    document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl4);
+  }
+  // 泊数が足りないだけで外れた、より気分に合う島があれば、泊数を延ばした検索へ案内する
+  var stayHint = window.ResultRanking.longerStayHint(budgetFiltered, filtered, tag1, tag2);
+  if (stayHint && !allTooShort) {
+    var hintNights = stayHint.nights >= 5 ? 6 : stayHint.nights;
+    var hintParams = new URLSearchParams(window.location.search);
+    hintParams.set('nights', String(hintNights));
+    var hintEl = document.createElement('p');
+    hintEl.className = 'results-hint';
+    hintEl.innerHTML = stayHint.nights + '泊以上なら、選んだ気分により合う' + stayHint.names.join('・') + 'も候補になります。' +
+      '<a href="{{ site.baseurl }}/results/?' + hintParams.toString() + '">' + (nightsLabelMap[hintNights] || hintNights + '泊') + 'で探し直す →</a>';
+    document.querySelector('.result-list-card').insertAdjacentElement('beforebegin', hintEl);
+  }
   if (allWavesMismatch) {
     var warnEl3 = document.createElement('p');
     warnEl3.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';

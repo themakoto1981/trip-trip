@@ -13,7 +13,8 @@
 
   // 1問目は「海を楽しむ」か「夜も楽しむ」か。2問目の選択肢は destinations.yml の実データで
   // 候補がきちんと分かれるタグの組み合わせだけにした（2026-12-27。beach は53/63島が4以上で絞れないため単独の「透明な海」は置かない、
-  // 「島」は relax と組むと町の無い静かな離島に絞れる、city_base+beach はパタヤ・プーケット・バリが上位に来る）
+  // 「島」は relax と組むと町の無い静かな離島に絞れる、「夜もにぎやかなビーチ」は city_base+party でパタヤ・プーケット・バリが上位に来る。
+  // city_base+beach だとナイトライフ1のホアヒンが残っていたため party に変更）
   var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['none', 'どちらでも']];
 
   // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
@@ -21,7 +22,7 @@
     { id: 'beach_activity', scene: 'sea', label: '海で遊ぶ（シュノーケル）', tags: ['beach', 'activity'] },
     { id: 'island_relax', scene: 'sea', label: '離島でのんびり', tags: ['island', 'relax'] },
     { id: 'resort_relax', scene: 'sea', label: 'ホテルでまったり', tags: ['resort', 'relax'] },
-    { id: 'city_beach', scene: 'night', label: '夜もにぎやかなビーチ', tags: ['city_base', 'beach'] },
+    { id: 'city_beach', scene: 'night', label: '夜もにぎやかなビーチ', tags: ['city_base', 'party'] },
     { id: 'party_island', scene: 'night', label: 'パーティの島', tags: ['party', 'island'] },
     { id: 'none', scene: null, label: '特にない', tags: null }
   ];

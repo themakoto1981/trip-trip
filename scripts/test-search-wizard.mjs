@@ -4,7 +4,7 @@ import SW from '../assets/js/search-wizard.js';
 // --- 気分 → 既存の8タグ・2つ選択へのマッピング（destinations.yml の実データで候補が分かれる組み合わせ、2026-12-27） ---
 assert.deepEqual(SW.MOODS.map(m => [m.id, m.tags]), [
   ['beach_activity', ['beach', 'activity']], ['island_relax', ['island', 'relax']], ['resort_relax', ['resort', 'relax']],
-  ['city_beach', ['city_base', 'beach']], ['party_island', ['party', 'island']], ['none', null]
+  ['city_beach', ['city_base', 'party']], ['party_island', ['party', 'island']], ['none', null]
 ]);
 // 1問目「海を楽しむ？夜も楽しむ？」→ それに合う2問目。「どちらでも」なら2問目は飛ばす
 assert.deepEqual(SW.SCENES.map(x => x[0]), ['sea', 'night', 'none']);
@@ -43,7 +43,7 @@ assert.deepEqual(SW.answer({ scene: 'sea', mood: 'island_relax' }, 'scene', 'non
 // --- URLパラメータ変換（results.html の既存形式） ---
 assert.equal(
   SW.toQuery({ scene: 'night', mood: 'city_beach', month: 3, nights: '4', budget: '120000', country: 'thailand' }),
-  'month=3&nights=4&budget=120000&country=thailand&tag1=city_base&tag2=beach'
+  'month=3&nights=4&budget=120000&country=thailand&tag1=city_base&tag2=party'
 );
 // 「特にない」「今月」「決めてない」「気にしない」「どこでもいい」は指定なし（nights は results 既定の3）
 assert.equal(
@@ -57,13 +57,14 @@ assert.equal(SW.toQuery({}), 'nights=3');
 
 // 逆変換（results の「条件を変更する」から戻った時の復元）
 assert.deepEqual(
-  SW.fromQuery('?month=3&nights=4&budget=120000&country=thailand&tag1=city_base&tag2=beach'),
+  SW.fromQuery('?month=3&nights=4&budget=120000&country=thailand&tag1=city_base&tag2=party'),
   { scene: 'night', mood: 'city_beach', month: 3, nights: '4', budget: '120000', country: 'thailand' }
 );
 assert.deepEqual(SW.fromQuery('?tag1=relax&tag2=island'), { scene: 'sea', mood: 'island_relax' });
 assert.deepEqual(SW.fromQuery(''), {});
-// 一覧に無いタグの組み合わせ（以前の選択肢「海でまったり」の beach×relax など）は気分として復元しない
+// 一覧に無いタグの組み合わせ（以前の選択肢「海でまったり」の beach×relax、変更前の「夜もにぎやかなビーチ」の city_base×beach など）は気分として復元しない
 assert.deepEqual(SW.fromQuery('?tag1=beach&tag2=relax'), {});
+assert.deepEqual(SW.fromQuery('?tag1=city_base&tag2=beach'), {});
 
 // --- 自由入力のキーワード解析 ---
 assert.deepEqual(SW.parseFreeText('3月にタイのビーチでのんびりしたい'),

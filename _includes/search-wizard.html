@@ -42,9 +42,7 @@
   .sw-flow { border-top: 1px solid var(--sb-border); padding-top: 0.8rem; margin-top: 0.6rem; }
   .sw-bar { height: 3px; background: var(--sb-border); border-radius: 999px; overflow: hidden; margin: 0 0 0.7rem; }
   .sw-bar span { display: block; height: 100%; background: var(--sb-green); border-radius: 999px; transition: width 0.2s ease; }
-  .sw-top { display: flex; align-items: center; justify-content: space-between; min-height: 1.4rem; margin: 0 0 0.5rem; }
-  .sw-back { font-size: 0.8rem; color: var(--sb-brown-soft); text-decoration: none; background: none; border: none; padding: 0; font-family: inherit; cursor: pointer; }
-  .sw-back[hidden] { display: inline; visibility: hidden; }
+  .sw-top { display: flex; align-items: center; justify-content: flex-end; min-height: 1.4rem; margin: 0 0 0.5rem; }
   .sw-count { font-size: 0.72rem; color: #9a8b7e; }
 
   .sw-chatq { display: flex; align-items: flex-end; gap: 0.5rem; margin: 0.2rem 0 0.55rem; }
@@ -60,6 +58,10 @@
   .sw-submit { display: block; width: 100%; margin-top: 1.2rem; background: var(--sb-green); color: #fff; border: none; border-radius: 8px; padding: 0.7rem 1.8rem; font-size: 0.95rem; font-weight: 700; font-family: inherit; cursor: pointer; }
   .sw-submit:hover { background: var(--sb-green-dark); }
   .sw-submit[hidden] { display: none; }
+  /* 途中のステップから、ここまでの回答だけで検索するリンク（最後の画面の「検索する」ボタンより控えめに） */
+  .sw-skip { display: block; margin: 1rem auto 0; background: none; border: none; padding: 0.4rem 0.5rem; font-family: inherit; font-size: 0.82rem; color: var(--sb-green); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .sw-skip:hover { color: var(--sb-green-dark); }
+  .sw-skip[hidden] { display: none; }
 
   @media screen and (max-width: 480px) {
     .sw-overlay { align-items: flex-end; padding: 0; }
@@ -98,7 +100,6 @@
     <div class="sw-flow">
       <div class="sw-bar"><span id="sw-bar"></span></div>
       <div class="sw-top">
-        <button type="button" class="sw-back" id="sw-back">← 戻る</button>
         <span class="sw-count" id="sw-count"></span>
       </div>
       <div class="sw-chatq">
@@ -109,6 +110,7 @@
       </div>
       <div class="sw-replies" id="sw-replies"></div>
       <button class="sw-submit" type="button" id="sw-submit" hidden>検索する</button>
+      <button class="sw-skip" type="button" id="sw-skip">ここまでの条件で検索する</button>
     </div>
   </div>
 </div>
@@ -118,11 +120,11 @@
 (function () {
   var SW = window.SearchWizard;
   var RESULTS_URL = '{{ site.baseurl }}/results/?';
-  var QUESTIONS = { mood: 'どんな過ごし方がいい？', period: 'いつ頃行く？', month: '何月にする？', nights: '何日くらい？', budget: '予算はどのくらい？（総額）', country: 'どの国へ行く？' };
+  var QUESTIONS = { scene: '海派？街派？', month: '何月に行く？', nights: '何日くらい？', budget: '予算はどのくらい？（総額）', country: 'どの国へ行く？' };
+  var MOOD_QUESTIONS = { beach: '海ではどう過ごしたい？', city: '街ではどう過ごしたい？' };
   var NIGHTS = [['2', '2泊3日'], ['3', '3泊4日'], ['4', '4泊5日'], ['6', '5泊以上']];
   var BUDGETS = [['80000', '〜8万円'], ['120000', '〜12万円'], ['180000', '〜18万円'], ['250000', '〜25万円'], ['400000', '〜40万円']];
   var COUNTRIES = [['thailand', 'タイ'], ['indonesia', 'インドネシア'], ['philippines', 'フィリピン'], ['vietnam', 'ベトナム'], ['malaysia', 'マレーシア'], ['cambodia', 'カンボジア']];
-  var PERIODS = [['now', '今月'], ['q1', '1〜3月'], ['q2', '4〜6月'], ['q3', '7〜9月'], ['q4', '10〜12月']];
 
   var overlay = document.getElementById('sw-overlay');
   // 検索カード（position:relative; z-index:1）の中にあると、その重なり順の中に閉じ込められて
@@ -130,13 +132,16 @@
   document.body.appendChild(overlay);
   var answers = {};   // 選択済みの値（URLから復元した値も含む。ピルの選択表示に使う）
   var fixed = {};     // このポップアップ内で答えた／自由入力で拾えた項目（ここにあるステップは飛ばす）
-  var current = null;
 
   // ピルの選択肢 [値, 表示名, 「選ばない」系か]
   function options(step) {
-    if (step === 'mood') { return SW.MOODS.map(function (m) { return [m.id, m.label, m.id === 'none']; }); }
-    if (step === 'period') { return PERIODS.map(function (p) { return [p[0], p[1]]; }).concat([['none', '決めてない', true]]); }
-    if (step === 'month') { return SW.monthOptions(answers.period).map(function (m) { return [m, m + '月']; }).concat([['none', '決めてない', true]]); }
+    if (step === 'scene') { return SW.SCENES.map(function (x) { return [x[0], x[1], x[0] === 'none']; }); }
+    if (step === 'mood') { return SW.moodOptions(answers.scene).map(function (m) { return [m.id, m.label, m.id === 'none']; }); }
+    if (step === 'month') {
+      var months = [['now', '今月']];
+      for (var m = 1; m <= 12; m++) { months.push([m, m + '月']); }
+      return months.concat([['none', '決めてない', true]]);
+    }
     if (step === 'nights') { return NIGHTS.concat([['none', '決めてない', true]]); }
     if (step === 'budget') { return BUDGETS.concat([['none', '気にしない', true]]); }
     return [['any', 'どこでもいい', true]].concat(COUNTRIES);
@@ -153,14 +158,13 @@
   }
 
   function show(step) {
-    current = step;
     if (step === 'country' && answers.country === undefined) { answers.country = 'any'; }
     var n = SW.stepNumber(step);
     document.getElementById('sw-bar').style.width = Math.round(n / SW.STEPS.length * 100) + '%';
     document.getElementById('sw-count').textContent = n + ' / ' + SW.STEPS.length;
-    document.getElementById('sw-back').hidden = SW.prevStep(step, answers) === null;
-    document.getElementById('sw-question').textContent = QUESTIONS[step];
+    document.getElementById('sw-question').textContent = step === 'mood' ? MOOD_QUESTIONS[answers.scene] : QUESTIONS[step];
     document.getElementById('sw-submit').hidden = step !== 'country';
+    document.getElementById('sw-skip').hidden = step === 'country';
     var box = document.getElementById('sw-replies');
     box.innerHTML = '';
     options(step).forEach(function (o) {
@@ -174,10 +178,10 @@
   }
 
   function pick(step, value, el) {
-    var hadMonth = answers.month;
     answers = SW.answer(answers, step, value);
     fixed[step] = true;
-    if (hadMonth !== undefined && answers.month === undefined) { delete fixed.month; }
+    // 「海／街」を変えて気分が消えたら、気分の画面をもう一度出す
+    for (var k in fixed) { if (answers[k] === undefined) { delete fixed[k]; } }
     Array.prototype.forEach.call(document.querySelectorAll('#sw-replies .sw-pill'), function (p) { p.classList.remove('selected'); });
     el.classList.add('selected');
     if (step === 'country') { return; }
@@ -188,7 +192,7 @@
   function heardText(a) {
     var parts = [];
     if (a.mood) { SW.MOODS.forEach(function (m) { if (m.id === a.mood) { parts.push(m.label); } }); }
-    if (typeof a.month === 'number') { parts.push(a.month + '月'); } else if (a.period === 'now') { parts.push('今月'); }
+    if (typeof a.month === 'number') { parts.push(a.month + '月'); } else if (a.month === 'now') { parts.push('今月'); }
     if (a.nights) { NIGHTS.forEach(function (x) { if (x[0] === a.nights) { parts.push(x[1]); } }); }
     if (a.budget) { BUDGETS.forEach(function (x) { if (x[0] === a.budget) { parts.push('予算' + x[1]); } }); if (a.budget === '999999999') { parts.push('予算は気にしない'); } }
     if (a.country) { COUNTRIES.forEach(function (x) { if (x[0] === a.country) { parts.push(x[1]); } }); }
@@ -209,22 +213,24 @@
     show(SW.nextStep(null, fixedAnswers()));
   });
 
-  document.getElementById('sw-back').addEventListener('click', function () {
-    var prev = SW.prevStep(current, answers);
-    if (prev) { show(prev); }
-  });
-  document.getElementById('sw-submit').addEventListener('click', function () {
-    window.location.href = RESULTS_URL + SW.toQuery(answers);
-  });
+  // 「検索する」も途中の「ここまでの条件で検索する」も、未回答の項目は指定なしで検索する
+  function search() { window.location.href = RESULTS_URL + SW.toQuery(answers); }
+  document.getElementById('sw-submit').addEventListener('click', search);
+  document.getElementById('sw-skip').addEventListener('click', search);
 
   function open() {
     overlay.hidden = false;
     document.body.classList.add('sw-open');
     show(SW.nextStep(null, fixedAnswers()));
   }
+  // 閉じたら回答はすべて消す（次に開いた時は最初の質問からまっさらで始める）
   function close() {
     overlay.hidden = true;
     document.body.classList.remove('sw-open');
+    answers = {};
+    fixed = {};
+    document.getElementById('sw-text').value = '';
+    document.getElementById('sw-heard').hidden = true;
   }
   Array.prototype.forEach.call(document.querySelectorAll('[data-sw-open]'), function (b) { b.addEventListener('click', open); });
   document.getElementById('sw-close').addEventListener('click', close);

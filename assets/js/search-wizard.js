@@ -8,31 +8,30 @@
     root.SearchWizard = factory();
   }
 })(typeof self !== 'undefined' ? self : this, function () {
-  var STEPS = ['mood', 'period', 'month', 'nights', 'budget', 'country'];
+  // 気分は2問（海か街か → それぞれ4択前後）、時期は1問（今月・1〜12月・決めてない）（2026-12-27 見直し）
+  var STEPS = ['scene', 'mood', 'month', 'nights', 'budget', 'country'];
+
+  var SCENES = [['beach', '海'], ['city', '街'], ['none', 'どちらでも']];
 
   // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
   var MOODS = [
-    { id: 'beach_relax', label: '海でまったり', tags: ['beach', 'relax'] },
-    { id: 'resort_relax', label: 'リゾートでのんびり', tags: ['resort', 'relax'] },
-    { id: 'beach_activity', label: 'シュノーケル', tags: ['beach', 'activity'] },
-    { id: 'activity_party', label: '夜も盛り上がる', tags: ['activity', 'party'] },
-    { id: 'city_sightseeing', label: '街歩き観光', tags: ['city_base', 'sightseeing'] },
-    { id: 'resort_sightseeing', label: 'リゾート＋観光', tags: ['resort', 'sightseeing'] },
-    { id: 'city_party', label: '夜遊び', tags: ['city_base', 'party'] },
-    { id: 'none', label: '特にない', tags: null }
+    { id: 'beach_relax', scene: 'beach', label: '海でまったり', tags: ['beach', 'relax'] },
+    { id: 'resort_relax', scene: 'beach', label: 'リゾートでのんびり', tags: ['resort', 'relax'] },
+    { id: 'beach_activity', scene: 'beach', label: 'シュノーケル', tags: ['beach', 'activity'] },
+    { id: 'activity_party', scene: 'beach', label: '夜も盛り上がる', tags: ['activity', 'party'] },
+    { id: 'city_sightseeing', scene: 'city', label: '街歩き観光', tags: ['city_base', 'sightseeing'] },
+    { id: 'resort_sightseeing', scene: 'city', label: 'リゾート＋観光', tags: ['resort', 'sightseeing'] },
+    { id: 'city_party', scene: 'city', label: '夜遊び', tags: ['city_base', 'party'] },
+    { id: 'none', scene: null, label: '特にない', tags: null }
   ];
 
-  var PERIODS = { q1: [1, 2, 3], q2: [4, 5, 6], q3: [7, 8, 9], q4: [10, 11, 12] };
-
-  function monthOptions(period) { return (PERIODS[period] || []).slice(); }
-
-  function periodOfMonth(m) {
-    for (var k in PERIODS) { if (PERIODS[k].indexOf(m) !== -1) { return k; } }
-    return null;
+  // 選んだ「海／街」に合う気分の選択肢（最後に「特にない」）
+  function moodOptions(scene) {
+    return MOODS.filter(function (m) { return m.scene === scene || m.id === 'none'; });
   }
 
   function isSkipped(step, a) {
-    return step === 'month' && (a.period === 'now' || a.period === 'none');
+    return step === 'mood' && a.scene === 'none';
   }
 
   // from の次に表示するステップ。答え済み・不要なステップは飛ばすが、最後の国の画面（検索ボタンがある）は必ず出す
@@ -46,14 +45,6 @@
     return null;
   }
 
-  // 「戻る」の行き先。答え済みかどうかに関係なく順番どおり1つ前（不要な月の詳細だけ飛ばす）
-  function prevStep(from, a) {
-    for (var i = STEPS.indexOf(from) - 1; i >= 0; i--) {
-      if (!isSkipped(STEPS[i], a)) { return STEPS[i]; }
-    }
-    return null;
-  }
-
   function stepNumber(step) { return STEPS.indexOf(step) + 1; }
 
   function assign(a, b) {
@@ -63,12 +54,13 @@
     return o;
   }
 
-  // 回答を反映した新しい回答オブジェクト。時期を変えたら、その範囲外の月は消す
+  // 回答を反映した新しい回答オブジェクト。「海／街」を変えたら、それに合わない気分は消す
   function answer(a, step, value) {
     var o = assign(a, {});
     o[step] = value;
-    if (step === 'period' && typeof o.month === 'number' && monthOptions(value).indexOf(o.month) === -1) {
-      delete o.month;
+    if (step === 'scene' && o.mood !== undefined) {
+      var m = moodById(o.mood);
+      if (!m || m.scene !== value) { delete o.mood; }
     }
     return o;
   }
@@ -80,6 +72,7 @@
 
   function toQuery(a) {
     var p = [];
+    // 「今月」は指定なし（results は月の指定が無ければ今月で判定する）
     if (typeof a.month === 'number') { p.push('month=' + a.month); }
     p.push('nights=' + (a.nights && a.nights !== 'none' ? a.nights : '3'));
     if (a.budget && a.budget !== 'none') { p.push('budget=' + a.budget); }
@@ -98,14 +91,14 @@
     });
     var a = {};
     var m = parseInt(q.month, 10);
-    if (m >= 1 && m <= 12) { a.period = periodOfMonth(m); a.month = m; }
+    if (m >= 1 && m <= 12) { a.month = m; }
     if (q.nights) { a.nights = q.nights; }
     if (q.budget) { a.budget = q.budget; }
     if (q.country) { a.country = q.country; }
     if (q.tag1 && q.tag2) {
       for (var j = 0; j < MOODS.length; j++) {
         var t = MOODS[j].tags;
-        if (t && ((t[0] === q.tag1 && t[1] === q.tag2) || (t[0] === q.tag2 && t[1] === q.tag1))) { a.mood = MOODS[j].id; }
+        if (t && ((t[0] === q.tag1 && t[1] === q.tag2) || (t[0] === q.tag2 && t[1] === q.tag1))) { a.scene = MOODS[j].scene; a.mood = MOODS[j].id; }
       }
     }
     return a;
@@ -185,14 +178,13 @@
     var t = toHalfWidth(text || '');
     var a = {};
     var mood = parseMood(t);
-    if (mood) { a.mood = mood; }
+    if (mood) { a.scene = moodById(mood).scene; a.mood = mood; }
     var mm = t.match(/(\d{1,2})\s*月/);
     var month = mm ? parseInt(mm[1], 10) : null;
     if (month >= 1 && month <= 12) {
-      a.period = periodOfMonth(month);
       a.month = month;
     } else if (hasAny(t, ['今月', '近いうち', 'すぐ'])) {
-      a.period = 'now';
+      a.month = 'now';
     }
     var nights = parseNights(t);
     if (nights) { a.nights = nights; }
@@ -206,10 +198,10 @@
 
   return {
     STEPS: STEPS,
+    SCENES: SCENES,
     MOODS: MOODS,
-    monthOptions: monthOptions,
+    moodOptions: moodOptions,
     nextStep: nextStep,
-    prevStep: prevStep,
     stepNumber: stepNumber,
     answer: answer,
     toQuery: toQuery,

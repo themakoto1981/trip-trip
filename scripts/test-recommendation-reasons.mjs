@@ -1,76 +1,141 @@
 import assert from 'node:assert/strict';
 import computeRecommendationReasons from '../assets/js/recommendation-reasons.js';
 
-// 理由文は宣伝調（「〜を求めるならここ」等）にせず、データにある事実だけを書く（2026-12-27）
-const tagLabelMap = { beach: '透明な海', resort: 'リゾート', island: '島' };
+// 理由文は宣伝調（「〜を求めるならここ」等）にせず、データにある事実だけを書く（2026-12-27）。
+// ただし点数の羅列で終わらず、評価基準の中身（どう見えるか）やビーチ名で具体的にする（2026-12-27 見直し）
+const { decidingFactor } = computeRecommendationReasons;
 const companionLabelMap = { couple: 'カップル・夫婦' };
-const baseCtx = { tag1: '', tag2: '', currentMonth: 6, companion: '', budget: '', tagLabelMap, companionLabelMap };
+const baseCtx = { tag1: '', tag2: '', currentMonth: 6, nights: 3, companion: '', budget: '', companionLabelMap };
 const texts = (d, ctx) => computeRecommendationReasons(d, { ...baseCtx, ...ctx }).map(r => r.text);
 
-// 1. 選んだタグのスコア（4以上のみ、点数を出す）
+// --- 選んだ気分のタグ ---
+// 2つとも同じ点数なら1行にまとめる
 assert.deepEqual(
-  texts({ tags: { beach: 5, resort: 4 }, totalMin: 100000 }, { tag1: 'beach', tag2: 'resort' }),
-  ['透明な海の評価が5段階中5', 'リゾートの評価が5段階中4']
+  texts({ tags: { beach: 5, relax: 5 }, totalMin: 100000 }, { tag1: 'beach', tag2: 'relax' }),
+  ['ビーチの充実度・のんびり度ともに5段階中5']
 );
-assert.deepEqual(texts({ tags: { beach: 3 }, totalMin: 100000 }, { tag1: 'beach' }), []);
-// d.tags が無くても例外にならない
-assert.deepEqual(texts({ totalMin: 100000 }, { tag1: 'beach' }), []);
-// 「島」タグは全候補に当てはまるので出さない
-assert.deepEqual(texts({ tags: { island: 5 }, totalMin: 100000 }, { tag1: 'island' }), []);
+// 点数が違えば並べて書く。4未満のタグは出さない
+assert.deepEqual(
+  texts({ tags: { resort: 4, relax: 5 }, totalMin: 100000 }, { tag1: 'resort', tag2: 'relax' }),
+  ['リゾート感4・のんびり度5（5段階）']
+);
+assert.deepEqual(
+  texts({ tags: { resort: 3, relax: 5 }, totalMin: 100000 }, { tag1: 'resort', tag2: 'relax' }),
+  ['のんびり度は5段階中5']
+);
+// タグの「beach」は海の透明度の評価ではない。「透明な海5」とカードの透明度★3が並んで矛盾して見えないよう、透明という言葉を使わない
+assert.ok(!texts({ tags: { beach: 5, activity: 4 }, beach_visibility: 3, totalMin: 100000 }, { tag1: 'beach', tag2: 'activity' }).join('').includes('透明'));
+// d.tags が無くても例外にならない。「島」タグは全候補に当てはまるので出さない
+assert.deepEqual(texts({ totalMin: 100000 }, { tag1: 'beach', tag2: 'relax' }), []);
+assert.deepEqual(texts({ tags: { island: 5 }, totalMin: 100000 }, { tag1: 'island', tag2: 'island' }), []);
 
-// 2. ベストシーズン（検索した月を明記）
-assert.deepEqual(texts({ best_months: [6, 7], totalMin: 100000 }, {}), ['6月はベストシーズン']);
+// --- ベストシーズン：その月だけでなく期間も書く（年をまたぐ期間・飛び飛びの期間も） ---
+assert.deepEqual(texts({ best_months: [12, 1, 2], totalMin: 100000 }, { currentMonth: 1 }), ['1月はベストシーズン（12〜2月）']);
+assert.deepEqual(texts({ best_months: [5, 6, 9, 10], totalMin: 100000 }, {}), ['6月はベストシーズン（5〜6月・9〜10月）']);
+assert.deepEqual(texts({ best_months: [6], totalMin: 100000 }, {}), ['6月はベストシーズン']);
 assert.deepEqual(texts({ best_months: [1], totalMin: 100000 }, {}), []);
 
-// 3-4. ビーチ評価（点数を出す。null は判定しない）
+// --- ビーチ：点数だけでなく評価基準の中身とビーチ名で書く ---
 assert.deepEqual(
-  texts({ beach_visibility: 4, beach_sand: 5, totalMin: 100000 }, {}),
-  ['海の透明度は5段階中4', '砂浜の美しさは5段階中5']
+  texts({ beach_name: 'ホワイトビーチ', beach_visibility: 5, beach_sand: 4, totalMin: 100000 }, {}),
+  ['ホワイトビーチは砂紋まで見える透明度（5段階中5）', '明るい色の細かい砂浜（5段階中4）']
 );
-assert.deepEqual(texts({ beach_visibility: 3, beach_sand: null, totalMin: 100000 }, {}), []);
+assert.deepEqual(texts({ beach_name: 'A', beach_visibility: 3, beach_sand: null, beach_underwater: 3, totalMin: 100000 }, {}), []);
+// シュノーケル（beach×activity）なら水中の美しさを最初に出す（これまで水中の評価は一度も理由に出ていなかった）
+assert.deepEqual(
+  texts({ beach_name: 'A', beach_visibility: 4, beach_sand: 5, beach_underwater: 5, totalMin: 100000 }, { tag1: 'beach', tag2: 'activity' })[0],
+  'Aはサンゴが広く群生し魚も多い（水中の美しさ5段階中5）'
+);
+// 街・観光の気分では、ビーチの評価より季節を先に出す
+assert.deepEqual(
+  texts({ tags: { city_base: 5, sightseeing: 5 }, best_months: [6], beach_name: 'A', beach_visibility: 5, totalMin: 100000 }, { tag1: 'city_base', tag2: 'sightseeing' }),
+  ['街の便利さ・観光スポットの多さともに5段階中5', '6月はベストシーズン', 'Aは砂紋まで見える透明度（5段階中5）']
+);
 
-// 5. 同行者
+// --- 同行者 ---
 assert.deepEqual(texts({ suited_for: ['couple'], totalMin: 100000 }, { companion: 'couple' }), ['カップル・夫婦向き']);
 
-// 6. 予算（予算の8割以下なら最安の目安を出す。「上限なし」・未指定では出さない）
-assert.deepEqual(texts({ totalMin: 76000 }, { budget: '120000' }), ['最安プランなら約7.6万円から']);
+// --- 予算：何泊の金額かを書く（予算の8割以下のときだけ。「上限なし」・未指定では出さない） ---
+assert.deepEqual(texts({ totalMin: 76000 }, { budget: '120000' }), ['最安プランなら3泊で約7.6万円から']);
 assert.deepEqual(texts({ totalMin: 110000 }, { budget: '120000' }), []);
 assert.deepEqual(texts({ totalMin: 76000 }, { budget: '999999999' }), []);
 
-// 理由が1つ以下なら、移動時間を補って1行だけの理由にならないようにする
+// --- 理由が3つに満たないときの補い ---
+// 直行便で行ける時は移動の短さを書く
 assert.deepEqual(
-  texts({ best_months: [6], flight_hours: '約9〜12時間（マニラ経由）', totalMin: 100000 }, {}),
-  ['6月はベストシーズン', '日本から片道約9〜12時間（マニラ経由）']
+  texts({ best_months: [6], flight_hours: '約5時間（成田・関西直行便）', totalMin: 100000 }, {}),
+  ['6月はベストシーズン', '日本から直行便で約5時間']
 );
+assert.deepEqual(texts({ flight_hours: '約7〜8時間（直行便）、乗継便の場合は12〜14時間', totalMin: 100000 }, {}), ['日本から直行便で約7〜8時間']);
+// 乗り継ぎや船が要る長い移動は、選ぶ理由にならないので書かない（以前は「片道約14〜16時間」が理由として出ていた）
+assert.deepEqual(texts({ flight_hours: '約14〜16時間（ホーチミン経由、シアヌークビルから船で約1時間）', totalMin: 100000 }, {}), []);
+assert.deepEqual(texts({ flight_hours: '約7〜8時間（デンパサール直行便）、サヌールから高速ボートで約30分', totalMin: 100000 }, {}), []);
+// 選んだ気分以外でも5段階中5の強みがあれば補う（「特にない」で街やビーチの点数しか出ない問題）
 assert.deepEqual(
-  texts({ flight_hours: '約7〜8時間（直行便）、乗継便の場合は12〜14時間', totalMin: 100000 }, {}),
-  ['日本から片道約7〜8時間（直行便）']
+  texts({ tags: { party: 5, island: 5, relax: 3 }, best_months: [6], totalMin: 100000 }, {}),
+  ['6月はベストシーズン', 'ナイトライフの充実度は5段階中5']
 );
-// かっこの中の「、」で切れたら、かっこを閉じる
+
+// 5段階中5の強みも無く理由が1つ以下なら、5段階中4の強みで補う（以前は長い乗り継ぎ時間が理由として出ていた島で、理由が空になるのを防ぐ）
 assert.deepEqual(
-  texts({ flight_hours: '約10〜12時間（バンコク経由、乗継2回）', totalMin: 100000 }, {}),
-  ['日本から片道約10〜12時間（バンコク経由）']
+  texts({ tags: { resort: 4, relax: 4, city_base: 4, island: 1 }, best_months: [6], totalMin: 100000 }, {}),
+  ['6月はベストシーズン', 'のんびり度は5段階中4']
 );
-// 理由が2つ以上あれば補わない
+assert.deepEqual(texts({ tags: { resort: 4, relax: 3 }, totalMin: 100000 }, {}), ['リゾート感は5段階中4']);
+
+// --- 第2・第3候補は第1候補との違いを先に書く ---
+const top = { totalMin: 150000, beach_visibility: 3, beach_sand: 4 };
 assert.deepEqual(
-  texts({ best_months: [6], beach_sand: 4, flight_hours: '約5時間', totalMin: 100000 }, {}),
-  ['6月はベストシーズン', '砂浜の美しさは5段階中4']
+  texts({ totalMin: 98000, best_months: [6], beach_name: 'B', beach_visibility: 5 }, { top }),
+  ['第1候補より最安で約5.2万円安い', '6月はベストシーズン', 'Bは砂紋まで見える透明度（5段階中5）']
 );
+// 差が1万円未満なら書かない
+assert.deepEqual(texts({ totalMin: 145000, best_months: [6] }, { top }), ['6月はベストシーズン']);
 
 // 最大3つ
 assert.equal(
   texts(
-    { tags: { beach: 5, resort: 5 }, best_months: [6], beach_visibility: 5, beach_sand: 5, suited_for: ['couple'], totalMin: 50000 },
+    { tags: { beach: 5, resort: 5 }, best_months: [6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, suited_for: ['couple'], totalMin: 50000 },
     { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000' }
   ).length,
   3
 );
 
-// 宣伝調の言い回しが残っていない
-const all = texts(
-  { tags: { beach: 5, resort: 5 }, best_months: [6], beach_visibility: 5, beach_sand: 5, suited_for: ['couple'], totalMin: 50000 },
-  { tag1: 'beach', tag2: 'resort' }
-).join('');
-assert.ok(!/ならここ|楽しめる|魅力|ちょうどいい|かなり高め/.test(all));
+// 結果画面では理由を「、」でつないで1文にするので、1つの理由の中に「、」を入れない。宣伝調の言い回しも残っていない
+const full = { tags: { beach: 5, relax: 4, party: 5 }, best_months: [12, 1, 2, 6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, beach_underwater: 4, suited_for: ['couple'], flight_hours: '約5時間（成田・関西直行便）', totalMin: 50000 };
+[['beach', 'relax'], ['beach', 'activity'], ['city_base', 'party'], ['', '']].forEach(([tag1, tag2]) => {
+  texts(full, { tag1, tag2, budget: '100000', companion: 'couple', top: { totalMin: 90000 } }).forEach(t => {
+    assert.ok(!t.includes('、'), t);
+    assert.ok(!/ならここ|楽しめる|魅力|ちょうどいい|かなり高め|おすすめ/.test(t), t);
+  });
+});
+
+// --- 第1候補の決め手（第2候補との比較） ---
+const dfCtx = { tag1: 'beach', tag2: 'relax', nights: 3, companion: '', companionLabelMap };
+// 気分の点数で決まった時は、どの点数かを書く
+assert.deepEqual(
+  decidingFactor({ tags: { beach: 5, relax: 5 }, tagScore: 10, inSeason: true, totalMin: 90000 }, { tagScore: 9, inSeason: true }, dfCtx),
+  { categories: ['tag1', 'tag2'], text: 'ビーチの充実度・のんびり度ともに5段階中5で候補の中でいちばん高い' }
+);
+// 気分の点数が並んで金額で決まった時は、金額も書く。1つの理由の中に「、」を入れない
+assert.deepEqual(
+  decidingFactor({ tags: { beach: 5, relax: 5 }, tagScore: 10, inSeason: true, totalMin: 73500 }, { tagScore: 10, inSeason: true }, dfCtx),
+  { categories: ['budget', 'tag1', 'tag2'], text: 'ビーチの充実度・のんびり度ともに5段階中5の候補の中でいちばん安く行ける（3泊で約7.4万円から）' }
+);
+// 気分の点数が4未満のタグがあれば、低い点数を決め手として書かない（4以上のタグは別の理由として残す）
+assert.deepEqual(
+  decidingFactor({ tags: { beach: 4, activity: 2 }, tagScore: 6, inSeason: true, totalMin: 90000 }, { tagScore: 5, inSeason: true }, { ...dfCtx, tag2: 'activity' }),
+  { categories: [], text: '選んだ気分の点数の合計が候補の中でいちばん高い' }
+);
+// 気分を選んでいない時（季節は次の理由で書くので、決め手には入れない）
+assert.deepEqual(
+  decidingFactor({ tagScore: null, inSeason: true, totalMin: 73500 }, { tagScore: null, inSeason: true }, { ...dfCtx, tag1: '', tag2: '' }),
+  { categories: ['budget'], text: '候補の中でいちばん安く行ける（3泊で約7.4万円から）' }
+);
+assert.deepEqual(
+  decidingFactor({ matchesCompanion: true, tagScore: null }, { matchesCompanion: false, tagScore: null }, { ...dfCtx, tag1: '', companion: 'couple' }),
+  { categories: ['companion'], text: 'カップル・夫婦向きの条件を満たしている' }
+);
+assert.equal(decidingFactor({ tagScore: 10 }, undefined, dfCtx), null);
 
 console.log('All recommendation-reasons tests passed.');

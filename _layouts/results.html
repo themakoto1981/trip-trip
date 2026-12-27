@@ -141,23 +141,6 @@ layout: default
     return html;
   }
 
-  function decidingFactor(top, runnerUp, ctx) {
-    if (!runnerUp) { return null; }
-    if (top.tagScore !== null && runnerUp.tagScore !== null && top.tagScore !== runnerUp.tagScore) {
-      return { categories: ['tag1', 'tag2'], text: '選んだ条件との一致度が候補の中でいちばん高い' };
-    }
-    if (top.matchesCompanion !== runnerUp.matchesCompanion) {
-      return { categories: ['companion'], text: (ctx.companionLabelMap[ctx.companion] || ctx.companion) + '向きの条件を満たしている' };
-    }
-    if (top.inSeason !== runnerUp.inSeason) {
-      return { categories: ['season'], text: '候補の中でこの時期がベストシーズンに当たる' };
-    }
-    // タグ・同行者・季節が同点の場合、総額の差が実質的な決め手になる。
-    // ただし「価格だけで1位が決まった」ように読めないよう、条件適合度が同水準であることを前置きし、
-    // 価格は数ある判断材料のうちの一つとして表現する（2026-12-04、ユーザー指摘）。宣伝調にせず事実だけを書く（2026-12-27）
-    return { categories: ['budget'], text: '条件の一致度が同じ候補の中で、最安の目安がいちばん安い' };
-  }
-
   // 海の特徴（3項目）：カードを開かなくても個別の★が見える、常時表示のコンパクト版
   function beachQualityCompactHtml(d) {
     if (!d.beach_name) { return ''; }
@@ -288,12 +271,12 @@ layout: default
         ? '<span class="mini-season on">おすすめ</span>'
         : '<span class="mini-season off">別の選択肢</span>';
       var reasons = window.computeRecommendationReasons(d, {
-        tag1: tag1, tag2: tag2, currentMonth: currentMonth, companion: companion, budget: budget,
-        tagLabelMap: tagLabelMap, companionLabelMap: companionLabelMap
+        tag1: tag1, tag2: tag2, currentMonth: currentMonth, nights: nights, companion: companion, budget: budget,
+        companionLabelMap: companionLabelMap, top: index > 0 ? filtered[0] : null
       });
       var reasonSentences = reasons.map(function (r) { return r.text; });
       if (index === 0) {
-        var decisive = decidingFactor(d, filtered[1], { companion: companion, companionLabelMap: companionLabelMap });
+        var decisive = window.computeRecommendationReasons.decidingFactor(d, filtered[1], { tag1: tag1, tag2: tag2, nights: nights, companion: companion, companionLabelMap: companionLabelMap });
         if (decisive) {
           reasons = reasons.filter(function (r) { return decisive.categories.indexOf(r.category) === -1; });
           reasonSentences = [decisive.text].concat(reasons.slice(0, 2).map(function (r) { return r.text; }));

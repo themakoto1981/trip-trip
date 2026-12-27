@@ -82,7 +82,7 @@ layout: default
   .beach-rating-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.2rem 0.5rem; }
   .beach-rating-label { font-size: 0.78rem; color: var(--sb-brown-soft); width: 88px; flex-shrink: 0; }
   .beach-rating-stars { display: flex; gap: 2px; flex-shrink: 0; }
-  .beach-rating-na { font-size: 0.75rem; color: var(--sb-brown-soft); }
+  .beach-rating-na { font-size: 0.75rem; color: var(--sb-brown-soft); margin: 0.35rem 0 0; }
   .beach-rating-detail summary {
     cursor: pointer;
     font-size: 0.78rem;
@@ -99,8 +99,14 @@ layout: default
   .beach-rating-detail-label { font-size: 0.82rem; font-weight: 600; color: var(--sb-green-dark); }
   .beach-rating-detail-desc { font-size: 0.78rem; color: var(--sb-brown-soft); line-height: 1.55; }
   .beach-rating-note { background: var(--sb-cream); border-left: 3px solid var(--sb-gold); padding: 0.5rem 0.7rem; border-radius: 8px; font-size: 0.76rem; color: var(--sb-brown-soft); line-height: 1.6; margin-top: 0.7rem; }
-  .result-season-row { margin: 0 0 0.4rem; }
-  .result-price-note { font-size: 0.74rem; color: var(--sb-brown-soft); margin: 0 0 0.5rem; line-height: 1.5; }
+  /* 目安総額と季節を1行に（季節は小さなピル） */
+  .result-price-row { display: flex; align-items: center; flex-wrap: wrap; gap: 0.3rem 0.6rem; margin: 0.2rem 0 0.6rem; }
+  .result-price-row .result-card-price { margin: 0; }
+  .result-price-row .mini-season { padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.74rem; }
+  .result-price-row .mini-season.on { background: rgba(0,112,74,0.08); }
+  .result-price-row .mini-season.off { background: var(--sb-cream); }
+  .result-price-row .result-card-meta { font-size: 0.76rem; margin: 0; }
+  .result-price-note { font-size: 0.78rem; color: var(--sb-brown-soft); margin: 0.6rem 0 0; line-height: 1.5; }
   .result-detail-link { display: inline-block; margin-top: 0.7rem; font-size: 0.85rem; font-weight: 700; color: var(--sb-green); }
 </style>
 
@@ -149,38 +155,24 @@ layout: default
     return html;
   }
 
-  // 海の特徴（3項目）：カードを開かなくても個別の★が見える、常時表示のコンパクト版
-  function beachQualityCompactHtml(d) {
+  // おすすめビーチの枠（1つにまとめる）：ビーチ名・波の有無 → ★（評価済みの項目だけ） → 未確認の項目は1行にまとめる → 評価の根拠（折りたたみ）（2026-12-27）
+  function beachBoxHtml(d) {
     if (!d.beach_name) { return ''; }
-    var rows = [
-      { label: '海の透明度', value: d.beach_visibility },
-      { label: '水中の美しさ', value: d.beach_underwater },
-      { label: '砂浜の美しさ', value: d.beach_sand }
+    var items = [
+      { key: 'visibility', label: '海の透明度', detail: '①浅瀬の海底視認性', value: d.beach_visibility },
+      { key: 'underwater', label: '水中の美しさ', detail: '②水中の美しさ', value: d.beach_underwater },
+      { key: 'sand', label: '砂浜の美しさ', detail: '③砂の美しさ', value: d.beach_sand }
     ];
-    var rowsHtml = rows.map(function (r) {
-      var valueHtml = (r.value === null || r.value === undefined)
-        ? '<span class="beach-rating-na">未確認</span>'
-        : '<span class="beach-rating-stars">' + starsSvg(r.value) + '</span>';
-      return '<div class="beach-rating-row"><span class="beach-rating-label">' + r.label + '</span>' + valueHtml + '</div>';
+    var rated = items.filter(function (r) { return r.value !== null && r.value !== undefined; });
+    var unrated = items.filter(function (r) { return r.value === null || r.value === undefined; });
+    var rowsHtml = rated.map(function (r) {
+      return '<div class="beach-rating-row"><span class="beach-rating-label">' + r.label + '</span><span class="beach-rating-stars">' + starsSvg(r.value) + '</span></div>';
     }).join('');
-    return '<div class="beach-rating-box"><div class="beach-rating-rows">' + rowsHtml + '</div></div>';
-  }
-
-  // 代表ビーチ名・波の有無・評価の根拠（詳細展開）：カード後半に表示
-  function beachDetailBoxHtml(d) {
-    if (!d.beach_name) { return ''; }
-    var detailLabels = { visibility: '①浅瀬の海底視認性', underwater: '②水中の美しさ', sand: '③砂の美しさ' };
-    var detailRows = [
-      { key: 'visibility', value: d.beach_visibility },
-      { key: 'underwater', value: d.beach_underwater },
-      { key: 'sand', value: d.beach_sand }
-    ];
-    var detailHtml = detailRows.map(function (r) {
-      var desc = (r.value === null || r.value === undefined)
-        ? '情報が十分でないため未評価です。'
-        : (RUBRIC[r.key][r.value] || '');
-      var stars = (r.value === null || r.value === undefined) ? '' : starsSvg(r.value);
-      return '<div class="beach-rating-detail-row"><div class="beach-rating-detail-row-head"><span class="beach-rating-detail-label">' + detailLabels[r.key] + '</span><span class="beach-rating-stars">' + stars + '</span></div><div class="beach-rating-detail-desc">' + desc + '</div></div>';
+    var naHtml = unrated.length
+      ? '<p class="beach-rating-na">' + unrated.map(function (r) { return r.label; }).join('・') + 'は未確認</p>'
+      : '';
+    var detailHtml = rated.map(function (r) {
+      return '<div class="beach-rating-detail-row"><div class="beach-rating-detail-row-head"><span class="beach-rating-detail-label">' + r.detail + '</span><span class="beach-rating-stars">' + starsSvg(r.value) + '</span></div><div class="beach-rating-detail-desc">' + (RUBRIC[r.key][r.value] || '') + '</div></div>';
     }).join('');
     if (d.beach_note) {
       detailHtml += '<div class="beach-rating-note">補足：' + d.beach_note + '</div>';
@@ -188,7 +180,8 @@ layout: default
     var waveBadge = d.beach_waves ? '<span class="beach-wave-badge">波' + d.beach_waves + '</span>' : '';
     return '<div class="beach-rating-box">' +
       '<div class="beach-rating-box-head"><span class="beach-rating-beach">おすすめビーチ：' + d.beach_name + '</span>' + waveBadge + '</div>' +
-      '<details class="beach-rating-detail"><summary></summary>' + detailHtml + '</details>' +
+      (rowsHtml ? '<div class="beach-rating-rows">' + rowsHtml + '</div>' : '') + naHtml +
+      (detailHtml ? '<details class="beach-rating-detail"><summary></summary>' + detailHtml + '</details>' : '') +
       '</div>';
   }
 
@@ -343,14 +336,12 @@ layout: default
         '</div>' +
         (d.description ? '<p class="result-card-desc">' + d.description + '</p>' : '') +
         reasonsHtml +
-        beachQualityCompactHtml(d) +
-        '<div class="result-season-row">' + seasonBadge + (d.inSeason ? '' : ' <span class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</span>') + '</div>' +
-        '<div class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</div>' +
-        '<p class="result-price-note">やす旅（LCC＋格安宿）〜らぐ旅（ANA・JAL＋高級宿）までの幅です</p>' +
+        beachBoxHtml(d) +
+        '<div class="result-price-row"><span class="result-card-price">目安総額 ' + d.totalMin.toLocaleString() + '〜' + d.totalMax.toLocaleString() + '円</span>' +
+        seasonBadge + (d.inSeason ? '' : '<span class="result-card-meta">おすすめ月: ' + d.best_months.join(', ') + '月</span>') + '</div>' +
         '</div>' +
         '</div>' +
-        beachDetailBoxHtml(d) +
-        '<details class="result-breakdown"><summary></summary>' + breakdown + '</details>' +
+        '<details class="result-breakdown"><summary></summary><p class="result-price-note">目安総額は、やす旅（LCC＋格安宿）〜らぐ旅（ANA・JAL＋高級宿）までの幅です</p>' + breakdown + '</details>' +
         '<a class="result-detail-link" href="' + targetUrl + '">記事で詳しく見る →</a>';
       list.appendChild(li);
     });

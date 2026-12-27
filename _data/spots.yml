@@ -947,30 +947,30 @@ coron-guide:
     desc: アイランドホッピングのランチ休憩で使われる小さなビーチ
     category: beach
     tags: ["ビーチ"]
-  - name: "RB Transient House"
-    lat: 11.9972762
-    lng: 120.2095739
-    desc: "町なかのシンプルな安宿、やす旅向け"
+  - name: "Outpost Hostel - Coron"
+    lat: 12.0057168
+    lng: 120.1989154
+    desc: "町なかのホステル、個室あり、やす旅向け"
     type: hotel
     letter: "や"
-    url: "https://www.agoda.com/"
-    image: "https://pix8.agoda.net/hotelImages/984/984058/984058_16020604470039693400.jpg?va=1&ca=6&ce=1&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D22752161"
+    image: "https://pix8.agoda.net/hotelImages/22752161/0/40b7c325942c60ab2d8b845230c75b04.jpeg?ce=3&s=1024x768"
   - name: "Kokosnuss Garden Resort"
     lat: 12.0079189
     lng: 120.1996948
-    desc: "プールと庭のある町なかの標準リゾート、ゆる旅向け"
+    desc: "プールと庭のある町はずれの標準リゾート、ゆる旅向け"
     type: hotel
     letter: "ゆ"
-    url: "https://www.booking.com/"
-    image: "https://pix8.agoda.net/hotelImages/271840/0/175ef3f9cebd5f4955d91a69c0f4082a.jpeg?va=1&ce=3&s=1024x768"
-  - name: "Huma Island Resort & Spa"
-    lat: 12.0534
-    lng: 119.9046
-    desc: "ブスアンガ沖のプライベートアイランドに建つ高級ヴィラリゾート、らぐ旅向け"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D271840"
+    image: "https://pix8.agoda.net/hotelImages/271840/0/175ef3f9cebd5f4955d91a69c0f4082a.jpeg?ce=3&s=1024x768"
+  - name: "The Funny Lion"
+    lat: 12.0040052
+    lng: 120.1923714
+    desc: "プール付きのブティックホテル、らぐ旅向け"
     type: hotel
     letter: "ら"
-    url: "https://www.humaislandresort.com/"
-    image: "https://pix8.agoda.net/hotelImages/529/529494/529494_17021319250050997076.jpg?va=1&ca=6&ce=1&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D624562"
+    image: "https://pix8.agoda.net/hotelImages/624562/0/775b4266fe41cc84c858b7b2664afccb.jpeg?ce=3&s=1024x768"
 
 nusa-lembongan-guide:
   - name: マッシュルームベイ

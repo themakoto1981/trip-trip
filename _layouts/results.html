@@ -104,7 +104,7 @@ layout: default
 <div class="result-list-card"><ul id="result-list"></ul></div>
 <a class="back-link" id="back-link" href="{{ '/' | relative_url }}">← 条件を変更する</a>
 
-<script src="{{ '/assets/js/recommendation-reasons.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/recommendation-reasons.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
   var destinations = {{ site.data.destinations | jsonify }};
   document.getElementById('back-link').href = '{{ site.baseurl }}/' + window.location.search;

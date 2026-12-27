@@ -108,26 +108,37 @@
 
   // --- 自由入力のキーワード辞書 ---
   var COUNTRY_WORDS = [
-    ['thailand', ['タイ', 'プーケット', 'サムイ', 'クラビ', 'ピピ', 'パタヤ']],
-    ['indonesia', ['インドネシア', 'バリ', 'ロンボク', 'ギリ']],
-    ['philippines', ['フィリピン', 'セブ', 'ボラカイ', 'パラワン', 'エルニド', 'ボホール']],
-    ['vietnam', ['ベトナム', 'ダナン', 'ニャチャン', 'フーコック']],
-    ['malaysia', ['マレーシア', 'ランカウイ', 'ペナン', 'コタキナバル']],
-    ['cambodia', ['カンボジア', 'シアヌークビル']]
+    ['thailand', ['タイ', 'プーケット', 'サムイ', 'クラビ', 'ピピ', 'パタヤ', 'リペ', 'チャン島', 'タオ島', 'ライレイ', 'ラン島', 'クード', 'パンガン', 'ランタ', 'サメット', 'マック島', 'ヤオ', 'ホアヒン', 'クラダン', 'コームック', 'パヤム', 'ガイ島', 'バンコク']],
+    ['indonesia', ['インドネシア', 'バリ', 'ロンボク', 'ギリ', 'パリ島', 'ペニダ', 'レンボンガン', 'コモド', 'ウェ島', 'ベリトゥン', 'ビンタン', 'カリムンジャワ', 'ラジャアンパット', 'スンバ', 'ジャカルタ']],
+    ['philippines', ['フィリピン', 'セブ', 'ボラカイ', 'パラワン', 'エルニド', 'ボホール', 'コロン', 'シアルガオ', 'カミギン', 'シキホール', 'モアルボアル', 'バンタヤン', 'カモテス', 'アポ島', 'ディナガット', 'マニラ']],
+    ['vietnam', ['ベトナム', 'ダナン', 'ホイアン', 'ニャチャン', 'フーコック', 'コンダオ', 'ムイネー', 'フークイ', 'ホーチミン']],
+    ['malaysia', ['マレーシア', 'ランカウイ', 'ペナン', 'コタキナバル', 'レダン', 'ティオマン', 'ペルヘンティアン', 'パンコール', 'クアラルンプール']],
+    ['cambodia', ['カンボジア', 'シアヌークビル', 'ロン島', 'ロンサンレム']]
   ];
+  // 気分の言葉。目的が気分に結びつかない言葉（一人旅・友達と・初心者向け・定番など）は拾わない
   var MOOD_WORDS = {
-    beach: ['ビーチ', '海', '透明', '白砂', '島'],
-    relax: ['のんびり', 'まったり', 'ゆっくり', '静か', '癒', 'くつろ', '何もしない'],
-    resort: ['リゾート', 'ホテル', 'プールヴィラ', 'ヴィラ'],
-    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'ダイビング', 'マリンスポーツ', 'サーフィン', '遊び'],
-    party: ['パーティ', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー'],
-    city: ['都会', '街', '都市', 'ショッピング'],
+    beach: ['ビーチ', '海', '透明', '白砂', '島', '秘境', '穴場', '南国', '絶景', '映え', 'エメラルド', 'サンセット', '夕日', '夕陽', '人が少な', '混んでな', '自然'],
+    relax: ['のんびり', 'まったり', 'ゆっくり', '静か', '癒', 'くつろ', '何もしない', 'ぼーっと', 'ぼーっ', 'だらだら', 'ダラダラ', 'ごろごろ', 'ゴロゴロ', '休養', 'リフレッシュ', 'デトックス', '読書', 'のどか'],
+    resort: ['リゾート', 'ホテル', 'プールヴィラ', 'ヴィラ', 'ハネムーン', '新婚', '記念日', 'カップル', '女子旅', 'スパ', 'エステ', 'マッサージ', '子連れ', '家族', 'ファミリー', 'オールインクルーシブ', 'インフィニティプール', 'プール'],
+    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'アイランドホッピング', 'ホッピング', '泳'],
+    party: ['パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
+    city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
     sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産']
   };
   var BUDGET_OPTIONS = [80000, 120000, 180000, 250000, 400000];
 
+  var KANJI_DIGITS = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9, '十': 10 };
   function toHalfWidth(s) {
-    return s.replace(/[０-９]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    s = s.replace(/[０-９Ａ-Ｚａ-ｚ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    // 「三泊」「五日間」「十二月」などの漢数字（十一・十二まで）
+    s = s.replace(/十([一二])(?=\s*月)/g, function (x, d) { return String(10 + KANJI_DIGITS[d]); });
+    s = s.replace(/[一二三四五六七八九十](?=\s*(泊|日間|連休|週間|月))/g, function (c) { return String(KANJI_DIGITS[c]); });
+    return s.replace(/(\d),(?=\d{3})/g, '$1');
+  }
+  // 国名・気分の言葉を含んでしまう別の言葉（「タイミング」のタイ、「バリアフリー」のバリ、「ダイバー」のバー など）を先に外す
+  var NOISE_WORDS = /タイミング|タイプ|タイム|ネクタイ|バリバリ|バリアフリー|バリエーション|ギリギリ|バーベキュー|オーバー|メンバー|カバー|レストラン/g;
+  function normalize(text) {
+    return toHalfWidth(text || '').replace(/ダイバー/g, 'ダイビング').replace(NOISE_WORDS, '');
   }
   function hasAny(text, words) {
     for (var i = 0; i < words.length; i++) { if (text.indexOf(words[i]) !== -1) { return true; } }
@@ -149,43 +160,72 @@
   }
 
   function parseBudget(t) {
-    var m = t.match(/(\d+)\s*万/);
+    var m = t.match(/(\d+)\s*万/) || t.match(/(\d{5,7})\s*円/);
     if (m) {
-      var yen = parseInt(m[1], 10) * 10000;
+      var yen = parseInt(m[1], 10) * (m[0].indexOf('万') !== -1 ? 10000 : 1);
       for (var i = 0; i < BUDGET_OPTIONS.length; i++) { if (yen <= BUDGET_OPTIONS[i]) { return String(BUDGET_OPTIONS[i]); } }
       return '999999999';
     }
-    if (hasAny(t, ['格安', '激安', '最安', '節約', 'バックパック'])) { return '80000'; }
-    if (hasAny(t, ['安く', '安い', '安め', 'お手頃', 'リーズナブル'])) { return '120000'; }
-    if (hasAny(t, ['贅沢', '高級', 'ラグジュアリー', 'リッチ', 'ご褒美'])) { return '999999999'; }
+    // 「プチ贅沢」「ちょっと贅沢」は「贅沢」より先に見る
+    if (hasAny(t, ['プチ贅沢', 'ちょっと贅沢', '少し贅沢', 'ちょい贅沢', 'プチリッチ', 'ちょっといい'])) { return '250000'; }
+    if (hasAny(t, ['格安', '激安', '最安', '節約', 'バックパック', '貧乏', '学生', 'お金をかけず', 'お金かけず', '低予算', 'とにかく安'])) { return '80000'; }
+    if (hasAny(t, ['安く', '安い', '安め', 'お手頃', '手頃', 'リーズナブル', 'コスパ', 'お得', 'プチプラ'])) { return '120000'; }
+    if (hasAny(t, ['贅沢', '高級', 'ラグジュアリー', 'リッチ', 'ご褒美', '豪華', '5つ星', '五つ星', 'ラグジュ', 'お金に糸目', '予算は気にしない', '予算気にしない'])) { return '999999999'; }
     return null;
+  }
+
+  function nightsOption(n) {
+    if (n <= 2) { return '2'; }
+    if (n === 3 || n === 4) { return String(n); }
+    return '6';
   }
 
   function parseNights(t) {
     var m = t.match(/(\d+)\s*泊/);
-    if (m) {
-      var n = parseInt(m[1], 10);
-      if (n <= 2) { return '2'; }
-      if (n === 3 || n === 4) { return String(n); }
-      return '6';
-    }
-    if (hasAny(t, ['1週間', '一週間', '長期'])) { return '6'; }
-    if (hasAny(t, ['週末', '連休'])) { return '2'; }
+    if (m) { return nightsOption(parseInt(m[1], 10)); }
+    // 「5日間」「3連休」は泊数＝日数−1
+    var d = t.match(/(\d+)\s*(日間|連休)/);
+    if (d) { return nightsOption(Math.max(1, parseInt(d[1], 10) - 1)); }
+    if (/(\d+)\s*週間/.test(t) || hasAny(t, ['1週間', '一週間', '長期', 'ロングステイ', '長め', '長く滞在', '2週間'])) { return '6'; }
+    if (hasAny(t, ['週末', '連休', '弾丸', '土日', '短期', 'サクッと', 'さくっと', 'ショートトリップ', '有給1日', '休み少な'])) { return '2'; }
     return null;
   }
 
-  function parseFreeText(text) {
-    var t = toHalfWidth(text || '');
+  // 連休・行事・季節の言葉 → 月（上から順に見る。「年末年始」は「年末」より先、「夏休み」は「夏」より先）
+  var MONTH_WORDS = [
+    [1, ['年末年始', '正月', '年始', '年明け']],
+    [12, ['年末', 'クリスマス', '冬休み']],
+    [5, ['ゴールデンウィーク', 'ゴールデンウイーク', 'GW', 'gw']],
+    [8, ['お盆', '夏休み']],
+    [9, ['シルバーウィーク', 'シルバーウイーク']],
+    [3, ['春休み', '卒業旅行', '卒旅']],
+    [7, ['海の日', '梅雨明け']],
+    [11, ['紅葉', '文化の日']],
+    [8, ['夏']],
+    [1, ['冬']],
+    [4, ['春']],
+    [10, ['秋']]
+  ];
+
+  function parseMonth(t, now) {
+    var mm = t.match(/(\d{1,2})\s*月/);
+    var month = mm ? parseInt(mm[1], 10) : null;
+    if (month >= 1 && month <= 12) { return month; }
+    if (hasAny(t, ['今月', '近いうち', 'すぐ'])) { return 'now'; }
+    if (hasAny(t, ['来月'])) { return now.getMonth() + 2 > 12 ? 1 : now.getMonth() + 2; }
+    for (var i = 0; i < MONTH_WORDS.length; i++) {
+      if (hasAny(t, MONTH_WORDS[i][1])) { return MONTH_WORDS[i][0]; }
+    }
+    return null;
+  }
+
+  function parseFreeText(text, now) {
+    var t = normalize(text);
     var a = {};
     var mood = parseMood(t);
     if (mood) { a.scene = moodById(mood).scene; a.mood = mood; }
-    var mm = t.match(/(\d{1,2})\s*月/);
-    var month = mm ? parseInt(mm[1], 10) : null;
-    if (month >= 1 && month <= 12) {
-      a.month = month;
-    } else if (hasAny(t, ['今月', '近いうち', 'すぐ'])) {
-      a.month = 'now';
-    }
+    var month = parseMonth(t, now || new Date());
+    if (month) { a.month = month; }
     var nights = parseNights(t);
     if (nights) { a.nights = nights; }
     var budget = parseBudget(t);

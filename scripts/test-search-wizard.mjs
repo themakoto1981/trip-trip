@@ -84,7 +84,110 @@ assert.deepEqual(SW.parseFreeText('リゾートに泊まって観光も'), { sce
 assert.deepEqual(SW.parseFreeText('週末にベトナム'), { nights: '2', country: 'vietnam' });
 assert.deepEqual(SW.parseFreeText('1週間くらい'), { nights: '6' });
 assert.deepEqual(SW.parseFreeText('今月行けるところ'), { month: 'now' });
+// 月の言葉（2026-12-28）：連休・行事・季節も月として拾い、月の質問を飛ばす
+assert.deepEqual(SW.parseFreeText('正月に秘境的な島に行きたい'), { scene: 'sea', mood: 'island_relax', month: 1 });
+assert.equal(SW.parseFreeText('お正月休みに').month, 1);
+assert.equal(SW.parseFreeText('年末年始に海外').month, 1);
+assert.equal(SW.parseFreeText('年明けに').month, 1);
+assert.equal(SW.parseFreeText('年末に').month, 12);
+assert.equal(SW.parseFreeText('クリスマスに').month, 12);
+assert.equal(SW.parseFreeText('冬休みに').month, 12);
+assert.equal(SW.parseFreeText('GWに').month, 5);
+assert.equal(SW.parseFreeText('ＧＷに').month, 5);
+assert.equal(SW.parseFreeText('ゴールデンウィークに').month, 5);
+assert.equal(SW.parseFreeText('お盆休みに').month, 8);
+assert.equal(SW.parseFreeText('夏休みに').month, 8);
+assert.equal(SW.parseFreeText('シルバーウィークに').month, 9);
+assert.equal(SW.parseFreeText('春休みに').month, 3);
+assert.equal(SW.parseFreeText('卒業旅行で').month, 3);
+assert.equal(SW.parseFreeText('夏に').month, 8);
+assert.equal(SW.parseFreeText('冬の寒さから逃げたい').month, 1);
+assert.equal(SW.parseFreeText('春に').month, 4);
+assert.equal(SW.parseFreeText('秋に').month, 10);
+// 数字の月が優先（「年末の12月」「3月の春休み」）
+assert.equal(SW.parseFreeText('3月の春休み').month, 3);
+assert.equal(SW.parseFreeText('2月の冬').month, 2);
+// 来月：今日の日付から
+assert.equal(SW.parseFreeText('来月', new Date(2026, 11, 28)).month, 1);
+assert.equal(SW.parseFreeText('来月', new Date(2026, 4, 1)).month, 6);
+assert.equal(SW.parseFreeText('ゆっくりしたい').month, undefined);
 assert.deepEqual(SW.parseFreeText('格安で'), { budget: '80000' });
+assert.equal(SW.parseFreeText('海の日の連休').month, 7);
+assert.equal(SW.parseFreeText('梅雨明けに').month, 7);
+assert.equal(SW.parseFreeText('紅葉の時期に').month, 11);
+assert.equal(SW.parseFreeText('卒旅').month, 3);
+assert.equal(SW.parseFreeText('十二月に').month, 12);
+assert.equal(SW.parseFreeText('三月に').month, 3);
+
+// --- よくある検索ワードの網羅（2026-12-28） ---
+const mood = t => SW.parseFreeText(t).mood;
+// 気分
+assert.equal(mood('秘境っぽいところ'), 'island_relax');
+assert.equal(mood('穴場の島'), 'island_relax');
+assert.equal(mood('絶景が見たい'), 'island_relax');
+assert.equal(mood('インスタ映えするところ'), 'island_relax');
+assert.equal(mood('人が少ないところ'), 'island_relax');
+assert.equal(mood('ぼーっとしたい'), 'island_relax');
+assert.equal(mood('南国でリフレッシュ'), 'island_relax');
+assert.equal(mood('ハネムーン'), 'resort_relax');
+assert.equal(mood('新婚旅行で'), 'resort_relax');
+assert.equal(mood('女子旅でスパ'), 'resort_relax');
+assert.equal(mood('子連れで家族旅行'), 'resort_relax');
+assert.equal(mood('カップルで記念日'), 'resort_relax');
+assert.equal(mood('ウミガメと泳ぎたい'), 'beach_activity');
+assert.equal(mood('ジンベエザメ'), 'beach_activity');
+assert.equal(mood('ダイバー向け'), 'beach_activity');
+assert.equal(mood('アイランドホッピング'), 'beach_activity');
+assert.equal(mood('カップルでシュノーケル'), 'beach_activity');
+assert.equal(mood('フルムーンパーティー'), 'party_island');
+assert.equal(mood('お酒を飲みたい'), 'party_island');
+assert.equal(mood('ナイトマーケットで買い物'), 'city_beach');
+assert.equal(mood('海も夜も楽しみたい'), 'city_beach');
+// 気分に結びつかない言葉は拾わない
+assert.equal(mood('一人旅'), undefined);
+assert.equal(mood('友達と'), undefined);
+assert.equal(mood('初心者向けの定番'), undefined);
+assert.equal(mood('バーベキュー'), undefined);
+// 日数
+const nights = t => SW.parseFreeText(t).nights;
+assert.equal(nights('弾丸で'), '2');
+assert.equal(nights('土日で'), '2');
+assert.equal(nights('サクッと'), '2');
+assert.equal(nights('3連休'), '2');
+assert.equal(nights('4連休'), '3');
+assert.equal(nights('5日間'), '4');
+assert.equal(nights('4泊5日'), '4');
+assert.equal(nights('三泊'), '3');
+assert.equal(nights('10日間'), '6');
+assert.equal(nights('2週間'), '6');
+assert.equal(nights('ロングステイ'), '6');
+assert.equal(nights('10日に出発'), undefined);
+// 予算
+const budget = t => SW.parseFreeText(t).budget;
+assert.equal(budget('プチ贅沢'), '250000');
+assert.equal(budget('ちょっと贅沢に'), '250000');
+assert.equal(budget('贅沢に'), '999999999');
+assert.equal(budget('豪華に'), '999999999');
+assert.equal(budget('5つ星ホテル'), '999999999');
+assert.equal(budget('コスパ重視'), '120000');
+assert.equal(budget('学生旅行'), '80000');
+assert.equal(budget('予算150,000円'), '180000');
+assert.equal(budget('100000円'), '120000');
+// 国（島の名前から）
+const country = t => SW.parseFreeText(t).country;
+assert.equal(country('リペ島'), 'thailand');
+assert.equal(country('ランタ島'), 'thailand');
+assert.equal(country('シアルガオ'), 'philippines');
+assert.equal(country('コロン島'), 'philippines');
+assert.equal(country('ロン島'), 'cambodia');
+assert.equal(country('ヌサペニダ'), 'indonesia');
+assert.equal(country('ラジャアンパット'), 'indonesia');
+assert.equal(country('ホイアン'), 'vietnam');
+assert.equal(country('レダン島'), 'malaysia');
+// 国名を含む別の言葉で国を決めない
+assert.equal(country('いいタイミングで'), undefined);
+assert.equal(country('バリアフリー'), undefined);
+assert.equal(country('ギリギリの予算'), undefined);
 assert.deepEqual(SW.parseFreeText('予算50万'), { budget: '999999999' });
 // 「したい」の「たい」をタイと誤認しない
 assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'sea', mood: 'island_relax' });

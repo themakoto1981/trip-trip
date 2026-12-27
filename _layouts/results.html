@@ -22,7 +22,8 @@ layout: default
     display: block;
   }
   .result-card-content { flex: 1 1 auto; min-width: 0; }
-  @media (max-width: 340px) {
+  /* スマホでは写真の右の狭い列に文章を押し込まず、写真を上・文章と理由の吹き出しを下に全幅で積む（2026-12-27、以前は340px以下だけ） */
+  @media (max-width: 480px) {
     .result-card-body { flex-direction: column; }
     .result-banner-link { width: 100%; max-width: none; }
     .result-banner { aspect-ratio: 16 / 9; }
@@ -60,8 +61,12 @@ layout: default
   .mini-season.off { color: var(--sb-brown-soft); font-weight: 500; }
   .mini-season.warn { color: #B54A32; }
   .back-link { display: inline-block; margin-top: 1.5rem; }
-  .result-reasons-heading { font-size: 0.76rem; font-weight: 700; color: var(--sb-brown-soft); margin: 0.4rem 0 0.15rem; }
-  .result-reasons-text { font-size: 0.84rem; color: var(--sb-green-dark); line-height: 1.6; margin: 0 0 0.6rem; }
+  /* 理由文は象のマスコットが話しかける吹き出し（検索ポップアップの吹き出しと同じ角丸・色） */
+  .result-reasons { display: flex; align-items: flex-start; gap: 0.45rem; margin: 0.5rem 0 0.7rem; }
+  .result-reasons-avatar { flex: none; width: 34px; height: 34px; margin-top: 0.1rem; }
+  .result-reasons-bubble { flex: 1 1 auto; min-width: 0; background: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 4px 14px 14px 14px; padding: 0.45rem 0.8rem 0.5rem; }
+  .result-reasons-heading { font-size: 0.76rem; font-weight: 700; color: var(--sb-brown-soft); margin: 0 0 0.1rem; }
+  .result-reasons-text { font-size: 0.84rem; color: var(--sb-green-dark); line-height: 1.6; margin: 0; }
   .page-subtitle { color: var(--sb-brown-soft); margin: 0.2rem 0 0.6rem; font-size: 0.92rem; }
   .condition-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
   .condition-chip { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown-soft); font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
@@ -284,7 +289,8 @@ layout: default
       }
       var reasonsHeading = index === 0 ? 'この島を選んだ理由' : '気になるポイント';
       var reasonsHtml = reasonSentences.length
-        ? '<p class="result-reasons-heading">' + reasonsHeading + '</p><p class="result-reasons-text">' + reasonSentences.join('、') + '。</p>'
+        ? '<div class="result-reasons"><img class="result-reasons-avatar" src="{{ '/assets/images/mascot-elephant.png' | relative_url }}" alt="" width="34" height="34">' +
+          '<div class="result-reasons-bubble"><p class="result-reasons-heading">' + reasonsHeading + '</p><p class="result-reasons-text">' + reasonSentences.join('、') + '。</p></div></div>'
         : '';
       var targetUrl = '{{ site.baseurl }}' + d.url;
       var seasonBadge = d.inSeason

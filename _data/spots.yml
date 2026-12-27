@@ -373,14 +373,14 @@ koh-phiphi-guide:
     letter: "ゆ"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869"
     image: "https://pix8.agoda.net/hotelImages/10869/0/d6ccbf0aa5af7f43a7bcefa091edcf52.jpeg?va=1&ce=2&s=1024x768"
-  - name: "Saii Phi Phi Island Village"
+  - name: "SAii Phi Phi Island Village"
     lat: 7.761246
     lng: 98.772595
-    desc: "らぐ旅向け、プライベートビーチを持つ高級リゾート"
+    desc: "らぐ旅向け、島の北東ローバガオ湾にプライベートビーチを持つ5つ星リゾート"
     type: hotel
     letter: "ら"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15725520"
-    image: "https://pix8.agoda.net/property/15725520/1159720592/ea139259c8d74eeae5661a12cb4d03cd.jpeg?va=1&ce=3&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10870"
+    image: "https://pix8.agoda.net/hotelImages/10870/0/269e8e210fb75a36adba53a4898d78e3.jpeg?ce=3&s=1024x768"
 
 koh-chang-guide:
   - name: ホワイトサンドビーチ
@@ -2532,7 +2532,7 @@ belitung-guide:
   - name: "シェラトン ブリトゥン リゾート"
     lat: -2.5685
     lng: 107.6575
-    desc: "らぐ旅向け、プライベートビーチを持つ高級リゾート"
+    desc: "らぐ旅向け、島の北東ローバガオ湾にプライベートビーチを持つ5つ星リゾート"
     type: hotel
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D13754268"

@@ -480,7 +480,7 @@ const ROUTES = {
   "kota-kinabalu-guide": { local: "空港→市内（ガヤストリート周辺）：車で約20分", from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約2時間40分")] },
   "koh-lipe-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["ハジャイ", 100.39, 6.93], "air", "国内線 約1時間半", "ここで1泊"), L(["パクバラ桟橋", 99.73, 6.86], "car", "車"), D("boat", "スピードボート 約1時間30分", "最終便 13:30頃")], alt: "ランカウイ島（マレーシア）からフェリーの別ルートあり", altFromPoint: ["ランカウイ島", 99.85, 6.30] },
   "redang-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), L(["クアラトレンガヌ", 103.10, 5.38], "air", "国内線 約1時間"), D("boat", "車 約30分＋フェリー 約1時間")] },
-  "koh-phiphi-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間半"), D("boat", "フェリー 約1.5〜2時間")], alt: "クラビ経由（フェリー同程度）の別ルートあり" },
+  "koh-phiphi-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["プーケット", 98.32, 8.11], "air", "国内線 約1時間30分", "ここで1泊"), D("boat", "車 約55分＋船 約1〜2時間")], alt: "クラビ経由（船 約1時間30分〜2時間）の別ルートあり" },
   "koh-chang-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["トラート", 102.32, 12.27], "air", "国内線"), D("boat", "車＋フェリー")], alt: "バンコクの空港から直行バスの別ルートあり" },
   "pulau-pari-guide": { from: "成田（関西発はシンガポール乗継）", legs: [L(P.cgk, "air", "国際線 直行 約8時間"), D("boat", "高速船（1日1往復）")] },
   "phuquoc-guide": { from: "成田・関西", legs: [L(P.sgn, "air", "国際線 約6〜7時間", "乗継 2.5〜3時間"), D("air", "国内線 約1時間")], alt: "ハノイ経由の別ルートあり" },

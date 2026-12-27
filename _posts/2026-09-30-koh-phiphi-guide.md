@@ -2,7 +2,7 @@
 layout: post
 title: "ピピ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-09-30
-last_verified: 2026-11-05
+last_verified: 2026-12-27
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Isla_Ko_Phi_Phi_Don%2C_Tailandia%2C_2013-08-19%2C_DD_01.JPG/960px-Isla_Ko_Phi_Phi_Don%2C_Tailandia%2C_2013-08-19%2C_DD_01.JPG"
 categories: [タイ, 島]
 excerpt: "映画の舞台にもなった絶景ビーチ、マヤベイで知られるピピ島。プーケットとクラビの間に浮かぶ人気リゾートの基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "映画の舞台にもなった絶景ビーチ、マヤベイで知ら�
 
 ## 行き方
 
-日本からの直行便はなく、プーケットまたはクラビ経由が基本です（国内線で約1時間半）。プーケットからはフェリーで約1.5〜2時間（500〜900バーツ程度（約2,300〜4,100円））、クラビからも同程度<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。総移動時間は9〜11時間ほどです。関西空港からもバンコクへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
+日本からの直行便はなく、プーケットまたはクラビ経由が基本です（国内線で約1時間半）。プーケットのラッサダ桟橋からはスピードボートで約1時間、フェリーで約2時間（500〜900バーツ程度（約2,300〜4,100円））。プーケット空港からラッサダ桟橋までは車で約55分です。クラビからも船が出ています<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。総移動時間は9〜11時間ほどです。関西空港からもバンコクへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
 
 - 島内は車両が走れないため、ホテルまでは徒歩か手押し車での荷物運搬が基本です。
 
@@ -38,7 +38,7 @@ excerpt: "映画の舞台にもなった絶景ビーチ、マヤベイで知ら�
 オフシーズンはボートツアーの欠航が増えることがあります。
 
 ## 予算の目安
-移動に時間がかかるので、現地を2日しっかり楽しむには**4泊以上**がおすすめです。ピピ島行きフェリーの最終は13:30〜15:00頃のため、プーケットで1泊してから翌朝のフェリーに乗るのが基本です。
+移動に時間がかかるので、現地を2日しっかり楽しむには**4泊以上**がおすすめです。プーケット（ラッサダ桟橋）発のピピ島行きは最終が15:30発のため、日本からの便がプーケットに着く夕方〜夜には間に合いません。プーケットで1泊してから翌日の船に乗るのが基本です。
 
 - **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
@@ -47,143 +47,181 @@ excerpt: "映画の舞台にもなった絶景ビーチ、マヤベイで知ら�
 ## おすすめ旅程（やす旅向け／LCC利用・プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 08:55　成田発（Vietjet Air、約7時間35分）
-- 14:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:40　バンコク発（タイ・ベトジェットエア、約1時間30分）
-- 21:10　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+- 08:55　成田発（タイ・ベトジェット・エア、直行、約7時間35分）
+- 14:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 17:25　バンコク発（タイ・ベトジェット・エア、プーケット行き、約1時間35分）
+- 19:00　プーケット空港着
+- 19:30　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/89340/0/d2fdd2740dba172112f34692b3fbe2b1.jpeg?ce=3&s=1024x768" alt="Phuket Airport Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 20:30　ホテルのレストランで夕食
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Harmony House Koh Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271)にチェックイン（トンサイエリアの宿、1泊2,500円ほどから）
+- 08:30　ホテルで朝食
+- 09:15　チェックアウトし、タクシーでラッサダ桟橋へ（約55分）
+- 10:30　ラッサダ桟橋発（Phi Phi Logistic and Tourのスピードボート、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>
+- 11:30　ピピ島（トンサイ桟橋）着。歩いて[Harmony House Koh Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271)へ、荷物を預ける（トンサイ桟橋から徒歩圏の手頃な宿、クチコミ評価7.1）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/290271/0/41ff9d2d033ed2b28e711379c6e0018f.jpeg?va=1&ce=3&s=1024x768" alt="Harmony House Koh Phi Phi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 12:30　トンサイの食堂で昼食
+- 14:00　チェックイン
+- 16:30　ビューポイントまで歩いて登り、夕日を眺める（約30分）
+- 19:00　トンサイの食堂で夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートのツアーでピピ・レイ島へ（マヤベイ・ピレラグーンなどでシュノーケリング、約4時間）
+- 13:30　トンサイの食堂で昼食
+- 15:00　ローダラムビーチでのんびり
+- 19:00　ローダラムビーチのバーで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　ロングテールボートでモンキービーチへ（シュノーケリング）
+- 12:30　トンサイの食堂で昼食
+- 14:00　ローダラムビーチでのんびり
+- 19:00　トンサイの食堂で夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 12:30　プーケット発（タイ・ベトジェットエア、約1時間12分）
-- 13:42　バンコク着
-- 23:50　バンコク発（タイ・ベトジェット・エア、直行、約6時間5分）
+**5日目（機内泊）**
+- 10:00　チェックアウトし、荷物を預ける
+- 12:00　トンサイの食堂で昼食
+- 13:40　トンサイ桟橋発（Bundhaya Speed Boat、約1時間）
+- 14:40　ラッサダ桟橋着。タクシーで空港へ（約55分）
+- 17:30　プーケット発（タイ・ベトジェット・エア、バンコク行き、約1時間30分）
+- 19:00　バンコク着。国際線ターミナルへ移動し、空港で夕食
+- 23:45　バンコク発（ZIPAIR、直行、約5時間45分）
 
 **6日目（帰国日）**
-- 07:55　成田着
+- 07:30　成田着
 
 ## おすすめ旅程（やす旅向け・関西発／LCC利用・プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 08:55　関空発（タイベトジェットVZ821、約6時間35分）
-- 13:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:40　バンコク発（タイ・ベトジェットエア、約1時間30分）
-- 21:10　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+- 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
+- 13:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 15:25　バンコク発（タイ・ベトジェット・エア、プーケット行き、約1時間35分）
+- 17:00　プーケット空港着
+- 17:30　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+- 18:30　ホテルのレストランで夕食
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Harmony House Koh Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271)にチェックイン（トンサイエリアの宿、1泊2,500円ほどから）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/290271/0/41ff9d2d033ed2b28e711379c6e0018f.jpeg?va=1&ce=3&s=1024x768" alt="Harmony House Koh Phi Phi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 08:30　ホテルで朝食
+- 09:15　チェックアウトし、タクシーでラッサダ桟橋へ（約55分）
+- 10:30　ラッサダ桟橋発（Phi Phi Logistic and Tourのスピードボート、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>
+- 11:30　ピピ島（トンサイ桟橋）着。歩いて[Harmony House Koh Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D290271)へ、荷物を預ける（トンサイ桟橋から徒歩圏の手頃な宿、クチコミ評価7.1）
+- 12:30　トンサイの食堂で昼食
+- 14:00　チェックイン
+- 16:30　ビューポイントまで歩いて登り、夕日を眺める（約30分）
+- 19:00　トンサイの食堂で夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートのツアーでピピ・レイ島へ（マヤベイ・ピレラグーンなどでシュノーケリング、約4時間）
+- 13:30　トンサイの食堂で昼食
+- 15:00　ローダラムビーチでのんびり
+- 19:00　ローダラムビーチのバーで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　ロングテールボートでモンキービーチへ（シュノーケリング）
+- 12:30　トンサイの食堂で昼食
+- 14:00　ローダラムビーチでのんびり
+- 19:00　トンサイの食堂で夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 12:30　プーケット発（タイ・ベトジェットエア、約1時間12分）
-- 13:42　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 00:25　バンコク発（タイベトジェットVZ820、約5時間30分）
+**5日目（機内泊）**
+- 10:00　チェックアウトし、荷物を預ける
+- 12:00　トンサイの食堂で昼食
+- 14:30　トンサイ桟橋発（Seatran Phuketのフェリー、約2時間）
+- 16:30　ラッサダ桟橋着。タクシーで空港へ（約55分）
+- 18:00　空港で夕食
+- 20:45　プーケット発（タイ・ベトジェット・エア、バンコク行き、約1時間35分）
+- 22:20　バンコク着。国際線の出発カウンターへ
 
 **6日目（帰国日）**
+- 00:25　バンコク発（タイ・ベトジェット・エア、直行、約5時間30分）
 - 07:55　関空着
 
 ## おすすめ旅程（ゆる旅向け／プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 10:50　羽田発（ANA NH847、所要6〜7時間）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズ、約1時間30分）
-- 21:15　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
+- 16:50　国内線の乗継カウンターへ
+- 18:30　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 20:00　プーケット空港着
+- 20:30　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/89340/0/d2fdd2740dba172112f34692b3fbe2b1.jpeg?ce=3&s=1024x768" alt="Phuket Airport Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Cabana Hotel Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869)にチェックイン（島内最大級の3つ星）
+- 08:30　ホテルで朝食
+- 09:15　チェックアウトし、タクシーでラッサダ桟橋へ（約55分）
+- 10:30　ラッサダ桟橋発（Phi Phi Logistic and Tourのスピードボート、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>
+- 11:30　ピピ島（トンサイ桟橋）着。歩いて[Cabana Hotel Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869)へ、荷物を預ける（トンサイ桟橋のすぐそば、プール付きの3つ星、クチコミ評価7.7）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10869/0/d6ccbf0aa5af7f43a7bcefa091edcf52.jpeg?va=1&ce=2&s=1024x768" alt="Cabana Hotel Phi Phi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 12:30　トンサイのレストランで昼食
+- 14:00　チェックイン
+- 16:30　ビューポイントまで歩いて登り、夕日を眺める（約30分）
+- 19:00　トンサイのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートのツアーでピピ・レイ島へ（マヤベイ・ピレラグーンなどでシュノーケリング、約4時間）
+- 13:30　トンサイのレストランで昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ローダラムビーチのバーで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　ロングテールボートでモンキービーチへ（シュノーケリング）
+- 12:30　トンサイのレストランで昼食
+- 14:00　ローダラムビーチでのんびり
+- 19:00　トンサイのレストランで夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 19:40　プーケット発（バンコクエアウェイズ、約1時間40分）
-- 21:20　バンコク着
-- 23:35　バンコク発（ANA、約6時間10分）
+**5日目（機内泊）**
+- 10:00　チェックアウトし、荷物を預ける
+- 12:00　トンサイのレストランで昼食
+- 13:40　トンサイ桟橋発（Bundhaya Speed Boat、約1時間）
+- 14:40　ラッサダ桟橋着。タクシーで空港へ（約55分）
+- 17:10　プーケット発（タイ国際航空、バンコク行き、約1時間30分）
+- 18:40　バンコク着。国際線の乗継カウンターへ
+- 19:30　空港で夕食、出発まで空港で過ごす
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
-- 07:45　成田着
+- 06:05　羽田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズ、約1時間30分）
-- 21:15　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 17:15　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 18:45　プーケット空港着
+- 19:15　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+- 20:15　ホテルのレストランで夕食
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Cabana Hotel Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869)にチェックイン（島内最大級の3つ星）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10869/0/d6ccbf0aa5af7f43a7bcefa091edcf52.jpeg?va=1&ce=2&s=1024x768" alt="Cabana Hotel Phi Phi" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 08:30　ホテルで朝食
+- 09:15　チェックアウトし、タクシーでラッサダ桟橋へ（約55分）
+- 10:30　ラッサダ桟橋発（Phi Phi Logistic and Tourのスピードボート、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>
+- 11:30　ピピ島（トンサイ桟橋）着。歩いて[Cabana Hotel Phi Phi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10869)へ、荷物を預ける（トンサイ桟橋のすぐそば、プール付きの3つ星、クチコミ評価7.7）
+- 12:30　トンサイのレストランで昼食
+- 14:00　チェックイン
+- 16:30　ビューポイントまで歩いて登り、夕日を眺める（約30分）
+- 19:00　トンサイのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートのツアーでピピ・レイ島へ（マヤベイ・ピレラグーンなどでシュノーケリング、約4時間）
+- 13:30　トンサイのレストランで昼食
+- 15:00　ホテルのプールでのんびり
+- 19:00　ローダラムビーチのバーで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　ロングテールボートでモンキービーチへ（シュノーケリング）
+- 12:30　トンサイのレストランで昼食
+- 14:00　ローダラムビーチでのんびり
+- 19:00　トンサイのレストランで夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 19:40　プーケット発（バンコクエアウェイズ、約1時間40分）
-- 21:20　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**5日目（機内泊）**
+- 10:00　チェックアウトし、荷物を預ける
+- 12:00　トンサイのレストランで昼食
+- 14:30　トンサイ桟橋発（Seatran Phuketのフェリー、約2時間）
+- 16:30　ラッサダ桟橋着。タクシーで空港へ（約55分）
+- 18:00　空港で夕食
+- 19:25　プーケット発（タイ国際航空、バンコク行き、約1時間35分）
+- 21:00　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着
@@ -191,71 +229,86 @@ excerpt: "映画の舞台にもなった絶景ビーチ、マヤベイで知ら�
 ## おすすめ旅程（らぐ旅向け／プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
-- 10:50　羽田発（ANA NH847、所要6〜7時間）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズ、約1時間30分）
-- 21:15　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_sameday" dir="out" %}
+- 16:50　国内線の乗継カウンターへ
+- 18:30　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 20:00　プーケット空港着
+- 20:30　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/89340/0/d2fdd2740dba172112f34692b3fbe2b1.jpeg?ce=3&s=1024x768" alt="Phuket Airport Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Saii Phi Phi Island Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15725520)にチェックイン（プライベートビーチを持つ高級リゾート）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15725520" rel="nofollow"><img src="https://pix8.agoda.net/property/15725520/1159720592/ea139259c8d74eeae5661a12cb4d03cd.jpeg?va=1&ce=3&s=1024x768" alt="Saii Phi Phi Island Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 09:00　ホテルでゆっくり朝食
+- 11:00　チェックアウトし、リゾートの送迎車でロイヤル・プーケット・マリーナへ
+- 13:00　リゾートの送迎スピードボートでピピ島へ（約1時間15分、陸路の送迎込みで1人THB 1,800〜）
+- 14:15　ローバガオ湾に着き、[SAii Phi Phi Island Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10870)にチェックイン（島の北東ローバガオ湾にプライベートビーチを持つ5つ星、クチコミ評価8.7）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10870" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10870/0/269e8e210fb75a36adba53a4898d78e3.jpeg?ce=3&s=1024x768" alt="SAii Phi Phi Island Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 15:30　リゾートのプールでのんびり
+- 19:00　リゾートのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートを貸し切り、ピピ・レイ島のマヤベイ・ピレラグーンを巡ってシュノーケリング
+- 13:00　リゾートに戻って昼食
+- 15:00　リゾートのスパでトリートメント
+- 19:00　リゾートのレストランで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　プライベートビーチでのんびり
+- 12:00　リゾートで昼食
+- 14:00　カヤックやパドルボードで湾内に出る
+- 17:30　ビーチで夕日を眺める
+- 19:00　リゾートのレストランで夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 19:40　プーケット発（バンコクエアウェイズ、約1時間40分）
-- 21:20　バンコク着
-- 23:35　バンコク発（ANA、約6時間10分）
+**5日目（機内泊）**
+- 10:00　チェックアウト
+- 12:00　リゾートの送迎スピードボートでプーケットへ（約1時間15分）
+- 13:15　ロイヤル・プーケット・マリーナ着。リゾートの送迎車で空港へ
+- 17:10　プーケット発（タイ国際航空、バンコク行き、約1時間30分）
+- 18:40　バンコク着。国際線の乗継カウンターへ
+- 19:30　空港で夕食、出発までラウンジで過ごす
+- 22:25　バンコク発（ANA、直行、約5時間40分）
 
 **6日目（帰国日）**
-- 07:45　成田着
+- 06:05　羽田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／プーケット1泊・5泊6日（うち機内1泊）の例）
 
 **1日目（プーケット泊）**
 - 11:00　関空発（タイ国際航空、直行、約6時間30分）
-- 15:30　バンコク（スワンナプーム空港）着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 19:45　バンコク発（バンコクエアウェイズ、約1時間30分）
-- 21:15　プーケット着
-- 21:45頃　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン
+- 15:30　バンコク（スワンナプーム空港）着。国内線の乗継カウンターへ
+- 17:15　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 18:45　プーケット空港着
+- 19:15　[Phuket Airport Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D89340)にチェックイン（空港のすぐそば、クチコミ評価9.2）
+- 20:15　ホテルのレストランで夕食
 
 **2日目（ピピ島泊）**
-- 09:00頃　空港から港へ移動
-- 12:00　プーケット（ラッサダ桟橋）発（Bundhaya Speed Boat、約1時間）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/phuket/koh-phi-phi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のスピードボートスケジュール</a>
-- 13:00　ピピ島（トンサイベイ）着
-- 14:00頃　[Saii Phi Phi Island Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15725520)にチェックイン（プライベートビーチを持つ高級リゾート）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15725520" rel="nofollow"><img src="https://pix8.agoda.net/property/15725520/1159720592/ea139259c8d74eeae5661a12cb4d03cd.jpeg?va=1&ce=3&s=1024x768" alt="Saii Phi Phi Island Village" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 09:00　ホテルでゆっくり朝食
+- 11:00　チェックアウトし、リゾートの送迎車でロイヤル・プーケット・マリーナへ
+- 13:00　リゾートの送迎スピードボートでピピ島へ（約1時間15分、陸路の送迎込みで1人THB 1,800〜）
+- 14:15　ローバガオ湾に着き、[SAii Phi Phi Island Village](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10870)にチェックイン（島の北東ローバガオ湾にプライベートビーチを持つ5つ星、クチコミ評価8.7）
+- 15:30　リゾートのプールでのんびり
+- 19:00　リゾートのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　マヤベイ＆周辺の島巡りボートツアーへ出発
-- 13:00　ピレ島周辺でシュノーケリング
-- 18:00　トンサイビーチ周辺でナイトライフ
+**3日目（ピピ島泊）**
+- 09:00　ロングテールボートを貸し切り、ピピ・レイ島のマヤベイ・ピレラグーンを巡ってシュノーケリング
+- 13:00　リゾートに戻って昼食
+- 15:00　リゾートのスパでトリートメント
+- 19:00　リゾートのレストランで夕食
 
-**4日目（終日フリー）**
-- 09:00　ビューポイントへトレッキング
-- 13:00　モンキービーチへ、野生の猿を観察
-- 18:00　ビーチバーでのんびり過ごす
+**4日目（ピピ島泊）**
+- 09:00　プライベートビーチでのんびり
+- 12:00　リゾートで昼食
+- 14:00　カヤックやパドルボードで湾内に出る
+- 17:30　ビーチで夕日を眺める
+- 19:00　リゾートのレストランで夕食
 
-**5日目**
-- 08:00　最後のビーチタイム
-- 10:00頃　フェリーでプーケットへ、空港へ移動
-- 19:40　プーケット発（バンコクエアウェイズ、約1時間40分）
-- 21:20　バンコク着。空港内で夕食や休憩をとりながら出発まで待機
-- 23:59　バンコク発（タイ国際航空TG622、約5時間20分）
+**5日目（機内泊）**
+- 10:00　チェックアウト
+- 12:00　リゾートの送迎スピードボートでプーケットへ（約1時間15分）
+- 13:15　ロイヤル・プーケット・マリーナ着。リゾートの送迎車で空港へ
+- 15:00　空港で過ごす
+- 19:25　プーケット発（タイ国際航空、バンコク行き、約1時間35分）
+- 21:00　バンコク着。国際線の乗継カウンターへ
+- 23:59　バンコク発（タイ国際航空、直行、約5時間20分）
 
 **6日目（帰国日）**
 - 07:20　関空着

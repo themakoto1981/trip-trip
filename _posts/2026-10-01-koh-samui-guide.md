@@ -12,7 +12,7 @@ excerpt: "タイ湾に浮かぶ南国リゾート、サムイ島の行き方・�
 
 ## 行き方
 
-東京からは、成田発のZIPAIRまたは羽田発ANAで、関西から関空発のタイ国際航空またはエアアジアでバンコクへ（約6時間〜6時間30分）。
+<span data-dep="tokyo">日本からバンコクへは、成田発のタイ・ベトジェット・エアまたは羽田発のANAの直行便で約7時間15〜35分です。</span><span data-dep="kansai">日本からバンコクへは、関空発のタイ・ベトジェット・エアまたはタイ国際航空の直行便で約6時間30〜35分です。</span>
 バンコクエアウェイズの直行便（約1時間）が便利ですが、LCC＋フェリーで渡る節約ルートもあります（スラタニ空港または鉄道駅からタピー船着場へ、そこからフェリーで約1〜1.5時間、LomprayahまたはRaja Ferryが運航）<br><a class="schedule-tag" href="https://12go.asia/jp/travel/surat-thani/koh-samui/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。
 
 {% include route-map.html %}

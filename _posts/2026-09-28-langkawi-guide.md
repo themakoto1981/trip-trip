@@ -12,7 +12,7 @@ excerpt: "マレーシア屈指のリゾートアイランド、ランカウイ�
 
 ## 行き方
 
-日本からの直行便はなく、クアラルンプール経由が基本です（国内線で約1時間15分、総移動時間10〜12時間ほど）。対岸のペナン島から高速フェリー（約2時間45分〜3時間、70〜90リンギット程度（約2,700〜3,400円）、1日1〜2便）でもアクセスできます<br><a class="schedule-tag" href="https://12go.asia/jp/travel/penang/langkawi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。関西空港からもエアアジアXの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
+<span data-dep="tokyo">日本からクアラルンプールへは、成田・羽田からの直行便で約7時間25〜50分です。</span><span data-dep="kansai">日本からクアラルンプールへは、関西空港からエアアジアXの直行便で約7時間です。</span>ランカウイ島へは日本からの直行便がないため、クアラルンプールで国内線に乗り継ぎます（約1時間15分、総移動時間10〜12時間ほど）。対岸のペナン島から高速フェリー（約2時間45分〜3時間、70〜90リンギット程度（約2,700〜3,400円）、1日1〜2便）でもアクセスできます<br><a class="schedule-tag" href="https://12go.asia/jp/travel/penang/langkawi/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。
 
 {% include route-map.html %}
 

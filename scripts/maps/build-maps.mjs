@@ -475,7 +475,7 @@ const ROUTES = {
   "moalboal-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB), D("car", "車 約3〜4時間")] },
   "danang-hoian-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間40分")] },
   "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL, "ここで1泊"), L(["カティクラン空港", 121.95, 11.93], "air", "国内線 約1時間"), D("boat", "トライシクル＋船 約30分")], alt: "カリボ空港（車で約1時間30分）経由の別ルートあり" },
-  "phuket-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("air", "国内線 約1時間20分")] },
+  "phuket-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("air", "国内線 約1時間30分")] },
   "langkawi-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約1時間15分")], alt: "ペナン島から高速フェリーの別ルートあり" },
   "kota-kinabalu-guide": { local: "空港→市内（ガヤストリート周辺）：車で約20分", from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約2時間40分")] },
   "koh-lipe-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), L(["ハジャイ", 100.39, 6.93], "air", "国内線 約1時間半", "ここで1泊"), L(["パクバラ桟橋", 99.73, 6.86], "car", "車"), D("boat", "スピードボート 約1時間30分", "最終便 13:30頃")], alt: "ランカウイ島（マレーシア）からフェリーの別ルートあり", altFromPoint: ["ランカウイ島", 99.85, 6.30] },

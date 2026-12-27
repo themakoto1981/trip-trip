@@ -251,4 +251,29 @@ assert.deepEqual(SW.parseFreeText('予算50万'), { budget: '999999999' });
 assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'sea', mood: 'island_relax' });
 assert.deepEqual(SW.parseFreeText(''), {});
 
+// --- 自由入力の記録（2026-12-28）：GA4 に送る中身。個人情報らしき入力は丸ごと送らない ---
+assert.deepEqual(SW.freeTextEvent('正月に秘境的な島', SW.parseFreeText('正月に秘境的な島')), { text: '正月に秘境的な島', matched: 'mood,month' });
+assert.deepEqual(SW.freeTextEvent('よくわからない', {}), { text: 'よくわからない', matched: 'none' });
+assert.deepEqual(SW.freeTextEvent('  タイ　で\n 3泊 ', SW.parseFreeText('タイで3泊')), { text: 'タイ で 3泊', matched: 'nights,country' });
+assert.equal(SW.freeTextEvent('あ'.repeat(150), {}).text.length, 100);
+assert.equal(SW.freeTextEvent('', {}), null);
+assert.equal(SW.freeTextEvent('   ', {}), null);
+// 個人情報らしきもの → 送らない
+assert.equal(SW.freeTextEvent('taro@example.com に連絡ください', {}), null);
+assert.equal(SW.freeTextEvent('ｔａｒｏ＠ｅｘａｍｐｌｅ．ｃｏｍ', {}), null);
+assert.equal(SW.freeTextEvent('090-1234-5678', {}), null);
+assert.equal(SW.freeTextEvent('09012345678', {}), null);
+assert.equal(SW.freeTextEvent('03 1234 5678まで', {}), null);
+assert.equal(SW.freeTextEvent('+81 90 1234 5678', {}), null);
+assert.equal(SW.freeTextEvent('０９０ー１２３４ー５６７８', {}), null);
+assert.equal(SW.freeTextEvent('〒150-0001 渋谷区', {}), null);
+assert.equal(SW.freeTextEvent('150-0001', {}), null);
+assert.equal(SW.freeTextEvent('4111 1111 1111 1111', {}), null);
+// 旅行の数字（予算・泊数・月日）は個人情報扱いしない
+assert.equal(SW.looksPersonal('予算150,000円で4泊5日'), false);
+assert.equal(SW.looksPersonal('12/28から1/3まで'), false);
+assert.equal(SW.looksPersonal('2026年12月28日出発'), false);
+assert.equal(SW.looksPersonal('10〜15万'), false);
+assert.equal(SW.looksPersonal('100000000円'), false);
+
 console.log('search-wizard: all tests passed');

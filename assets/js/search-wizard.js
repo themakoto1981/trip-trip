@@ -309,6 +309,26 @@
     return a;
   }
 
+  // --- 自由入力の記録（GA4 の search_freetext イベント）。辞書の抜けを見つけて育てるため ---
+  // 個人情報らしきもの（メールアドレス・電話番号・郵便番号・カード番号など長い数字）があれば、その入力は丸ごと送らない
+  function looksPersonal(text) {
+    var t = String(text || '');
+    t = t.normalize ? t.normalize('NFKC') : t;
+    if (/[^\s@]+@[^\s@]+\.[^\s@]+/.test(t) || /@[a-z0-9-]+\.[a-z]/i.test(t)) { return true; }
+    if (/〒|\d{3}\s*[-ー－]\s*\d{4}(?!\d)/.test(t)) { return true; }
+    var runs = t.match(/\+?\d[\d\s\-ー－().]{6,}\d/g) || [];
+    for (var i = 0; i < runs.length; i++) { if (runs[i].replace(/\D/g, '').length >= 10) { return true; } }
+    return false;
+  }
+
+  var MATCH_KEYS = ['mood', 'month', 'nights', 'budget', 'country'];
+  function freeTextEvent(text, parsed) {
+    var t = String(text || '').replace(/\s+/g, ' ').trim();
+    if (!t || looksPersonal(t)) { return null; }
+    var matched = MATCH_KEYS.filter(function (k) { return parsed && parsed[k] !== undefined; });
+    return { text: t.slice(0, 100), matched: matched.length ? matched.join(',') : 'none' };
+  }
+
   return {
     STEPS: STEPS,
     SCENES: SCENES,
@@ -319,6 +339,8 @@
     answer: answer,
     toQuery: toQuery,
     fromQuery: fromQuery,
-    parseFreeText: parseFreeText
+    parseFreeText: parseFreeText,
+    looksPersonal: looksPersonal,
+    freeTextEvent: freeTextEvent
   };
 });

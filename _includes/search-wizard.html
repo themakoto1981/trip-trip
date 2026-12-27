@@ -206,14 +206,14 @@
     var input = document.getElementById('sw-text');
     var parsed = SW.parseFreeText(input.value);
     var ev = SW.freeTextEvent(input.value, parsed);
-    if (ev && typeof window.gtag === 'function') { window.gtag('event', 'search_freetext', ev); }
+    if (ev && typeof window.gtag === 'function') { ev.transport_type = 'beacon'; window.gtag('event', 'search_freetext', ev); }
     var heard = document.getElementById('sw-heard');
     var parts = heardText(parsed);
-    heard.hidden = false;
-    heard.textContent = parts.length
-      ? '「' + parts.join('」「') + '」で探します。残りを選んでください'
-      : 'うまく読み取れませんでした。下から選んでください';
     for (var k in parsed) { answers[k] = parsed[k]; fixed[k] = true; }
+    // 何か拾えたら残りの質問はせず、そのまま検索する（未指定は今月・3泊・予算と国は指定なし）
+    if (parts.length) { search(); return; }
+    heard.hidden = false;
+    heard.textContent = 'うまく読み取れませんでした。下から選んでください';
     show(SW.nextStep(null, fixedAnswers()));
   });
 

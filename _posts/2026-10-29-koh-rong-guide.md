@@ -12,7 +12,7 @@ excerpt: "白砂のロングビーチと夜光虫で知られる、カンボジ�
 
 ## 行き方
 
-日本からの直行便はなく、ホーチミン経由が基本です。ホーチミンからシアヌークビルへは国内線感覚の短距離便（約1時間15分）で渡り、空港からタクシーでシアヌークビル港へ（約15分）、そこからフェリーでロン島へ渡ります（約1時間、Buva Sea・GTVC・Speed Ferry Cambodiaなど複数社が運航、12〜17ドル程度（約1,900〜2,700円））<br><a class="schedule-tag" href="https://12go.asia/jp/travel/sihanoukville/koh-rong/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。総移動時間は14〜16時間ほどです。関西空港からもホーチミンへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
+<span data-dep="tokyo">日本からホーチミンへは、成田からの直行便で約6時間〜6時間5分です。</span><span data-dep="kansai">日本からホーチミンへは、関西空港からの直行便で約5時間30分です。</span>ロン島へは日本からの直行便がないため、ホーチミン経由が基本です。ホーチミンからシアヌークビルへは国内線感覚の短距離便（約1時間15分）で渡り、空港からタクシーでシアヌークビル港へ（約15分）、そこからフェリーでロン島へ渡ります（約1時間、Buva Sea・GTVC・Speed Ferry Cambodiaなど複数社が運航、12〜17ドル程度（約1,900〜2,700円））<br><a class="schedule-tag" href="https://12go.asia/jp/travel/sihanoukville/koh-rong/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のフェリースケジュール</a>。総移動時間は14〜16時間ほどです。
 
 - **フェリー会社**：Buva Sea、GTVC、Speed Ferry Cambodiaなど複数社が運航。日中は頻発しています。
 

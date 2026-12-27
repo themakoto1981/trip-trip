@@ -12,7 +12,7 @@ excerpt: "マレーシア半島の東海岸沖に浮かぶ、ジャングルと�
 
 ## 行き方
 
-ティオマン島への直行便はなく、クアラルンプール経由が基本です。クアラルンプールへは成田・関西どちらからもエアアジアXの直行便があります。そこからバスで約5時間かけてメルシンへ向かい、フェリーで約1.5〜2時間かけて渡ります。総移動時間はメルシン前泊を挟んで丸1日半ほどです<br><a class="schedule-tag" href="https://12go.asia/en/travel/kuala-lumpur/mersing?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+ティオマン島への直行便はなく、クアラルンプール経由が基本です。<span data-dep="tokyo">クアラルンプールへは、成田・羽田からANAやZIPAIRの直行便で約7時間25〜50分です。</span><span data-dep="kansai">クアラルンプールへは、関西空港からエアアジアXの直行便で約7時間です。</span>そこからバスで約5時間かけてメルシンへ向かい、フェリーで約1.5〜2時間かけて渡ります。総移動時間はメルシン前泊を挟んで丸1日半ほどです<br><a class="schedule-tag" href="https://12go.asia/en/travel/kuala-lumpur/mersing?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 
 - **島内の移動**：集落同士は徒歩とボートタクシーで結ばれています。島の東西を横断する山道もあり、ビーチ間は小型のボートが便利です。
 

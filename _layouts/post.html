@@ -164,6 +164,7 @@ layout: default
   })();
   </script>
 
+  <script src="{{ '/assets/js/departure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCQd0WmNOB9Xz5Km4xwmAxV3v8Y5pwHIuo"></script>
   <script>
   (function () {
@@ -280,9 +281,36 @@ layout: default
     var beachDetailInserted = false;
     var ratingEl = document.getElementById('beach-rating');
 
-    // 東京発/関西発の切り替え。関西発データ（flight_min_kansai等）が無い記事ではトグル自体を出さない
+    // 東京発/関西発の切り替え。関西発データ（flight_min_kansai等）が無い記事ではトグル自体を出さない。
+    // 右上に常時表示するボタン（#dep-switch）で切り替え、選んだ方の行き方・予算・旅程だけを表示する。
+    // 選択はブラウザに記憶して次の記事にも引き継ぐ（assets/js/departure.js、2026-12-27）
     var currentDeparture = 'tokyo';
     var departureSwitchCallbacks = [];
+    function setDeparture(dep) {
+      currentDeparture = window.Departure.normalize(dep);
+      document.querySelectorAll('#dep-switch button').forEach(function (b) {
+        var on = b.dataset.dep === currentDeparture;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      document.querySelectorAll('.budget-tier-amount').forEach(function (el) {
+        var v = el.getAttribute('data-' + currentDeparture + '-amount');
+        if (v) { el.textContent = v; }
+      });
+      document.querySelectorAll('.budget-tier-breakdown').forEach(function (el) {
+        var v = el.getAttribute('data-' + currentDeparture + '-breakdown');
+        if (v) { el.textContent = v; }
+      });
+      document.querySelectorAll('.budget-tier-nights').forEach(function (el) {
+        var v = el.getAttribute('data-' + currentDeparture + '-nights');
+        if (v) { el.textContent = v; }
+      });
+      // 記事本文（行き方など）で <span data-dep="tokyo|kansai"> を付けた文は、選んだ方だけ表示する
+      document.querySelectorAll('.post-content [data-dep]').forEach(function (el) {
+        el.hidden = !window.Departure.isVisible(el.getAttribute('data-dep'), currentDeparture);
+      });
+      departureSwitchCallbacks.forEach(function (cb) { cb(); });
+    }
     function escAttr(s) {
       return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
@@ -445,12 +473,7 @@ layout: default
     var budgetTiers = budgetTiersByDep.tokyo;
 
     var tiersHtml = '';
-    if (hasKansaiFlight) {
-      tiersHtml += '<div class="departure-tabs">';
-      tiersHtml += '<button type="button" class="departure-tab active" data-dep="tokyo">東京発</button>';
-      tiersHtml += '<button type="button" class="departure-tab" data-dep="kansai">関西発</button>';
-      tiersHtml += '</div>';
-    }
+    // 東京発／関西発の切り替えは、予算カードの中ではなく右上に常時表示するボタン（#dep-switch）で行う
     if (!isSlideTrial) {
       tiersHtml += '<div class="tiers-header">';
       tiersHtml += '<button type="button" class="tiers-info-btn" aria-label="プランの説明">ⓘ プランの違い</button>';
@@ -555,29 +578,6 @@ layout: default
         });
       }
 
-      if (hasKansaiFlight) {
-        var depBtns = budgetHeading.parentNode.querySelectorAll('.departure-tab');
-        depBtns.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            if (btn.classList.contains('active')) { return; }
-            currentDeparture = btn.dataset.dep;
-            depBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
-            document.querySelectorAll('.budget-tier-amount').forEach(function (el) {
-              var v = el.getAttribute('data-' + currentDeparture + '-amount');
-              if (v) { el.textContent = v; }
-            });
-            document.querySelectorAll('.budget-tier-breakdown').forEach(function (el) {
-              var v = el.getAttribute('data-' + currentDeparture + '-breakdown');
-              if (v) { el.textContent = v; }
-            });
-            document.querySelectorAll('.budget-tier-nights').forEach(function (el) {
-              var v = el.getAttribute('data-' + currentDeparture + '-nights');
-              if (v) { el.textContent = v; }
-            });
-            departureSwitchCallbacks.forEach(function (cb) { cb(); });
-          });
-        });
-      }
 
       // 予算の目安の下にある手書きの説明リスト（<a class="schedule-tag">の最新スケジュールリンクのみ）を
       // 自動生成されたbudget-tier-rowの中に統合する。チップはbudget_tagsから直接描画済みのためここでは扱わない
@@ -1507,6 +1507,29 @@ layout: default
       });
     } catch (e) {
       if (window.console && console.error) { console.error('itinerary timeline failed:', e); }
+    }
+
+    // 右上の「東京発／関西発」ボタン。前の記事で選んだ方（記憶）で表示を始める
+    if (match && hasKansaiFlight && window.Departure) {
+      var depSwitch = document.createElement('div');
+      depSwitch.id = 'dep-switch';
+      depSwitch.setAttribute('role', 'group');
+      depSwitch.setAttribute('aria-label', '出発地');
+      window.Departure.OPTIONS.forEach(function (o) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.dataset.dep = o[0];
+        b.textContent = o[1];
+        b.addEventListener('click', function () {
+          if (o[0] === currentDeparture) { return; }
+          window.Departure.save(window.localStorage, o[0]);
+          setDeparture(o[0]);
+        });
+        depSwitch.appendChild(b);
+      });
+      document.body.appendChild(depSwitch);
+      document.body.classList.add('has-dep-switch');
+      setDeparture(window.Departure.load(window.localStorage));
     }
 
     // 予算プラン横スライドのタブ/ドット連動＋無限ループ（ラン島トライアルのみ）

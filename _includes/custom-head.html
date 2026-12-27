@@ -253,20 +253,6 @@
     text-align: right;
   }
 
-  .departure-tabs { display: flex; gap: 0.4rem; margin: 0.8rem 0 0.2rem; }
-  .departure-tab {
-    flex: 1;
-    background: #fff;
-    border: 1px solid var(--sb-border);
-    border-radius: 999px;
-    padding: 0.35rem 0.85rem;
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--sb-brown-soft);
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .departure-tab.active { background: var(--sb-green-dark); border-color: var(--sb-green-dark); color: #fff; }
   .tiers-header {
     display: flex;
     align-items: center;
@@ -1251,6 +1237,36 @@
 
   /* Cusdis comment box container */
   #cusdis_thread { margin-top: 1rem; }
+
+  /* 記事ページ右上に常時表示する「東京発／関西発」切り替え（_layouts/post.html の #dep-switch）。
+     ヘッダーは固定されないので、ヘッダーの下の高さに置く。メニューパネル（z-index 400）より下に */
+  #dep-switch {
+    position: fixed;
+    top: calc(68px + env(safe-area-inset-top, 0px));
+    right: 1rem;
+    z-index: 390;
+    display: flex;
+    gap: 2px;
+    padding: 2px;
+    background: #E0EEE9; /* ブランドグリーン12%相当の不透明色（半透明だと下の本文が透ける） */
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(30, 57, 50, 0.25);
+  }
+  #dep-switch button {
+    border: none;
+    background: transparent;
+    color: var(--sb-green);
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.38rem 0.7rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  #dep-switch button.active { background: var(--sb-green); color: #fff; }
+  /* ページ先頭では切り替えボタンが記事タイトルと同じ高さに来るので、タイトルの右側をボタンの幅だけ空ける */
+  body.has-dep-switch .post-title { padding-right: 8rem; }
 
   /* Back-to-top button */
   #back-to-top {

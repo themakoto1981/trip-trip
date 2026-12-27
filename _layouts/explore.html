@@ -80,34 +80,12 @@ layout: default
   .hero-caption-inner { container-type: inline-size; }
   .hero-title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.35em; }
   .hero-title-main { white-space: nowrap; font-size: min(1em, 100cqw / 14.4); }
-  /* 象のマスコットが話しかける吹き出し（写真の上に重なるPCでも読めるよう白） */
-  .hero-talk { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.7rem; }
-  .hero-talk-avatar { flex: none; width: 64px; height: 64px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.18)); }
-  .hero-talk-bubble { position: relative; margin: 0; background: #fff; border: 1px solid var(--sb-border); border-radius: 14px; padding: 0.55rem 0.95rem; font-size: 0.92rem; line-height: 1.6; color: var(--sb-brown); box-shadow: 0 2px 10px rgba(30,57,50,0.12); }
-  .hero-talk-bubble strong { color: var(--sb-green-dark); }
-  .hero-talk-bubble::before { content: ""; position: absolute; left: -7px; top: 50%; width: 12px; height: 12px; background: #fff; border-left: 1px solid var(--sb-border); border-bottom: 1px solid var(--sb-border); transform: translateY(-50%) rotate(45deg); }
-  /* 象を下の検索カードに軽く乗せる（全幅。PCも見出しは写真の下）。
-     象は吹き出しの段の下端から、カードの上端（段の下端から 601px以上は28px、600px以下は32px）を12px越える位置に置く。
-     .hero-caption-inner の container-type で見出し部分が独立した重なり順になり、そのままだと象がカードの下に隠れるので z-index で上げる */
-  .hero { overflow: visible; }
-  .hero-caption { position: relative; z-index: 2; }
-  .hero-talk { position: relative; padding-left: calc(64px + 0.6rem); min-height: 40px; }
-  .hero-talk-avatar { position: absolute; left: 0; bottom: -40px; }
-  .hero-talk-bubble::before { top: auto; bottom: 10px; transform: rotate(45deg); }
-  @media screen and (min-width: 900px) {
-    /* .hero を overflow: visible にしたので、写真の角丸は写真側に付ける */
-    .hero-photo { border-radius: 10px; }
-  }
-  @media screen and (max-width: 600px) {
-    .hero-talk-avatar { bottom: -44px; }
-  }
+  .hero-lead { margin: 0.4rem 0 0; font-size: clamp(0.95rem, 2vw, 1.05rem); line-height: 1.7; color: var(--sb-brown-soft); }
+  .hero-lead strong { color: var(--sb-green-dark); }
   @media screen and (max-width: 480px) {
     /* 「完全版」は読みやすい緑のラベルに（金色の細い文字は背景とのコントラストが弱かった） */
     .hero-title-kicker { display: inline-block; background: var(--sb-green-dark); color: #fff; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em; padding: 0.18rem 0.7rem; border-radius: 999px; margin-bottom: 0.3rem; line-height: 1.5; }
     .hero-title-main { flex-basis: 100%; font-size: min(1.9rem, 100cqw / 14.4); }
-    .hero-talk { padding-left: calc(52px + 0.6rem); }
-    .hero-talk-avatar { width: 52px; height: 52px; }
-    .hero-talk-bubble { font-size: 0.85rem; }
   }
   @media screen and (max-width: 600px) {
     .hero { margin-top: -14px; }
@@ -227,10 +205,10 @@ layout: default
     .home-top-map { flex: 1 1 auto; min-width: 0; min-height: 320px; display: flex; }
     .home-top-map #trip-map { flex: 1 1 auto; height: auto; min-height: 0; margin: 0; }
 
-    /* ヒーロー：1199px以下と同じく、写真の下に見出し・象の吹き出しを置き、象を検索カードに乗せる（2026-12-27、以前は見出しを写真の上に重ねていた） */
+    /* ヒーロー：1199px以下と同じく、写真の下に見出しと説明を置く（2026-12-27、以前は見出しを写真の上に重ねていた） */
     .home-grid .hero { width: auto; max-width: none; margin: 0; }
 
-    /* 検索カード：ヒーローの下に置く。吹き出しの段の下端からカード上端まで28px（象の位置の基準、上の .hero-talk-avatar 参照） */
+    /* 検索カード：ヒーローの下に置く */
     .home-grid .search-card { max-width: none; margin: 4px 0 0; padding: 22px 28px; }
 
     /* 新着記事：3列×2段 */
@@ -275,10 +253,7 @@ layout: default
   <div class="hero-caption">
     <div class="hero-caption-inner">
       <h1 class="hero-title"><span class="hero-title-kicker">完全版</span> <span class="hero-title-main">アジアの島とビーチ検索サイト</span></h1>
-      <div class="hero-talk">
-        <img class="hero-talk-avatar" src="{{ '/assets/images/mascot-elephant.png' | relative_url }}" alt="" width="64" height="64">
-        <p class="hero-talk-bubble"><strong>やす旅・ゆる旅・らぐ旅</strong>、3つの予算で<br>ぴったりの島をいっしょに探そう！</p>
-      </div>
+      <p class="hero-lead"><strong>やす旅・ゆる旅・らぐ旅</strong>、3つの予算でぴったりの島をいっしょに探そう！</p>
     </div>
   </div>
 </section>

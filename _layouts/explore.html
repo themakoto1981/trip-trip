@@ -106,58 +106,8 @@ layout: default
     font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em;
     color: var(--sb-green-dark); margin: 0 0 0.6rem;
   }
-  #search-panel {
-    display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: flex-end;
-    margin: 0; padding: 0; border: none;
-  }
-  #search-panel div { display: flex; flex-direction: column; flex: 1 1 140px; min-width: 120px; }
-  #search-panel div:last-child { flex: 0 0 auto; min-width: 0; }
-  #search-panel label { font-size: 0.75rem; margin-bottom: 0.3rem; color: var(--sb-brown-soft); font-weight: 500; }
-  #search-panel select {
-    appearance: none; -webkit-appearance: none;
-    background-color: var(--sb-cream);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2356463A' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 0.75rem center;
-    background-size: 10px;
-    border: 1px solid var(--sb-border);
-    border-radius: 8px;
-    padding: 0.42rem 1.9rem 0.42rem 0.8rem;
-    font-size: 0.86rem;
-    font-family: inherit;
-    color: var(--sb-brown);
-    cursor: pointer;
-  }
-  #search-panel select:focus { outline: none; border-color: var(--sb-green); }
-  #search-btn {
-    background: var(--sb-green); color: #fff; border: none; border-radius: 8px;
-    padding: 0.48rem 1.8rem; font-size: 0.9rem; font-weight: 700; cursor: pointer;
-  }
-  #search-btn:hover { background: var(--sb-green-dark); }
-  #search-panel .tag-picker-wrap { flex: 1 1 100%; display: flex; flex-direction: column; }
-  .tag-picker-wrap label { font-size: 0.75rem; margin-bottom: 0.3rem; color: var(--sb-brown-soft); font-weight: 500; }
-  #search-panel #tag-picker {
-    display: grid; grid-template-columns: repeat(4, 1fr); flex: none; min-width: 0; gap: 0.4rem;
-  }
-  #search-panel #tag-picker .trip-tag-chip {
-    background-color: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 999px;
-    margin: 0; padding: 0.5rem 0.4rem; font-size: 0.76rem; font-family: inherit; color: var(--sb-brown);
-    cursor: pointer; text-align: center; white-space: nowrap; min-height: 2.2rem;
-    display: flex; align-items: center; justify-content: center;
-    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-  }
-  #search-panel #tag-picker .trip-tag-chip:hover { border-color: var(--sb-green); }
-  #search-panel #tag-picker .trip-tag-chip.selected { background-color: var(--sb-green); border-color: var(--sb-green); color: #fff; font-weight: 700; }
-  @media screen and (max-width: 360px) {
-    #search-panel #tag-picker { grid-template-columns: repeat(2, 1fr); }
-  }
   @media screen and (max-width: 480px) {
     .search-card { margin: -1.25rem 15px 1.5rem; padding: 1rem 1.1rem; }
-    #search-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 0.75rem; }
-    #search-panel div { min-width: 0; }
-    #search-panel div:last-child { grid-column: 1 / -1; }
-    .tag-picker-wrap { grid-column: 1 / -1; }
-    #search-btn { width: 100%; }
   }
   #trip-map { height: 480px; width: 100%; border-radius: 10px; overflow: hidden; margin-bottom: 0.5rem; touch-action: none; }
   .map-hint { font-size: 0.85rem; color: var(--sb-brown-soft); margin: 0 0 1.5rem; }
@@ -268,16 +218,8 @@ layout: default
 
     .home-grid .hero-sub:first-of-type { display: none; }
 
-    /* 検索カード：ヒーローの下に独立して置く。セレクト4つ＋検索ボタンを1行、旅のタイプを1行に */
+    /* 検索カード：ヒーローの下に独立して置く */
     .home-grid .search-card { max-width: none; margin: 32px 0 0; padding: 22px 28px; }
-    .home-grid #search-panel > div:last-child { order: 1; }
-    .home-grid #search-panel .tag-picker-wrap {
-      order: 2; flex-direction: row; align-items: center; gap: 12px;
-      padding-top: 14px; border-top: 1px solid var(--sb-border);
-    }
-    .home-grid .tag-picker-wrap label { margin: 0; white-space: nowrap; }
-    .home-grid #search-panel #tag-picker { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; flex: 1 1 auto; }
-    .home-grid #search-panel #tag-picker .trip-tag-chip { padding: 0.35rem 1rem; min-height: 0; }
 
     /* 新着記事：3列×2段 */
     .home-new { margin-top: 0; min-width: 0; }
@@ -333,75 +275,7 @@ layout: default
 
 <div class="search-card">
   <p class="search-card-label">条件から探す</p>
-  <div id="search-panel">
-  <div>
-    <label for="month">いつ行く？</label>
-    <select id="month">
-      <option value="">指定なし（今月）</option>
-      <option value="1">1月</option>
-      <option value="2">2月</option>
-      <option value="3">3月</option>
-      <option value="4">4月</option>
-      <option value="5">5月</option>
-      <option value="6">6月</option>
-      <option value="7">7月</option>
-      <option value="8">8月</option>
-      <option value="9">9月</option>
-      <option value="10">10月</option>
-      <option value="11">11月</option>
-      <option value="12">12月</option>
-    </select>
-  </div>
-  <div>
-    <label for="nights">旅行日程</label>
-    <select id="nights">
-      <option value="2">2泊3日</option>
-      <option value="3" selected>3泊4日</option>
-      <option value="4">4泊5日</option>
-      <option value="6">5泊以上</option>
-    </select>
-  </div>
-  <div>
-    <label for="budget">予算（総額・上限）</label>
-    <select id="budget">
-      <option value="">指定なし</option>
-      <option value="80000">8万円まで</option>
-      <option value="120000">12万円まで</option>
-      <option value="180000">18万円まで</option>
-      <option value="250000">25万円まで</option>
-      <option value="400000">40万円まで</option>
-      <option value="999999999">上限なし</option>
-    </select>
-  </div>
-  <div>
-    <label for="country">どの国へ行く？</label>
-    <select id="country">
-      <option value="">指定なし</option>
-      <option value="thailand">タイ</option>
-      <option value="indonesia">インドネシア</option>
-      <option value="philippines">フィリピン</option>
-      <option value="vietnam">ベトナム</option>
-      <option value="malaysia">マレーシア</option>
-      <option value="cambodia">カンボジア</option>
-    </select>
-  </div>
-  <div class="tag-picker-wrap">
-    <label>どんな旅がしたい？（2つ選択）</label>
-    <div id="tag-picker">
-      <button type="button" class="trip-tag-chip" data-tag="beach">透明な海</button>
-      <button type="button" class="trip-tag-chip" data-tag="resort">リゾート</button>
-      <button type="button" class="trip-tag-chip" data-tag="island">島</button>
-      <button type="button" class="trip-tag-chip" data-tag="city_base">街拠点</button>
-      <button type="button" class="trip-tag-chip" data-tag="sightseeing">観光</button>
-      <button type="button" class="trip-tag-chip" data-tag="relax">まったり</button>
-      <button type="button" class="trip-tag-chip" data-tag="party">パーティ</button>
-      <button type="button" class="trip-tag-chip" data-tag="activity">アクティビティ</button>
-    </div>
-  </div>
-  <div>
-    <button id="search-btn" type="button">検索</button>
-  </div>
-  </div>
+  {% include search-wizard.html %}
 </div>
 
 </div>
@@ -748,57 +622,4 @@ layout: default
     }
   }
 
-  var selectedTags = [];
-  document.querySelectorAll('.trip-tag-chip').forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var tag = chip.getAttribute('data-tag');
-      var idx = selectedTags.indexOf(tag);
-      if (idx !== -1) {
-        selectedTags.splice(idx, 1);
-        chip.classList.remove('selected');
-      } else {
-        if (selectedTags.length >= 2) {
-          var removedTag = selectedTags.shift();
-          var removedChip = document.querySelector('.trip-tag-chip[data-tag="' + removedTag + '"]');
-          if (removedChip) { removedChip.classList.remove('selected'); }
-        }
-        selectedTags.push(tag);
-        chip.classList.add('selected');
-      }
-    });
-  });
-
-  (function () {
-    var restoreParams = new URLSearchParams(window.location.search);
-    var rMonth = restoreParams.get('month'); if (rMonth) { document.getElementById('month').value = rMonth; }
-    var rNights = restoreParams.get('nights'); if (rNights) { document.getElementById('nights').value = rNights; }
-    var rBudget = restoreParams.get('budget'); if (rBudget) { document.getElementById('budget').value = rBudget; }
-    var rCountry = restoreParams.get('country'); if (rCountry) { document.getElementById('country').value = rCountry; }
-    ['tag1', 'tag2'].forEach(function (key) {
-      var t = restoreParams.get(key);
-      if (!t) { return; }
-      var chip = document.querySelector('.trip-tag-chip[data-tag="' + t + '"]');
-      if (chip && selectedTags.indexOf(t) === -1) {
-        selectedTags.push(t);
-        chip.classList.add('selected');
-      }
-    });
-  })();
-
-  document.getElementById('search-btn').addEventListener('click', function () {
-    var month = document.getElementById('month').value;
-    var nights = document.getElementById('nights').value;
-    var budget = document.getElementById('budget').value;
-    var country = document.getElementById('country').value;
-    var params = new URLSearchParams();
-    if (month) { params.set('month', month); }
-    params.set('nights', nights);
-    if (budget) { params.set('budget', budget); }
-    if (country) { params.set('country', country); }
-    if (selectedTags.length === 2) {
-      params.set('tag1', selectedTags[0]);
-      params.set('tag2', selectedTags[1]);
-    }
-    window.location.href = '{{ site.baseurl }}/results/?' + params.toString();
-  });
 </script>

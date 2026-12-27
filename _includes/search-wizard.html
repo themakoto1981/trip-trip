@@ -1,0 +1,237 @@
+<style>
+  /* トップページの「行き先を探す」入口 */
+  .sw-entry { display: flex; gap: 0.6rem; align-items: stretch; }
+  .sw-entry-input {
+    flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 0.5rem; text-align: left;
+    background: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 999px;
+    padding: 0.55rem 1rem; font-family: inherit; font-size: 0.9rem; color: #9a8b7e; cursor: pointer;
+  }
+  .sw-entry-input:hover { border-color: var(--sb-green); }
+  .sw-entry-input span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sw-entry-btn {
+    flex: 0 0 auto; background: var(--sb-green); color: #fff; border: none; border-radius: 999px;
+    padding: 0.55rem 1.4rem; font-family: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer;
+  }
+  .sw-entry-btn:hover { background: var(--sb-green-dark); }
+  @media screen and (max-width: 480px) {
+    .sw-entry { flex-direction: column; }
+    .sw-entry-btn { padding: 0.7rem 1.4rem; }
+  }
+
+  /* ポップアップ本体（PCは中央のモーダル、スマホは下からのシート） */
+  .sw-overlay { position: fixed; inset: 0; z-index: 1000; background: rgba(30,57,50,0.55); display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
+  .sw-overlay[hidden] { display: none; }
+  .sw-modal { position: relative; width: 100%; max-width: 640px; max-height: calc(100vh - 48px); overflow-y: auto; background: #fff; border-radius: 14px; box-shadow: 0 8px 28px rgba(30,57,50,0.12); padding: 1.4rem 1.5rem 1.3rem; color: var(--sb-brown); line-height: 1.85; }
+  .sw-close { position: absolute; top: 10px; right: 12px; width: 32px; height: 32px; border: none; background: none; font-size: 1.3rem; line-height: 1; color: var(--sb-brown-soft); cursor: pointer; }
+  body.sw-open { overflow: hidden; }
+
+  .sw-ask { display: flex; align-items: flex-start; gap: 0.6rem; margin: 0 0 0.9rem; }
+  .sw-avatar { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--sb-green); display: flex; align-items: center; justify-content: center; }
+  .sw-bubble { background: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 4px 14px 14px 14px; padding: 0.45rem 0.9rem; margin-right: 1.6rem; }
+  .sw-bubble h2 { margin: 0; font-family: "Noto Serif JP", serif; font-size: 1.15rem; font-weight: 700; color: var(--sb-green-dark); line-height: 1.5; }
+  .sw-bubble p { margin: 0.1rem 0 0; font-size: 0.78rem; color: var(--sb-brown-soft); line-height: 1.5; }
+
+  .sw-input { display: flex; align-items: center; gap: 0.5rem; background: var(--sb-cream); border: 1px solid var(--sb-border); border-radius: 999px; padding: 0.25rem 0.35rem 0.25rem 1rem; margin: 0 0 0.5rem; }
+  .sw-input:focus-within { border-color: var(--sb-green); }
+  .sw-input input { flex: 1 1 auto; min-width: 0; border: none; background: transparent; font-family: inherit; font-size: 16px; color: var(--sb-brown); padding: 0.4rem 0; outline: none; }
+  .sw-input input::placeholder { color: #9a8b7e; }
+  .sw-send { flex: none; width: 36px; height: 36px; border-radius: 50%; border: none; background: var(--sb-green); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .sw-heard { font-size: 0.78rem; color: var(--sb-green-dark); margin: 0 0 0.4rem 1rem; line-height: 1.5; }
+  .sw-heard[hidden] { display: none; }
+
+  .sw-flow { border-top: 1px solid var(--sb-border); padding-top: 0.8rem; margin-top: 0.6rem; }
+  .sw-bar { height: 3px; background: var(--sb-border); border-radius: 999px; overflow: hidden; margin: 0 0 0.7rem; }
+  .sw-bar span { display: block; height: 100%; background: var(--sb-green); border-radius: 999px; transition: width 0.2s ease; }
+  .sw-top { display: flex; align-items: center; justify-content: space-between; min-height: 1.4rem; margin: 0 0 0.5rem; }
+  .sw-back { font-size: 0.8rem; color: var(--sb-brown-soft); text-decoration: none; background: none; border: none; padding: 0; font-family: inherit; cursor: pointer; }
+  .sw-back[hidden] { display: inline; visibility: hidden; }
+  .sw-count { font-size: 0.72rem; color: #9a8b7e; }
+
+  .sw-chatq { display: flex; align-items: flex-end; gap: 0.5rem; margin: 0.2rem 0 0.55rem; }
+  .sw-mini-avatar { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--sb-green); display: flex; align-items: center; justify-content: center; }
+  .sw-qbubble { background: var(--sb-cream); border-radius: 16px 16px 16px 4px; padding: 0.5rem 0.9rem; font-size: 0.95rem; font-weight: 500; color: var(--sb-brown); line-height: 1.5; max-width: 80%; margin: 0; }
+  .sw-replies { display: flex; flex-wrap: wrap; gap: 0.35rem; padding-left: calc(28px + 0.5rem); }
+  /* 文字0.8rem・左右0.8rem・上下0.82remでタップしやすい高さ44pxにする */
+  .sw-pill { background: rgba(0,112,74,0.08); border: none; border-radius: 999px; padding: 0.82rem 0.8rem; font-family: inherit; font-size: 0.8rem; font-weight: 500; color: var(--sb-green); cursor: pointer; line-height: 1.4; }
+  .sw-pill:hover { background: rgba(0,112,74,0.14); }
+  .sw-pill.neutral { background: var(--sb-cream); color: var(--sb-brown-soft); }
+  .sw-pill.neutral:hover { background: #EFE8DA; }
+  .sw-pill.selected { background: var(--sb-green); color: #fff; font-weight: 700; }
+  .sw-submit { display: block; width: 100%; margin-top: 1.2rem; background: var(--sb-green); color: #fff; border: none; border-radius: 8px; padding: 0.7rem 1.8rem; font-size: 0.95rem; font-weight: 700; font-family: inherit; cursor: pointer; }
+  .sw-submit:hover { background: var(--sb-green-dark); }
+  .sw-submit[hidden] { display: none; }
+
+  @media screen and (max-width: 480px) {
+    .sw-overlay { align-items: flex-end; padding: 0; }
+    .sw-modal { max-width: none; max-height: 92vh; border-radius: 16px 16px 0 0; padding: 1.2rem 1.1rem 1.1rem; }
+    .sw-bubble h2 { font-size: 1.05rem; }
+  }
+</style>
+
+<div class="sw-entry">
+  <button type="button" class="sw-entry-input" data-sw-open>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9a8b7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <span>例：海がきれいで静かな島に安く</span>
+  </button>
+  <button type="button" class="sw-entry-btn" data-sw-open>行き先を探す</button>
+</div>
+
+<div class="sw-overlay" id="sw-overlay" hidden>
+  <div class="sw-modal" role="dialog" aria-modal="true" aria-labelledby="sw-title">
+    <button class="sw-close" type="button" id="sw-close" aria-label="閉じる">×</button>
+    <div class="sw-ask">
+      <div class="sw-avatar" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></svg>
+      </div>
+      <div class="sw-bubble">
+        <h2 id="sw-title">どんな旅がしたい？</h2>
+        <p>行きたい旅のイメージを、自由に書いてみてください</p>
+      </div>
+    </div>
+    <form class="sw-input" id="sw-form">
+      <input type="text" id="sw-text" placeholder="海がきれいで静かな島に安く" aria-label="旅のイメージ" autocomplete="off" enterkeyhint="send">
+      <button class="sw-send" type="submit" aria-label="送信">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+    <p class="sw-heard" id="sw-heard" hidden></p>
+    <div class="sw-flow">
+      <div class="sw-bar"><span id="sw-bar"></span></div>
+      <div class="sw-top">
+        <button type="button" class="sw-back" id="sw-back">← 戻る</button>
+        <span class="sw-count" id="sw-count"></span>
+      </div>
+      <div class="sw-chatq">
+        <div class="sw-mini-avatar" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></svg>
+        </div>
+        <p class="sw-qbubble" id="sw-question"></p>
+      </div>
+      <div class="sw-replies" id="sw-replies"></div>
+      <button class="sw-submit" type="button" id="sw-submit" hidden>検索する</button>
+    </div>
+  </div>
+</div>
+
+<script src="{{ '/assets/js/search-wizard.js' | relative_url }}"></script>
+<script>
+(function () {
+  var SW = window.SearchWizard;
+  var RESULTS_URL = '{{ site.baseurl }}/results/?';
+  var QUESTIONS = { mood: 'どんな過ごし方がいい？', period: 'いつ頃行く？', month: '何月にする？', nights: '何日くらい？', budget: '予算はどのくらい？（総額）', country: 'どの国へ行く？' };
+  var NIGHTS = [['2', '2泊3日'], ['3', '3泊4日'], ['4', '4泊5日'], ['6', '5泊以上']];
+  var BUDGETS = [['80000', '〜8万円'], ['120000', '〜12万円'], ['180000', '〜18万円'], ['250000', '〜25万円'], ['400000', '〜40万円']];
+  var COUNTRIES = [['thailand', 'タイ'], ['indonesia', 'インドネシア'], ['philippines', 'フィリピン'], ['vietnam', 'ベトナム'], ['malaysia', 'マレーシア'], ['cambodia', 'カンボジア']];
+  var PERIODS = [['now', '今月'], ['q1', '1〜3月'], ['q2', '4〜6月'], ['q3', '7〜9月'], ['q4', '10〜12月']];
+
+  var overlay = document.getElementById('sw-overlay');
+  var answers = {};   // 選択済みの値（URLから復元した値も含む。ピルの選択表示に使う）
+  var fixed = {};     // このポップアップ内で答えた／自由入力で拾えた項目（ここにあるステップは飛ばす）
+  var current = null;
+
+  // ピルの選択肢 [値, 表示名, 「選ばない」系か]
+  function options(step) {
+    if (step === 'mood') { return SW.MOODS.map(function (m) { return [m.id, m.label, m.id === 'none']; }); }
+    if (step === 'period') { return PERIODS.map(function (p) { return [p[0], p[1]]; }).concat([['none', '決めてない', true]]); }
+    if (step === 'month') { return SW.monthOptions(answers.period).map(function (m) { return [m, m + '月']; }).concat([['none', '決めてない', true]]); }
+    if (step === 'nights') { return NIGHTS.concat([['none', '決めてない', true]]); }
+    if (step === 'budget') { return BUDGETS.concat([['none', '気にしない', true]]); }
+    return [['any', 'どこでもいい', true]].concat(COUNTRIES);
+  }
+  function isSelected(step, value) {
+    var v = answers[step];
+    if (step === 'budget' && value === 'none') { return v === 'none' || v === '999999999'; }
+    return v === value;
+  }
+  function fixedAnswers() {
+    var o = {};
+    for (var k in fixed) { if (answers[k] !== undefined) { o[k] = answers[k]; } }
+    return o;
+  }
+
+  function show(step) {
+    current = step;
+    if (step === 'country' && answers.country === undefined) { answers.country = 'any'; }
+    var n = SW.stepNumber(step);
+    document.getElementById('sw-bar').style.width = Math.round(n / SW.STEPS.length * 100) + '%';
+    document.getElementById('sw-count').textContent = n + ' / ' + SW.STEPS.length;
+    document.getElementById('sw-back').hidden = SW.prevStep(step, answers) === null;
+    document.getElementById('sw-question').textContent = QUESTIONS[step];
+    document.getElementById('sw-submit').hidden = step !== 'country';
+    var box = document.getElementById('sw-replies');
+    box.innerHTML = '';
+    options(step).forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sw-pill' + (o[2] ? ' neutral' : '') + (isSelected(step, o[0]) ? ' selected' : '');
+      b.textContent = o[1];
+      b.addEventListener('click', function () { pick(step, o[0], b); });
+      box.appendChild(b);
+    });
+  }
+
+  function pick(step, value, el) {
+    var hadMonth = answers.month;
+    answers = SW.answer(answers, step, value);
+    fixed[step] = true;
+    if (hadMonth !== undefined && answers.month === undefined) { delete fixed.month; }
+    Array.prototype.forEach.call(document.querySelectorAll('#sw-replies .sw-pill'), function (p) { p.classList.remove('selected'); });
+    el.classList.add('selected');
+    if (step === 'country') { return; }
+    var next = SW.nextStep(step, fixedAnswers());
+    setTimeout(function () { show(next); }, 150);
+  }
+
+  function heardText(a) {
+    var parts = [];
+    if (a.mood) { SW.MOODS.forEach(function (m) { if (m.id === a.mood) { parts.push(m.label); } }); }
+    if (typeof a.month === 'number') { parts.push(a.month + '月'); } else if (a.period === 'now') { parts.push('今月'); }
+    if (a.nights) { NIGHTS.forEach(function (x) { if (x[0] === a.nights) { parts.push(x[1]); } }); }
+    if (a.budget) { BUDGETS.forEach(function (x) { if (x[0] === a.budget) { parts.push('予算' + x[1]); } }); if (a.budget === '999999999') { parts.push('予算は気にしない'); } }
+    if (a.country) { COUNTRIES.forEach(function (x) { if (x[0] === a.country) { parts.push(x[1]); } }); }
+    return parts;
+  }
+
+  document.getElementById('sw-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('sw-text');
+    var parsed = SW.parseFreeText(input.value);
+    var heard = document.getElementById('sw-heard');
+    var parts = heardText(parsed);
+    heard.hidden = false;
+    heard.textContent = parts.length
+      ? '「' + parts.join('」「') + '」で探します。残りを選んでください'
+      : 'うまく読み取れませんでした。下から選んでください';
+    for (var k in parsed) { answers[k] = parsed[k]; fixed[k] = true; }
+    show(SW.nextStep(null, fixedAnswers()));
+  });
+
+  document.getElementById('sw-back').addEventListener('click', function () {
+    var prev = SW.prevStep(current, answers);
+    if (prev) { show(prev); }
+  });
+  document.getElementById('sw-submit').addEventListener('click', function () {
+    window.location.href = RESULTS_URL + SW.toQuery(answers);
+  });
+
+  function open() {
+    overlay.hidden = false;
+    document.body.classList.add('sw-open');
+    show(SW.nextStep(null, fixedAnswers()));
+  }
+  function close() {
+    overlay.hidden = true;
+    document.body.classList.remove('sw-open');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-sw-open]'), function (b) { b.addEventListener('click', open); });
+  document.getElementById('sw-close').addEventListener('click', close);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) { close(); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !overlay.hidden) { close(); } });
+
+  // 検索結果の「← 条件を変更する」から戻った時は、前回の条件を選択済みにして開く
+  if (/[?&](month|nights|budget|country|tag1)=/.test(window.location.search)) {
+    answers = SW.fromQuery(window.location.search);
+    open();
+  }
+})();
+</script>

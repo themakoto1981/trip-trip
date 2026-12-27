@@ -125,6 +125,9 @@
   var PERIODS = [['now', '今月'], ['q1', '1〜3月'], ['q2', '4〜6月'], ['q3', '7〜9月'], ['q4', '10〜12月']];
 
   var overlay = document.getElementById('sw-overlay');
+  // 検索カード（position:relative; z-index:1）の中にあると、その重なり順の中に閉じ込められて
+  // ヒーローの文字（z-index:2）が上に透けて出るため、body の直下に移す
+  document.body.appendChild(overlay);
   var answers = {};   // 選択済みの値（URLから復元した値も含む。ピルの選択表示に使う）
   var fixed = {};     // このポップアップ内で答えた／自由入力で拾えた項目（ここにあるステップは飛ばす）
   var current = null;

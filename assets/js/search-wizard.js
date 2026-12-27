@@ -11,21 +11,22 @@
   // 気分は2問（海か街か → それぞれ4択前後）、時期は1問（今月・1〜12月・決めてない）（2026-12-27 見直し）
   var STEPS = ['scene', 'mood', 'month', 'nights', 'budget', 'country'];
 
-  var SCENES = [['beach', '海'], ['city', '街'], ['none', 'どちらでも']];
+  // 1問目は「海を楽しむ」か「夜も楽しむ」か。2問目の選択肢は destinations.yml の実データで
+  // 候補がきちんと分かれるタグの組み合わせだけにした（2026-12-27。beach は53/63島が4以上で絞れないため単独の「透明な海」は置かない、
+  // 「島」は relax と組むと町の無い静かな離島に絞れる、city_base+beach はパタヤ・プーケット・バリが上位に来る）
+  var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['none', 'どちらでも']];
 
   // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
   var MOODS = [
-    { id: 'beach_relax', scene: 'beach', label: '海でまったり', tags: ['beach', 'relax'] },
-    { id: 'resort_relax', scene: 'beach', label: 'リゾートでのんびり', tags: ['resort', 'relax'] },
-    { id: 'beach_activity', scene: 'beach', label: 'シュノーケル', tags: ['beach', 'activity'] },
-    { id: 'activity_party', scene: 'beach', label: '夜も盛り上がる', tags: ['activity', 'party'] },
-    { id: 'city_sightseeing', scene: 'city', label: '街歩き観光', tags: ['city_base', 'sightseeing'] },
-    { id: 'resort_sightseeing', scene: 'city', label: 'リゾート＋観光', tags: ['resort', 'sightseeing'] },
-    { id: 'city_party', scene: 'city', label: '夜遊び', tags: ['city_base', 'party'] },
+    { id: 'beach_activity', scene: 'sea', label: '海で遊ぶ（シュノーケル）', tags: ['beach', 'activity'] },
+    { id: 'island_relax', scene: 'sea', label: '離島でのんびり', tags: ['island', 'relax'] },
+    { id: 'resort_relax', scene: 'sea', label: 'ホテルでまったり', tags: ['resort', 'relax'] },
+    { id: 'city_beach', scene: 'night', label: '夜もにぎやかなビーチ', tags: ['city_base', 'beach'] },
+    { id: 'party_island', scene: 'night', label: 'パーティの島', tags: ['party', 'island'] },
     { id: 'none', scene: null, label: '特にない', tags: null }
   ];
 
-  // 選んだ「海／街」に合う気分の選択肢（最後に「特にない」）
+  // 選んだ「海を楽しむ／夜も楽しむ」に合う気分の選択肢（最後に「特にない」）
   function moodOptions(scene) {
     return MOODS.filter(function (m) { return m.scene === scene || m.id === 'none'; });
   }
@@ -54,7 +55,7 @@
     return o;
   }
 
-  // 回答を反映した新しい回答オブジェクト。「海／街」を変えたら、それに合わない気分は消す
+  // 回答を反映した新しい回答オブジェクト。1問目を変えたら、それに合わない気分は消す
   function answer(a, step, value) {
     var o = assign(a, {});
     o[step] = value;
@@ -137,14 +138,12 @@
     for (var k in MOOD_WORDS) { f[k] = hasAny(t, MOOD_WORDS[k]); }
     // 「夜遊び」は party。activity の「遊び」で拾わないよう先に外す
     if (t.indexOf('夜遊び') !== -1 && !hasAny(t.replace(/夜遊び/g, ''), MOOD_WORDS.activity)) { f.activity = false; }
-    if (f.party && f.city) { return 'city_party'; }
-    if (t.indexOf('夜遊び') !== -1) { return 'city_party'; }
-    if (f.party) { return 'activity_party'; }
+    // 街・夜遊びの言葉は「夜もにぎやかなビーチ」、パーティは「パーティの島」。観光だけの言葉は今の選択肢に無いので拾わない
+    if (t.indexOf('夜遊び') !== -1 || f.city) { return 'city_beach'; }
+    if (f.party) { return 'party_island'; }
     if (f.activity) { return 'beach_activity'; }
-    if (f.sightseeing && f.resort) { return 'resort_sightseeing'; }
-    if (f.sightseeing || f.city) { return 'city_sightseeing'; }
     if (f.resort) { return 'resort_relax'; }
-    if (f.beach || f.relax) { return 'beach_relax'; }
+    if (f.beach || f.relax) { return 'island_relax'; }
     return null;
   }
 

@@ -15,7 +15,7 @@
   // beach は透明度の評価ではないので「透明」とは書かない（カードの透明度★と矛盾して見えるため）
   var TAG_LABELS = {
     beach: 'ビーチの充実度', relax: 'のんびり度', resort: 'リゾート感', activity: 'アクティビティの充実度',
-    party: 'ナイトライフの充実度', city_base: '街の便利さ', sightseeing: '観光スポットの多さ'
+    party: 'ナイトライフの充実度', city_base: '街の便利さ', sightseeing: '観光スポットの多さ', island: '離島らしさ'
   };
   var TRAIT_ORDER = ['beach', 'relax', 'activity', 'resort', 'sightseeing', 'party', 'city_base'];
 
@@ -29,7 +29,8 @@
   function chosenTags(ctx) {
     var tags = [];
     [ctx.tag1, ctx.tag2].forEach(function (t) {
-      if (t && t !== 'island' && TAG_LABELS[t] && tags.indexOf(t) === -1) { tags.push(t); }
+      // 「島」はほとんどの候補が5なので補いには使わないが、選んだ気分（離島でのんびり等）に含まれる時は順位の根拠なので出す
+      if (t && TAG_LABELS[t] && tags.indexOf(t) === -1) { tags.push(t); }
     });
     return tags;
   }

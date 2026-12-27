@@ -25,9 +25,15 @@ assert.deepEqual(
 );
 // タグの「beach」は海の透明度の評価ではない。「透明な海5」とカードの透明度★3が並んで矛盾して見えないよう、透明という言葉を使わない
 assert.ok(!texts({ tags: { beach: 5, activity: 4 }, beach_visibility: 3, totalMin: 100000 }, { tag1: 'beach', tag2: 'activity' }).join('').includes('透明'));
-// d.tags が無くても例外にならない。「島」タグは全候補に当てはまるので出さない
+// d.tags が無くても例外にならない
 assert.deepEqual(texts({ totalMin: 100000 }, { tag1: 'beach', tag2: 'relax' }), []);
-assert.deepEqual(texts({ tags: { island: 5 }, totalMin: 100000 }, { tag1: 'island', tag2: 'island' }), []);
+// 「離島でのんびり」（island×relax）を選んだ時は島タグも出す（順位は2つの合計で決まるので、片方だけ書くと的外れになる）
+assert.deepEqual(
+  texts({ tags: { island: 5, relax: 5 }, totalMin: 100000 }, { tag1: 'island', tag2: 'relax' }),
+  ['離島らしさ・のんびり度ともに5段階中5']
+);
+// 選んでいない時の補い（5段階中5の強み）には島タグを使わない（ほとんどの候補が5なので）
+assert.deepEqual(texts({ tags: { island: 5, relax: 3 }, totalMin: 100000 }, {}), []);
 
 // --- ベストシーズン：その月だけでなく期間も書く（年をまたぐ期間・飛び飛びの期間も） ---
 assert.deepEqual(texts({ best_months: [12, 1, 2], totalMin: 100000 }, { currentMonth: 1 }), ['1月はベストシーズン（12〜2月）']);

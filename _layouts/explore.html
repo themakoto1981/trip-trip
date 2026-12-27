@@ -86,15 +86,17 @@ layout: default
   .hero-talk-bubble { position: relative; margin: 0; background: #fff; border: 1px solid var(--sb-border); border-radius: 14px; padding: 0.55rem 0.95rem; font-size: 0.92rem; line-height: 1.6; color: var(--sb-brown); box-shadow: 0 2px 10px rgba(30,57,50,0.12); }
   .hero-talk-bubble strong { color: var(--sb-green-dark); }
   .hero-talk-bubble::before { content: ""; position: absolute; left: -7px; top: 50%; width: 12px; height: 12px; background: #fff; border-left: 1px solid var(--sb-border); border-bottom: 1px solid var(--sb-border); transform: translateY(-50%) rotate(45deg); }
-  /* 象を下の検索カードに軽く乗せる（見出しが写真の下に来る1199px以下。1200px以上は見出しが写真に重なるので対象外）。
+  /* 象を下の検索カードに軽く乗せる（全幅。PCも見出しは写真の下）。
      象は吹き出しの段の下端から、カードの上端（段の下端から 601px以上は28px、600px以下は32px）を12px越える位置に置く。
      .hero-caption-inner の container-type で見出し部分が独立した重なり順になり、そのままだと象がカードの下に隠れるので z-index で上げる */
-  @media screen and (max-width: 1199px) {
-    .hero { overflow: visible; }
-    .hero-caption { position: relative; z-index: 2; }
-    .hero-talk { position: relative; padding-left: calc(64px + 0.6rem); min-height: 40px; }
-    .hero-talk-avatar { position: absolute; left: 0; bottom: -40px; }
-    .hero-talk-bubble::before { top: auto; bottom: 10px; transform: rotate(45deg); }
+  .hero { overflow: visible; }
+  .hero-caption { position: relative; z-index: 2; }
+  .hero-talk { position: relative; padding-left: calc(64px + 0.6rem); min-height: 40px; }
+  .hero-talk-avatar { position: absolute; left: 0; bottom: -40px; }
+  .hero-talk-bubble::before { top: auto; bottom: 10px; transform: rotate(45deg); }
+  @media screen and (min-width: 900px) {
+    /* .hero を overflow: visible にしたので、写真の角丸は写真側に付ける */
+    .hero-photo { border-radius: 10px; }
   }
   @media screen and (max-width: 600px) {
     .hero-talk-avatar { bottom: -44px; }
@@ -209,56 +211,42 @@ layout: default
     body:has(.home-grid) .site-header .wrapper { max-width: 1600px; }
     .home-mobile-only { display: none; }
 
+    /* 右カラム（.home-right）は地図→人気の記事→徹底比較。下端を左カラム（新着記事）の下端に揃え、
+       人気の記事・徹底比較は中身の高さのまま、余った高さを地図が使う（2026-12-27） */
     .home-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr) clamp(360px, 30%, 480px);
+      grid-template-areas: "main right" "new right";
       column-gap: 32px;
       row-gap: 48px;
       margin-top: 10px;
     }
-    .home-top-main { min-width: 0; }
-    .home-top-map { min-width: 0; height: 100%; }
-    .home-top-map #trip-map { height: 100%; min-height: 480px; margin: 0; }
+    .home-top-main { grid-area: main; min-width: 0; }
+    .home-new { grid-area: new; }
+    .home-right { grid-area: right; display: flex; flex-direction: column; gap: 48px; min-width: 0; }
+    .home-top-map { flex: 1 1 auto; min-width: 0; min-height: 320px; display: flex; }
+    .home-top-map #trip-map { flex: 1 1 auto; height: auto; min-height: 0; margin: 0; }
 
-    /* ヒーロー：写真16:9＋タイトルを写真の上に重ねる */
-    .home-grid .hero {
-      width: auto; max-width: none; margin: 0;
-      border-radius: 10px; overflow: hidden;
-    }
-    .home-grid .hero-photo { height: auto; min-height: 0; max-height: none; aspect-ratio: 16 / 9; margin: 0; }
-    .home-grid .hero-photo img { max-height: none; }
-    .home-grid .hero-photo::after {
-      content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-      background: linear-gradient(180deg, rgba(17,32,27,0) 40%, rgba(17,32,27,0.65) 100%);
-    }
-    .home-grid .hero-slide-label { top: 1rem; bottom: auto; left: 1.25rem; z-index: 2; }
-    .home-grid .hero-season-badge { z-index: 2; }
-    .home-grid .hero-caption {
-      position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
-      background: transparent; padding: 0 40px 32px; pointer-events: none;
-    }
-    .home-grid .hero-caption-inner { margin: 0; max-width: 760px; }
-    .home-grid .hero-title { color: #fff; font-size: 2.6rem; }
+    /* ヒーロー：1199px以下と同じく、写真の下に見出し・象の吹き出しを置き、象を検索カードに乗せる（2026-12-27、以前は見出しを写真の上に重ねていた） */
+    .home-grid .hero { width: auto; max-width: none; margin: 0; }
 
-    /* 検索カード：ヒーローの下に独立して置く */
-    .home-grid .search-card { max-width: none; margin: 32px 0 0; padding: 22px 28px; }
+    /* 検索カード：ヒーローの下に置く。吹き出しの段の下端からカード上端まで28px（象の位置の基準、上の .hero-talk-avatar 参照） */
+    .home-grid .search-card { max-width: none; margin: 4px 0 0; padding: 22px 28px; }
 
     /* 新着記事：3列×2段 */
     .home-new { margin-top: 0; min-width: 0; }
     .home-new .home-article-card { flex: 0 0 calc((100% - 2 * 0.9rem) / 3); }
 
     /* 右カラム：人気の記事＋徹底比較（新着記事と下端を揃える） */
-    .home-side { display: flex; flex-direction: column; min-width: 0; }
+    .home-side { display: flex; flex: none; flex-direction: column; min-width: 0; }
     .home-side-block { display: flex; flex-direction: column; }
     .home-side-block + .home-side-block { margin-top: 24px; }
-    .home-side-block--fill { flex: 1 1 auto; }
     .home-side-title { margin-bottom: 1rem; }
     .home-side-list {
       display: flex; flex-direction: column; gap: 12px;
       background: var(--sb-card); border: 1px solid var(--sb-border); border-radius: 10px;
       padding: 16px 20px;
     }
-    .home-side-block--fill .home-side-list { flex: 1 1 auto; justify-content: space-between; }
     .home-side-item {
       display: flex; align-items: center; gap: 12px;
       text-decoration: none; color: var(--sb-brown);
@@ -303,39 +291,10 @@ layout: default
 </div>
 
 </div>
+<div class="home-right">
 <div class="home-top-map">
 <div id="trip-map"></div>
 </div>
-
-<section class="home-articles home-new">
-  <div class="home-articles-head">
-    <h2 class="home-articles-title">新着記事</h2>
-    <a class="home-articles-more" href="{{ site.baseurl }}/articles/">すべての記事を見る &rarr;</a>
-  </div>
-  <div class="home-articles-scroll">
-    {%- assign home_recent_posts = site.posts | sort: "date" | reverse | slice: 0, 6 -%}
-    {%- for post in home_recent_posts -%}
-    {%- assign ha_title_parts = post.title | split: "｜" -%}
-    {%- if ha_title_parts.size > 1 and post.categories contains ha_title_parts[0] -%}
-      {%- assign ha_card_title = ha_title_parts[1] -%}
-    {%- else -%}
-      {%- assign ha_card_title = ha_title_parts[0] -%}
-    {%- endif -%}
-    <a class="home-article-card" href="{{ post.url | relative_url }}">
-      <img class="home-article-card-img" src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
-      <div class="home-article-card-body">
-        <div class="home-article-card-meta">
-          <span class="home-article-card-date">{{ post.date | date: "%-m月%-d日" }}</span>
-          {%- if post.categories.first -%}
-          <span class="home-article-card-category">{{ post.categories.first }}</span>
-          {%- endif -%}
-        </div>
-        <div class="home-article-card-title">{{ ha_card_title }}</div>
-      </div>
-    </a>
-    {%- endfor -%}
-  </div>
-</section>
 
 <aside class="home-side" aria-label="人気の記事と徹底比較">
   <section class="home-side-block">
@@ -385,6 +344,39 @@ layout: default
     </div>
   </section>
 </aside>
+</div>
+
+<section class="home-articles home-new">
+  <div class="home-articles-head">
+    <h2 class="home-articles-title">新着記事</h2>
+    <a class="home-articles-more" href="{{ site.baseurl }}/articles/">すべての記事を見る &rarr;</a>
+  </div>
+  <div class="home-articles-scroll">
+    {%- assign home_recent_posts = site.posts | sort: "date" | reverse | slice: 0, 6 -%}
+    {%- for post in home_recent_posts -%}
+    {%- assign ha_title_parts = post.title | split: "｜" -%}
+    {%- if ha_title_parts.size > 1 and post.categories contains ha_title_parts[0] -%}
+      {%- assign ha_card_title = ha_title_parts[1] -%}
+    {%- else -%}
+      {%- assign ha_card_title = ha_title_parts[0] -%}
+    {%- endif -%}
+    <a class="home-article-card" href="{{ post.url | relative_url }}">
+      <img class="home-article-card-img" src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
+      <div class="home-article-card-body">
+        <div class="home-article-card-meta">
+          <span class="home-article-card-date">{{ post.date | date: "%-m月%-d日" }}</span>
+          {%- if post.categories.first -%}
+          <span class="home-article-card-category">{{ post.categories.first }}</span>
+          {%- endif -%}
+        </div>
+        <div class="home-article-card-title">{{ ha_card_title }}</div>
+      </div>
+    </a>
+    {%- endfor -%}
+  </div>
+</section>
+
+
 </div>
 
 <section class="home-articles home-mobile-only">

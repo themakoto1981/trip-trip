@@ -705,14 +705,14 @@ el-nido-guide:
     letter: "ゆ"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D39409737"
     image: "https://pix8.agoda.net/hotelImages/39409737/0/a7f2e5ea50e27471f941c8bc57826997.jpg?va=1&ce=0&s=1024x768"
-  - name: "Lagen Island Resort"
-    lat: 11.0867
-    lng: 119.3984
-    desc: "ジャングルと入り江に囲まれた島の高級リゾート、らぐ旅向け"
+  - name: "Seda Lio"
+    lat: 11.2114257
+    lng: 119.418312
+    desc: "空港から車で約5分、リオビーチに面した5つ星リゾート、らぐ旅向け"
     type: hotel
     letter: "ら"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D9713"
-    image: "https://pix8.agoda.net/hotelImages/9713/0/4b592af739080bc513c295e1f632c73c.jpeg?va=1&ce=3&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4899118"
+    image: "https://pix8.agoda.net/hotelImages/4899118/0/e425a3e3e74a07d83ba07142ce24bb4e.jpg?ce=3&s=1024x768"
 
 nusa-penida-guide:
   - name: ケリンキンビーチ

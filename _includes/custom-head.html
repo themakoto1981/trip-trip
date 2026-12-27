@@ -1308,6 +1308,13 @@
   .experience-card-label { font-size: 0.72rem; font-weight: 700; color: var(--sb-green); }
   .experience-card-title { font-size: 0.95rem; font-weight: 600; color: var(--sb-green-dark); line-height: 1.4; }
   .experience-card-title::after { content: " ›"; color: var(--sb-green); }
+  /* 2枚以上続くカードは横にスワイプできる帯にまとめる（_layouts/post.html の .experience-strip）。写真で見るビーチ・スポットと同じ形 */
+  .experience-strip { display: flex; gap: 0.7rem; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 0 0 0.5rem; margin: 1rem 0 1.5rem; }
+  .experience-strip > div { flex: 0 0 72%; max-width: 280px; scroll-snap-align: start; display: flex; }
+  .experience-strip .experience-card { flex: 1 1 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 0; margin: 0; overflow: hidden; border-radius: 12px; }
+  .experience-strip .experience-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 0; }
+  .experience-strip .experience-card-body { padding: 0.55rem 0.75rem 0.7rem; }
+  .experience-strip .experience-card-title { font-size: 0.86rem; }
 
   /* Related posts */
   .related-posts { margin: 2.5rem 0; }

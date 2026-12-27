@@ -164,6 +164,26 @@ layout: default
   })();
   </script>
 
+  <script>
+  // 記事本文に手書きで並べた徹底比較・まとめ記事のカード（<div><a class="experience-card">…</a></div>）が
+  // 2枚以上続く所は、縦に長くならないよう1つの横スクロール帯（.experience-strip）にまとめる（2026-12-27）
+  (function () {
+    var wraps = [].slice.call(document.querySelectorAll('.post-content > div > a.experience-card')).map(function (a) { return a.parentElement; });
+    var groups = [], cur = [];
+    wraps.forEach(function (d) {
+      if (cur.length && cur[cur.length - 1].nextElementSibling !== d) { groups.push(cur); cur = []; }
+      cur.push(d);
+    });
+    if (cur.length) { groups.push(cur); }
+    groups.forEach(function (g) {
+      if (g.length < 2) { return; }
+      var strip = document.createElement('div');
+      strip.className = 'experience-strip';
+      g[0].parentNode.insertBefore(strip, g[0]);
+      g.forEach(function (d) { strip.appendChild(d); });
+    });
+  })();
+  </script>
   <script src="{{ '/assets/js/departure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCQd0WmNOB9Xz5Km4xwmAxV3v8Y5pwHIuo"></script>
   <script>

@@ -86,9 +86,24 @@ layout: default
   .hero-talk-bubble { position: relative; margin: 0; background: #fff; border: 1px solid var(--sb-border); border-radius: 14px; padding: 0.55rem 0.95rem; font-size: 0.92rem; line-height: 1.6; color: var(--sb-brown); box-shadow: 0 2px 10px rgba(30,57,50,0.12); }
   .hero-talk-bubble strong { color: var(--sb-green-dark); }
   .hero-talk-bubble::before { content: ""; position: absolute; left: -7px; top: 50%; width: 12px; height: 12px; background: #fff; border-left: 1px solid var(--sb-border); border-bottom: 1px solid var(--sb-border); transform: translateY(-50%) rotate(45deg); }
+  /* 象を下の検索カードに軽く乗せる（見出しが写真の下に来る1199px以下。1200px以上は見出しが写真に重なるので対象外）。
+     象は吹き出しの段の下端から、カードの上端（段の下端から 601px以上は28px、600px以下は32px）を12px越える位置に置く。
+     .hero-caption-inner の container-type で見出し部分が独立した重なり順になり、そのままだと象がカードの下に隠れるので z-index で上げる */
+  @media screen and (max-width: 1199px) {
+    .hero { overflow: visible; }
+    .hero-caption { position: relative; z-index: 2; }
+    .hero-talk { position: relative; padding-left: calc(64px + 0.6rem); min-height: 40px; }
+    .hero-talk-avatar { position: absolute; left: 0; bottom: -40px; }
+    .hero-talk-bubble::before { top: auto; bottom: 10px; transform: rotate(45deg); }
+  }
+  @media screen and (max-width: 600px) {
+    .hero-talk-avatar { bottom: -44px; }
+  }
   @media screen and (max-width: 480px) {
-    .hero-title-kicker { flex-basis: 100%; font-size: 0.95rem; letter-spacing: 0.12em; color: var(--sb-gold); margin-bottom: 0.1rem; }
-    .hero-title-main { font-size: min(1.9rem, 100cqw / 14.4); }
+    /* 「完全版」は読みやすい緑のラベルに（金色の細い文字は背景とのコントラストが弱かった） */
+    .hero-title-kicker { display: inline-block; background: var(--sb-green-dark); color: #fff; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em; padding: 0.18rem 0.7rem; border-radius: 999px; margin-bottom: 0.3rem; line-height: 1.5; }
+    .hero-title-main { flex-basis: 100%; font-size: min(1.9rem, 100cqw / 14.4); }
+    .hero-talk { padding-left: calc(52px + 0.6rem); }
     .hero-talk-avatar { width: 52px; height: 52px; }
     .hero-talk-bubble { font-size: 0.85rem; }
   }

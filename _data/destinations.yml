@@ -2917,3 +2917,49 @@
   beach_sand: 4
   beach_waves: "あり"
   beach_note: "白砂の小さなビーチだが、沖には溶岩の岩が沈んでいてうねりが入る日もある"
+- name: 澎湖諸島
+  en_name: "Penghu Islands, Taiwan"
+  slug: penghu-guide
+  country: 台湾
+  country_slug: taiwan
+  description: "台湾海峡に浮かぶ90ほどの島々。台北・高雄から国内線で1時間足らずで、日本から当日中に着ける。七美島のハート形の石積み漁具「双心石滬」、柱状の玄武岩が並ぶ大菓葉、白い砂浜の山水沙灘が見どころ。"
+  lat: 23.57
+  lng: 119.58
+  flight_min: 66000
+  flight_max: 115000
+  flight_min_kansai: 68000
+  flight_max_kansai: 110000
+  hotel_min: 6900
+  hotel_max: 23100
+  transport_min: 2000
+  transport_max: 5000
+  food_min: 2500
+  food_max: 5500
+  yasu_hotel: 7000
+  yasu_transport: 2500
+  yasu_food: 2500
+  yuru_hotel: 13000
+  yuru_transport: 4000
+  yuru_food: 3500
+  ragu_hotel: 23100
+  ragu_transport: 5000
+  ragu_food: 5500
+  flight_hours: "羽田から台北松山まで直行約3時間40分、成田・関西から高雄まで直行約3〜4時間＋国内線で澎湖へ約40分〜1時間（同じ空港で乗り継ぎ、当日着）"
+  recommended_nights: "4泊以上"
+  visa: "不要（90日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg/960px-%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg"
+  suited_for: [couple, friends, family, solo]
+  best_months: [5, 6]
+  budget_tags:
+    yasu: [TR02, TR04, HT05]
+    yuru: [TR04, HT05]
+    ragu: [TR04, HT11]
+  url: /2026/12/28/penghu-guide/
+  tags: { beach: 3, resort: 2, island: 5, city_base: 3, sightseeing: 5, relax: 3, party: 1, activity: 3 }
+  beach_name: "山水沙灘"
+  beach_visibility: 3
+  beach_underwater: 2
+  beach_sand: 4
+  beach_waves: "なし"
+  beach_note: "遠浅の白い砂浜。サンゴ礁の海ではないため水中の評価は控えめ"

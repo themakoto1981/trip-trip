@@ -184,6 +184,9 @@ assert.equal(country('ヌサペニダ'), 'indonesia');
 assert.equal(country('ラジャアンパット'), 'indonesia');
 assert.equal(country('ホイアン'), 'vietnam');
 assert.equal(country('レダン島'), 'malaysia');
+assert.equal(country('澎湖諸島'), 'taiwan');
+assert.equal(country('台湾の離島'), 'taiwan');
+assert.equal(country('penghu'), 'taiwan');
 // 国名を含む別の言葉で国を決めない
 assert.equal(country('いいタイミングで'), undefined);
 assert.equal(country('バリアフリー'), undefined);

@@ -3454,3 +3454,83 @@ phu-quy-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D61013691"
     image: "https://pix8.agoda.net/hotelImages/61013691/0/27681535aff535d8329a951414d70d1d.jpeg?ce=3&s=1024x768"
+penghu-guide:
+  - name: 双心石滬
+    lat: 23.220255
+    lng: 119.4469133
+    desc: 七美島にある、ハートが2つ重なった形の伝統的な石積みの漁具。崖の上から眺める
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg/960px-%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg"
+    category: spot
+    tags: ["絶景", "離島"]
+  - name: 大菓葉玄武岩
+    lat: 23.595584
+    lng: 119.5163386
+    desc: 柱のような玄武岩がずらりと並ぶ崖
+    category: spot
+    tags: ["絶景"]
+  - name: 二崁聚落
+    lat: 23.605174
+    lng: 119.519615
+    desc: 玄武岩とサンゴ石で造られた古い家並みが残る集落
+    category: spot
+    tags: ["歴史"]
+  - name: 小門嶼の鯨魚洞
+    lat: 23.6551961
+    lng: 119.5198044
+    desc: 波に浸食されてできた岩の穴
+    category: spot
+    tags: ["絶景"]
+  - name: 通梁古榕
+    lat: 23.6566132
+    lng: 119.5570153
+    desc: 澎湖跨海大橋のたもとで、廟の前庭を覆うように広がるガジュマル
+    category: spot
+    tags: ["名所"]
+  - name: 山水沙灘
+    lat: 23.5129795
+    lng: 119.5911178
+    desc: 馬公の南にある白い砂浜。遠浅で泳ぎやすい
+    category: beach
+    tags: ["ビーチ"]
+  - name: 嵵裡沙灘
+    lat: 23.5256797
+    lng: 119.5669337
+    desc: 馬公の南に長く続く砂浜
+    category: beach
+    tags: ["ビーチ"]
+  - name: 澎湖天后宮
+    lat: 23.564694
+    lng: 119.564039
+    desc: 馬公の町なかにある、台湾で最も古いとされる媽祖廟
+    category: spot
+    tags: ["歴史"]
+  - name: 南海観光碼頭
+    lat: 23.5664648
+    lng: 119.5725091
+    desc: 七美島・望安島へ渡る公営の交通船の乗り場
+    category: spot
+    tags: ["玄関口"]
+  - name: "AN-I Hotel（安一海景大飯店）"
+    lat: 23.5735624
+    lng: 119.5679796
+    desc: "やす旅向け、馬公の港を見渡す星3.5つのホテル（クチコミ評価8.2）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D926173"
+    image: "https://pix8.agoda.net/hotelImages/926173/0/6c1bf10ee453c338a21fc0994e4158a9.jpeg?ce=3&s=1024x768"
+  - name: "Rainbow Hotel"
+    lat: 23.5675133
+    lng: 119.5644661
+    desc: "ゆる旅向け、澎湖天后宮まで歩いてすぐの星4つのホテル"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4934118"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/163617962.jpg?k=8f31da1439ce4a1b4376aec8cb1f48f509a3430a780a77ccd399dee11f2a0267&o="
+  - name: "Discovery Hotel（澎澄飯店）"
+    lat: 23.5668463
+    lng: 119.5722115
+    desc: "らぐ旅向け、南海観光碼頭のすぐ前に建つ星5つのホテル（クチコミ評価9.3）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4537891"
+    image: "https://pix8.agoda.net/hotelImages/4537891/0/5062f951b4991a9091c89a7ef7e32238.jpeg?ce=2&s=1024x768"

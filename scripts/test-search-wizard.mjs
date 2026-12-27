@@ -188,6 +188,64 @@ assert.equal(country('レダン島'), 'malaysia');
 assert.equal(country('いいタイミングで'), undefined);
 assert.equal(country('バリアフリー'), undefined);
 assert.equal(country('ギリギリの予算'), undefined);
+
+// --- 否定表現（2026-12-28）：嫌う言葉は打ち消し、にぎやかな物を嫌えば静かな「離島でのんびり」に倒す ---
+assert.equal(mood('パーティは嫌'), 'island_relax');
+assert.equal(mood('クラブは苦手'), 'island_relax');
+assert.equal(mood('混んでるの避けたい'), 'island_relax');
+assert.equal(mood('人混みは無理'), 'island_relax');
+assert.equal(mood('夜遊びなしで'), 'island_relax');
+assert.equal(mood('パーティは嫌でシュノーケルしたい'), 'beach_activity');
+assert.equal(mood('パーティは嫌、ホテルでのんびり'), 'resort_relax');
+assert.equal(mood('都会じゃなくて静かな島'), 'island_relax');
+assert.equal(mood('混んでない島'), 'island_relax');
+assert.equal(mood('パーティで盛り上がりたい'), 'party_island');
+// --- 英語・ローマ字 ---
+assert.deepEqual(SW.parseFreeText('bali honeymoon'), { scene: 'sea', mood: 'resort_relax', country: 'indonesia' });
+assert.deepEqual(SW.parseFreeText('Cebu diving 3 nights'), { scene: 'sea', mood: 'beach_activity', nights: '3', country: 'philippines' });
+assert.equal(country('phuket'), 'thailand');
+assert.equal(country('BORACAY'), 'philippines');
+assert.equal(country('Langkawi'), 'malaysia');
+assert.equal(country('da nang'), 'vietnam');
+assert.equal(country('danang'), 'vietnam');
+assert.equal(country('hanoi'), 'vietnam');
+assert.equal(country('bangkok'), 'thailand');
+assert.equal(country('el nido'), 'philippines');
+assert.equal(country('global'), undefined);            // 単語の途中の bali は拾わない
+assert.equal(mood('snorkeling'), 'beach_activity');
+assert.equal(mood('surfing'), 'beach_activity');
+assert.equal(mood('resort'), 'resort_relax');
+assert.equal(mood('beach'), 'island_relax');
+assert.equal(mood('island'), 'island_relax');
+assert.equal(mood('party'), 'party_island');
+assert.equal(SW.parseFreeText('in March').month, 3);
+assert.equal(SW.parseFreeText('golden week').month, 5);
+assert.equal(SW.parseFreeText('5 days').nights, '4');
+assert.equal(SW.parseFreeText('weekend').nights, '2');
+// --- ひらがな・表記ゆれ ---
+assert.equal(mood('しゅのーけりんぐしたい'), 'beach_activity');
+assert.equal(mood('だいびんぐ'), 'beach_activity');
+assert.equal(mood('はねむーん'), 'resort_relax');
+assert.equal(mood('りぞーと'), 'resort_relax');
+assert.equal(mood('ﾘｿﾞｰﾄ'), 'resort_relax');           // 半角カナ
+assert.equal(mood('リゾ-ト'), 'resort_relax');          // 長音をハイフンで
+assert.equal(mood('ぱーてぃ'), 'party_island');
+assert.equal(SW.parseFreeText('ごーるでんうぃーく').month, 5);
+assert.equal(country('ぷーけっと'), 'thailand');
+assert.equal(country('ぼらかい'), 'philippines');
+// 普通の言葉と同じ並びのものは変えない
+assert.equal(mood('だいぶ疲れた'), undefined);
+assert.equal(mood('いるかな'), undefined);
+assert.equal(country('ゆっくりしたい'), undefined);
+// --- 予算の表記ゆれ ---
+assert.equal(budget('15万円以内'), '180000');
+assert.equal(budget('15万くらい'), '180000');
+assert.equal(budget('15万程度'), '180000');
+assert.equal(budget('予算は15万円'), '180000');
+assert.equal(budget('１５万円'), '180000');
+assert.equal(budget('10〜15万'), '180000');           // 幅は上の方
+assert.equal(budget('15万から20万'), '250000');
+assert.equal(budget('7.5万'), '80000');
 assert.deepEqual(SW.parseFreeText('予算50万'), { budget: '999999999' });
 // 「したい」の「たい」をタイと誤認しない
 assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'sea', mood: 'island_relax' });

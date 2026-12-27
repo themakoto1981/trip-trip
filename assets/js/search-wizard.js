@@ -111,7 +111,7 @@
     ['thailand', ['タイ', 'プーケット', 'サムイ', 'クラビ', 'ピピ', 'パタヤ', 'リペ', 'チャン島', 'タオ島', 'ライレイ', 'ラン島', 'クード', 'パンガン', 'ランタ', 'サメット', 'マック島', 'ヤオ', 'ホアヒン', 'クラダン', 'コームック', 'パヤム', 'ガイ島', 'バンコク']],
     ['indonesia', ['インドネシア', 'バリ', 'ロンボク', 'ギリ', 'パリ島', 'ペニダ', 'レンボンガン', 'コモド', 'ウェ島', 'ベリトゥン', 'ビンタン', 'カリムンジャワ', 'ラジャアンパット', 'スンバ', 'ジャカルタ']],
     ['philippines', ['フィリピン', 'セブ', 'ボラカイ', 'パラワン', 'エルニド', 'ボホール', 'コロン', 'シアルガオ', 'カミギン', 'シキホール', 'モアルボアル', 'バンタヤン', 'カモテス', 'アポ島', 'ディナガット', 'マニラ']],
-    ['vietnam', ['ベトナム', 'ダナン', 'ホイアン', 'ニャチャン', 'フーコック', 'コンダオ', 'ムイネー', 'フークイ', 'ホーチミン']],
+    ['vietnam', ['ベトナム', 'ダナン', 'ホイアン', 'ニャチャン', 'フーコック', 'コンダオ', 'ムイネー', 'フークイ', 'ホーチミン', 'ハノイ']],
     ['malaysia', ['マレーシア', 'ランカウイ', 'ペナン', 'コタキナバル', 'レダン', 'ティオマン', 'ペルヘンティアン', 'パンコール', 'クアラルンプール']],
     ['cambodia', ['カンボジア', 'シアヌークビル', 'ロン島', 'ロンサンレム']]
   ];
@@ -120,7 +120,7 @@
     beach: ['ビーチ', '海', '透明', '白砂', '島', '秘境', '穴場', '南国', '絶景', '映え', 'エメラルド', 'サンセット', '夕日', '夕陽', '人が少な', '混んでな', '自然'],
     relax: ['のんびり', 'まったり', 'ゆっくり', '静か', '癒', 'くつろ', '何もしない', 'ぼーっと', 'ぼーっ', 'だらだら', 'ダラダラ', 'ごろごろ', 'ゴロゴロ', '休養', 'リフレッシュ', 'デトックス', '読書', 'のどか'],
     resort: ['リゾート', 'ホテル', 'プールヴィラ', 'ヴィラ', 'ハネムーン', '新婚', '記念日', 'カップル', '女子旅', 'スパ', 'エステ', 'マッサージ', '子連れ', '家族', 'ファミリー', 'オールインクルーシブ', 'インフィニティプール', 'プール'],
-    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'アイランドホッピング', 'ホッピング', '泳'],
+    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'サップ', 'アイランドホッピング', 'ホッピング', '泳'],
     party: ['パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
     city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
     sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産']
@@ -129,23 +129,92 @@
 
   var KANJI_DIGITS = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9, '十': 10 };
   function toHalfWidth(s) {
-    s = s.replace(/[０-９Ａ-Ｚａ-ｚ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    // 全角英数・半角カナ（ﾘｿﾞｰﾄ）をそろえる
+    s = s.normalize ? s.normalize('NFKC') : s.replace(/[０-９Ａ-Ｚａ-ｚ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); });
+    // カナの間の「-」「‐」は長音（リゾ-ト → リゾート）
+    s = s.replace(/([ァ-ヶぁ-ゖ])[-‐－―](?=[ァ-ヶぁ-ゖ])/g, '$1ー');
     // 「三泊」「五日間」「十二月」などの漢数字（十一・十二まで）
     s = s.replace(/十([一二])(?=\s*月)/g, function (x, d) { return String(10 + KANJI_DIGITS[d]); });
     s = s.replace(/[一二三四五六七八九十](?=\s*(泊|日間|連休|週間|月))/g, function (c) { return String(KANJI_DIGITS[c]); });
     return s.replace(/(\d),(?=\d{3})/g, '$1');
   }
+  // 英語・ローマ字の言葉 → 辞書の言葉（前後が英字でない時だけ。「global」の bali などは拾わない）
+  var EN_WORDS = [
+    ['thailand|thai', 'タイ'], ['bangkok', 'バンコク'], ['phuket', 'プーケット'], ['samui', 'サムイ'], ['krabi', 'クラビ'], ['phi ?phi', 'ピピ'],
+    ['pattaya', 'パタヤ'], ['lipe', 'リペ'], ['koh ?tao', 'タオ島'], ['koh ?chang', 'チャン島'], ['lanta', 'ランタ'], ['phangan', 'パンガン'],
+    ['hua ?hin', 'ホアヒン'], ['samet', 'サメット'], ['railay', 'ライレイ'],
+    ['indonesia', 'インドネシア'], ['bali', 'バリ'], ['lombok', 'ロンボク'], ['gili', 'ギリ'], ['penida', 'ペニダ'], ['lembongan', 'レンボンガン'],
+    ['komodo', 'コモド'], ['bintan', 'ビンタン'], ['raja ?ampat', 'ラジャアンパット'], ['sumba', 'スンバ'], ['jakarta', 'ジャカルタ'],
+    ['philippines?|filipino', 'フィリピン'], ['cebu', 'セブ'], ['boracay', 'ボラカイ'], ['palawan', 'パラワン'], ['el ?nido', 'エルニド'],
+    ['bohol', 'ボホール'], ['coron', 'コロン'], ['siargao', 'シアルガオ'], ['camiguin', 'カミギン'], ['siquijor', 'シキホール'],
+    ['moalboal', 'モアルボアル'], ['manila', 'マニラ'],
+    ['vietnam|viet ?nam', 'ベトナム'], ['da ?nang', 'ダナン'], ['hoi ?an', 'ホイアン'], ['nha ?trang', 'ニャチャン'], ['phu ?quoc', 'フーコック'],
+    ['con ?dao', 'コンダオ'], ['mui ?ne', 'ムイネー'], ['ho ?chi ?minh|saigon', 'ホーチミン'], ['hanoi', 'ハノイ'],
+    ['malaysia', 'マレーシア'], ['langkawi', 'ランカウイ'], ['penang', 'ペナン'], ['kota ?kinabalu', 'コタキナバル'], ['redang', 'レダン'],
+    ['tioman', 'ティオマン'], ['perhentian', 'ペルヘンティアン'], ['kuala ?lumpur', 'クアラルンプール'],
+    ['cambodia', 'カンボジア'], ['koh ?rong', 'ロン島'],
+    ['beach(es)?', 'ビーチ'], ['sea|ocean', '海'], ['islands?', '島'], ['relax(ing)?|chill', 'のんびり'], ['quiet', '静か'],
+    ['resorts?', 'リゾート'], ['hotels?', 'ホテル'], ['villas?', 'ヴィラ'], ['spa', 'スパ'], ['honeymoon', 'ハネムーン'],
+    ['snorkel(ing|ling)?', 'シュノーケル'], ['div(e|ing)', 'ダイビング'], ['surf(ing)?', 'サーフィン'], ['sup', 'サップ'],
+    ['activit(y|ies)', 'アクティビティ'], ['part(y|ies)', 'パーティ'], ['club(bing)?|edm', 'クラブ'], ['nightlife', 'ナイトライフ'], ['bars?', 'バー'],
+    ['city', '都会'], ['shopping', 'ショッピング'], ['luxury', '贅沢'], ['cheap', '格安'],
+    ['gw|golden ?week', 'ゴールデンウィーク'], ['weekend', '週末'],
+    ['jan(uary)?', '1月'], ['feb(ruary)?', '2月'], ['mar(ch)?', '3月'], ['apr(il)?', '4月'], ['may', '5月'], ['june?', '6月'],
+    ['july?', '7月'], ['aug(ust)?', '8月'], ['sep(t|tember)?', '9月'], ['oct(ober)?', '10月'], ['nov(ember)?', '11月'], ['dec(ember)?', '12月']
+  ];
+  function fromEnglish(s) {
+    s = s.replace(/(\d+)\s*nights?(?![a-z])/gi, '$1泊').replace(/(\d+)\s*days?(?![a-z])/gi, '$1日間').replace(/(\d+)\s*weeks?(?![a-z])/gi, '$1週間');
+    for (var i = 0; i < EN_WORDS.length; i++) {
+      s = s.replace(new RegExp('(^|[^a-z])(' + EN_WORDS[i][0] + ')(?![a-z])', 'gi'), '$1' + EN_WORDS[i][1]);
+    }
+    return s;
+  }
+  // ひらがなで打たれたカタカナ語（しゅのーけりんぐ・はねむーん）をカタカナに戻す。
+  // 3文字以上のカナだけの言葉に限り、普通の言葉と同じ並びになるもの（いるか・だいぶ・ころん）は除く
+  var HIRAGANA_SKIP = ['イルカ', 'ダイブ', 'コロン'];
+  var hiraganaPairs = null;
+  function toHira(w) { return w.replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); }); }
+  function fromHiragana(s) {
+    if (!hiraganaPairs) {
+      var all = [];
+      for (var i = 0; i < COUNTRY_WORDS.length; i++) { all = all.concat(COUNTRY_WORDS[i][1]); }
+      for (var k in MOOD_WORDS) { all = all.concat(MOOD_WORDS[k]); }
+      for (var j = 0; j < MONTH_WORDS.length; j++) { all = all.concat(MONTH_WORDS[j][1]); }
+      all = all.concat(['ダイビング', 'シュノーケル', 'パーティ', 'ラグジュアリー', 'リーズナブル', 'バックパック', 'ロングステイ', 'ショートトリップ']);
+      hiraganaPairs = all.filter(function (w) { return /^[ァ-ヶー]{3,}$/.test(w) && HIRAGANA_SKIP.indexOf(w) === -1; })
+        .sort(function (a, b) { return b.length - a.length; })
+        .map(function (w) { return [toHira(w), w]; });
+    }
+    for (var n = 0; n < hiraganaPairs.length; n++) { s = s.split(hiraganaPairs[n][0]).join(hiraganaPairs[n][1]); }
+    return s;
+  }
   // 国名・気分の言葉を含んでしまう別の言葉（「タイミング」のタイ、「バリアフリー」のバリ、「ダイバー」のバー など）を先に外す
   var NOISE_WORDS = /タイミング|タイプ|タイム|ネクタイ|バリバリ|バリアフリー|バリエーション|ギリギリ|バーベキュー|オーバー|メンバー|カバー|レストラン/g;
   function normalize(text) {
-    return toHalfWidth(text || '').replace(/ダイバー/g, 'ダイビング').replace(NOISE_WORDS, '');
+    var s = fromHiragana(fromEnglish(toHalfWidth(text || '')));
+    return s.replace(/ダイバー/g, 'ダイビング').replace(NOISE_WORDS, '');
   }
   function hasAny(text, words) {
     for (var i = 0; i < words.length; i++) { if (text.indexOf(words[i]) !== -1) { return true; } }
     return false;
   }
 
+  // 「パーティは嫌」「クラブは苦手」「混んでるの避けたい」：直前の言葉を打ち消す
+  var NEGATION = '(嫌|いや|イヤ|苦手|避け|さけ|NG|ng|なし|無し|ナシ|いらない|要らない|不要|興味(が)?ない|無理|パス|じゃなく|じゃない|以外|より静か)';
+  var BUSY_WORDS = ['混ん', '混雑', '人混み', '人ごみ', '人が多', '騒が', '騒ぎ', 'うるさ', 'にぎやか', '賑やか', '観光客'];
+  function removeNegated(t, words) {
+    var hit = false;
+    for (var i = 0; i < words.length; i++) {
+      var re = new RegExp(words[i].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '[^、。,.!?！？\\s]{0,5}?' + NEGATION, 'g');
+      if (re.test(t)) { hit = true; t = t.replace(re, ''); }
+    }
+    return { t: t, hit: hit };
+  }
+
   function parseMood(t) {
+    // にぎやかな物（夜遊び・街・人混み）を嫌うと書いてあれば、打ち消した上で静かな「離島でのんびり」に倒す
+    var noisy = removeNegated(t, MOOD_WORDS.party.concat(MOOD_WORDS.city, BUSY_WORDS));
+    t = removeNegated(noisy.t, MOOD_WORDS.beach.concat(MOOD_WORDS.relax, MOOD_WORDS.resort, MOOD_WORDS.activity)).t;
     var f = {};
     for (var k in MOOD_WORDS) { f[k] = hasAny(t, MOOD_WORDS[k]); }
     // 「夜遊び」は party。activity の「遊び」で拾わないよう先に外す
@@ -155,14 +224,18 @@
     if (f.party) { return 'party_island'; }
     if (f.activity) { return 'beach_activity'; }
     if (f.resort) { return 'resort_relax'; }
-    if (f.beach || f.relax) { return 'island_relax'; }
+    if (f.beach || f.relax || noisy.hit) { return 'island_relax'; }
     return null;
   }
 
   function parseBudget(t) {
-    var m = t.match(/(\d+)\s*万/) || t.match(/(\d{5,7})\s*円/);
-    if (m) {
-      var yen = parseInt(m[1], 10) * (m[0].indexOf('万') !== -1 ? 10000 : 1);
+    // 「15万円以内」「15万くらい」「15万程度」も数字の所だけ見る。「10〜15万」「15万から20万」は上の方
+    var man = t.match(/\d+(\.\d+)?\s*万/g);
+    var yenM = t.match(/(\d{5,7})\s*円/);
+    var yen = null;
+    if (man) { yen = Math.max.apply(null, man.map(function (x) { return parseFloat(x) * 10000; })); }
+    else if (yenM) { yen = parseInt(yenM[1], 10); }
+    if (yen) {
       for (var i = 0; i < BUDGET_OPTIONS.length; i++) { if (yen <= BUDGET_OPTIONS[i]) { return String(BUDGET_OPTIONS[i]); } }
       return '999999999';
     }

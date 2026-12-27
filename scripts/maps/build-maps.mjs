@@ -474,7 +474,7 @@ const ROUTES = {
   "cebu-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間")] },
   "moalboal-guide": { from: "成田・関西", legs: [L(P.ceb, "air", INTL_CEB), D("car", "車 約3〜4時間")] },
   "danang-hoian-guide": { from: "成田・関西", legs: [D("air", "国際線 直行 約5時間40分")] },
-  "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL), L(["カティクラン空港", 121.95, 11.93], "air", "国内線"), D("boat", "車＋船 合わせて1〜2時間")] },
+  "boracay-guide": { from: "成田・羽田・関西", legs: [L(P.mnl, "air", INTL_MNL, "ここで1泊"), L(["カティクラン空港", 121.95, 11.93], "air", "国内線 約1時間"), D("boat", "トライシクル＋船 約30分")], alt: "カリボ空港（車で約1時間30分）経由の別ルートあり" },
   "phuket-guide": { from: "成田・羽田・関西", legs: [L(P.bkk, "air", INTL_BKK), D("air", "国内線 約1時間20分")] },
   "langkawi-guide": { from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約1時間15分")], alt: "ペナン島から高速フェリーの別ルートあり" },
   "kota-kinabalu-guide": { local: "空港→市内（ガヤストリート周辺）：車で約20分", from: "成田・関西", legs: [L(P.kul, "air", INTL_KUL), D("air", "国内線 約2時間40分")] },

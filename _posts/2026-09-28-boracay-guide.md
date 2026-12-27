@@ -2,7 +2,7 @@
 layout: post
 title: "ボラカイ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-09-28
-last_verified: 2026-11-05
+last_verified: 2026-12-27
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boracay_White_Beach.png/960px-Boracay_White_Beach.png"
 categories: [フィリピン, 島]
 excerpt: "真っ白なパウダーサンドで知られるフィリピン屈指のリゾートアイランド、ボラカイ島の基本情報をまとめました。"
@@ -12,7 +12,7 @@ excerpt: "真っ白なパウダーサンドで知られるフィリピン屈指�
 
 ## 行き方
 
-日本からの直行便はなく、マニラ経由でカティクラン空港またはカリボ空港へ向かいます。空港からバンでカティクラン桟橋へ、そこから船でカグバン桟橋へ渡ります（合わせて1〜2時間、船は約10〜15分、ターミナル税・環境税込みで300〜400ペソ程度（約800〜1,000円））<br><a class="schedule-tag" href="https://12go.asia/jp/travel/caticlan-jetty/boracay/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のボートスケジュール</a>。フェリーはほぼ終日運航（1日28便前後）のため到着が遅くても移動できます。総移動時間は乗り継ぎ含め9〜12時間ほどです。関西空港からもマニラへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
+日本からの直行便はなく、マニラ経由でカティクラン空港へ向かいます（マニラ⇔カティクランは約1時間、1日20便前後）。カティクラン空港からカティクラン港までは約400mでトライシクルなら約5分、港から船でボラカイ島のカグバン港へ渡ります（約15分、ターミナル税・環境税込みで300〜400ペソ程度（約800〜1,000円））<br><a class="schedule-tag" href="https://12go.asia/jp/travel/caticlan-jetty/boracay/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のボートスケジュール</a>。カティクラン空港は夜間の発着が無く、マニラからの最終便は夕方に出るため、日本からの便が昼以降にマニラに着く日はマニラで1泊し、翌朝の便で島へ渡ります。カティクラン便が取れない場合は、車で約1時間30分離れたカリボ空港を使う方法もあります。関西空港からもマニラへの直行便があり、下記の予算プランは東京発・関西発を切り替えて確認できます
 
 {% include route-map.html %}
 
@@ -34,7 +34,7 @@ excerpt: "真っ白なパウダーサンドで知られるフィリピン屈指�
 | 12月 | ◎ | 乾季・ベストシーズン |
 
 ## 予算の目安
-マニラ到着後にカリボへ渡る午後便を使うと夜の到着になるため、初日はカリボで1泊し、翌朝の明るい時間帯にボラカイ島へ渡る**4泊以上**がおすすめです。
+初日はマニラで1泊し、翌朝のカティクラン便でボラカイ島へ渡る**4泊以上**がおすすめです。
 
 - **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
@@ -42,207 +42,248 @@ excerpt: "真っ白なパウダーサンドで知られるフィリピン屈指�
 
 ## おすすめ旅程（やす旅向け／LCC利用・4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 13:05　成田発（セブパシフィック航空）
-- 17:20　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 20:15　マニラ発（セブパシフィック航空国内線）
-- 21:30　カリボ着
-- 22:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 12:50　成田発（セブパシフィック航空、直行、約5時間40分）
+- 17:30　マニラ着
+- 19:00　車で[Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ移動してチェックイン（空港から車で約15分、クチコミ評価7.7）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1155667/0/7f6b47498a20e26241871c436bdfba1a.jpeg?ce=2&s=1024x768" alt="Go Hotels Manila Airport Road" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 19:30　ホテル近くの食堂で夕食
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Boracay Backpackers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853)にチェックイン（ステーション2近くのホステル、ホワイトビーチまで徒歩10分ほど）
+- 07:00　チェックアウトし、車で空港へ（約15分）
+- 08:50　マニラ発（セブパシフィック航空、カティクラン行き、約1時間）
+- 10:00　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 10:30　フェリーでボラカイ島のカグバン港へ（約15分）
+- 11:00　トライシクルでホテルへ（約15〜25分）。[Boracay Backpackers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853)にチェックイン（ステーション2近くのホステル、クチコミ評価7.9）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1156853/0/532f653b8cf395f4248bde627f262e7d.jpeg?ce=3&s=1024x768" alt="Boracay Backpackers" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 13:00　ステーション2の食堂で昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ステーション2の食堂で夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)に参加（クリスタルコーブなどでシュノーケリング、昼食付き）
+- 15:00　ホテルに戻って休憩
+- 19:00　ステーション2のビーチバーで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 19:40　カリボ発（セブパシフィック航空国内線、所要約1時間15分）
-- 20:55　マニラ着
-- [Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ移動、1泊
+- 09:00　トライシクルでプカシェルビーチへ
+- 12:30　ホワイトビーチに戻って昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ステーション2の食堂で夕食
 
-**5日目（帰国日・宿泊なし）**
-- 09:00　ホテル発
-- 10:30　空港着、チェックイン
-- 12:30　マニラ発（セブパシフィック航空）
-- 18:10　成田着
+**5日目（帰国日）**
+- 06:00　チェックアウトし、トライシクルでカグバン港へ（約15分）
+- 06:30　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 07:55　カティクラン発（セブパシフィック航空、マニラ行き、約1時間15分）
+- 09:10　マニラ着。国際線の出発カウンターへ
+- 12:15　マニラ発（セブパシフィック航空、直行、約4時間30分）
+- 17:45　成田着
 
 ## おすすめ旅程（やす旅向け・関西発／LCC利用・4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 09:30　関空発（セブパシフィック航空）
-- 13:00　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 20:15　マニラ発（セブパシフィック航空国内線）
-- 21:30　カリボ着
-- 22:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 19:35　関空発（セブパシフィック航空、直行、約4時間50分）
+- 23:25　マニラ着。車で[Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ移動してチェックイン（空港から車で約15分、クチコミ評価7.7）
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Boracay Backpackers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853)にチェックイン（ステーション2近くのホステル、ホワイトビーチまで徒歩10分ほど）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1156853/0/532f653b8cf395f4248bde627f262e7d.jpeg?va=1&ce=3&s=1024x768" alt="Boracay Backpackers" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 08:00　ホテルで朝食
+- 08:30　車で空港へ（約15分）
+- 10:15　マニラ発（セブパシフィック航空、カティクラン行き、約1時間）
+- 11:30　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 12:00　フェリーでボラカイ島のカグバン港へ（約15分）
+- 12:30　トライシクルでホテルへ（約15〜25分）。[Boracay Backpackers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1156853)にチェックイン（ステーション2近くのホステル、クチコミ評価7.9）
+- 13:00　ステーション2の食堂で昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ステーション2の食堂で夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)に参加（クリスタルコーブなどでシュノーケリング、昼食付き）
+- 15:00　ホテルに戻って休憩
+- 19:00　ステーション2のビーチバーで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 19:40　カリボ発（セブパシフィック航空国内線、所要約1時間15分）
-- 20:55　マニラ着
-- [Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ移動、1泊
+- 09:00　トライシクルでプカシェルビーチへ
+- 12:30　ホワイトビーチに戻って昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ステーション2の食堂で夕食
 
-**5日目（帰国日・宿泊なし）**
-- 07:30　ホテル発
-- 09:00　空港着、チェックイン
-- 10:45　マニラ発（セブパシフィック航空）
-- 15:45　関空着（所要約4時間）
+**5日目（帰国日）**
+- 06:00　チェックアウトし、トライシクルでカグバン港へ（約15分）
+- 06:30　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 07:55　カティクラン発（セブパシフィック航空、マニラ行き、約1時間15分）
+- 09:10　マニラ着。国際線の出発カウンターへ
+- 13:15　マニラ発（セブパシフィック航空、直行、約4時間5分）
+- 18:20　関空着
 
 ## おすすめ旅程（ゆる旅向け／4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 09:45　羽田発（ANA、所要4時間45分）
-- 13:30　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:25　マニラ発（セブパシフィック航空など国内線、所要約1時間15分）
-- 18:40　カリボ着
-- 19:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 09:20　成田発（フィリピン航空、直行、約5時間20分）
+- 13:40　マニラ着
+- 15:00　車で[Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ移動してチェックイン（空港から車で約15分、クチコミ評価8.8）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1061886/0/b6d611ee2b958375448e1adece32c1c4.jpeg?ce=2&s=1024x768" alt="Belmont Hotel Manila" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺のレストランで夕食
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Le Soleil de Boracay Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124)にチェックイン（ステーション2のビーチフロントに立つ4つ星）
+- 07:30　チェックアウトし、車で空港へ（約15分）
+- 09:30　マニラ発（フィリピン航空、カティクラン行き、約1時間）
+- 10:30　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 11:00　フェリーでボラカイ島のカグバン港へ（約15分）
+- 11:30　トライシクルでホテルへ（約15〜25分）。[Le Soleil de Boracay Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124)にチェックイン（ステーション2のビーチフロントに立つ4つ星、クチコミ評価8.4）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/65124/0/80b98d3a40065f44abaa4e0a2398beae.jpeg?s=1024x768" alt="Le Soleil de Boracay Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 13:00　ホワイトビーチのレストランで昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ホワイトビーチのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)に参加（クリスタルコーブなどでシュノーケリング、昼食付き）
+- 15:00　ホテルに戻って休憩
+- 19:00　ステーション2のビーチバーで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 16:25　カリボ発（フィリピンAirAsia）
-- 17:30　マニラ着（国内線、所要約1時間5分）
-- [Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ移動、1泊
+- 09:00　トライシクルでプカシェルビーチへ
+- 12:30　ホワイトビーチに戻って昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ホワイトビーチのレストランで夕食
 
-**5日目（帰国日・宿泊なし）**
-- 11:30　ホテル発（空港まで近いため早起き不要）
-- 12:30　空港着、チェックイン
-- 14:40　マニラ発（ANA）
-- 20:00　羽田着（所要4時間20分）
+**5日目（帰国日）**
+- 07:30　チェックアウトし、トライシクルでカグバン港へ（約15〜25分）
+- 08:00　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 09:15　カティクラン発（フィリピン航空、マニラ行き、約1時間5分）
+- 10:20　マニラ着。国際線ターミナルへ移動
+- 12:00　空港で昼食、出発まで空港で過ごす
+- 15:25　マニラ発（フィリピン航空、直行、約4時間25分）
+- 20:50　成田着
 
 ## おすすめ旅程（ゆる旅向け・関西発／4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 10:30　関空発（フィリピン航空）
-- 14:00　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:25　マニラ発（セブパシフィック航空など国内線、所要約1時間15分）
-- 18:40　カリボ着
-- 19:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 10:05　関空発（フィリピン航空、直行、約4時間30分）
+- 13:35　マニラ着
+- 15:00　車で[Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ移動してチェックイン（空港から車で約15分、クチコミ評価8.8）
+- 16:00　ホテルのプールでのんびり
+- 19:00　ホテル周辺のレストランで夕食
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Le Soleil de Boracay Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124)にチェックイン（ステーション2のビーチフロントに立つ4つ星）
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/65124/0/80b98d3a40065f44abaa4e0a2398beae.jpeg?va=1&s=1024x768" alt="Le Soleil de Boracay Hotel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:30　チェックアウトし、車で空港へ（約15分）
+- 09:30　マニラ発（フィリピン航空、カティクラン行き、約1時間）
+- 10:30　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 11:00　フェリーでボラカイ島のカグバン港へ（約15分）
+- 11:30　トライシクルでホテルへ（約15〜25分）。[Le Soleil de Boracay Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124)にチェックイン（ステーション2のビーチフロントに立つ4つ星、クチコミ評価8.4）
+- 13:00　ホワイトビーチのレストランで昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ホワイトビーチのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)に参加（クリスタルコーブなどでシュノーケリング、昼食付き）
+- 15:00　ホテルに戻って休憩
+- 19:00　ステーション2のビーチバーで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 16:25　カリボ発（フィリピンAirAsia）
-- 17:30　マニラ着（国内線、所要約1時間5分）
-- [Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ移動、1泊
+- 09:00　トライシクルでプカシェルビーチへ
+- 12:30　ホワイトビーチに戻って昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ホワイトビーチのレストランで夕食
 
-**5日目（帰国日・宿泊なし）**
-- 08:30　ホテル発
-- 09:30　空港着、チェックイン
-- 11:30　マニラ発（フィリピン航空）
-- 16:30　関空着（所要約4時間）
+**5日目（帰国日）**
+- 07:30　チェックアウトし、トライシクルでカグバン港へ（約15〜25分）
+- 08:00　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 09:15　カティクラン発（フィリピン航空、マニラ行き、約1時間5分）
+- 10:20　マニラ着。国際線ターミナルへ移動
+- 12:00　空港で昼食、出発まで空港で過ごす
+- 15:25　マニラ発（フィリピン航空、直行、約3時間40分）
+- 20:05　関空着
 
 ## おすすめ旅程（らぐ旅向け／4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 09:45　羽田発（ANA、所要4時間45分）
-- 13:30　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:25　マニラ発（セブパシフィック航空など国内線、所要約1時間15分）
-- 18:40　カリボ着
-- 19:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 09:20　成田発（フィリピン航空、直行、約5時間20分）
+- 13:40　マニラ着
+- 15:00　車で[Hilton Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5085508)へ移動してチェックイン（空港から車で約15分、クチコミ評価9.1）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5085508" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/5085508/0/73af541b7cce26a78846f9f93133f7be.jpeg?ce=2&s=1024x768" alt="Hilton Manila" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　ホテルのプールでのんびり
+- 19:00　ホテルのレストランで夕食
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Shangri-La Boracay Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70401264)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70401264" rel="nofollow"><img src="https://pix8.agoda.net/property/70401264/0/a4411c746a410ae58724a91606557ba2.jpeg?ce=3&s=1024x768" alt="Shangri-La Boracay Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:30　チェックアウトし、車で空港へ（約15分）
+- 09:30　マニラ発（フィリピン航空、カティクラン行き、約1時間）
+- 10:30　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 11:00　フェリーでボラカイ島のカグバン港へ（約15分）
+- 11:30　専用車でホテルへ（約15〜25分）。[The Lind Boracay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D763271)にチェックイン（ステーション1のビーチフロントに立つ5つ星、クチコミ評価9.1）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D763271" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/763271/0/8e63a5e9b7aae1f32464e315e2730c1e.jpeg?ce=2&s=1024x768" alt="The Lind Boracay" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 13:00　ホテルのレストランで昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ホテルのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　プライベートボートを貸し切り、クリスタルコーブなど周辺の島を巡ってシュノーケリング
+- 12:30　ボートの上で昼食
+- 15:00　ホテルに戻ってスパでトリートメント
+- 19:00　ホテルのレストランで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 16:25　カリボ発（フィリピンAirAsia）
-- 17:30　マニラ着（国内線、所要約1時間5分）
-- [Hilton Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5085508)へ移動、1泊
+- 09:00　ホテルのプールでのんびり
+- 11:00　専用車でプカシェルビーチへ
+- 13:00　ホワイトビーチのレストランで昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ホテルのレストランで夕食
 
-**5日目（帰国日・宿泊なし）**
-- 11:30　ホテル発（空港まで近いため早起き不要）
-- 12:30　空港着、チェックイン
-- 14:40　マニラ発（ANA）
-- 20:00　羽田着（所要4時間20分）
+**5日目（帰国日）**
+- 07:30　チェックアウトし、専用車でカグバン港へ（約15〜25分）
+- 08:00　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 09:15　カティクラン発（フィリピン航空、マニラ行き、約1時間5分）
+- 10:20　マニラ着。国際線ターミナルへ移動
+- 12:00　空港で昼食、出発までラウンジで過ごす
+- 15:25　マニラ発（フィリピン航空、直行、約4時間25分）
+- 20:50　成田着
 
 ## おすすめ旅程（らぐ旅向け・関西発／4泊5日の例）
 
-**1日目（1泊目：カリボ泊）**
-- 10:30　関空発（フィリピン航空）
-- 14:00　マニラ着。入国審査・荷物受取に1〜1.5時間ほどみておく
-- 17:25　マニラ発（セブパシフィック航空など国内線、所要約1時間15分）
-- 18:40　カリボ着
-- 19:00頃　ホテルチェックイン（カリボ空港周辺のホテルへ移動、1泊）
+**1日目（マニラ泊）**
+- 10:05　関空発（フィリピン航空、直行、約4時間30分）
+- 13:35　マニラ着
+- 15:00　車で[Hilton Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5085508)へ移動してチェックイン（空港から車で約15分、クチコミ評価9.1）
+- 16:00　ホテルのプールでのんびり
+- 19:00　ホテルのレストランで夕食
 
 **2日目**
-- 10:30　バンでカティクラン港へ（約70km、渋滞なければ1.5時間ほど）
-- 12:00　カティクラン港からフェリーでボラカイ島（カグバン港）へ（所要15〜30分、日中は頻発で待たずに乗れる）
-- 12:30頃　[Shangri-La Boracay Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70401264)にチェックイン
-  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70401264" rel="nofollow"><img src="https://pix8.agoda.net/property/70401264/0/a4411c746a410ae58724a91606557ba2.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La Boracay Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:30　チェックアウトし、車で空港へ（約15分）
+- 09:30　マニラ発（フィリピン航空、カティクラン行き、約1時間）
+- 10:30　カティクラン空港着。トライシクルでカティクラン港へ（約5分）
+- 11:00　フェリーでボラカイ島のカグバン港へ（約15分）
+- 11:30　専用車でホテルへ（約15〜25分）。[The Lind Boracay](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D763271)にチェックイン（ステーション1のビーチフロントに立つ5つ星、クチコミ評価9.1）
+- 13:00　ホテルのレストランで昼食
+- 15:00　ホワイトビーチでのんびり
+- 17:30　ホワイトビーチで夕日を眺める
+- 19:00　ホテルのレストランで夕食
 
-**3日目（終日フリー）**
-- 09:00　[アイランドホッピングツアー](https://www.klook.com/search/result/?query=Boracay%20Island%20Hopping%20Tour)へ出発（クリスタルコーブなどでシュノーケリング）
-- 13:00　ホワイトビーチのレストランでランチ、島内をのんびり散策
-- 18:00　ステーション2周辺でナイトライフ、ビーチバーでのんびり
+**3日目**
+- 09:00　プライベートボートを貸し切り、クリスタルコーブなど周辺の島を巡ってシュノーケリング
+- 12:30　ボートの上で昼食
+- 15:00　ホテルに戻ってスパでトリートメント
+- 19:00　ホテルのレストランで夕食
 
 **4日目**
-- 09:00〜15:00　プカシェルビーチでのんびり過ごす（ボラカイ島での最終日）
-- 14:00頃　ホテルを出発、フェリーでカティクラン港へ（所要15〜30分、日中頻発のため時刻表なし。余裕を持って早めに港へ向かうのがおすすめ）
-- バンでカリボ空港へ（約1.5時間）
-- 16:25　カリボ発（フィリピンAirAsia）
-- 17:30　マニラ着（国内線、所要約1時間5分）
-- [Hilton Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D5085508)へ移動、1泊
+- 09:00　ホテルのプールでのんびり
+- 11:00　専用車でプカシェルビーチへ
+- 13:00　ホワイトビーチのレストランで昼食
+- 16:30　パラワ船のサンセットセーリングに参加（約1時間30分）
+- 19:00　ホテルのレストランで夕食
 
-**5日目（帰国日・宿泊なし）**
-- 08:30　ホテル発
-- 09:30　空港着、チェックイン
-- 11:30　マニラ発（フィリピン航空）
-- 16:30　関空着（所要約4時間）
+**5日目（帰国日）**
+- 07:30　チェックアウトし、専用車でカグバン港へ（約15〜25分）
+- 08:00　フェリーでカティクラン港へ（約15分）。トライシクルで空港へ（約5分）
+- 09:15　カティクラン発（フィリピン航空、マニラ行き、約1時間5分）
+- 10:20　マニラ着。国際線ターミナルへ移動
+- 12:00　空港で昼食、出発までラウンジで過ごす
+- 15:25　マニラ発（フィリピン航空、直行、約3時間40分）
+- 20:05　関空着
 
 ## おすすめビーチ・スポット
 

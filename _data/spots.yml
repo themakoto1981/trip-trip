@@ -39,14 +39,14 @@ boracay-guide:
     letter: "ゆ"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D65124"
     image: "https://pix8.agoda.net/hotelImages/65124/0/80b98d3a40065f44abaa4e0a2398beae.jpeg?va=1&s=1024x768"
-  - name: "Shangri-La Boracay Resort"
-    lat: 11.9870336
-    lng: 121.9072287
-    desc: "プライベートビーチを持つ、らぐ旅向けの島内屈指のラグジュアリーリゾート"
+  - name: "The Lind Boracay"
+    lat: 11.973083
+    lng: 121.915787
+    desc: "ステーション1のビーチフロントに立つ、らぐ旅向けの5つ星リゾート"
     type: hotel
     letter: "ら"
-    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D70401264"
-    image: "https://pix8.agoda.net/property/70401264/0/a4411c746a410ae58724a91606557ba2.jpeg?va=1&ce=3&s=1024x768"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D763271"
+    image: "https://pix8.agoda.net/hotelImages/763271/0/8e63a5e9b7aae1f32464e315e2730c1e.jpeg?ce=2&s=1024x768"
 
 phuket-guide:
   - name: パトンビーチ

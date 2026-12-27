@@ -45,16 +45,6 @@ layout: default
   }
   .result-card-meta { color: var(--sb-brown-soft); font-size: 0.9rem; margin-bottom: 0.5rem; }
   .result-card-desc { color: var(--sb-brown-soft); font-size: 0.88rem; line-height: 1.6; margin: 0.1rem 0 0.5rem; }
-  .result-breakdown summary {
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--sb-green);
-    list-style: none;
-  }
-  .result-breakdown summary::-webkit-details-marker { display: none; }
-  .result-breakdown summary::before { content: "内訳を見る ▾"; }
-  .result-breakdown[open] summary::before { content: "内訳を閉じる ▴"; }
   .no-result { color: #888; }
   .mini-season { display: inline; font-size: 0.8rem; font-weight: 700; }
   .mini-season.on { color: var(--sb-green); }
@@ -73,7 +63,6 @@ layout: default
   .condition-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.6rem; }
   .condition-chip { background: var(--sb-cream); border: 1px solid var(--sb-border); color: var(--sb-brown-soft); font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
   .results-note { font-size: 0.76rem; color: var(--sb-brown-soft); margin: 0 0 1.25rem; }
-  .cost-breakdown { list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--sb-brown-soft); line-height: 1.7; }
   .beach-rating-box { background: #fff; border: 1px solid var(--sb-border); border-radius: 12px; padding: 0.85rem 1rem; margin: 0.4rem 0 0.6rem; }
   .beach-rating-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
   .beach-rating-beach { font-size: 0.8rem; color: var(--sb-brown-soft); }
@@ -111,7 +100,6 @@ layout: default
   .result-sea .beach-rating-detail { flex-basis: 100%; }
   .result-sea .beach-rating-beach { margin: 0.5rem 0 0; }
   .result-hashtags { display: flex; flex-wrap: wrap; gap: 0.3rem 0.7rem; margin: 0 0 0.6rem; font-size: 0.82rem; font-weight: 600; color: var(--sb-green); }
-  .result-price-note { font-size: 0.78rem; color: var(--sb-brown-soft); margin: 0.6rem 0 0; line-height: 1.5; }
   .result-detail-link { display: inline-block; margin-top: 0.7rem; font-size: 0.85rem; font-weight: 700; color: var(--sb-green); }
 </style>
 
@@ -322,15 +310,6 @@ layout: default
             : '')
         : '';
       var tiers = window.ResultCard.tierTotals(d, nights);
-      var hotelTotalMin = d.yasu_hotel * nights, hotelTotalMax = d.ragu_hotel * nights;
-      var transportTotalMin = d.yasu_transport * nights, transportTotalMax = d.ragu_transport * nights;
-      var foodTotalMin = d.yasu_food * nights, foodTotalMax = d.ragu_food * nights;
-      var breakdown = '<ul class="cost-breakdown">' +
-        '<li>航空券（往復）: ' + d.flight_min.toLocaleString() + '〜' + d.flight_max.toLocaleString() + '円</li>' +
-        '<li>宿泊（' + (nightsLabelMap[nights] || nights + '泊') + '）: ' + hotelTotalMin.toLocaleString() + '〜' + hotelTotalMax.toLocaleString() + '円</li>' +
-        '<li>現地移動（' + (nightsLabelMap[nights] || nights + '日') + '）: ' + transportTotalMin.toLocaleString() + '〜' + transportTotalMax.toLocaleString() + '円</li>' +
-        '<li>食費・アクティビティ（' + (nightsLabelMap[nights] || nights + '日') + '）: ' + foodTotalMin.toLocaleString() + '〜' + foodTotalMax.toLocaleString() + '円</li>' +
-        '</ul>';
       li.innerHTML =
         '<div class="result-card-top"><span class="result-rank">' + rankLabel + '</span>' + tierBadge + '</div>' +
         '<div class="result-card-body">' +
@@ -353,7 +332,6 @@ layout: default
         '<p class="result-hashtags">' + window.ResultCard.hashtags(d, { currentMonth: currentMonth, moodLabel: moodLabel }).map(function (t) { return '<span>#' + t + '</span>'; }).join('') + '</p>' +
         '</div>' +
         '</div>' +
-        '<details class="result-breakdown"><summary></summary><p class="result-price-note">やす旅＝LCC＋格安宿、ゆる旅＝ANA・JAL＋スタンダードな宿、らぐ旅＝ANA・JAL＋高級宿。下は3プランの幅です</p>' + breakdown + '</details>' +
         '<a class="result-detail-link" href="' + targetUrl + '">記事で詳しく見る →</a>';
       list.appendChild(li);
     });

@@ -187,6 +187,12 @@ assert.equal(country('レダン島'), 'malaysia');
 assert.equal(country('澎湖諸島'), 'taiwan');
 assert.equal(country('台湾の離島'), 'taiwan');
 assert.equal(country('penghu'), 'taiwan');
+assert.equal(country('インド'), 'india');
+assert.equal(country('アンダマン諸島'), 'india');
+assert.equal(country('ハヴロック島で5泊'), 'india');
+assert.equal(country('andaman islands'), 'india');
+assert.equal(country('インドネシア'), 'indonesia');
+assert.equal(country('インドネシアのバリ'), 'indonesia');
 // 国名を含む別の言葉で国を決めない
 assert.equal(country('いいタイミングで'), undefined);
 assert.equal(country('バリアフリー'), undefined);

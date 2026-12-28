@@ -3534,3 +3534,53 @@ penghu-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D4537891"
     image: "https://pix8.agoda.net/hotelImages/4537891/0/5062f951b4991a9091c89a7ef7e32238.jpeg?ce=2&s=1024x768"
+andaman-havelock-guide:
+  - name: ラダナガル・ビーチ
+    lat: 11.9844552
+    lng: 92.9508454
+    desc: ハヴロック島の西海岸に弧を描く白砂のビーチ。森に縁取られた砂浜に夕日が沈む
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg/960px-Havelock_Island%2C_Radhanagar_Beach_before_sunset%2C_Andaman_Islands.jpg"
+    category: beach
+    tags: ["ビーチ", "夕日"]
+  - name: エレファント・ビーチ
+    lat: 12.0081083
+    lng: 92.9416061
+    desc: ラダナガル・ビーチの北にある、シュノーケリングで人気のビーチ。ボートで渡るのが一般的
+    category: beach
+    tags: ["シュノーケリング"]
+  - name: カーラーパッタル・ビーチ
+    lat: 12.0006111
+    lng: 93.0070952
+    desc: 島の東海岸にある、黒い岩と白い砂浜が印象的なビーチ。朝日の名所
+    category: beach
+    tags: ["ビーチ", "朝日"]
+  - name: ハヴロック島の桟橋
+    lat: 12.0429471
+    lng: 92.9835984
+    desc: ポートブレアからの高速フェリーが着く島の玄関口
+    category: spot
+    tags: ["玄関口"]
+  - name: "The Forest Elephant"
+    lat: 11.9778683
+    lng: 93.0149538
+    desc: "やす旅向け、カーラーパッタル・ビーチまで車で約5分の森の中のロッジ（クチコミ評価7.7）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1389047"
+    image: "https://pix8.agoda.net/hotelImages/1389047/0/ecf670e94ed1e6251a91cfe528ebb659.jpeg?s=1024x768"
+  - name: "SilverSand Village Resort Havelock"
+    lat: 11.9607601
+    lng: 93.0181237
+    desc: "ゆる旅向け、島の東海岸のビーチ沿いにある星5つのリゾート（クチコミ評価8.0）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D23113846"
+    image: "https://pix8.agoda.net/hotelImages/23113846/0/155cf54ba60a3a7c89d2e2771ba64285.jpeg?ce=3&s=1024x768"
+  - name: "Taj Exotica Resort & Spa, Andamans"
+    lat: 11.983837
+    lng: 92.9559842
+    desc: "らぐ旅向け、ラダナガル・ビーチのすぐそばに建つ星5つのリゾート（クチコミ評価9.3）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D64197208"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/474921972.jpg?k=0ddbb85feaf3afb159675ada6b027a78cd197aef1d8662e4db8b8cf6a7a50153&o="

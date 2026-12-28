@@ -81,6 +81,8 @@
     }
     var tagText = tagSummary(d, ctx, 4);
     if (tagText) { picked.push({ category: 'tag1', text: tagText }); }
+    // 食事の言葉で探した時。tags.food は「屋台・海鮮・飲食店のどれかがある」の有無（destinations.yml）
+    if (ctx.food && d.tags && d.tags.food) { picked.push({ category: 'food', text: '屋台や海鮮・飲食店など食事も楽しめる' }); }
 
     var beach = [];
     var beachOrder = activityMood ? ['underwater', 'visibility', 'sand'] : ['visibility', 'sand', 'underwater'];
@@ -137,6 +139,10 @@
   // 第1候補の決め手（第2候補との比較）。results.html の並び順（気分の点数 → 同行者 → 季節 → 最安の目安）に対応する
   function decidingFactor(top, runnerUp, ctx) {
     if (!runnerUp) { return null; }
+    var foodOf = function (d) { return !!(d.tags && d.tags.food); };
+    if (ctx.food && foodOf(top) && !foodOf(runnerUp)) {
+      return { categories: ['food'], text: '候補の中で食事も楽しめる島' };
+    }
     if (top.tagScore !== null && runnerUp.tagScore !== null && top.tagScore !== runnerUp.tagScore) {
       // 4未満の点数（例：アクティビティ2）を決め手として見せると的外れに読めるので、その時は合計が高いことだけ書く
       return bothRated(top, ctx)

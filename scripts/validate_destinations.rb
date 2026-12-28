@@ -10,7 +10,7 @@ REQUIRED_PRESENT_FIELDS = %w[photo_credit_url] # 値は空文字 "" でもよい
 REQUIRED_NUMERIC_FIELDS = %w[lat lng flight_min flight_max flight_min_kansai flight_max_kansai hotel_min hotel_max transport_min transport_max food_min food_max]
 REQUIRED_ARRAY_FIELDS = %w[suited_for best_months]
 BUDGET_TAG_KEYS = %w[yasu yuru ragu]
-TAG_SCORE_KEYS = %w[beach resort island city_base sightseeing relax party activity]
+TAG_SCORE_KEYS = %w[beach resort island city_base sightseeing relax party activity food]
 
 path = ARGV[0] || '_data/destinations.yml'
 data = YAML.load_file(path)
@@ -58,6 +58,7 @@ data.each_with_index do |entry, i|
     TAG_SCORE_KEYS.each do |k|
       errors << "#{label}: tags.#{k} missing" unless entry['tags'].key?(k)
     end
+    errors << "#{label}: tags.food must be 0 or 1" unless [0, 1].include?(entry['tags']['food'])
   else
     errors << "#{label}: missing tags hash"
   end

@@ -76,4 +76,12 @@ assert.deepEqual(R.placeFirst([changI, larn], 'セブ').map(d => d.name), ['チ�
 // 季節などで外れていても、名前で探した島は戻して先頭に
 assert.deepEqual(R.placeFirst([changI, larn], 'パタヤ', all).map(d => d.name), ['パタヤ', 'チャン島', 'ラン島']);
 
+// --- 自由入力に食事の言葉がある時は、食事を楽しめる島（tags.food）を前に。並びはそれぞれの中で保つ（2026-12-29） ---
+const fA = isl('A', { food: 0 }), fB = isl('B', { food: 1 }), fC = isl('C', { food: 0 }), fD = isl('D', { food: 1 });
+assert.deepEqual(R.foodFirst([fA, fB, fC, fD]).map(d => d.name), ['B', 'D', 'A', 'C']);
+assert.deepEqual(R.foodFirst([fA, fC]).map(d => d.name), ['A', 'C']);
+assert.deepEqual(R.foodFirst([isl('E', {}), fB]).map(d => d.name), ['B', 'E']);
+// 名前で探した島は、食事より先（placeFirst を後からかける）
+assert.deepEqual(R.placeFirst(R.foodFirst([fA, fB]), 'A').map(d => d.name), ['A', 'B']);
+
 console.log('result-ranking: all tests passed');

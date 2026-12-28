@@ -24,6 +24,8 @@
 # budget_tags: 予算プラン（やす旅/ゆる旅/らぐ旅）ごとに紐づく持ち物・準備チェックリストのタグID配列（yasu/yuru/ragu）
 # url: 記事の相対URL（先頭 / あり、末尾 / あり）
 # tags: 検索タグとの相性スコア（beach/resort/island/city_base/sightseeing/relax/party/activity、各0-5）
+#   food だけは0か1（屋台・ナイトマーケット／新鮮な魚介・漁村グルメ／レストラン・カフェの選択肢、の3つのうち1つでもあれば1）。
+#   自由入力に食事の言葉がある時に、1の島を結果の前に出す（2026-12-29）
 # beach_name: 評価対象のおすすめビーチ名（島内・周辺で最も良いビーチ。記事の既定ビーチと異なる場合あり）
 # beach_visibility: ①浅瀬の海底視認性（★1-5、晴天時。null=未評価）
 # beach_underwater: ②水中の美しさ・サンゴや魚の豊富さ（★1-5、晴天時。null=未評価）
@@ -76,7 +78,7 @@
     yuru: [TR01, TR04, SC06]
     ragu: [TR01, TR04, SC06]
   url: /2026/09/28/boracay-guide/
-  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 5, activity: 4 }
+  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 5, activity: 4, food: 1 }
   beach_name: "ホワイトビーチ"
   beach_visibility: 4
   beach_underwater: 2
@@ -123,7 +125,7 @@
     yuru: [TR03, SC06]
     ragu: [TR03, SC06]
   url: /2026/09/28/bali-guide/
-  tags: { beach: 4, resort: 4, island: 3, city_base: 5, sightseeing: 5, relax: 3, party: 4, activity: 4 }
+  tags: { beach: 4, resort: 4, island: 3, city_base: 5, sightseeing: 5, relax: 3, party: 4, activity: 4, food: 1 }
   beach_name: "クリスタルベイ（ヌサペニダ）"
   beach_photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Crystal_Bay%2C_Nusa_Penida_2017-08-20_%289%29.jpg/960px-Crystal_Bay%2C_Nusa_Penida_2017-08-20_%289%29.jpg"
   beach_visibility: 4
@@ -172,7 +174,7 @@
     yuru: [TR01, TR04, SC06]
     ragu: [TR01, TR04, TR06, SC06]
   url: /2026/09/28/phuket-guide/
-  tags: { beach: 5, resort: 4, island: 3, city_base: 4, sightseeing: 4, relax: 3, party: 4, activity: 4 }
+  tags: { beach: 5, resort: 4, island: 3, city_base: 4, sightseeing: 4, relax: 3, party: 4, activity: 4, food: 1 }
   beach_name: "ナイハーン・ビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Phuket_-_Nai_Harn_Beach_003.jpg/960px-Phuket_-_Nai_Harn_Beach_003.jpg"
   beach_visibility: 4
@@ -221,7 +223,7 @@
     yuru: [TR10, TR04, SC06]
     ragu: [TR10, TR04]
   url: /2026/09/28/langkawi-guide/
-  tags: { beach: 4, resort: 4, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 4, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 1, activity: 3, food: 1 }
   beach_name: "プラウ・パヤ海洋公園"
   beach_visibility: 3
   beach_underwater: 3
@@ -268,7 +270,7 @@
     yuru: [TR01, TR04]
     ragu: [TR01, TR04, SC07]
   url: /2026/09/30/koh-lipe-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 4 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 4, food: 1 }
   beach_name: "パタヤビーチ"
   beach_visibility: 4
   beach_underwater: 5
@@ -315,7 +317,7 @@
     yuru: [TR01, TR04, SC01]
     ragu: [TR01, TR04, SC07]
   url: /2026/09/30/redang-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 3, food: 0 }
   beach_name: "パシール・パンジャン（ロングビーチ）"
   beach_visibility: 5
   beach_underwater: 5
@@ -363,7 +365,7 @@
     yuru: [TR01, TR04, SC03]
     ragu: [TR01, TR04, SC03]
   url: /2026/09/30/koh-phiphi-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 3, relax: 2, party: 4, activity: 4 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 3, relax: 2, party: 4, activity: 4, food: 1 }
   beach_name: "ロダラム湾"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Loh_Dalum_Bay%2C_Ko_Phi_Phi_Don.jpg/960px-Loh_Dalum_Bay%2C_Ko_Phi_Phi_Don.jpg"
   beach_visibility: 4
@@ -411,7 +413,7 @@
     yuru: [TR01, TR04]
     ragu: [TR01, TR03, HT08, SC07]
   url: /2026/09/30/koh-chang-guide/
-  tags: { beach: 2, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 2, activity: 4 }
+  tags: { beach: 2, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 2, activity: 4, food: 1 }
   beach_name: "ホワイトサンドビーチ"
   beach_visibility: 3
   beach_underwater: 1
@@ -458,7 +460,7 @@
     yuru: [TR01, TR03, SC06]
     ragu: [TR01, TR03, SC06]
   url: /2026/09/30/pulau-pari-guide/
-  tags: { beach: 4, resort: 1, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 4, resort: 1, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "パシール・プラワン"
   beach_visibility: 3
   beach_underwater: 2
@@ -505,7 +507,7 @@
     yuru: [TR01, TR04, SC03, SC05]
     ragu: [TR01, HT01, HT11, SC07]
   url: /2026/09/30/phuquoc-guide/
-  tags: { beach: 3, resort: 5, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 2, activity: 3 }
+  tags: { beach: 3, resort: 5, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 2, activity: 3, food: 1 }
   beach_name: "サオビーチ"
   beach_visibility: 4
   beach_underwater: 2
@@ -552,7 +554,7 @@
     yuru: [TR01, SC06, HT03]
     ragu: [TR01, SC06, HT11, HT14]
   url: /2026/10/01/koh-samui-guide/
-  tags: { beach: 5, resort: 5, island: 4, city_base: 2, sightseeing: 3, relax: 3, party: 4, activity: 3 }
+  tags: { beach: 5, resort: 5, island: 4, city_base: 2, sightseeing: 3, relax: 3, party: 4, activity: 3, food: 1 }
   beach_name: "シルバービーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Thong_Ta_Kian_Beach%2C_Koh_Samui_%2848107290923%29.jpg/960px-Thong_Ta_Kian_Beach%2C_Koh_Samui_%2848107290923%29.jpg"
   beach_visibility: 4
@@ -600,7 +602,7 @@
     yuru: [TR04]
     ragu: [TR04, HT14, HT11]
   url: /2026/10/18/koh-tao-guide/
-  tags: { beach: 4, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 3, activity: 5 }
+  tags: { beach: 4, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 3, activity: 5, food: 1 }
   beach_name: "サイリービーチ"
   beach_visibility: 4
   beach_underwater: 4
@@ -647,7 +649,7 @@
     yuru: [TR03, SC06]
     ragu: [TR03, HT01]
   url: /2026/10/05/danang-hoian-guide/
-  tags: { beach: 2, resort: 4, island: 1, city_base: 5, sightseeing: 5, relax: 3, party: 2, activity: 3 }
+  tags: { beach: 2, resort: 4, island: 1, city_base: 5, sightseeing: 5, relax: 3, party: 2, activity: 3, food: 1 }
   beach_name: "バイチョン（クーラオチャム島）"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cu_Lao_Cham_Marine_Park%2C_Vietnam_%282594704519%29.jpg/960px-Cu_Lao_Cham_Marine_Park%2C_Vietnam_%282594704519%29.jpg"
   beach_visibility: 3
@@ -696,7 +698,7 @@
     yuru: [TR04, SC03, SC07]
     ragu: [TR04, SC03, HT11]
   url: /2026/10/10/el-nido-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 4, relax: 4, party: 2, activity: 5 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 2, sightseeing: 4, relax: 4, party: 2, activity: 5, food: 1 }
   beach_name: "ヒドゥンビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Matinloc_Island%2C_El_Nido_-_ElNido2089.jpg/960px-Matinloc_Island%2C_El_Nido_-_ElNido2089.jpg"
   beach_visibility: 5
@@ -744,7 +746,7 @@
     yuru: [TR10, TR03, SC05]
     ragu: [TR10, TR03, HT11]
   url: /2026/10/12/nusa-penida-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 5, relax: 3, party: 2, activity: 5 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 5, relax: 3, party: 2, activity: 5, food: 0 }
   beach_name: "クリスタルベイ"
   beach_visibility: 4
   beach_underwater: 3
@@ -791,7 +793,7 @@
     yuru: [TR10, TR03, SC03]
     ragu: [TR10, TR03, HT14, HT11]
   url: /2026/10/14/gili-trawangan-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 2, sightseeing: 2, relax: 5, party: 4, activity: 4 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 2, sightseeing: 2, relax: 5, party: 4, activity: 4, food: 1 }
   beach_name: "島周辺ビーチ（西側）"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Beach_-_Gili_Trawangan_%2816950555226%29.jpg/960px-Beach_-_Gili_Trawangan_%2816950555226%29.jpg"
   beach_visibility: 4
@@ -839,7 +841,7 @@
     yuru: [TR03, HT03]
     ragu: [TR03, HT11]
   url: /2026/10/15/cebu-guide/
-  tags: { beach: 5, resort: 4, island: 3, city_base: 3, sightseeing: 3, relax: 4, party: 3, activity: 5 }
+  tags: { beach: 5, resort: 4, island: 3, city_base: 3, sightseeing: 3, relax: 4, party: 3, activity: 5, food: 1 }
   beach_name: "マクタン島リゾートコーヴ"
   beach_visibility: 3
   beach_underwater: 3
@@ -886,7 +888,7 @@
     yuru: [TR04, SC03, HT10]
     ragu: [TR04, SC03, HT11]
   url: /2026/10/15/coron-guide/
-  tags: { beach: 3, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 3, party: 1, activity: 5 }
+  tags: { beach: 3, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 3, party: 1, activity: 5, food: 1 }
   beach_name: "バノールビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Banol_Beach_%28Coron%2C_Palawan%3B_03-17-2024%29.jpg/960px-Banol_Beach_%28Coron%2C_Palawan%3B_03-17-2024%29.jpg"
   beach_visibility: 4
@@ -934,7 +936,7 @@
     yuru: [TR03, SC05]
     ragu: [TR03, HT11]
   url: /2026/10/16/nusa-lembongan-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 2, activity: 4 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 2, activity: 4, food: 1 }
   beach_name: "マッシュルームベイ"
   beach_visibility: 4
   beach_underwater: 4
@@ -982,7 +984,7 @@
     yuru: [TR01, TR04, HT01, HT03]
     ragu: [TR01, HT11, HT14]
   url: /2026/10/19/con-dao-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 4, party: 1, activity: 4 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 4, relax: 4, party: 1, activity: 4, food: 1 }
   beach_name: "コンダオ国立公園周辺海域"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pulo_Condore_island_beach.jpg/960px-Pulo_Condore_island_beach.jpg"
   beach_visibility: 4
@@ -1030,7 +1032,7 @@
     yuru: [TR03, HT03]
     ragu: [TR03, HT11]
   url: /2026/10/20/siargao-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5, food: 1 }
   beach_name: "ガヤム島"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Guyam_Island_2.jpg/960px-Guyam_Island_2.jpg"
   beach_visibility: 4
@@ -1079,7 +1081,7 @@
     yuru: [TR01, TR04, HT03]
     ragu: [TR01, TR04, HT11]
   url: /2026/10/21/camiguin-guide/
-  tags: { beach: 3, resort: 2, island: 5, city_base: 1, sightseeing: 4, relax: 4, party: 1, activity: 3 }
+  tags: { beach: 3, resort: 2, island: 5, city_base: 1, sightseeing: 4, relax: 4, party: 1, activity: 3, food: 0 }
   beach_name: "マンティゲ島"
   beach_visibility: 4
   beach_underwater: 4
@@ -1126,7 +1128,7 @@
     yuru: [SC03, HT03]
     ragu: [SC03, HT11]
   url: /2026/10/22/nhatrang-guide/
-  tags: { beach: 4, resort: 4, island: 2, city_base: 4, sightseeing: 4, relax: 3, party: 2, activity: 4 }
+  tags: { beach: 4, resort: 4, island: 2, city_base: 4, sightseeing: 4, relax: 3, party: 2, activity: 4, food: 1 }
   beach_name: "ドックレット"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Doc_Let_Beach.jpg/960px-Doc_Let_Beach.jpg"
   beach_visibility: 4
@@ -1174,7 +1176,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/10/23/krabi-guide/
-  tags: { beach: 5, resort: 3, island: 2, city_base: 1, sightseeing: 4, relax: 3, party: 2, activity: 5 }
+  tags: { beach: 5, resort: 3, island: 2, city_base: 1, sightseeing: 4, relax: 3, party: 2, activity: 5, food: 1 }
   beach_name: "プラナンビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Phra_Nang_beach_24.jpg/960px-Phra_Nang_beach_24.jpg"
   beach_visibility: 3
@@ -1222,7 +1224,7 @@
     yuru: [TR01, TR04, SC03, HT03]
     ragu: [TR01, TR04, HT08, HT11]
   url: /2026/10/23/tioman-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 4 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 4, food: 0 }
   beach_name: "レンギス島周辺"
   beach_visibility: 4
   beach_underwater: 4
@@ -1269,7 +1271,7 @@
     yuru: [TR01, TR03, HT03]
     ragu: [TR01, TR03, HT11, HT14]
   url: /2026/10/24/gili-air-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3, food: 1 }
   beach_name: "島周辺ビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/20160316145630_-_Gili_Air_beach%2C_West_side%2C_towards_Lombok_%2825736339441%29.jpg/960px-20160316145630_-_Gili_Air_beach%2C_West_side%2C_towards_Lombok_%2825736339441%29.jpg"
   beach_visibility: 4
@@ -1317,7 +1319,7 @@
     yuru: [TR01, TR03, HT12]
     ragu: [TR01, TR03, HT11, HT14]
   url: /2026/11/21/gili-meno-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "ギリ・メノ・ビーチ"
   beach_visibility: 4
   beach_underwater: 3
@@ -1364,7 +1366,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/10/24/koh-larn-guide/
-  tags: { beach: 5, resort: 2, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 2, activity: 4 }
+  tags: { beach: 5, resort: 2, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 2, activity: 4, food: 1 }
   beach_name: "サメビーチ"
   beach_visibility: 4
   beach_underwater: 3
@@ -1411,7 +1413,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/10/25/perhentian-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 4, party: 2, activity: 5 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 4, party: 2, activity: 5, food: 0 }
   beach_name: "ロングビーチ（ケチル島）"
   beach_visibility: 4
   beach_underwater: 4
@@ -1458,7 +1460,7 @@
     yuru: [TR01, TR04, HT03]
     ragu: [TR01, TR04, HT11]
   url: /2026/10/26/koh-kood-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3, food: 1 }
   beach_name: "クロンチャオ"
   beach_visibility: 4
   beach_underwater: null
@@ -1505,7 +1507,7 @@
     yuru: [TR01, TR04, HT03]
     ragu: [TR01, TR04, HT11]
   url: /2026/10/29/koh-phangan-guide/
-  tags: { beach: 4, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 5, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 5, activity: 3, food: 1 }
   beach_name: "コマ島・メーハート"
   beach_visibility: 4
   beach_underwater: 4
@@ -1552,7 +1554,7 @@
     yuru: [TR01, HT04, SC03]
     ragu: [TR01, HT14, HT04]
   url: /2026/10/29/koh-rong-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2, food: 1 }
   beach_name: "ロングビーチ（ソクサン）"
   beach_visibility: 4
   beach_underwater: null
@@ -1599,7 +1601,7 @@
     yuru: [TR01, HT04, SC03]
     ragu: [TR01, HT03, SC03]
   url: /2026/11/02/koh-rong-samloem-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "サラセン湾"
   beach_visibility: 4
   beach_underwater: null
@@ -1646,7 +1648,7 @@
     yuru: [TR04, SC03, HT12]
     ragu: [TR04, SC03, HT11]
   url: /2026/11/01/komodo-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 5, relax: 2, party: 1, activity: 5 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 1, sightseeing: 5, relax: 2, party: 1, activity: 5, food: 1 }
   beach_name: "ピンクビーチ"
   beach_visibility: 5
   beach_underwater: 5
@@ -1694,7 +1696,7 @@
     yuru: [TR01, TR04, SC03, HT04]
     ragu: [TR01, TR04, SC03, HT03]
   url: /2026/11/04/pulau-weh-guide/
-  tags: { beach: 5, resort: 2, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 0, activity: 4 }
+  tags: { beach: 5, resort: 2, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 0, activity: 4, food: 0 }
   beach_name: "プラウ・ルビア島"
   beach_visibility: 4
   beach_underwater: 4
@@ -1742,7 +1744,7 @@
     yuru: [TR01, TR04, SC03, HT03]
     ragu: [TR01, TR04, SC03, HT11]
   url: /2026/11/06/bohol-guide/
-  tags: { beach: 4, resort: 4, island: 5, city_base: 1, sightseeing: 5, relax: 4, party: 2, activity: 4 }
+  tags: { beach: 4, resort: 4, island: 5, city_base: 1, sightseeing: 5, relax: 4, party: 2, activity: 4, food: 1 }
   beach_name: "アロナビーチ"
   beach_visibility: 4
   beach_underwater: 3
@@ -1790,7 +1792,7 @@
     yuru: [TR10, TR03, SC01, HT03]
     ragu: [TR10, TR03, SC01, HT11]
   url: /2026/11/11/lombok-guide/
-  tags: { beach: 5, resort: 3, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 1, activity: 4 }
+  tags: { beach: 5, resort: 3, island: 4, city_base: 2, sightseeing: 3, relax: 4, party: 1, activity: 4, food: 1 }
   beach_name: "ピンクビーチ（タンシビーチ）"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/View_of_Pink_Beach%2C_East_Lombok_04.jpg/960px-View_of_Pink_Beach%2C_East_Lombok_04.jpg"
   beach_visibility: 4
@@ -1840,7 +1842,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/11/13/koh-lanta-guide/
-  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 2, activity: 4 }
+  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 2, activity: 4, food: 1 }
   beach_name: "クロンダオ（ロングビーチ）"
   beach_visibility: null
   beach_underwater: 2
@@ -1888,7 +1890,7 @@
     yuru: [TR01, SC01, HT03]
     ragu: [TR01, SC01, HT11]
   url: /2026/11/14/pattaya-guide/
-  tags: { beach: 4, resort: 3, island: 2, city_base: 5, sightseeing: 2, relax: 4, party: 3, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 2, city_base: 5, sightseeing: 2, relax: 4, party: 3, activity: 3, food: 1 }
   beach_name: "パタヤビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pattaya_Bay%2C_Pattaya_Beach%2C_Boats%2C_Thailand.jpg/960px-Pattaya_Bay%2C_Pattaya_Beach%2C_Boats%2C_Thailand.jpg"
   beach_visibility: 2
@@ -1937,7 +1939,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/11/16/koh-samet-guide/
-  tags: { beach: 5, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 2, activity: 3 }
+  tags: { beach: 5, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 2, activity: 3, food: 1 }
   beach_name: "ハートサイケオ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hat_Saikaew%2C_Koh_Samet.jpg/960px-Hat_Saikaew%2C_Koh_Samet.jpg"
   beach_visibility: 4
@@ -1986,7 +1988,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/11/17/mui-ne-guide/
-  tags: { beach: 4, resort: 3, island: 1, city_base: 1, sightseeing: 5, relax: 3, party: 1, activity: 5 }
+  tags: { beach: 4, resort: 3, island: 1, city_base: 1, sightseeing: 5, relax: 3, party: 1, activity: 5, food: 1 }
   beach_name: "ムイネー海岸"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mui_Ne_Beach.JPG/960px-Mui_Ne_Beach.JPG"
   beach_visibility: 2
@@ -2035,7 +2037,7 @@
     yuru: [TR01, TR04, HT03]
     ragu: [TR01, TR04, HT12]
   url: /2026/11/25/koh-mak-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "アオカオ"
   beach_visibility: 4
   beach_underwater: null
@@ -2082,7 +2084,7 @@
     yuru: [TR03, TR04, HT03]
     ragu: [TR03, TR04, HT11]
   url: /2026/11/26/siquijor-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 1, activity: 3, food: 0 }
   beach_name: "パリトンビーチ"
   beach_visibility: 3
   beach_underwater: null
@@ -2129,7 +2131,7 @@
     yuru: [TR03, TR04, SC03]
     ragu: [TR03, TR04, SC03, HT03]
   url: /2026/11/29/belitung-guide/
-  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 1, activity: 4 }
+  tags: { beach: 5, resort: 4, island: 5, city_base: 1, sightseeing: 3, relax: 4, party: 1, activity: 4, food: 1 }
   beach_name: "パンタイ・タンジュンティンギ"
   beach_visibility: 4
   beach_underwater: 4
@@ -2176,7 +2178,7 @@
     yuru: [TR03, TR06, HT03]
     ragu: [TR03, TR06, HT03]
   url: /2026/11/30/bintan-guide/
-  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3, food: 1 }
   beach_name: "ラゴイ湾ビーチ"
   beach_visibility: 3
   beach_underwater: 2
@@ -2222,7 +2224,7 @@
     yuru: [TR01, TR03, SC03, HT04]
     ragu: [TR01, TR03, SC03, HT04]
   url: /2026/12/02/karimunjawa-guide/
-  tags: { beach: 4, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 4 }
+  tags: { beach: 4, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 4, food: 1 }
   beach_name: "タンジュンゲラム海岸"
   beach_visibility: 4
   beach_underwater: 4
@@ -2270,7 +2272,7 @@
     yuru: [TR01, TR04, SC03, HT04, HT03]
     ragu: [TR01, TR04, SC03, HT04, HT11]
   url: /2026/12/03/koh-yao-noi-guide/
-  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 2 }
+  tags: { beach: 4, resort: 5, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 2, food: 1 }
   beach_name: "ロングビーチ"
   beach_visibility: 3
   beach_underwater: 3
@@ -2319,7 +2321,7 @@
     yuru: [TR01, TR04, SC03, HT04, HT03]
     ragu: [TR01, TR04, SC03, HT04, HT11]
   url: /2026/12/04/koh-yao-yai-guide/
-  tags: { beach: 3, resort: 4, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 3 }
+  tags: { beach: 3, resort: 4, island: 4, city_base: 1, sightseeing: 2, relax: 5, party: 0, activity: 3, food: 0 }
   beach_name: "レームハート・ビーチ"
   beach_visibility: 2
   beach_underwater: 2
@@ -2368,7 +2370,7 @@
     yuru: [TR01, SC01, HT03]
     ragu: [TR01, SC01, HT11]
   url: /2026/12/08/huahin-guide/
-  tags: { beach: 3, resort: 4, island: 1, city_base: 4, sightseeing: 3, relax: 4, party: 1, activity: 3 }
+  tags: { beach: 3, resort: 4, island: 1, city_base: 4, sightseeing: 3, relax: 4, party: 1, activity: 3, food: 1 }
   beach_name: "ホアヒンビーチ"
   beach_visibility: 1
   beach_underwater: 1
@@ -2416,7 +2418,7 @@
     yuru: [TR10, TR04, HT10]
     ragu: [TR10, TR04, HT11]
   url: /2026/12/09/kota-kinabalu-guide/
-  tags: { beach: 4, resort: 3, island: 4, city_base: 4, sightseeing: 3, relax: 3, party: 2, activity: 4 }
+  tags: { beach: 4, resort: 3, island: 4, city_base: 4, sightseeing: 3, relax: 3, party: 2, activity: 4, food: 1 }
   beach_name: "マヌカン島"
   beach_visibility: 4
   beach_underwater: 4
@@ -2463,7 +2465,7 @@
     yuru: [TR03, HT03]
     ragu: [TR03, HT11]
   url: /2026/12/12/moalboal-guide/
-  tags: { beach: 4, resort: 2, island: 2, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5 }
+  tags: { beach: 4, resort: 2, island: 2, city_base: 1, sightseeing: 2, relax: 3, party: 2, activity: 5, food: 0 }
   beach_name: "パナグサマビーチ"
   beach_visibility: 5
   beach_underwater: 5
@@ -2511,7 +2513,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/12/13/koh-kradan-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3, food: 0 }
   beach_name: "パラダイスビーチ（クラダンビーチ）"
   beach_visibility: 5
   beach_underwater: 5
@@ -2559,7 +2561,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/12/18/koh-mook-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 3, relax: 5, party: 1, activity: 3, food: 0 }
   beach_name: "ファラン（チャーリー）ビーチ"
   beach_visibility: 4
   beach_underwater: 4
@@ -2607,7 +2609,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/12/19/koh-payam-guide/
-  tags: { beach: 4, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 2, island: 5, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 3, food: 0 }
   beach_name: "バッファローベイ（アオカオクワイ）"
   beach_visibility: 4
   beach_underwater: 4
@@ -2655,7 +2657,7 @@
     yuru: [TR03, HT03]
     ragu: [TR03, HT03]
   url: /2026/12/15/bantayan-guide/
-  tags: { beach: 4, resort: 2, island: 2, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 4, resort: 2, island: 2, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "コタビーチ"
   beach_visibility: 3
   beach_underwater: 3
@@ -2703,7 +2705,7 @@
     yuru: [TR04, SC03, HT03]
     ragu: [TR03, SC03, HT11]
   url: /2026/12/21/camotes-islands-guide/
-  tags: { beach: 4, resort: 2, island: 3, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 4, resort: 2, island: 3, city_base: 1, sightseeing: 2, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "サンティアゴベイ"
   beach_visibility: 3
   beach_underwater: 3
@@ -2751,7 +2753,7 @@
     yuru: [TR04, HT03]
     ragu: [TR04, HT03]
   url: /2026/12/16/apo-guide/
-  tags: { beach: 2, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 2, party: 1, activity: 5 }
+  tags: { beach: 2, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 2, party: 1, activity: 5, food: 0 }
   beach_name: "アポ島のメインビーチ"
   beach_photo: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Apo_Island%2C_near_Negros.JPG/960px-Apo_Island%2C_near_Negros.JPG"
   beach_visibility: 5
@@ -2800,7 +2802,7 @@
     yuru: [TR01, SC03, HT03]
     ragu: [TR01, SC03, HT11]
   url: /2026/12/17/koh-ngai-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 1, sightseeing: 1, relax: 5, party: 1, activity: 2, food: 0 }
   beach_name: "ガイ島ビーチ（アオ・ナ・コー）"
   beach_visibility: 4
   beach_underwater: 5
@@ -2848,7 +2850,7 @@
     yuru: [TR04, SC03, HT03]
     ragu: [TR03, SC03, HT10]
   url: /2026/12/22/dinagat-islands-guide/
-  tags: { beach: 4, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 3, party: 1, activity: 3 }
+  tags: { beach: 4, resort: 1, island: 3, city_base: 1, sightseeing: 2, relax: 3, party: 1, activity: 3, food: 0 }
   beach_name: "サンタクルーズビーチ"
   beach_visibility: 3
   beach_underwater: 3
@@ -2896,7 +2898,7 @@
     yuru: [TR10, TR04, HT06]
     ragu: [TR10, TR04, HT11]
   url: /2026/12/23/raja-ampat-guide/
-  tags: { beach: 4, resort: 2, island: 5, city_base: 0, sightseeing: 4, relax: 3, party: 0, activity: 5 }
+  tags: { beach: 4, resort: 2, island: 5, city_base: 0, sightseeing: 4, relax: 3, party: 0, activity: 5, food: 0 }
   beach_name: "アルボレク島"
   beach_visibility: 4
   beach_underwater: 5
@@ -2943,7 +2945,7 @@
     yuru: [TR03, HT03, HT01]
     ragu: [TR03, HT11, HT14]
   url: /2026/12/24/pangkor-guide/
-  tags: { beach: 3, resort: 3, island: 4, city_base: 1, sightseeing: 3, relax: 5, party: 0, activity: 3 }
+  tags: { beach: 3, resort: 3, island: 4, city_base: 1, sightseeing: 3, relax: 5, party: 0, activity: 3, food: 1 }
   beach_name: "テルク・ニパ"
   beach_visibility: 2
   beach_underwater: 2
@@ -2990,7 +2992,7 @@
     yuru: [TR04, SC03, HT03]
     ragu: [TR04, SC03, HT14]
   url: /2026/12/25/sumba-guide/
-  tags: { beach: 4, resort: 3, island: 5, city_base: 0, sightseeing: 4, relax: 4, party: 0, activity: 3 }
+  tags: { beach: 4, resort: 3, island: 5, city_base: 0, sightseeing: 4, relax: 4, party: 0, activity: 3, food: 0 }
   beach_name: "ウェエクリ・ラグーン"
   beach_visibility: 5
   beach_underwater: 3
@@ -3038,7 +3040,7 @@
     yuru: [TR03, HT05]
     ragu: [TR03, HT03]
   url: /2026/12/26/phu-quy-guide/
-  tags: { beach: 3, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 3 }
+  tags: { beach: 3, resort: 1, island: 5, city_base: 0, sightseeing: 3, relax: 4, party: 0, activity: 3, food: 1 }
   beach_name: "バイニョー・ビーチ"
   beach_visibility: 4
   beach_underwater: 3
@@ -3086,7 +3088,7 @@
     yuru: [TR04, HT05]
     ragu: [TR04, HT11]
   url: /2026/12/28/penghu-guide/
-  tags: { beach: 3, resort: 2, island: 5, city_base: 3, sightseeing: 5, relax: 3, party: 1, activity: 3 }
+  tags: { beach: 3, resort: 2, island: 5, city_base: 3, sightseeing: 5, relax: 3, party: 1, activity: 3, food: 1 }
   beach_name: "山水沙灘"
   beach_visibility: 3
   beach_underwater: 2
@@ -3134,7 +3136,7 @@
     yuru: [TR04, SC03, HT03]
     ragu: [TR04, SC03, HT11]
   url: /2026/12/29/andaman-havelock-guide/
-  tags: { beach: 5, resort: 3, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 1, activity: 4 }
+  tags: { beach: 5, resort: 3, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 1, activity: 4, food: 0 }
   beach_name: "ラダナガル・ビーチ"
   beach_visibility: 4
   beach_underwater: 3

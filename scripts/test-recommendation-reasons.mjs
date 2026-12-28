@@ -144,4 +144,22 @@ assert.deepEqual(
 );
 assert.equal(decidingFactor({ tagScore: 10 }, undefined, dfCtx), null);
 
+// --- 食事の言葉で探した時（ctx.food）は、食事を楽しめる島にその理由を出す（2026-12-29） ---
+assert.deepEqual(
+  texts({ tags: { food: 1 }, totalMin: 100000 }, { food: true }),
+  ['屋台や海鮮・飲食店など食事も楽しめる']
+);
+assert.deepEqual(texts({ tags: { food: 1 }, totalMin: 100000 }, {}), []);
+assert.deepEqual(texts({ tags: { food: 0 }, totalMin: 100000 }, { food: true }), []);
+// 食事で並べ替えた結果、第1候補だけが食事を楽しめる島なら、それを決め手にする
+assert.deepEqual(
+  decidingFactor({ tags: { food: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food: 0 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }),
+  { categories: ['food'], text: '候補の中で食事も楽しめる島' }
+);
+// 両方とも食事を楽しめるなら、いつもの決め手
+assert.equal(
+  decidingFactor({ tags: { food: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food: 1 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }).categories[0],
+  'budget'
+);
+
 console.log('All recommendation-reasons tests passed.');

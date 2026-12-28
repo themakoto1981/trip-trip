@@ -311,4 +311,14 @@ assert.equal(mood('ホテルの食事'), 'resort_relax');
 assert.equal(mood('パーティとグルメ'), 'party_island');
 assert.equal(mood('料理はいらない'), undefined);
 
+// --- 食事の言葉は food=1 にする（気分は決めず、結果で食事を楽しめる島を前に） ---
+const food = t => SW.parseFreeText(t).food;
+['ご飯が美味しい', '美味しいご飯', '食事', 'グルメ', 'ぐるめ', 'シーフードを食べたい', '屋台で食べ歩き', '海鮮'].forEach(function (x) {
+  assert.equal(food(x), true, x);
+});
+assert.equal(food('料理はいらない'), undefined);
+assert.equal(food('静かな島'), undefined);
+assert.equal(SW.toQuery({ food: true }).indexOf('food=1') !== -1, true);
+assert.equal(SW.freeTextEvent('ご飯が美味しい島', SW.parseFreeText('ご飯が美味しい島')).matched.indexOf('food') !== -1, true);
+
 console.log('search-wizard: all tests passed');

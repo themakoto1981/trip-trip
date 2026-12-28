@@ -131,6 +131,7 @@ layout: default
   var country = params.get('country') || '';
   var place = params.get('place') || '';
   var daytrip = params.get('daytrip') === '1';
+  var food = params.get('food') === '1';
 
   var nightsLabelMap = { 1: '1泊2日', 2: '2泊3日', 3: '3泊4日', 4: '4泊5日', 6: '5泊以上' };
   var budgetLabelMap = { '80000': '8万円まで', '120000': '12万円まで', '180000': '18万円まで', '250000': '25万円まで', '400000': '40万円まで', '999999999': '上限なし' };
@@ -193,6 +194,7 @@ layout: default
   if (companion) { summaryParts.push(companionLabelMap[companion] || companion); }
   if (tag1 && tag2) { summaryParts.push((tagLabelMap[tag1] || tag1) + '×' + (tagLabelMap[tag2] || tag2)); }
   if (waves) { summaryParts.push(wavesLabelMap[waves] || waves); }
+  if (food) { summaryParts.push('食事も楽しみたい'); }
   document.getElementById('condition-chips').innerHTML = summaryParts.map(function (p) {
     return '<span class="condition-chip">' + p + '</span>';
   }).join('');
@@ -238,6 +240,8 @@ layout: default
     if (a.inSeason !== b.inSeason) { return a.inSeason ? -1 : 1; }
     return a.totalMin - b.totalMin;
   });
+  // 自由入力に食事の言葉があった時は、食事を楽しめる島（tags.food）を前に
+  if (food) { filtered = window.ResultRanking.foodFirst(filtered); }
   // 町・島の名前で探した時は、その島を先頭に（「パタヤで3泊」でチャン島が第1候補にならないように）
   filtered = window.ResultRanking.placeFirst(filtered, place, countryFiltered);
   if (!daytrip && moodResult.allWeak) {
@@ -328,12 +332,12 @@ layout: default
         ? '<span class="mini-season on">おすすめ</span>'
         : '<span class="mini-season off">別の選択肢</span>';
       var reasons = window.computeRecommendationReasons(d, {
-        tag1: tag1, tag2: tag2, currentMonth: currentMonth, nights: nights, companion: companion, budget: budget,
+        tag1: tag1, tag2: tag2, currentMonth: currentMonth, nights: nights, companion: companion, budget: budget, food: food,
         companionLabelMap: companionLabelMap, top: index > 0 ? filtered[0] : null
       });
       var reasonSentences = reasons.map(function (r) { return r.text; });
       if (index === 0) {
-        var decisive = window.computeRecommendationReasons.decidingFactor(d, filtered[1], { tag1: tag1, tag2: tag2, nights: nights, companion: companion, companionLabelMap: companionLabelMap });
+        var decisive = window.computeRecommendationReasons.decidingFactor(d, filtered[1], { tag1: tag1, tag2: tag2, food: food, nights: nights, companion: companion, companionLabelMap: companionLabelMap });
         if (decisive) {
           reasons = reasons.filter(function (r) { return decisive.categories.indexOf(r.category) === -1; });
           reasonSentences = [decisive.text].concat(reasons.slice(0, 2).map(function (r) { return r.text; }));

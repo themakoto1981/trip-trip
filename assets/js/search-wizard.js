@@ -84,6 +84,8 @@
     // 自由入力で拾った町・島の名前（「パタヤから日帰り」のパタヤ）と日帰り
     if (a.place) { p.push('place=' + encodeURIComponent(a.place)); }
     if (a.daytrip) { p.push('daytrip=1'); }
+    // 食事の言葉：結果で食事を楽しめる島（tags.food）を前にする
+    if (a.food) { p.push('food=1'); }
     return p.join('&');
   }
 
@@ -130,7 +132,8 @@
     party: ['フルムーンパーティ', 'パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
     city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
     sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産'],
-    // 食事の言葉。気分（scene/mood）は決めない。パーティ系の島が上に来る誤判定になるため（2026-12-29）
+    // 食事の言葉。気分（scene/mood）は決めず、food=1 で食事を楽しめる島を前にする（2026-12-29）。
+    // 気分の選択肢に「グルメ」を足すのは見送り。自由入力の食事の検索がさらに増えたら検討する
     food: ['ご飯', 'ごはん', '食事', 'グルメ', '料理', '美味し', 'おいし', 'シーフード', '海鮮', '屋台', '食べ歩き']
   };
   var BUDGET_OPTIONS = [80000, 120000, 180000, 250000, 400000];
@@ -306,6 +309,8 @@
     var a = {};
     var mood = parseMood(t);
     if (mood) { a.scene = moodById(mood).scene; a.mood = mood; }
+    // 食事の言葉は気分を決めず、food として結果の並べ替えにだけ使う（「料理はいらない」のような打ち消しは拾わない）
+    if (hasAny(removeNegated(t, MOOD_WORDS.food).t, MOOD_WORDS.food)) { a.food = true; }
     var month = parseMonth(t, now || new Date());
     if (month) { a.month = month; }
     var nights = parseNights(t);
@@ -344,7 +349,7 @@
     return false;
   }
 
-  var MATCH_KEYS = ['mood', 'month', 'nights', 'budget', 'country'];
+  var MATCH_KEYS = ['mood', 'month', 'nights', 'budget', 'country', 'food'];
   function freeTextEvent(text, parsed) {
     var t = String(text || '').replace(/\s+/g, ' ').trim();
     if (!t || looksPersonal(t)) { return null; }

@@ -84,6 +84,13 @@
     return [hit].concat(list.filter(function (d) { return d !== hit; }));
   }
 
+  // 食事の言葉で探した時は、食事を楽しめる島（tags.food が1）を前に。それぞれの中の並びは保つ
+  function foodFirst(list) {
+    var hasFood = function (d) { return !!(d.tags && d.tags.food); };
+    return list.filter(hasFood).concat(list.filter(function (d) { return !hasFood(d); }));
+  }
+
   return { WEAK_SCORE: WEAK_SCORE, filterWeakMatches: filterWeakMatches, longerStayHint: longerStayHint,
-    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst };
+    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst,
+    foodFirst: foodFirst };
 });

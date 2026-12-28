@@ -3096,6 +3096,8 @@
 - name: アンダマン諸島（ハヴロック島）
   en_name: "Havelock Island (Swaraj Dweep), Andaman Islands, India"
   slug: andaman-havelock-guide
+  tripcom_city_id: 75049
+  tripcom_city_name: "Havelock Island"
   country: インド
   country_slug: india
   description: "ベンガル湾に浮かぶインド領の島々。ポートブレアから高速フェリーで約1時間30分のハヴロック島には、森に縁取られた白砂のラダナガル・ビーチが続き、ダイビングやシュノーケリングの拠点にもなっている。"

@@ -129,7 +129,9 @@
     activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'サップ', 'アイランドホッピング', 'ホッピング', '泳'],
     party: ['フルムーンパーティ', 'パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
     city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
-    sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産']
+    sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産'],
+    // 食事の評価データは無いので、店の多い「夜もにぎやかなビーチ」で代用する（優先度はいちばん下）
+    food: ['ご飯', 'ごはん', '食事', 'グルメ', '料理', '美味し', 'おいし', 'シーフード', '海鮮', '屋台', '食べ歩き']
   };
   var BUDGET_OPTIONS = [80000, 120000, 180000, 250000, 400000];
 
@@ -221,7 +223,7 @@
   function parseMood(t) {
     // にぎやかな物（夜遊び・街・人混み）を嫌うと書いてあれば、打ち消した上で静かな「離島でのんびり」に倒す
     var noisy = removeNegated(t, MOOD_WORDS.party.concat(MOOD_WORDS.city, BUSY_WORDS));
-    t = removeNegated(noisy.t, MOOD_WORDS.beach.concat(MOOD_WORDS.relax, MOOD_WORDS.resort, MOOD_WORDS.activity)).t;
+    t = removeNegated(noisy.t, MOOD_WORDS.beach.concat(MOOD_WORDS.relax, MOOD_WORDS.resort, MOOD_WORDS.activity, MOOD_WORDS.food)).t;
     var f = {};
     for (var k in MOOD_WORDS) { f[k] = hasAny(t, MOOD_WORDS[k]); }
     // 「夜遊び」は party。activity の「遊び」で拾わないよう先に外す
@@ -232,6 +234,7 @@
     if (f.activity) { return 'beach_activity'; }
     if (f.resort) { return 'resort_relax'; }
     if (f.beach || f.relax || noisy.hit) { return 'island_relax'; }
+    if (f.food) { return 'city_beach'; }
     return null;
   }
 

@@ -81,6 +81,9 @@
     if (a.country && a.country !== 'any') { p.push('country=' + a.country); }
     var mood = moodById(a.mood);
     if (mood && mood.tags) { p.push('tag1=' + mood.tags[0], 'tag2=' + mood.tags[1]); }
+    // 自由入力で拾った町・島の名前（「パタヤから日帰り」のパタヤ）と日帰り
+    if (a.place) { p.push('place=' + encodeURIComponent(a.place)); }
+    if (a.daytrip) { p.push('daytrip=1'); }
     return p.join('&');
   }
 
@@ -159,7 +162,7 @@
     ['snorkel(ing|ling)?', 'シュノーケル'], ['div(e|ing)', 'ダイビング'], ['surf(ing)?', 'サーフィン'], ['sup', 'サップ'],
     ['activit(y|ies)', 'アクティビティ'], ['part(y|ies)', 'パーティ'], ['club(bing)?|edm', 'クラブ'], ['nightlife', 'ナイトライフ'], ['bars?', 'バー'],
     ['city', '都会'], ['shopping', 'ショッピング'], ['luxury', '贅沢'], ['cheap', '格安'],
-    ['gw|golden ?week', 'ゴールデンウィーク'], ['weekend', '週末'],
+    ['gw|golden ?week', 'ゴールデンウィーク'], ['weekend', '週末'], ['day ?trips?|day ?tours?', '日帰り'],
     ['jan(uary)?', '1月'], ['feb(ruary)?', '2月'], ['mar(ch)?', '3月'], ['apr(il)?', '4月'], ['may', '5月'], ['june?', '6月'],
     ['july?', '7月'], ['aug(ust)?', '8月'], ['sep(t|tember)?', '9月'], ['oct(ober)?', '10月'], ['nov(ember)?', '11月'], ['dec(ember)?', '12月']
   ];
@@ -305,8 +308,20 @@
     var budget = parseBudget(t);
     if (budget) { a.budget = budget; }
     for (var i = 0; i < COUNTRY_WORDS.length; i++) {
-      if (hasAny(t, COUNTRY_WORDS[i][1])) { a.country = COUNTRY_WORDS[i][0]; break; }
+      var words = COUNTRY_WORDS[i][1];
+      if (hasAny(t, words)) {
+        a.country = COUNTRY_WORDS[i][0];
+        // 国名そのもの（先頭の語）でなく町・島の名前で拾った時は、その名前も残す。いちばん前に書かれた名前を使う
+        var at = -1;
+        for (var w = 1; w < words.length; w++) {
+          var pos = t.indexOf(words[w]);
+          if (pos !== -1 && (at === -1 || pos < at)) { at = pos; a.place = words[w]; }
+        }
+        break;
+      }
     }
+    // 「日帰り」：泊まりの島の候補ではなく、拠点から日帰りで行ける島を出す
+    if (hasAny(t, ['日帰り', '日帰', 'デイトリップ', 'デイツアー', '1日ツアー', '半日'])) { a.daytrip = true; delete a.nights; }
     return a;
   }
 

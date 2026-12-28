@@ -116,6 +116,8 @@ layout: default
 <script src="{{ '/assets/js/search-wizard.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
   var destinations = {{ site.data.destinations | jsonify }};
+  var satelliteFacts = {{ site.data.satellite_facts | jsonify }};
+  var satellites = Object.keys(satelliteFacts || {}).map(function (k) { return Object.assign({ slug: k }, satelliteFacts[k]); });
   document.getElementById('back-link').href = '{{ site.baseurl }}/' + window.location.search;
 
   var params = new URLSearchParams(window.location.search);
@@ -127,6 +129,8 @@ layout: default
   var tag2 = params.get('tag2') || '';
   var waves = params.get('waves') || '';
   var country = params.get('country') || '';
+  var place = params.get('place') || '';
+  var daytrip = params.get('daytrip') === '1';
 
   var nightsLabelMap = { 1: '1泊2日', 2: '2泊3日', 3: '3泊4日', 4: '4泊5日', 6: '5泊以上' };
   var budgetLabelMap = { '80000': '8万円まで', '120000': '12万円まで', '180000': '18万円まで', '250000': '25万円まで', '400000': '40万円まで', '999999999': '上限なし' };
@@ -182,8 +186,9 @@ layout: default
 
   var currentMonth = monthParam ? parseInt(monthParam, 10) : (new Date().getMonth() + 1);
 
-  var summaryParts = [currentMonth + '月', nightsLabelMap[nights] || nights + '泊'];
-  if (country) { summaryParts.push(countryLabelMap[country] || country); }
+  var summaryParts = [currentMonth + '月', daytrip ? '日帰り' : (nightsLabelMap[nights] || nights + '泊')];
+  if (place) { summaryParts.push(place + (daytrip ? 'から' : '')); }
+  else if (country) { summaryParts.push(countryLabelMap[country] || country); }
   if (budget) { summaryParts.push('予算 ' + (budgetLabelMap[budget] || budget + '円')); }
   if (companion) { summaryParts.push(companionLabelMap[companion] || companion); }
   if (tag1 && tag2) { summaryParts.push((tagLabelMap[tag1] || tag1) + '×' + (tagLabelMap[tag2] || tag2)); }
@@ -233,7 +238,9 @@ layout: default
     if (a.inSeason !== b.inSeason) { return a.inSeason ? -1 : 1; }
     return a.totalMin - b.totalMin;
   });
-  if (moodResult.allWeak) {
+  // 町・島の名前で探した時は、その島を先頭に（「パタヤで3泊」でチャン島が第1候補にならないように）
+  filtered = window.ResultRanking.placeFirst(filtered, place, countryFiltered);
+  if (!daytrip && moodResult.allWeak) {
     var warnEl4 = document.createElement('p');
     warnEl4.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl4.textContent = 'この条件では、選んだ気分に合う島が見つかりませんでした。（以下は参考情報として表示しています）';
@@ -241,7 +248,7 @@ layout: default
   }
   // 泊数が足りないだけで外れた、より気分に合う島があれば、泊数を延ばした検索へ案内する
   var stayHint = window.ResultRanking.longerStayHint(budgetFiltered, filtered, tag1, tag2);
-  if (stayHint && !allTooShort) {
+  if (!daytrip && stayHint && !allTooShort) {
     var hintNights = stayHint.nights >= 5 ? 6 : stayHint.nights;
     var hintParams = new URLSearchParams(window.location.search);
     hintParams.set('nights', String(hintNights));
@@ -251,19 +258,19 @@ layout: default
       '<a href="{{ site.baseurl }}/results/?' + hintParams.toString() + '">' + (nightsLabelMap[hintNights] || hintNights + '泊') + 'で探し直す →</a>';
     document.querySelector('.result-list-card').insertAdjacentElement('beforebegin', hintEl);
   }
-  if (allWavesMismatch) {
+  if (!daytrip && allWavesMismatch) {
     var warnEl3 = document.createElement('p');
     warnEl3.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl3.textContent = '「' + (wavesLabelMap[waves] || waves) + '」に完全一致する島が見つかりませんでした。（以下は参考情報として表示しています）';
     document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl3);
   }
-  if (allOffSeason) {
+  if (!daytrip && allOffSeason) {
     var warnEl2 = document.createElement('p');
     warnEl2.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl2.textContent = currentMonth + '月はベストシーズンの島がありません。（以下はオフシーズンの参考情報として表示しています）';
     document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl2);
   }
-  if (allTooShort) {
+  if (!daytrip && allTooShort) {
     var minNightsValues = withTotals.map(function (d) {
       var m = (d.recommended_nights || '').match(/(\d+)/);
       return m ? parseInt(m[1], 10) : null;
@@ -276,7 +283,41 @@ layout: default
   }
 
   var list = document.getElementById('result-list');
-  if (filtered.length === 0) {
+  if (daytrip) {
+    // 日帰り：泊まりの島（予算は泊数ぶん）は出さず、拠点の近くの島だけを近い順に出す（2026-12-28）
+    var dt = window.ResultRanking.dayTripPicks(destinations, satellites, place);
+    var stayParams = new URLSearchParams(window.location.search);
+    stayParams.delete('daytrip');
+    var stayLink = '<a href="{{ site.baseurl }}/results/?' + stayParams.toString() + '">泊まりの旅で探す →</a>';
+    document.querySelector('h1').textContent = dt.base ? dt.base.name + 'から日帰りで行ける島' : '日帰りで行ける島';
+    document.querySelector('.page-subtitle').textContent = dt.base ? '拠点から近い順に表示（日帰りできるかは、各記事の行き方で船の時間を確認してください）' : '';
+    if (!dt.base) {
+      list.innerHTML = '<li class="no-result">日帰りの拠点にする町や島の名前を入れると探せます（例：「パタヤから日帰り」「プーケットから日帰り」）。' + stayLink + '</li>';
+    } else if (dt.picks.length === 0) {
+      list.innerHTML = '<li class="no-result">' + dt.base.name + 'から日帰りで行ける島の記事は、まだありません。<a href="{{ site.baseurl }}' + dt.base.url + '">' + dt.base.name + 'の記事を見る →</a> ' + stayLink + '</li>';
+    } else {
+      dt.picks.slice(0, 5).forEach(function (x) {
+        var url = '{{ site.baseurl }}' + x.url;
+        var photo = x.dest && x.dest.photo;
+        var desc = x.dest ? x.dest.description : (satelliteFacts[(satellites.filter(function (s) { return s.url === x.url; })[0] || {}).slug] || {}).duration;
+        var li = document.createElement('li');
+        li.className = 'result-card';
+        li.innerHTML =
+          '<div class="result-card-top"><span class="result-rank">' + dt.base.name + 'から直線で約' + x.km + 'km</span>' +
+          (x.satellite ? '<span class="mini-season on">日帰りの記事</span>' : '') + '</div>' +
+          '<div class="result-card-body">' +
+          (photo ? '<a class="result-banner-link" href="' + url + '"><img class="result-banner" src="' + photo + '" alt="' + x.name + '" loading="lazy"></a>' : '') +
+          '<div class="result-card-content"><div class="result-card-head"><a class="result-name" href="' + url + '">' + x.name + '</a></div>' +
+          (desc ? '<p class="result-card-desc">' + desc + '</p>' : '') + '</div></div>' +
+          '<a class="result-detail-link" href="' + url + '">記事で詳しく見る →</a>';
+        list.appendChild(li);
+      });
+      var more = document.createElement('li');
+      more.className = 'no-result';
+      more.innerHTML = stayLink;
+      list.appendChild(more);
+    }
+  } else if (filtered.length === 0) {
     list.innerHTML = '<li class="no-result">条件に合う島がまだ見つかりませんでした。記事は随時追加中です。</li>';
   } else {
     filtered.slice(0, 3).forEach(function (d, index) {

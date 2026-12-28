@@ -198,6 +198,7 @@
     if (a.nights) { NIGHTS.forEach(function (x) { if (x[0] === a.nights) { parts.push(x[1]); } }); }
     if (a.budget) { BUDGETS.forEach(function (x) { if (x[0] === a.budget) { parts.push('予算' + x[1]); } }); if (a.budget === '999999999') { parts.push('予算は気にしない'); } }
     if (a.country) { COUNTRIES.forEach(function (x) { if (x[0] === a.country) { parts.push(x[1]); } }); }
+    if (a.daytrip) { parts.push('日帰り'); }
     return parts;
   }
 

@@ -72,9 +72,9 @@ assert.deepEqual(SW.parseFreeText('3月にタイのビーチでのんびりし�
 assert.deepEqual(SW.parseFreeText('海がきれいで静かな島に安く'),
   { scene: 'sea', mood: 'island_relax', budget: '120000' });
 assert.deepEqual(SW.parseFreeText('１２月にセブでダイビング、3泊で'),
-  { scene: 'sea', mood: 'beach_activity', month: 12, nights: '3', country: 'philippines' });
+  { scene: 'sea', mood: 'beach_activity', month: 12, nights: '3', country: 'philippines', place: 'セブ' });
 assert.deepEqual(SW.parseFreeText('バリで贅沢なリゾートステイ'),
-  { scene: 'sea', mood: 'resort_relax', budget: '999999999', country: 'indonesia' });
+  { scene: 'sea', mood: 'resort_relax', budget: '999999999', country: 'indonesia', place: 'バリ' });
 assert.deepEqual(SW.parseFreeText('夜遊びできる都会'), { scene: 'night', mood: 'city_beach' });
 assert.deepEqual(SW.parseFreeText('パーティで盛り上がりたい'), { scene: 'night', mood: 'party_island' });
 // 観光だけの言葉は今の選択肢に無いので気分は拾わない。「街」は夜もにぎやかなビーチ
@@ -204,8 +204,8 @@ assert.equal(mood('都会じゃなくて静かな島'), 'island_relax');
 assert.equal(mood('混んでない島'), 'island_relax');
 assert.equal(mood('パーティで盛り上がりたい'), 'party_island');
 // --- 英語・ローマ字 ---
-assert.deepEqual(SW.parseFreeText('bali honeymoon'), { scene: 'sea', mood: 'resort_relax', country: 'indonesia' });
-assert.deepEqual(SW.parseFreeText('Cebu diving 3 nights'), { scene: 'sea', mood: 'beach_activity', nights: '3', country: 'philippines' });
+assert.deepEqual(SW.parseFreeText('bali honeymoon'), { scene: 'sea', mood: 'resort_relax', country: 'indonesia', place: 'バリ' });
+assert.deepEqual(SW.parseFreeText('Cebu diving 3 nights'), { scene: 'sea', mood: 'beach_activity', nights: '3', country: 'philippines', place: 'セブ' });
 assert.equal(country('phuket'), 'thailand');
 assert.equal(country('BORACAY'), 'philippines');
 assert.equal(country('Langkawi'), 'malaysia');

@@ -45,4 +45,35 @@ assert.deepEqual(R.longerStayHint([boracay], [], 'party', 'island'), { nights: 4
 // 気分を選んでいない時は出さない
 assert.equal(R.longerStayHint(pool, [phuket], '', ''), null);
 
+// --- 日帰り（2026-12-28）：「パタヤから日帰り」でチャン島（3泊4日）が第1候補に出ていた。拠点の近く（直線45km以内）の島だけを出す ---
+const pattaya = { name: 'パタヤ', slug: 'pattaya-guide', url: '/p/', lat: 12.8745, lng: 100.8735 };
+const larn = { name: 'ラン島', slug: 'koh-larn-guide', url: '/l/', lat: 12.9180, lng: 100.7790 };
+const changI = { name: 'チャン島', slug: 'koh-chang-guide', url: '/c/', lat: 12.0500, lng: 102.3300 };
+const phuketD = { name: 'プーケット島', slug: 'phuket-guide', url: '/ph/', lat: 7.8804, lng: 98.3923 };
+const sats = [{ name: 'ジェームズボンド島', url: '/jb/', lat: 8.275378, lng: 98.500561, base: 'phuket-guide' }, { name: 'コーラル島', url: '/co/', lat: 7.7414, lng: 98.3655, base: 'phuket-guide' }];
+const all = [pattaya, larn, changI, phuketD];
+// 距離はおおよそ正しい
+assert.ok(Math.abs(R.distanceKm(pattaya, larn) - 11) < 2);
+assert.ok(R.distanceKm(pattaya, changI) > 150);
+// 拠点の名前から、近い順に。拠点そのものと遠い島は出さない
+let dt = R.dayTripPicks(all, sats, 'パタヤ');
+assert.equal(dt.base.name, 'パタヤ');
+assert.deepEqual(dt.picks.map(x => x.name), ['ラン島']);
+assert.equal(dt.picks[0].km, 11);
+// 日帰りサテライト記事も候補に入る（ジェームズボンド島は直線46kmだが、プーケット発の日帰り記事なので出す）
+dt = R.dayTripPicks(all, sats, 'プーケット');
+assert.equal(dt.base.name, 'プーケット島');
+assert.deepEqual(dt.picks.map(x => x.name), ['コーラル島', 'ジェームズボンド島']);
+assert.equal(dt.picks[0].satellite, true);
+// 拠点がわからない・近くに島が無い
+assert.equal(R.dayTripPicks(all, sats, '').base, null);
+assert.equal(R.dayTripPicks(all, sats, 'ハノイ').base, null);
+assert.deepEqual(R.dayTripPicks(all, sats, 'チャン島').picks, []);
+// 拠点の名前に合う島を先頭に（「パタヤで3泊」でチャン島が先に来ないように）
+assert.deepEqual(R.placeFirst([changI, larn, pattaya], 'パタヤ').map(d => d.name), ['パタヤ', 'チャン島', 'ラン島']);
+assert.deepEqual(R.placeFirst([changI, larn], '').map(d => d.name), ['チャン島', 'ラン島']);
+assert.deepEqual(R.placeFirst([changI, larn], 'セブ').map(d => d.name), ['チャン島', 'ラン島']);
+// 季節などで外れていても、名前で探した島は戻して先頭に
+assert.deepEqual(R.placeFirst([changI, larn], 'パタヤ', all).map(d => d.name), ['パタヤ', 'チャン島', 'ラン島']);
+
 console.log('result-ranking: all tests passed');

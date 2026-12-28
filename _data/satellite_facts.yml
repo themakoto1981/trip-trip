@@ -10,10 +10,12 @@
 # suited_for: 向いている同行者タイプ（solo/couple/family/friendsの配列）
 # duration: 必要日数の代わりに表示する「所要時間」の文言（日帰りのため）
 # photo_credit_url: page.image（front matterのimage）がWikimedia Commons等の場合の出典URL。自社撮影の場合は空文字 ""
+# base: 日帰りの拠点になる記事のスラッグ（destinations.ymlのslug）。検索の「〇〇から日帰り」で、距離に関係なく候補に出す
 # name / url / lat / lng: トップページ地図（_layouts/explore.html）に小さい別マーカーとして
 #   表示するための表示名・記事URL・座標（scripts/maps/build-maps.mjsのSATELLITE_ROUTESと同じ値）
 
 james-bond-island-daytrip:
+  base: phuket-guide
   country: タイ
   country_slug: thailand
   visa: "不要（30日以内）"
@@ -27,6 +29,7 @@ james-bond-island-daytrip:
   lng: 98.500561
 
 coral-island-daytrip:
+  base: phuket-guide
   country: タイ
   country_slug: thailand
   visa: "不要（30日以内）"

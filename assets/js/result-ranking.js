@@ -50,5 +50,40 @@
     };
   }
 
-  return { WEAK_SCORE: WEAK_SCORE, filterWeakMatches: filterWeakMatches, longerStayHint: longerStayHint };
+  // --- 日帰り（2026-12-28）：拠点の町・島の近くにある島だけを、近い順に出す ---
+  // 直線距離。これより遠いと（例：ランカウイ⇔リペ島 57km、チャン島⇔クード島 53km）船の往復で1日が終わってしまう
+  var DAYTRIP_KM = 45;
+  function distanceKm(a, b) {
+    var r = Math.PI / 180;
+    var dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r;
+    var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) * Math.sin(dLng / 2);
+    return 6371 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h));
+  }
+  function findPlace(list, place) {
+    if (!place) { return null; }
+    for (var i = 0; i < list.length; i++) { if ((list[i].name || '').indexOf(place) !== -1) { return list[i]; } }
+    return null;
+  }
+  function dayTripPicks(destinations, satellites, place) {
+    var base = findPlace(destinations, place);
+    if (!base) { return { base: null, picks: [] }; }
+    var picks = destinations.filter(function (d) { return d !== base; }).map(function (d) { return { d: d, satellite: false }; })
+      .concat((satellites || []).map(function (d) { return { d: d, satellite: true }; }))
+      .filter(function (x) { return typeof x.d.lat === 'number' && typeof x.d.lng === 'number'; })
+      .map(function (x) { return { name: x.d.name, url: x.d.url, km: Math.round(distanceKm(base, x.d)), satellite: x.satellite, dest: x.satellite ? null : x.d, fromBase: x.satellite && x.d.base === base.slug }; })
+      // 日帰り記事（サテライト）は、拠点の記事が同じなら距離に関係なく出す
+      .filter(function (x) { return x.fromBase || x.km <= DAYTRIP_KM; })
+      .sort(function (a, b) { return a.km - b.km; });
+    return { base: base, picks: picks };
+  }
+  // 町・島の名前で探した時は、その名前の島を先頭に置く（ほかの並びはそのまま）。
+  // 季節や泊数の絞り込みで外れていても、名前で探した島なので pool（絞り込み前の一覧）から戻す
+  function placeFirst(list, place, pool) {
+    var hit = findPlace(list, place) || findPlace(pool || [], place);
+    if (!hit) { return list; }
+    return [hit].concat(list.filter(function (d) { return d !== hit; }));
+  }
+
+  return { WEAK_SCORE: WEAK_SCORE, filterWeakMatches: filterWeakMatches, longerStayHint: longerStayHint,
+    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst };
 });

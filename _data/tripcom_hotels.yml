@@ -1,0 +1,8 @@
+# AgodaのpropertyId → Trip.comのhotelId の対応表（_includes/tripcom-url.html の agoda= で引く）
+# Trip.comアフィリエイト管理画面のリンク作成ツールで、ホテル名（英語）から調べて分かった分だけ足す。
+# キーはAgodaのpropertyId（記事・spots.ymlのa8ejpredirect内の propertyId%3D の後ろの数字）。
+# 例:
+# "1411300":
+#   hotel_id: 123456
+#   name: "The Moon Hostel Huahin"
+{}

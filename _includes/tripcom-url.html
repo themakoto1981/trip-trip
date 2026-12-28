@@ -1,0 +1,31 @@
+{%- comment -%}
+Trip.comのアフィリエイト付きURLを出力する（URLだけを返す。リンクやボタンの見た目は呼び出し側で作る）。
+  ホテル個別:  {% include tripcom-url.html hotel=703136 %}
+  Agoda IDから: {% include tripcom-url.html agoda="1411300" %}（_data/tripcom_hotels.yml に無ければ何も出さない）
+  都市の一覧:  {% include tripcom-url.html city=725 name="Phuket" %}
+  島から:      {% include tripcom-url.html dest=page.slug %}（destinations.yml に tripcom_city_id が無ければ何も出さない）
+trip_sub1 は sub= を渡さなければページのスラッグ（どの記事から来たか）になる。
+{%- endcomment -%}
+{%- assign tc_hotel = include.hotel -%}
+{%- assign tc_city = include.city -%}
+{%- assign tc_name = include.name -%}
+{%- if include.agoda -%}
+  {%- assign tc_key = include.agoda | append: "" -%}
+  {%- assign tc_row = site.data.tripcom_hotels[tc_key] -%}
+  {%- if tc_row -%}{%- assign tc_hotel = tc_row.hotel_id -%}{%- endif -%}
+{%- endif -%}
+{%- if include.dest -%}
+  {%- assign tc_dest = site.data.destinations | where: "slug", include.dest | first -%}
+  {%- if tc_dest and tc_dest.tripcom_city_id -%}
+    {%- assign tc_city = tc_dest.tripcom_city_id -%}
+    {%- assign tc_name = tc_dest.tripcom_city_name -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign tc_sub = include.sub | default: page.slug | default: "" -%}
+{%- capture tc_aff -%}Allianceid={{ site.tripcom.allianceid }}&SID={{ site.tripcom.sid }}&trip_sub1={{ tc_sub | url_encode }}{%- endcapture -%}
+{%- if tc_hotel -%}
+https://www.trip.com/hotels/detail/?hotelId={{ tc_hotel }}&{{ tc_aff }}
+{%- elsif tc_city -%}
+{%- assign tc_n = tc_name | url_encode -%}
+https://www.trip.com/hotels/list?city={{ tc_city }}&display={{ tc_n }}&optionId={{ tc_city }}&optionType=City&optionName={{ tc_n }}&{{ tc_aff }}
+{%- endif -%}

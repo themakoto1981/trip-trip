@@ -73,6 +73,11 @@ data.each_with_index do |entry, i|
     errors << "#{label}: flight_min_kansai/flight_max_kansai is identical to Tokyo values (likely unresearched placeholder)"
   end
 
+  if entry.key?('tripcom_city_id') || entry.key?('tripcom_city_name')
+    errors << "#{label}: tripcom_city_id must be an integer" unless entry['tripcom_city_id'].is_a?(Integer)
+    errors << "#{label}: tripcom_city_name is empty" if entry['tripcom_city_name'].to_s.strip.empty?
+  end
+
   if entry['slug']
     errors << "duplicate slug: #{entry['slug']}" if seen_slugs[entry['slug']]
     seen_slugs[entry['slug']] = true

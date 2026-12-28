@@ -32,6 +32,8 @@
 # beach_note: 上記評価に関する補足（任意、省略可）
 # beach_photo: 評価対象ビーチの写真URL（任意）。省略時はspots.ymlの同名スポットのWikimedia Commons写真を使い、それも無ければ写真なし
 # beach_photo_credit_url: beach_photoの出典URL（任意）。省略時はWikimedia CommonsのURLからファイルページを自動で作る
+# tripcom_city_id: Trip.comの都市ID（任意、数値）。Trip.comアフィリエイト管理画面のリンク作成ツールで調べる。未調査なら省略
+# tripcom_city_name: Trip.comでの都市の英語表記（任意。tripcom_city_idとセットで設定。リンクのdisplay/optionNameに使う）
 # ------------------------------------------------------------------------------------------------
 - name: ボラカイ島
   en_name: "Boracay, Philippines"
@@ -128,6 +130,8 @@
 - name: プーケット島
   en_name: "Phuket, Thailand"
   slug: phuket-guide
+  tripcom_city_id: 725
+  tripcom_city_name: "Phuket"
   country: タイ
   country_slug: thailand
   description: "タイ最大の島で、賑やかなパトンビーチから落ち着いたカタビーチまで表情が幅広く、ピピ島など離島ツアーの拠点にも便利。"

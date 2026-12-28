@@ -5,6 +5,11 @@ description: "東南アジアを中心に、島とビーチだけを集めた旅
 lang: ja
 logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Boracay_White_Beach.png/960px-Boracay_White_Beach.png"
 ga4_id: "G-X4PC93H7ER"
+# Trip.comアフィリエイト（_includes/tripcom-url.html が使う）。固定なのはこの2つだけ。
+# trip_sub3 はリンク作成ごとに変わるので付けない。trip_sub1 には記事スラッグが自動で入る。
+tripcom:
+  allianceid: "11725974"
+  sid: "338403556"
 theme: minima
 minima:
   skin: auto

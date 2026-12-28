@@ -301,9 +301,9 @@ assert.equal(mood('フルムーンパーティは嫌'), 'island_relax');
 assert.equal(country('フルムーン旅行'), undefined);
 assert.equal(SW.parseFreeText('バリでフルムーンパーティ').country, 'indonesia');
 
-// 食事の言葉は、ほかの気分が無い時だけ「夜もにぎやかなビーチ」（店の多い街）で代用する
+// 食事の言葉だけでは気分を決めない（パーティ系の島が上に来る誤判定を避ける）
 ['ご飯が美味しい', '美味しいご飯', '食事', 'ごはん重視', 'ぐるめ', 'シーフードを食べたい', '屋台で食べ歩き'].forEach(function (x) {
-  assert.equal(mood(x), 'city_beach', x);
+  assert.equal(mood(x), undefined, x);
 });
 assert.equal(mood('静かな島で美味しいご飯'), 'island_relax');
 assert.equal(mood('シュノーケルと海鮮'), 'beach_activity');

@@ -38,6 +38,8 @@
 - name: ボラカイ島
   en_name: "Boracay, Philippines"
   slug: boracay-guide
+  tripcom_city_id: 1391
+  tripcom_city_name: "Boracay Island"
   country: フィリピン
   country_slug: philippines
   description: "キメ細かい真っ白な砂浜が世界的に有名なリゾート島。ステーションごとに雰囲気が異なるホワイトビーチで、賑やかな常夏リゾートを満喫できる。"
@@ -83,6 +85,8 @@
 - name: バリ島
   en_name: "Bali, Indonesia"
   slug: bali-guide
+  tripcom_city_id: 723
+  tripcom_city_name: "Bali"
   country: インドネシア
   country_slug: indonesia
   description: "ヒンドゥー文化とビーチが融合し、サーフィンから高級リゾートまで揃う、インフラが整った定番の島。初めての離島旅にも向く。"
@@ -179,6 +183,8 @@
 - name: ランカウイ島
   en_name: "Langkawi, Malaysia"
   slug: langkawi-guide
+  tripcom_city_id: 1225
+  tripcom_city_name: "Langkawi"
   country: マレーシア
   country_slug: malaysia
   description: "石灰岩の断崖とジャングル、免税店が共存するリゾート島。ビーチも賑わいも自然も一度に楽しみたい人向け。"
@@ -224,6 +230,8 @@
 - name: リペ島
   en_name: "Koh Lipe, Thailand"
   slug: koh-lipe-guide
+  tripcom_city_id: 36062
+  tripcom_city_name: "Koh Lipe"
   country: タイ
   country_slug: thailand
   description: "アクセスに手間がかかる分、透明度の高い海と静かな空気が守られた小さな島。「タイ最後の楽園」と呼ばれる。"
@@ -269,6 +277,8 @@
 - name: レダン島
   en_name: "Redang Island, Malaysia"
   slug: redang-guide
+  tripcom_city_id: 1710
+  tripcom_city_name: "Redang Island"
   country: マレーシア
   country_slug: malaysia
   description: "マレーシア随一と言われる透明度の海が自慢。乾季限定で、ウミガメの産卵も見られる静かな島。"
@@ -315,6 +325,8 @@
 - name: ピピ島
   en_name: "Koh Phi Phi, Thailand"
   slug: koh-phiphi-guide
+  tripcom_city_id: 1228
+  tripcom_city_name: "Phi Phi Islands"
   country: タイ
   country_slug: thailand
   description: "断崖に囲まれた入り江マヤベイなど映画のような絶景が密集。コンパクトな島に観光客が集まり、常に賑わいがある。"
@@ -361,6 +373,8 @@
 - name: チャン島
   en_name: "Koh Chang, Thailand"
   slug: koh-chang-guide
+  tripcom_city_id: 3764
+  tripcom_city_name: "Koh Chang"
   country: タイ
   country_slug: thailand
   description: "プーケットに次ぐ大きさながら素朴な空気が残り、ジャングルの滝やのんびりしたビーチ、南部ロンリービーチの賑わいも楽しめる。"
@@ -406,6 +420,8 @@
 - name: パリ島
   en_name: "Pulau Pari, Indonesia"
   slug: pulau-pari-guide
+  tripcom_city_id: 146078  # サウザンド諸島（Kepulauan Seribu）全体で代用
+  tripcom_city_name: "Thousand Islands"
   country: インドネシア
   country_slug: indonesia
   description: "ジャカルタから日帰りできる穴場の離島。大型ホテルはなく、遠浅で透明度の高いビーチとマングローブ散策が楽しめる素朴な雰囲気。"
@@ -451,6 +467,8 @@
 - name: フーコック島
   en_name: "Phu Quoc, Vietnam"
   slug: phuquoc-guide
+  tripcom_city_id: 5649
+  tripcom_city_name: "Phu Quoc Island"
   country: ベトナム
   country_slug: vietnam
   description: "タイランド湾に浮かぶベトナム最大の島。星の砂のビーチと免税ショッピング、水上家屋の漁村も残る、リゾートと素朴さが混ざった島。"
@@ -496,6 +514,8 @@
 - name: サムイ島
   en_name: "Koh Samui, Thailand"
   slug: koh-samui-guide
+  tripcom_city_id: 1229
+  tripcom_city_name: "Koh Samui"
   country: タイ
   country_slug: thailand
   description: "自前の空港を持つタイ湾屈指の開発されたリゾート島。白砂ビーチと夜市の賑わいを一度に楽しめる。"
@@ -542,6 +562,8 @@
 - name: タオ島
   en_name: "Koh Tao, Thailand"
   slug: koh-tao-guide
+  tripcom_city_id: 19957
+  tripcom_city_name: "Koh Tao"
   country: タイ
   country_slug: thailand
   description: "世界最安クラスのダイビングライセンスで知られる小島。海の透明度が高く、潜らない人にものんびりできる静かなビーチが残る。"
@@ -587,6 +609,8 @@
 - name: ダナン・ホイアン
   en_name: "Da Nang & Hoi An, Vietnam"
   slug: danang-hoian-guide
+  tripcom_city_id: 1356
+  tripcom_city_name: "Da Nang"
   country: ベトナム
   country_slug: vietnam
   description: "白砂のミーケービーチにホテルが並ぶ穏やかなリゾートタウン。夕方はランタンが灯る世界遺産ホイアンの旧市街で異国情緒も味わえる。"
@@ -634,6 +658,8 @@
 - name: エルニド（パラワン島）
   en_name: "El Nido, Palawan, Philippines"
   slug: el-nido-guide
+  tripcom_city_id: 4027
+  tripcom_city_name: "El Nido"
   country: フィリピン
   country_slug: philippines
   description: "石灰岩の断崖とエメラルドグリーンの入り江が広がる絶景の町。ボートで巡るラグーンめぐりが主役で、白砂のロングビーチも楽しめる。"
@@ -680,6 +706,8 @@
 - name: ヌサペニダ島
   en_name: "Nusa Penida, Indonesia"
   slug: nusa-penida-guide
+  tripcom_city_id: 723  # 島単独の登録がないためバリで代用
+  tripcom_city_name: "Bali"
   country: インドネシア
   country_slug: indonesia
   description: "断崖絶壁とダイナミックな景色が魅力の離島。ケリンキンビーチなどの展望台巡りが主役で、バリ本島とは違うスケールの絶景が広がる。"
@@ -725,6 +753,8 @@
 - name: ギリ・トラワンガン島
   en_name: "Gili Trawangan, Indonesia"
   slug: gili-trawangan-guide
+  tripcom_city_id: 36175
+  tripcom_city_name: "Gili Trawangan"
   country: インドネシア
   country_slug: indonesia
   description: "ギリ3島で一番賑やかな島。ビーチ沿いにカフェやバーが並び、夕日スポットやウミガメのシュノーケリングも楽しめる。"
@@ -771,6 +801,8 @@
 - name: セブ島
   en_name: "Cebu, Philippines"
   slug: cebu-guide
+  tripcom_city_id: 1239
+  tripcom_city_name: "Cebu"
   country: フィリピン
   country_slug: philippines
   description: "空港のあるマクタン島にリゾートが集まり到着日からビーチへ。ジンベイザメと泳げる海や青い滝つぼもあり、初めての東南アジア旅にも向く。"
@@ -816,6 +848,8 @@
 - name: コロン島（パラワン州）
   en_name: "Coron, Palawan, Philippines"
   slug: coron-guide
+  tripcom_city_id: 86134
+  tripcom_city_name: "Coron"
   country: フィリピン
   country_slug: philippines
   description: "石灰岩に囲まれたカヤンガン湖の透明度と、浅瀬で見える日本軍の沈船が主役。エルニドとは違う、水中の景色を楽しむ離島。"
@@ -862,6 +896,8 @@
 - name: ヌサレンボンガン島
   en_name: "Nusa Lembongan, Indonesia"
   slug: nusa-lembongan-guide
+  tripcom_city_id: 723  # 島単独の登録がないためバリで代用
+  tripcom_city_name: "Bali"
   country: インドネシア
   country_slug: indonesia
   description: "ヌサペニダ島より落ち着いた雰囲気で、半日ほどで主要スポットを回れるコンパクトな島。ビーチカフェでのんびり過ごしたい人向け。"
@@ -908,6 +944,8 @@
 - name: コンダオ島
   en_name: "Con Dao, Vietnam"
   slug: con-dao-guide
+  tripcom_city_id: 301  # コンダオの宿はホーチミン市のIDに紐づいている
+  tripcom_city_name: "Ho Chi Minh City"
   country: ベトナム
   country_slug: vietnam
   description: "手つかずの自然と重い歴史が同居する秘島。ウミガメの産卵地があり、浅く穏やかな海でダイビング初心者にも向く静かなビーチ。"
@@ -954,6 +992,8 @@
 - name: シアルガオ島
   en_name: "Siargao, Philippines"
   slug: siargao-guide
+  tripcom_city_id: 62741  # 島の中心集落ジェネラルルナで代用
+  tripcom_city_name: "General Luna"
   country: フィリピン
   country_slug: philippines
   description: "世界的サーファーが集まる「Cloud 9」のあるサーフィンの聖地。透明度の高いラグーンや離島もあり、サーフィン未経験でも楽しめる島。"
@@ -1001,6 +1041,8 @@
 - name: カミギン島
   en_name: "Camiguin, Philippines"
   slug: camiguin-guide
+  tripcom_city_id: 61253
+  tripcom_city_name: "Camiguin Island"
   country: フィリピン
   country_slug: philippines
   description: "7つの火山を持つ「火の島」。海に浮かぶ白い砂州や噴火で沈んだ墓地のシュノーケリング、温泉や滝まで揃う、小さいながら見どころ多い島。"
@@ -1046,6 +1088,8 @@
 - name: ニャチャン
   en_name: "Nha Trang, Vietnam"
   slug: nhatrang-guide
+  tripcom_city_id: 1777
+  tripcom_city_name: "Nha Trang"
   country: ベトナム
   country_slug: vietnam
   description: "市街地沿いに弧を描く約6kmのビーチと海上ロープウェイの遊園地。にぎやかな港町リゾートで、観光施設も充実した活気ある島。"
@@ -1092,6 +1136,8 @@
 - name: クラビ（ライレイビーチ）
   en_name: "Railay Beach, Krabi, Thailand"
   slug: krabi-guide
+  tripcom_city_id: 1405
+  tripcom_city_name: "Krabi Town"
   country: タイ
   country_slug: thailand
   description: "石灰岩の断崖に囲まれ道路がないため船でしか行けない半島。断崖そのものがロッククライミングの聖地として有名。"
@@ -1138,6 +1184,8 @@
 - name: ティオマン島
   en_name: "Tioman Island, Malaysia"
   slug: tioman-guide
+  tripcom_city_id: 1818
+  tripcom_city_name: "Tioman"
   country: マレーシア
   country_slug: malaysia
   description: "島全体がジャングルとマリンパークに囲まれ、ビーチのすぐ沖でシュノーケリングができる、のんびり系の島。"
@@ -1183,6 +1231,8 @@
 - name: ギリ・アイール島
   en_name: "Gili Air, Indonesia"
   slug: gili-air-guide
+  tripcom_city_id: 710847
+  tripcom_city_name: "Gili Air"
   country: インドネシア
   country_slug: indonesia
   description: "車もバイクもなく、馬車と自転車だけが走る静かな島。ギリ3島の中でも落ち着いた雰囲気で、カップルや家族向け。"
@@ -1229,6 +1279,8 @@
 - name: ギリ・メノ島
   en_name: "Gili Meno, Indonesia"
   slug: gili-meno-guide
+  tripcom_city_id: 60251
+  tripcom_city_name: "Gili Meno"
   country: インドネシア
   country_slug: indonesia
   description: "ギリ3島で最も人が少なく静かな島。タートルサンクチュアリや海中アートスポットがあり、何もしない贅沢を味わいたい旅行者やハネムーナー向け。"
@@ -1274,6 +1326,8 @@
 - name: ラン島
   en_name: "Koh Larn, Thailand"
   slug: koh-larn-guide
+  tripcom_city_id: 35996
+  tripcom_city_name: "Koh Larn"
   country: タイ
   country_slug: thailand
   description: "パタヤから船で15〜20分という近さが魅力の小島。白砂と透明度の高い海があり、日帰りでも気軽に渡れる。"
@@ -1319,6 +1373,8 @@
 - name: ペルヘンティアン諸島
   en_name: "Perhentian Islands, Malaysia"
   slug: perhentian-guide
+  tripcom_city_id: 35941
+  tripcom_city_name: "Pulau Perhentian"
   country: マレーシア
   country_slug: malaysia
   description: "真っ白な砂浜と透明度の高い海が自慢の2つの小島。ダイバーやバックパッカーに人気で、無料で楽しめるシュノーケルスポットも豊富。"
@@ -1364,6 +1420,8 @@
 - name: クード島
   en_name: "Koh Kood, Thailand"
   slug: koh-kood-guide
+  tripcom_city_id: 62195
+  tripcom_city_name: "Koh Kood"
   country: タイ
   country_slug: thailand
   description: "タイで4番目に大きいながら開発が進まず素朴な景色が残る島。夜は店も少なく静かで、何もしない時間を楽しみたい人に向く。"
@@ -1409,6 +1467,8 @@
 - name: パンガン島
   en_name: "Koh Phangan, Thailand"
   slug: koh-phangan-guide
+  tripcom_city_id: 36057
+  tripcom_city_name: "Koh Phangan"
   country: タイ
   country_slug: thailand
   description: "満月の夜のフルムーンパーティーで世界的に有名だが、会場を離れれば静かなビーチやヨガリトリートも広がる二面性のある島。"
@@ -1454,6 +1514,8 @@
 - name: ロン島
   en_name: "Koh Rong, Cambodia"
   slug: koh-rong-guide
+  tripcom_city_id: 3294  # 本土側のシアヌークビルで代用（ロンサンレム島と同じID）
+  tripcom_city_name: "Sihanoukville"
   country: カンボジア
   country_slug: cambodia
   description: "約7kmの真っ白なロングビーチと、夜に海面が青く光る夜光虫が名物。桟橋村には食堂やバーも集まり、素朴さと賑やかさが両方ある島。"
@@ -1499,6 +1561,8 @@
 - name: ロンサンレム島
   en_name: "Koh Rong Samloem, Cambodia"
   slug: koh-rong-samloem-guide
+  tripcom_city_id: 3294  # 本土側のシアヌークビルで代用（ロン島と同じID）
+  tripcom_city_name: "Sihanoukville"
   country: カンボジア
   country_slug: cambodia
   description: "お隣ロン島より静かな、車もほとんど走らないビーチ。三日月形のサラセン湾が広がり、夜は街灯もなく満天の星を眺められる島。"
@@ -1544,6 +1608,8 @@
 - name: コモド諸島
   en_name: "Komodo Islands, Indonesia"
   slug: komodo-guide
+  tripcom_city_id: 92690
+  tripcom_city_name: "Komodo"
   country: インドネシア
   country_slug: indonesia
   description: "世界最大のトカゲ、コモドドラゴンが生きる島。パダール島の絶景とピンクビーチでのシュノーケリングが1日で楽しめる。"
@@ -1590,6 +1656,8 @@
 - name: ウェ島
   en_name: "Pulau Weh, Indonesia"
   slug: pulau-weh-guide
+  tripcom_city_id: 60296
+  tripcom_city_name: "Pulau We"
   country: インドネシア
   country_slug: indonesia
   description: "インドネシア最西端に浮かぶ火山島。イボイ・ガパンの透き通る海でのシュノーケリングとダイビングが目当ての、観光客の少ない静かな島。"
@@ -1636,6 +1704,8 @@
 - name: ボホール島
   en_name: "Bohol, Philippines"
   slug: bohol-guide
+  tripcom_city_id: 4257
+  tripcom_city_name: "Bohol Island"
   country: フィリピン
   country_slug: philippines
   description: "丸いドーム状の丘が連なるチョコレートヒルズと、世界最小の原始猿ターシャが見られる島。アロナビーチなど、パングラオ島の白砂ビーチも隣接する。"
@@ -1682,6 +1752,8 @@
 - name: ロンボク島
   en_name: "Lombok, Indonesia"
   slug: lombok-guide
+  tripcom_city_id: 1392
+  tripcom_city_name: "Lombok"
   country: インドネシア
   country_slug: indonesia
   description: "バリ島の東隣に浮かぶ島。南部のクタ・ロンボクを拠点に、タンジュン・アンやセロン・ブラナックの白砂ビーチ、珍しいピンク色の砂のタンシビーチまで回れる。ギリ3島への拠点にもなる。"
@@ -1730,6 +1802,8 @@
 - name: ランタ島
   en_name: "Koh Lanta, Thailand"
   slug: koh-lanta-guide
+  tripcom_city_id: 90741
+  tripcom_city_name: "Koh Lanta"
   country: タイ
   country_slug: thailand
   description: "プーケットやクラビほど賑やかではない、タイ南部アンダマン海の島。遠浅のビーチが連なり、南部のカンティアンベイは透明度の高い海とシュノーケリングが魅力。"
@@ -1776,6 +1850,8 @@
 - name: パタヤ
   en_name: "Pattaya, Thailand"
   slug: pattaya-guide
+  tripcom_city_id: 622
+  tripcom_city_name: "Pattaya"
   country: タイ
   country_slug: thailand
   description: "バンコクから空港バスで約2時間半。中心部の喧騒を離れたナーチョムティアン／ジョムティエン・ビーチエリアでのんびり過ごせる、チャン島やラン島への拠点としても便利な街。"
@@ -1823,6 +1899,8 @@
 - name: サメット島
   en_name: "Koh Samet, Thailand"
   slug: koh-samet-guide
+  tripcom_city_id: 7535
+  tripcom_city_name: "Koh Samet"
   country: タイ
   country_slug: thailand
   description: "ラヨーン県沖に浮かぶ国立公園の島。透明度の高い海と白砂のビーチが残り、パタヤを経由すると陸路移動が楽になる。"
@@ -1870,6 +1948,8 @@
 - name: ムイネー
   en_name: "Mui Ne, Vietnam"
   slug: mui-ne-guide
+  tripcom_city_id: 4134  # ファンティエットで代用
+  tripcom_city_name: "Phan Thiet"
   country: ベトナム
   country_slug: vietnam
   description: "赤砂丘・白砂丘が広がる「ベトナムの小さな砂漠」。カイトサーフィンでも知られるビーチタウンで、ホーチミンからはバスで渡る。"
@@ -1917,6 +1997,8 @@
 - name: マック島
   en_name: "Koh Mak, Thailand"
   slug: koh-mak-guide
+  tripcom_city_id: 36065
+  tripcom_city_name: "Koh Mak"
   country: タイ
   country_slug: thailand
   description: "ジェットスキーを禁止する「低炭素アイランド」。車はほとんど走らず、移動は自転車が基本で、隣のクード島よりも静かな時間が流れる。"
@@ -1962,6 +2044,8 @@
 - name: シキホール島
   en_name: "Siquijor, Philippines"
   slug: siquijor-guide
+  tripcom_city_id: 706259
+  tripcom_city_name: "Siquijor"
   country: フィリピン
   country_slug: philippines
   description: "「魔女と癒しの島」と呼ばれる小さな島。滝つぼのブランコ、崖からの飛び込みビーチ、夕日の名所パリトンビーチまで、静かな島時間が流れる。"
@@ -2007,6 +2091,8 @@
 - name: ベリトゥン島
   en_name: "Belitung, Indonesia"
   slug: belitung-guide
+  tripcom_city_id: 61209
+  tripcom_city_name: "Belitung"
   country: インドネシア
   country_slug: indonesia
   description: "花崗岩の巨岩が転がる白砂のビーチが続く島。ジャカルタから国内線で向かう、アイランドホッピングが定番のまだ観光客の少ない離島。"
@@ -2052,6 +2138,8 @@
 - name: ビンタン島
   en_name: "Bintan, Indonesia"
   slug: bintan-guide
+  tripcom_city_id: 1573
+  tripcom_city_name: "Bintan"
   country: インドネシア
   country_slug: indonesia
   description: "シンガポールから高速フェリーで約1時間。白砂のビーチに大型リゾートが並ぶ、移動がラクなリゾートアイランド。"
@@ -2096,6 +2184,8 @@
 - name: カリムンジャワ諸島
   en_name: "Karimunjawa, Indonesia"
   slug: karimunjawa-guide
+  tripcom_city_id: 60262
+  tripcom_city_name: "Karimunjawa"
   country: インドネシア
   country_slug: indonesia
   description: "ジャワ海に浮かぶ27島の国立海洋公園。透明度の高い海でのシュノーケリングで知られるが、ジャワ本島からは陸路とフェリーの乗り継ぎが必須で、観光開発はまだ控えめ。"
@@ -2142,6 +2232,8 @@
 - name: ヤオ・ノイ島
   en_name: "Koh Yao Noi, Thailand"
   slug: koh-yao-noi-guide
+  tripcom_city_id: 7780
+  tripcom_city_name: "Koh Yao Noi"
   country: タイ
   country_slug: thailand
   description: "プーケットとクラビの間、パンガー湾に浮かぶ静かな島。ムスリムの漁村が多く残り、高級リゾートが中心でナイトライフはほぼ無い。何もしない贅沢を求める旅行者やハネムーナー向け。"
@@ -2189,6 +2281,8 @@
 - name: ヤオ・ヤイ島
   en_name: "Koh Yao Yai, Thailand"
   slug: koh-yao-yai-guide
+  tripcom_city_id: 36101
+  tripcom_city_name: "Koh Yao Yai"
   country: タイ
   country_slug: thailand
   description: "ヤオ・ノイ島の南に隣接する、パンガー湾最大の島。ムスリムの漁村が多く残る点は姉妹島と同じだが、こちらはゲストハウスから5つ星リゾートまで宿泊の選択肢が広く、起伏のあるサイクリングコースが特徴。"
@@ -2236,6 +2330,8 @@
 - name: ホアヒン
   en_name: "Hua Hin, Thailand"
   slug: huahin-guide
+  tripcom_city_id: 3759
+  tripcom_city_name: "Hua Hin"
   country: タイ
   country_slug: thailand
   description: "バンコクから車で約3時間。タイ王室の避暑地として知られる老舗ビーチリゾート。ナイトマーケットやゴルフ、サムローイヨート国立公園への日帰りも楽しめる。"
@@ -2282,6 +2378,8 @@
 - name: コタキナバル
   en_name: "Kota Kinabalu, Malaysian Borneo"
   slug: kota-kinabalu-guide
+  tripcom_city_id: 1393
+  tripcom_city_name: "Kota Kinabalu"
   country: マレーシア
   country_slug: malaysia
   description: "ボルネオ島サバ州の州都。市街から船で15〜30分のトゥンク・アブドゥル・ラーマン海洋公園の島々では、透明度の高い海でシュノーケリングが楽しめる。"
@@ -2327,6 +2425,8 @@
 - name: モアルボアル
   en_name: "Moalboal, Cebu, Philippines"
   slug: moalboal-guide
+  tripcom_city_id: 59741
+  tripcom_city_name: "Moalboal"
   country: フィリピン
   country_slug: philippines
   description: "セブ島南西部の小さなダイビングタウン。パナグサマビーチの目の前で、ボートなしでイワシの群れと泳げる。ペスカドール島と、水の青さで有名なカワサン滝が日帰り圏内。"
@@ -2373,6 +2473,8 @@
 - name: クラダン島
   en_name: "Koh Kradan, Thailand"
   slug: koh-kradan-guide
+  tripcom_city_id: 62173
+  tripcom_city_name: "Koh Kradan"
   country: タイ
   country_slug: thailand
   description: "トラン県の沖に浮かぶ小島。世界のベストビーチランキングにも選ばれる透明度の高い海と白砂のパラダイスビーチが魅力。車の入らない静かな島で、例年6〜9月は国立公園として閉鎖される。"
@@ -2419,6 +2521,8 @@
 - name: コームック島
   en_name: "Koh Mook, Trang, Thailand"
   slug: koh-mook-guide
+  tripcom_city_id: 62174
+  tripcom_city_name: "Koh Mook"
   country: タイ
   country_slug: thailand
   description: "トラン県、クラダン島と同じハットチャオマイ国立公園に属する小島。エメラルド色の海に浮かぶ洞窟「エメラルドケーブ」と、西岸のファラン（チャーリー）ビーチが目玉。例年8月〜9月頃、クラダン島と合わせて国立公園として閉鎖される。"
@@ -2465,6 +2569,8 @@
 - name: パヤム島
   en_name: "Koh Phayam, Ranong, Thailand"
   slug: koh-payam-guide
+  tripcom_city_id: 59976
+  tripcom_city_name: "Koh Phayam"
   country: タイ
   country_slug: thailand
   description: "ミャンマー国境に近いラノーン県の小島。バイク以外の交通手段がなく、国立公園でも観光開発地でもない素朴な雰囲気が魅力。北東岸のバッファローベイは島内で最も透明度が高いビーチとされ、南西の長いロングビーチ（アオヤイ）はサーフスポットとしても知られる。"
@@ -2511,6 +2617,8 @@
 - name: バンタヤン島
   en_name: "Bantayan Island, Cebu, Philippines"
   slug: bantayan-guide
+  tripcom_city_id: 695954
+  tripcom_city_name: "Bantayan"
   country: フィリピン
   country_slug: philippines
   description: "セブ島の北、ハグナヤ港からフェリーで渡る小さな島。サンタフェの白砂ビーチと、干潮に現れるコタ砂州が名所。浅く穏やかな海でのんびり過ごせる。"
@@ -2557,6 +2665,8 @@
 - name: カモテス諸島
   en_name: "Camotes Islands, Cebu, Philippines"
   slug: camotes-islands-guide
+  tripcom_city_id: 307075  # カモテス諸島内のサンフランシスコ町で代用
+  tripcom_city_name: "San Francisco"
   country: フィリピン
   country_slug: philippines
   description: "セブ島本島の東沖に浮かぶ4つの島からなる諸島。セブ市街から陸路と船を乗り継いでアクセスする、まだ観光開発が進みすぎていない素朴なビーチアイランド。白砂のサンティアゴベイ、奇岩が連なるマンゴドロンの入江、ポロ島の淡水湖ダナオ湖が見どころ。"
@@ -2603,6 +2713,8 @@
 - name: アポ島
   en_name: "Apo Island, Dauin, Negros Oriental, Philippines"
   slug: apo-guide
+  tripcom_city_id: 93634  # 対岸のダウインで代用
+  tripcom_city_name: "Dauin"
   country: フィリピン
   country_slug: philippines
   description: "ドゥマゲテ沖、マラタパイ港から船で渡る小さな火山島。1986年から続く地元主導の海洋保護区で、ウミガメと泳げる透明度の高い海が名物。宿は島内に数軒のみの素朴なホームステイ・ダイブロッジ。"
@@ -2650,6 +2762,8 @@
 - name: ガイ島
   en_name: "Koh Ngai, Krabi, Thailand"
   slug: koh-ngai-guide
+  tripcom_city_id: 36075
+  tripcom_city_name: "Koh Ngai"
   country: タイ
   country_slug: thailand
   description: "クラビ県、ムーコーランタ国立公園に属する小島。島の東岸に約2.5kmの白砂ビーチが続き、サンゴが島を取り囲む。公的な休業期間はないが、雨季（6〜9月頃）はフェリーの運休が多い。"
@@ -2696,6 +2810,8 @@
 - name: ディナガット諸島
   en_name: "Dinagat Islands, Philippines"
   slug: dinagat-islands-guide
+  tripcom_city_id: 306538
+  tripcom_city_name: "Dinagat Islands"
   country: フィリピン
   country_slug: philippines
   description: "ミンダナオ島の北、スリガオ沖に浮かぶ島嶼州。セブ経由でスリガオへ飛び、フェリーで渡る、観光開発がまだほとんど進んでいない素朴な島。サンホセ近郊にはサンタクルーズビーチやビタオッグビーチなど白砂のビーチが点在し、奇岩の多いパグカワサン・ビーチも見どころ。"
@@ -2742,6 +2858,8 @@
 - name: ラジャアンパット諸島
   en_name: "Raja Ampat, Indonesia"
   slug: raja-ampat-guide
+  tripcom_city_id: 61588
+  tripcom_city_name: "Raja Ampat"
   country: インドネシア
   country_slug: indonesia
   description: "インドネシア最東部、西パプアの沖に浮かぶ島々。世界有数のサンゴ礁の海で知られ、ジャカルタから夜行便でソロンへ飛び、フェリーで玄関口のワイサイへ渡る。岩山が入り江に点在するピアニモの絶景や、魚影の濃いアルボレク島が見どころ。"
@@ -2787,6 +2905,8 @@
 - name: パンコール島
   en_name: "Pangkor Island, Malaysia"
   slug: pangkor-guide
+  tripcom_city_id: 1486
+  tripcom_city_name: "Pangkor"
   country: マレーシア
   country_slug: malaysia
   description: "マレーシア半島の西海岸、マラッカ海峡に浮かぶ漁村の残る素朴な島。クアラルンプールからバスとフェリーで半日、東海岸の島々が休業する冬でも渡れる。遠浅のテルク・ニパや沖のギアム島でのシュノーケリング、17世紀のオランダ砦が見どころ。"
@@ -2832,6 +2952,8 @@
 - name: スンバ島
   en_name: "Sumba Island, Indonesia"
   slug: sumba-guide
+  tripcom_city_id: 154546  # 西スンバ県で代用（Sumbawaは別の島なので注意）
+  tripcom_city_name: "West Sumba Regency"
   country: インドネシア
   country_slug: indonesia
   description: "バリ島から国内線で約1時間10分、観光地化がほとんど進んでいない素朴な島。透明な塩水湖ウェエクリ・ラグーン、岩のアーチが突き出たンバワナ・ビーチ、高い茅葺き屋根の伝統村ラトゥンガロが見どころ。"
@@ -2878,6 +3000,8 @@
 - name: フークイ島
   en_name: "Phu Quy Island, Vietnam"
   slug: phu-quy-guide
+  tripcom_city_id: 697173
+  tripcom_city_name: "Phu Quy"
   country: ベトナム
   country_slug: vietnam
   description: "ファンティエットの沖合約120km、高速フェリーで約2時間30分〜3時間の素朴な漁村の島。黒い溶岩の岩場に囲まれた白砂のバイニョー・ビーチや、南沖の小島ホンチャンでのシュノーケリング、カオカット山からの眺めが見どころ。"
@@ -2924,6 +3048,8 @@
 - name: 澎湖諸島
   en_name: "Penghu Islands, Taiwan"
   slug: penghu-guide
+  tripcom_city_id: 7805
+  tripcom_city_name: "Penghu"
   country: 台湾
   country_slug: taiwan
   description: "台湾海峡に浮かぶ90ほどの島々。台北・高雄から国内線で1時間足らずで、日本から当日中に着ける。七美島のハート形の石積み漁具「双心石滬」、柱状の玄武岩が並ぶ大菓葉、白い砂浜の山水沙灘が見どころ。"

@@ -285,4 +285,20 @@ assert.equal(SW.looksPersonal('2026年12月28日出発'), false);
 assert.equal(SW.looksPersonal('10〜15万'), false);
 assert.equal(SW.looksPersonal('100000000円'), false);
 
+// --- GA4 の入力ログから追加（2026-12-29） ---
+// 「小さな子供と」は子連れ・家族と同じ扱い
+assert.equal(mood('小さな子供と'), 'resort_relax');
+assert.equal(mood('子ども連れで行きたい'), 'resort_relax');
+assert.equal(mood('こどもと一緒に'), 'resort_relax');
+assert.equal(mood('赤ちゃんと旅行'), 'resort_relax');
+assert.equal(mood('子供とシュノーケル'), 'beach_activity');
+assert.equal(mood('子供なしでパーティ'), 'party_island');
+// 「フルムーンパーティ」は開催地のパンガン島まで拾う
+assert.deepEqual(SW.parseFreeText('フルムーンパーティ'), { scene: 'night', mood: 'party_island', country: 'thailand', place: 'パンガン' });
+assert.equal(SW.parseFreeText('ふるむーんぱーてぃー').place, 'パンガン');
+assert.equal(country('フルムーンパーティは嫌'), undefined);
+assert.equal(mood('フルムーンパーティは嫌'), 'island_relax');
+assert.equal(country('フルムーン旅行'), undefined);
+assert.equal(SW.parseFreeText('バリでフルムーンパーティ').country, 'indonesia');
+
 console.log('search-wizard: all tests passed');

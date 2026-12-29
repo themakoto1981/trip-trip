@@ -74,54 +74,84 @@
     return !!(d.tags && (d.tags.food_market || d.tags.food_seafood || d.tags.food_variety));
   }
 
+  // 食事の3つの軸のうち、当てはまるものだけを事実として書く（「楽しめる」のような宣伝調にしない）
   function foodSummary(d) {
     if (!hasFood(d)) { return null; }
     var m = d.tags.food_market, s = d.tags.food_seafood, v = d.tags.food_variety;
-    if (m && s && v) { return 'ナイトマーケット・海鮮・レストランと食事の選択肢が豊富'; }
-    var enjoy = [];
-    if (m) { enjoy.push('ナイトマーケットや屋台の食べ歩き'); }
-    if (s) { enjoy.push('新鮮な魚介'); }
-    if (!enjoy.length) { return 'レストランやカフェの選択肢が多い'; }
-    return v
-      ? enjoy.join('と') + 'を楽しめ、レストランやカフェの選択肢も多い'
-      : enjoy.join('と') + 'を楽しめる';
+    if (m && s && v) { return 'ナイトマーケット・海鮮・レストランと食事の選択肢が多い'; }
+    if (m && s) { return 'ナイトマーケットや屋台で食べ歩きができ新鮮な魚介料理の店もある'; }
+    if (m) { return 'ナイトマーケットや屋台で食べ歩きができ' + (v ? 'レストランやカフェの選択肢も多い' : 'る'); }
+    if (s) { return '新鮮な魚介料理の店があ' + (v ? 'りレストランやカフェの選択肢も多い' : 'る'); }
+    return 'レストランやカフェの選択肢が多い';
   }
 
+  var WAVES = { 'なし': 'ビーチは波が穏やか', 'あり': 'ビーチは波がある' };
+  var MAX_REASONS = 4;
+
+  // 2つの理由を1行にまとめる（同行者と季節など短いもの同士）
+  function mergeInto(list, a, b) {
+    var i = -1, j = -1;
+    list.forEach(function (r, k) { if (r.category === a) { i = k; } if (r.category === b) { j = k; } });
+    if (i === -1 || j === -1) { return false; }
+    list[i] = { category: a, text: list[i].text + '・' + list[j].text, stated: true };
+    list.splice(j, 1);
+    return true;
+  }
+
+  // 理由は2段：①検索で指定した条件に合うもの（気分・食事・同行者・季節・波・予算）は必ず書く、
+  // ②ビーチの評価などは①が3つに満たない時の補い。以前は上から3つで切っていて、指定した条件が落ちることがあった（2026-12-29）。
+  // ctx.decisive（第1候補の決め手）があれば先頭に置き、同じ内容の理由は省く
   function computeRecommendationReasons(d, ctx) {
     var nights = ctx.nights || 3;
     var activityMood = ctx.tag1 === 'activity' || ctx.tag2 === 'activity';
-    var picked = [];
+    var decisive = ctx.decisive || null;
+    var lead = [];
+    var stated = [];
+    var fill = [];
 
-    // 第2・第3候補は、第1候補との違いを先に書く
-    if (ctx.top && ctx.top.totalMin - d.totalMin >= 10000) {
-      picked.push({ category: 'compare', text: '第1候補より最安で約' + man(ctx.top.totalMin - d.totalMin) + '安い' });
+    if (decisive) {
+      lead.push({ category: 'decisive', text: decisive.text });
+    } else if (ctx.top && ctx.top.totalMin - d.totalMin >= 10000) {
+      // 第2・第3候補は、第1候補との違いを先に書く
+      lead.push({ category: 'compare', text: '第1候補より最安で約' + man(ctx.top.totalMin - d.totalMin) + '安い' });
     }
+
     var tagText = tagSummary(d, ctx, 4);
-    if (tagText) { picked.push({ category: 'tag1', text: tagText }); }
+    if (tagText) { stated.push({ category: 'tag1', text: tagText }); }
     // 食事の言葉で探した時。当てはまる軸（destinations.yml の food_market/food_seafood/food_variety）だけを書く
     var foodText = ctx.food ? foodSummary(d) : null;
-    if (foodText) { picked.push({ category: 'food', text: foodText }); }
-
-    var beach = [];
-    var beachOrder = activityMood ? ['underwater', 'visibility', 'sand'] : ['visibility', 'sand', 'underwater'];
-    beachOrder.forEach(function (k) {
-      var v = d['beach_' + k];
-      if (rated(v)) { beach.push({ category: k, text: BEACH[k][v] }); }
-    });
-    // シュノーケルの気分なら、水中の美しさを季節より先に出す
-    if (activityMood && beach.length && beach[0].category === 'underwater') { picked.push(beach.shift()); }
-
+    if (foodText) { stated.push({ category: 'food', text: foodText }); }
     if (ctx.companion && d.suited_for && d.suited_for.indexOf(ctx.companion) !== -1) {
-      picked.push({ category: 'companion', text: ctx.companionLabelMap[ctx.companion] + '向き' });
+      stated.push({ category: 'companion', text: ctx.companionLabelMap[ctx.companion] + '向き' });
     }
     if (d.best_months && d.best_months.indexOf(ctx.currentMonth) !== -1) {
       var range = monthRanges(d.best_months);
-      picked.push({ category: 'season', text: ctx.currentMonth + '月はベストシーズン' + (d.best_months.length > 1 ? '（' + range + '）' : '') });
+      stated.push({ category: 'season', text: ctx.currentMonth + '月はベストシーズン' + (d.best_months.length > 1 ? '（' + range + '）' : '') });
     }
-    if (ctx.budget && ctx.budget !== '999999999' && d.totalMin <= parseInt(ctx.budget, 10) * 0.8) {
-      picked.push({ category: 'budget', text: '最安プランなら' + nights + '泊で約' + man(d.totalMin) + 'から' });
+    if (ctx.waves && WAVES[ctx.waves] && d.beach_waves === ctx.waves) {
+      stated.push({ category: 'waves', text: WAVES[ctx.waves] });
     }
-    picked = picked.concat(beach);
+    if (ctx.budget && ctx.budget !== '999999999' && d.totalMin <= parseInt(ctx.budget, 10)) {
+      stated.push({ category: 'budget', text: '最安プランなら' + nights + '泊で約' + man(d.totalMin) + 'から' });
+    }
+    if (decisive) {
+      stated = stated.filter(function (r) { return decisive.categories.indexOf(r.category) === -1; });
+    }
+    stated.forEach(function (r) { r.stated = true; });
+
+    var picked = lead.concat(stated);
+    // 多すぎる時は短いもの同士を1行にまとめる（同行者＋季節 → さらに波）
+    if (picked.length > MAX_REASONS) { mergeInto(picked, 'companion', 'season') || mergeInto(picked, 'season', 'waves'); }
+    if (picked.length > MAX_REASONS) { mergeInto(picked, 'companion', 'waves') || mergeInto(picked, 'season', 'waves'); }
+    picked = picked.slice(0, MAX_REASONS);
+
+    // ここから補い（指定した条件だけで3つに満たない時）
+    var beachOrder = activityMood ? ['underwater', 'visibility', 'sand'] : ['visibility', 'sand', 'underwater'];
+    beachOrder.forEach(function (k) {
+      var v = d['beach_' + k];
+      if (rated(v)) { fill.push({ category: k, text: BEACH[k][v] }); }
+    });
+    picked = picked.concat(fill.slice(0, Math.max(0, 3 - picked.length)));
 
     // 3つに満たない時は、選んだ気分以外の強み（5段階中5、理由が1つ以下なら4も）→ 直行便の近さ で補う（中身の薄い1行にしないため）
     if (picked.length < 3 && d.tags) {
@@ -138,7 +168,6 @@
     var access = directAccess(d.flight_hours);
     if (picked.length < 3 && access) { picked.push({ category: 'access', text: access }); }
 
-    picked = picked.slice(0, 3);
     // 最初に出てくるビーチの評価にだけビーチ名を付ける
     for (var j = 0; j < picked.length; j++) {
       if (BEACH[picked[j].category]) {
@@ -158,7 +187,7 @@
   function decidingFactor(top, runnerUp, ctx) {
     if (!runnerUp) { return null; }
     if (ctx.food && hasFood(top) && !hasFood(runnerUp)) {
-      return { categories: ['food'], text: '候補の中で食事も楽しめる島' };
+      return { categories: ['food'], text: '候補の中で屋台・海鮮・飲食店のどれかがある島' };
     }
     if (top.tagScore !== null && runnerUp.tagScore !== null && top.tagScore !== runnerUp.tagScore) {
       // 4未満の点数（例：アクティビティ2）を決め手として見せると的外れに読めるので、その時は合計が高いことだけ書く

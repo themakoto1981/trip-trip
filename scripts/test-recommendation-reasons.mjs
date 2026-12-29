@@ -61,9 +61,11 @@ assert.deepEqual(
 // --- 同行者 ---
 assert.deepEqual(texts({ suited_for: ['couple'], totalMin: 100000 }, { companion: 'couple' }), ['カップル・夫婦向き']);
 
-// --- 予算：何泊の金額かを書く（予算の8割以下のときだけ。「上限なし」・未指定では出さない） ---
+// --- 予算：何泊の金額かを書く（予算内なら必ず。「上限なし」・未指定では出さない）。
+// 以前は予算の8割以下の時だけだったが、指定した条件は理由に書く方針にした（2026-12-29） ---
 assert.deepEqual(texts({ totalMin: 76000 }, { budget: '120000' }), ['最安プランなら3泊で約7.6万円から']);
-assert.deepEqual(texts({ totalMin: 110000 }, { budget: '120000' }), []);
+assert.deepEqual(texts({ totalMin: 110000 }, { budget: '120000' }), ['最安プランなら3泊で約11万円から']);
+assert.deepEqual(texts({ totalMin: 130000 }, { budget: '120000' }), []);
 assert.deepEqual(texts({ totalMin: 76000 }, { budget: '999999999' }), []);
 
 // --- 理由が3つに満たないときの補い ---
@@ -98,19 +100,50 @@ assert.deepEqual(
 // 差が1万円未満なら書かない
 assert.deepEqual(texts({ totalMin: 145000, best_months: [6] }, { top }), ['6月はベストシーズン']);
 
-// 最大3つ
-assert.equal(
-  texts(
-    { tags: { beach: 5, resort: 5 }, best_months: [6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, suited_for: ['couple'], totalMin: 50000 },
-    { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000' }
-  ).length,
-  3
+// --- 波：指定した時、合うビーチなら書く ---
+assert.deepEqual(texts({ beach_waves: 'なし', totalMin: 100000 }, { waves: 'なし' }), ['ビーチは波が穏やか']);
+assert.deepEqual(texts({ beach_waves: 'あり', totalMin: 100000 }, { waves: 'あり' }), ['ビーチは波がある']);
+assert.deepEqual(texts({ beach_waves: 'あり', totalMin: 100000 }, { waves: 'なし' }), []);
+assert.deepEqual(texts({ beach_waves: 'なし', totalMin: 100000 }, {}), []);
+
+// --- 指定した条件（気分・食事・同行者・季節・波・予算）に合うものは、ビーチの評価などの補いより先に必ず書く（2026-12-29） ---
+const many = { tags: { beach: 5, resort: 5 }, best_months: [6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, suited_for: ['couple'], totalMin: 50000 };
+// 指定した条件が3つ以下なら、残りをビーチの評価などで埋めて3つ
+assert.deepEqual(
+  texts(many, { tag1: 'beach', tag2: 'resort' }),
+  ['ビーチの充実度・リゾート感ともに5段階中5', '6月はベストシーズン', 'Aは砂紋まで見える透明度（5段階中5）']
+);
+// 4つなら4つとも書く（ビーチの評価は入れない）
+assert.deepEqual(
+  texts(many, { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000' }),
+  ['ビーチの充実度・リゾート感ともに5段階中5', 'カップル・夫婦向き', '6月はベストシーズン', '最安プランなら3泊で約5万円から']
+);
+// 5つ以上なら同行者と季節（さらに波）を1行にまとめて4行に収める
+assert.deepEqual(
+  texts({ ...many, tags: { ...many.tags, food_variety: 1 }, beach_waves: 'なし' }, { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000', food: true, waves: 'なし' }),
+  ['ビーチの充実度・リゾート感ともに5段階中5', 'レストランやカフェの選択肢が多い', 'カップル・夫婦向き・6月はベストシーズン・ビーチは波が穏やか', '最安プランなら3泊で約5万円から']
+);
+// 第2・第3候補の「第1候補より安い」は先頭に残す。指定した条件と合わせて4行を超える時は同行者と季節をまとめる
+assert.deepEqual(
+  texts(many, { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000', top: { totalMin: 90000 } }),
+  ['第1候補より最安で約4万円安い', 'ビーチの充実度・リゾート感ともに5段階中5', 'カップル・夫婦向き・6月はベストシーズン', '最安プランなら3泊で約5万円から']
+);
+// 第1候補は決め手（ctx.decisive）を先頭に置き、同じ内容の理由は省く。指定した条件は落とさない
+assert.deepEqual(
+  texts(many, { tag1: 'beach', tag2: 'resort', companion: 'couple', budget: '100000',
+    decisive: { categories: ['tag1', 'tag2'], text: 'ビーチの充実度・リゾート感ともに5段階中5で候補の中でいちばん高い' } }),
+  ['ビーチの充実度・リゾート感ともに5段階中5で候補の中でいちばん高い', 'カップル・夫婦向き', '6月はベストシーズン', '最安プランなら3泊で約5万円から']
+);
+// 決め手のほかに指定した条件が1つだけなら、補いで3つにする
+assert.deepEqual(
+  texts(many, { tag1: 'beach', tag2: 'resort', decisive: { categories: ['tag1', 'tag2'], text: '決め手' } }),
+  ['決め手', '6月はベストシーズン', 'Aは砂紋まで見える透明度（5段階中5）']
 );
 
 // 結果画面では理由を「、」でつないで1文にするので、1つの理由の中に「、」を入れない。宣伝調の言い回しも残っていない
-const full = { tags: { beach: 5, relax: 4, party: 5 }, best_months: [12, 1, 2, 6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, beach_underwater: 4, suited_for: ['couple'], flight_hours: '約5時間（成田・関西直行便）', totalMin: 50000 };
+const full = { tags: { beach: 5, relax: 4, party: 5, food_market: 1, food_seafood: 1 }, best_months: [12, 1, 2, 6], beach_name: 'A', beach_visibility: 5, beach_sand: 5, beach_underwater: 4, suited_for: ['couple'], flight_hours: '約5時間（成田・関西直行便）', totalMin: 50000 };
 [['beach', 'relax'], ['beach', 'activity'], ['city_base', 'party'], ['', '']].forEach(([tag1, tag2]) => {
-  texts(full, { tag1, tag2, budget: '100000', companion: 'couple', top: { totalMin: 90000 } }).forEach(t => {
+  texts(full, { tag1, tag2, budget: '100000', companion: 'couple', food: true, top: { totalMin: 90000 } }).forEach(t => {
     assert.ok(!t.includes('、'), t);
     assert.ok(!/ならここ|楽しめる|魅力|ちょうどいい|かなり高め|おすすめ/.test(t), t);
   });
@@ -148,22 +181,22 @@ assert.equal(decidingFactor({ tagScore: 10 }, undefined, dfCtx), null);
 // 食事は3つの軸（food_market 屋台・ナイトマーケット／food_seafood 新鮮な魚介／food_variety レストラン・カフェ）。
 // 当てはまる軸だけを具体的に書く（2026-12-29 見直し）
 const foodText = (tags) => texts({ tags, totalMin: 100000 }, { food: true });
-assert.deepEqual(foodText({ food_market: 1 }), ['ナイトマーケットや屋台の食べ歩きを楽しめる']);
-assert.deepEqual(foodText({ food_seafood: 1 }), ['新鮮な魚介を楽しめる']);
+assert.deepEqual(foodText({ food_market: 1 }), ['ナイトマーケットや屋台で食べ歩きができる']);
+assert.deepEqual(foodText({ food_seafood: 1 }), ['新鮮な魚介料理の店がある']);
 assert.deepEqual(foodText({ food_variety: 1 }), ['レストランやカフェの選択肢が多い']);
-// 2つなら1行につなげる
-assert.deepEqual(foodText({ food_market: 1, food_seafood: 1 }), ['ナイトマーケットや屋台の食べ歩きと新鮮な魚介を楽しめる']);
-assert.deepEqual(foodText({ food_market: 1, food_variety: 1 }), ['ナイトマーケットや屋台の食べ歩きを楽しめ、レストランやカフェの選択肢も多い']);
-assert.deepEqual(foodText({ food_seafood: 1, food_variety: 1 }), ['新鮮な魚介を楽しめ、レストランやカフェの選択肢も多い']);
+// 2つなら1行につなげる（結果画面では理由を「、」でつなぐので、1つの理由の中には「、」を入れない）
+assert.deepEqual(foodText({ food_market: 1, food_seafood: 1 }), ['ナイトマーケットや屋台で食べ歩きができ新鮮な魚介料理の店もある']);
+assert.deepEqual(foodText({ food_market: 1, food_variety: 1 }), ['ナイトマーケットや屋台で食べ歩きができレストランやカフェの選択肢も多い']);
+assert.deepEqual(foodText({ food_seafood: 1, food_variety: 1 }), ['新鮮な魚介料理の店がありレストランやカフェの選択肢も多い']);
 // 3つとも当てはまる時は短くまとめる
-assert.deepEqual(foodText({ food_market: 1, food_seafood: 1, food_variety: 1 }), ['ナイトマーケット・海鮮・レストランと食事の選択肢が豊富']);
+assert.deepEqual(foodText({ food_market: 1, food_seafood: 1, food_variety: 1 }), ['ナイトマーケット・海鮮・レストランと食事の選択肢が多い']);
 // 食事の言葉が無い時、どの軸も0の時は出さない
 assert.deepEqual(texts({ tags: { food_market: 1 }, totalMin: 100000 }, {}), []);
 assert.deepEqual(foodText({ food_market: 0, food_seafood: 0, food_variety: 0 }), []);
 // 食事で並べ替えた結果、第1候補だけが食事を楽しめる島なら、それを決め手にする
 assert.deepEqual(
   decidingFactor({ tags: { food_seafood: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food_market: 0, food_seafood: 0, food_variety: 0 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }),
-  { categories: ['food'], text: '候補の中で食事も楽しめる島' }
+  { categories: ['food'], text: '候補の中で屋台・海鮮・飲食店のどれかがある島' }
 );
 // 両方とも食事を楽しめるなら、いつもの決め手
 assert.equal(

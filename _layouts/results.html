@@ -331,18 +331,14 @@ layout: default
       var tierBadge = index === 0
         ? '<span class="mini-season on">おすすめ</span>'
         : '<span class="mini-season off">別の選択肢</span>';
-      var reasons = window.computeRecommendationReasons(d, {
-        tag1: tag1, tag2: tag2, currentMonth: currentMonth, nights: nights, companion: companion, budget: budget, food: food,
-        companionLabelMap: companionLabelMap, top: index > 0 ? filtered[0] : null
-      });
-      var reasonSentences = reasons.map(function (r) { return r.text; });
-      if (index === 0) {
-        var decisive = window.computeRecommendationReasons.decidingFactor(d, filtered[1], { tag1: tag1, tag2: tag2, food: food, nights: nights, companion: companion, companionLabelMap: companionLabelMap });
-        if (decisive) {
-          reasons = reasons.filter(function (r) { return decisive.categories.indexOf(r.category) === -1; });
-          reasonSentences = [decisive.text].concat(reasons.slice(0, 2).map(function (r) { return r.text; }));
-        }
-      }
+      // 第1候補は決め手（第2候補との比較）を先頭に。指定した条件に合う理由は落とさない（recommendation-reasons.js）
+      var decisive = index === 0
+        ? window.computeRecommendationReasons.decidingFactor(d, filtered[1], { tag1: tag1, tag2: tag2, food: food, nights: nights, companion: companion, companionLabelMap: companionLabelMap })
+        : null;
+      var reasonSentences = window.computeRecommendationReasons(d, {
+        tag1: tag1, tag2: tag2, currentMonth: currentMonth, nights: nights, companion: companion, budget: budget, food: food, waves: waves,
+        companionLabelMap: companionLabelMap, top: index > 0 ? filtered[0] : null, decisive: decisive
+      }).map(function (r) { return r.text; });
       var reasonsHeading = index === 0 ? 'この島を選んだ理由' : '気になるポイント';
       var reasonsHtml = reasonSentences.length
         ? '<div class="result-reasons"><img class="result-reasons-avatar" src="{{ '/assets/images/mascot-elephant.png' | relative_url }}" alt="" width="34" height="34">' +

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "まとめ｜アジアの島旅行は何泊必要？｜2〜3泊で行ける島から6泊以上ほしい島まで"
-date: 2026-12-30
+date: 2027-01-10
 last_verified: 2026-12-24
 related_guides: [danang-hoian-guide, pulau-pari-guide, cebu-guide, bali-guide, phuket-guide, boracay-guide, koh-lipe-guide, koh-tao-guide, raja-ampat-guide, tioman-guide, karimunjawa-guide, gili-trawangan-guide]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sunset_at_Gili_Trawangan_%2816950551546%29.jpg/960px-Sunset_at_Gili_Trawangan_%2816950551546%29.jpg"
@@ -138,7 +138,7 @@ exclude_from_adjacent_nav: true
 
 ## 選び方のめやす
 
-- **日数が短い人** → 移動日が少ない島から選ぶと、同じ日数でも島で過ごせる時間が長くなります。行き方の違いは[アクセス比較](/2026/12/29/island-access-roundup/)の記事でも整理しています
+- **日数が短い人** → 移動日が少ない島から選ぶと、同じ日数でも島で過ごせる時間が長くなります。行き方の違いは[アクセス比較](/2027/01/09/island-access-roundup/)の記事でも整理しています
 - **乗り継ぎの遅れが心配な人** → 各ガイドの旅程を見て、帰りの乗り継ぎに余裕があるか確認してください
 - **迷ったら** → まず日数で候補を絞ってから、ベストシーズンと予算で比べるのがおすすめです
 

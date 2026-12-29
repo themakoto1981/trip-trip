@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ポートバートン完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-03
+date: 2027-01-02
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg/960px-Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg"
 categories: [フィリピン, 島]

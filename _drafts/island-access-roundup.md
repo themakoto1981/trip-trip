@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "まとめ｜日本から行けるアジアの島・アクセス比較｜直行便で着く島から途中1泊の島まで"
-date: 2026-12-29
+date: 2027-01-09
 last_verified: 2026-12-24
 related_guides: [cebu-guide, danang-hoian-guide, bali-guide, moalboal-guide, nusa-penida-guide, koh-larn-guide, boracay-guide, phuket-guide, koh-lipe-guide, komodo-guide, koh-kradan-guide, raja-ampat-guide]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Mactan-beach.jpg/960px-Mactan-beach.jpg"

@@ -1,6 +1,6 @@
 # 公開時にそのまま追記するデータ（_drafts/koh-jum-guide.md 用）
 # 公開手順：
-#   0. 本文のボート時刻（クラビ空港10:10発・13:30発、ムトゥ桟橋13:30発）を12go.asiaで公開日に近い日付で再確認する
+#   0. ボート時刻は2026-12-29に12go.asia（2027-01-14・17）で再確認済み：クラビ空港発10:30（ムトゥ桟橋12:00着）、ムトゥ桟橋発13:30（クラビ空港15:00着）
 #   1. _drafts/koh-jum-guide.md → _posts/YYYY-MM-DD-koh-jum-guide.md にリネームし、front matterの date も同じ日付にする
 #   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
 #   3. ruby scripts/validate_destinations.rb を実行
@@ -15,9 +15,11 @@ destinations: |
   - name: ジャム島
     en_name: "Koh Jum (Koh Pu), Thailand"
     slug: koh-jum-guide
+    tripcom_city_id: 36044
+    tripcom_city_name: "Koh Jum"
     country: タイ
     country_slug: thailand
-    description: "クラビとランタ島のあいだに浮かぶ、漁村が点在する静かな島。クラビ空港からバンとロングテールボートで約1時間45分。ゴールデンパール・ビーチやルーボア・ビーチにバンガロー風の宿が点在する。"
+    description: "クラビとランタ島のあいだに浮かぶ、漁村が点在する静かな島。クラビ空港からバンとロングテールボートで約1時間30分。ゴールデンパール・ビーチやルーボア・ビーチにバンガロー風の宿が点在する。"
     lat: 7.82
     lng: 98.97
     flight_min: 101000
@@ -39,7 +41,7 @@ destinations: |
     ragu_hotel: 76000
     ragu_transport: 3000
     ragu_food: 6000
-    flight_hours: "約6時間30分〜7時間30分（成田・関西からバンコクまで直行便）＋国内線でクラビへ約1時間30分（クラビで1泊）＋乗り合いバンとロングテールボートで約1時間45分"
+    flight_hours: "約6時間30分〜7時間35分（成田・関西からバンコクまで直行便）＋国内線でクラビへ約1時間30分（クラビで1泊）＋乗り合いバンとロングテールボートで約1時間30分"
     recommended_nights: "5泊以上"
     visa: "不要（30日以内）"
     photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
@@ -51,7 +53,7 @@ destinations: |
       yuru: [TR04, SC03, HT03]
       ragu: [TR04, SC03, HT14]
     url: /2026/12/30/koh-jum-guide/
-    tags: { beach: 3, resort: 3, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 0, activity: 2 }
+    tags: { beach: 3, resort: 3, island: 5, city_base: 0, sightseeing: 1, relax: 5, party: 0, activity: 2, food_market: 0, food_seafood: 0, food_variety: 0 }
     beach_name: "ゴールデンパール・ビーチ"
     beach_visibility: 3
     beach_underwater: 2

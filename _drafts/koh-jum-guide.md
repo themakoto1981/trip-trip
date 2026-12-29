@@ -5,7 +5,7 @@ date: 2026-12-30
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
 categories: [タイ, 島]
-excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー・ジャム／プー島）。クラビ空港からバンとロングテールボートで約1時間45分、大きなホテルもコンビニもほとんど無い、のんびりした島の行き方・ベストシーズン・予算をまとめました。"
+excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー・ジャム／プー島）。クラビ空港からバンとロングテールボートで約1時間30分、大きなホテルもコンビニもほとんど無い、のんびりした島の行き方・ベストシーズン・予算をまとめました。"
 ---
 
 タイ南部、クラビとランタ島のあいだに浮かぶ**ジャム島**（コー・ジャム。島の北部はプー島とも呼ばれます）は、漁村が点在する静かな島です。西海岸には**ゴールデンパール・ビーチ**や**ルーボア・ビーチ**などのビーチが続き、バンガロー風の宿が点在しています。隣のランタ島やピピ島ほど観光地化されておらず、のんびり過ごしたい人向けの島です。
@@ -14,9 +14,9 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 
 日本からの直行便は無いため、**バンコクで国内線に乗り継いでクラビ空港へ飛び、空港近くで1泊してから、翌朝の乗り合いバンとボートで島へ渡ります**。
 
-- **日本からバンコク（BKK）へ**：成田・関西からタイ国際航空・タイ・ベトジェット・エアなどの直行便があります（約6時間30分〜7時間30分）
+- **日本からバンコク（BKK）へ**：<span data-dep="tokyo">成田からタイ国際航空・タイ・ベトジェット・エアの直行便で約7時間15〜35分です。</span><span data-dep="kansai">関西空港からタイ国際航空・タイ・ベトジェット・エアの直行便で約6時間30〜35分です。</span>
 - **バンコクからクラビ（KBV）へ**：スワンナプーム空港・ドンムアン空港から国内線で約1時間20〜30分、1日に何便も運航しています
-- **クラビ空港⇔ジャム島**：乗り合いバンとロングテールボートを乗り継いで約1時間30分〜2時間、片道4,500〜6,000円ほど。クラビ空港発は10:10と13:30、島のムトゥ桟橋発は08:30・13:30・14:30・16:00などの便があります<br><a class="schedule-tag" href="https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- **クラビ空港⇔ジャム島**：乗り合いバンとロングテールボートを乗り継いで約1時間30分〜2時間、片道4,500〜6,000円ほど。クラビ空港発は08:00〜16:30のあいだに1日7便ほど（08:00・09:00・10:30・12:00・13:30・15:00・16:30）、島のムトゥ桟橋発は06:30・08:30・10:30・13:30・14:30などの便があります<br><a class="schedule-tag" href="https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 - **島内の移動**：バイクタクシーやトゥクトゥク、宿の送迎が中心です
 - **入国前の手続き**：日本のパスポートなら観光での短期滞在はビザ不要です。タイ入国前にはオンラインのデジタル入国カード（TDAC）の登録が必要です
 
@@ -49,7 +49,7 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - **ゆる旅**：タイ国際航空でバンコク経由クラビへ｜湾に面したリゾートに3連泊｜帰りはバンコクで国際線の出発まで休憩<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：タイ国際航空でバンコク経由クラビへ｜プールのある星5つのヴィラリゾートに3連泊｜島で過ごす時間をゆったりとる<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-※航空券・ホテル・ボートの料金は2026年12月時点の目安です（要再確認（価格変動あり））。
+※航空券・ホテル・ボートの料金は2026年12月時点の目安です。時期や為替で変わるため、予約前に最新の料金を確認してください。
 
 ## おすすめ旅程（やす旅向け／5泊6日（うち機内1泊）の例）
 
@@ -61,9 +61,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[Mountain View Hostel Krabi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63997839)へ（約11分）、1泊
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Horizon Beach Resort Koh Jum](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488)に到着（ゴールデンパール・ビーチ沿いのバンガロー、クチコミ評価8.7）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約4分）
+- 12:05　[Horizon Beach Resort Koh Jum](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488)に到着（ゴールデンパール・ビーチ沿いのバンガロー、クチコミ評価8.7）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10946488/0/6c956c4cd59a30cbab47d3146a72bee2.jpeg?s=1024x768" alt="Horizon Beach Resort Koh Jum" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 
@@ -98,9 +99,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[Mountain View Hostel Krabi](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D63997839)へ（約11分）、1泊
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Horizon Beach Resort Koh Jum](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488)に到着（ゴールデンパール・ビーチ沿いのバンガロー、クチコミ評価8.7）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約4分）
+- 12:05　[Horizon Beach Resort Koh Jum](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488)に到着（ゴールデンパール・ビーチ沿いのバンガロー、クチコミ評価8.7）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10946488/0/6c956c4cd59a30cbab47d3146a72bee2.jpeg?s=1024x768" alt="Horizon Beach Resort Koh Jum" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 
@@ -135,9 +137,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[B2 Krabi Premier Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2175593)へ、1泊（星4つ）
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Koh Jum Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350)に到着（島の北西、ティンライ湾に面したリゾート、クチコミ評価8.0）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約12分）
+- 12:15　[Koh Jum Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350)に到着（島の北西、ティンライ湾に面したリゾート、クチコミ評価8.0）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/237350/0/7de32b59b89fd416bac5f32c9f5d7b5a.jpeg?ce=3&s=1024x768" alt="Koh Jum Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 
@@ -172,9 +175,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[B2 Krabi Premier Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2175593)へ、1泊（星4つ）
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Koh Jum Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350)に到着（島の北西、ティンライ湾に面したリゾート、クチコミ評価8.0）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約12分）
+- 12:15　[Koh Jum Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350)に到着（島の北西、ティンライ湾に面したリゾート、クチコミ評価8.0）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/237350/0/7de32b59b89fd416bac5f32c9f5d7b5a.jpeg?ce=3&s=1024x768" alt="Koh Jum Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 
@@ -209,9 +213,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[B2 Krabi Premier Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2175593)へ、1泊（星4つ）
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Koh Jum Beach Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782)に到着（プールのある星5つのヴィラリゾート、クチコミ評価9.2）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約5分）
+- 12:05　[Koh Jum Beach Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782)に到着（プールのある星5つのヴィラリゾート、クチコミ評価9.2）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/528782/-1/7a87db1902b826cfcff59985adb9b13a.jpg?ca=23&ce=0&s=1024x768" alt="Koh Jum Beach Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 
@@ -246,9 +251,10 @@ excerpt: "クラビとランタ島のあいだに浮かぶジャム島（コー�
 - タクシーで空港近くの[B2 Krabi Premier Hotel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2175593)へ、1泊（星4つ）
 
 **2日目（ジャム島泊）**
-- 09:40　チェックアウト、タクシーで空港へ
-- 10:10　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島へ（約1時間45分、島内の宿まで送迎付き、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
-- 11:55　[Koh Jum Beach Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782)に到着（プールのある星5つのヴィラリゾート、クチコミ評価9.2）
+- 10:00　チェックアウト、タクシーで空港へ
+- 10:30　クラビ空港発の乗り合いバン＋ロングテールボートでジャム島のムトゥ桟橋へ（約1時間30分、[12go.asiaで予約可](https://12go.asia/en/travel/krabi-airport/koh-jum?z=17114820)）
+- 12:00　ムトゥ桟橋着、タクシーで宿へ（約5分）
+- 12:05　[Koh Jum Beach Villas](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782)に到着（プールのある星5つのヴィラリゾート、クチコミ評価9.2）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/528782/-1/7a87db1902b826cfcff59985adb9b13a.jpg?ca=23&ce=0&s=1024x768" alt="Koh Jum Beach Villas" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 15:00　チェックイン、ビーチを散策
 

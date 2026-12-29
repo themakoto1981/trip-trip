@@ -70,6 +70,23 @@
     return m ? '日本から直行便で約' + m[1] : null;
   }
 
+  function hasFood(d) {
+    return !!(d.tags && (d.tags.food_market || d.tags.food_seafood || d.tags.food_variety));
+  }
+
+  function foodSummary(d) {
+    if (!hasFood(d)) { return null; }
+    var m = d.tags.food_market, s = d.tags.food_seafood, v = d.tags.food_variety;
+    if (m && s && v) { return 'ナイトマーケット・海鮮・レストランと食事の選択肢が豊富'; }
+    var enjoy = [];
+    if (m) { enjoy.push('ナイトマーケットや屋台の食べ歩き'); }
+    if (s) { enjoy.push('新鮮な魚介'); }
+    if (!enjoy.length) { return 'レストランやカフェの選択肢が多い'; }
+    return v
+      ? enjoy.join('と') + 'を楽しめ、レストランやカフェの選択肢も多い'
+      : enjoy.join('と') + 'を楽しめる';
+  }
+
   function computeRecommendationReasons(d, ctx) {
     var nights = ctx.nights || 3;
     var activityMood = ctx.tag1 === 'activity' || ctx.tag2 === 'activity';
@@ -81,8 +98,9 @@
     }
     var tagText = tagSummary(d, ctx, 4);
     if (tagText) { picked.push({ category: 'tag1', text: tagText }); }
-    // 食事の言葉で探した時。tags.food は「屋台・海鮮・飲食店のどれかがある」の有無（destinations.yml）
-    if (ctx.food && d.tags && d.tags.food) { picked.push({ category: 'food', text: '屋台や海鮮・飲食店など食事も楽しめる' }); }
+    // 食事の言葉で探した時。当てはまる軸（destinations.yml の food_market/food_seafood/food_variety）だけを書く
+    var foodText = ctx.food ? foodSummary(d) : null;
+    if (foodText) { picked.push({ category: 'food', text: foodText }); }
 
     var beach = [];
     var beachOrder = activityMood ? ['underwater', 'visibility', 'sand'] : ['visibility', 'sand', 'underwater'];
@@ -139,8 +157,7 @@
   // 第1候補の決め手（第2候補との比較）。results.html の並び順（気分の点数 → 同行者 → 季節 → 最安の目安）に対応する
   function decidingFactor(top, runnerUp, ctx) {
     if (!runnerUp) { return null; }
-    var foodOf = function (d) { return !!(d.tags && d.tags.food); };
-    if (ctx.food && foodOf(top) && !foodOf(runnerUp)) {
+    if (ctx.food && hasFood(top) && !hasFood(runnerUp)) {
       return { categories: ['food'], text: '候補の中で食事も楽しめる島' };
     }
     if (top.tagScore !== null && runnerUp.tagScore !== null && top.tagScore !== runnerUp.tagScore) {

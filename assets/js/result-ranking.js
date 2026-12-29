@@ -84,9 +84,9 @@
     return [hit].concat(list.filter(function (d) { return d !== hit; }));
   }
 
-  // 食事の言葉で探した時は、食事を楽しめる島（tags.food が1）を前に。それぞれの中の並びは保つ
+  // 食事の言葉で探した時は、食事を楽しめる島（food_market/food_seafood/food_variety のどれかが1）を前に。それぞれの中の並びは保つ
   function foodFirst(list) {
-    var hasFood = function (d) { return !!(d.tags && d.tags.food); };
+    var hasFood = function (d) { return !!(d.tags && (d.tags.food_market || d.tags.food_seafood || d.tags.food_variety)); };
     return list.filter(hasFood).concat(list.filter(function (d) { return !hasFood(d); }));
   }
 

@@ -145,20 +145,29 @@ assert.deepEqual(
 assert.equal(decidingFactor({ tagScore: 10 }, undefined, dfCtx), null);
 
 // --- 食事の言葉で探した時（ctx.food）は、食事を楽しめる島にその理由を出す（2026-12-29） ---
-assert.deepEqual(
-  texts({ tags: { food: 1 }, totalMin: 100000 }, { food: true }),
-  ['屋台や海鮮・飲食店など食事も楽しめる']
-);
-assert.deepEqual(texts({ tags: { food: 1 }, totalMin: 100000 }, {}), []);
-assert.deepEqual(texts({ tags: { food: 0 }, totalMin: 100000 }, { food: true }), []);
+// 食事は3つの軸（food_market 屋台・ナイトマーケット／food_seafood 新鮮な魚介／food_variety レストラン・カフェ）。
+// 当てはまる軸だけを具体的に書く（2026-12-29 見直し）
+const foodText = (tags) => texts({ tags, totalMin: 100000 }, { food: true });
+assert.deepEqual(foodText({ food_market: 1 }), ['ナイトマーケットや屋台の食べ歩きを楽しめる']);
+assert.deepEqual(foodText({ food_seafood: 1 }), ['新鮮な魚介を楽しめる']);
+assert.deepEqual(foodText({ food_variety: 1 }), ['レストランやカフェの選択肢が多い']);
+// 2つなら1行につなげる
+assert.deepEqual(foodText({ food_market: 1, food_seafood: 1 }), ['ナイトマーケットや屋台の食べ歩きと新鮮な魚介を楽しめる']);
+assert.deepEqual(foodText({ food_market: 1, food_variety: 1 }), ['ナイトマーケットや屋台の食べ歩きを楽しめ、レストランやカフェの選択肢も多い']);
+assert.deepEqual(foodText({ food_seafood: 1, food_variety: 1 }), ['新鮮な魚介を楽しめ、レストランやカフェの選択肢も多い']);
+// 3つとも当てはまる時は短くまとめる
+assert.deepEqual(foodText({ food_market: 1, food_seafood: 1, food_variety: 1 }), ['ナイトマーケット・海鮮・レストランと食事の選択肢が豊富']);
+// 食事の言葉が無い時、どの軸も0の時は出さない
+assert.deepEqual(texts({ tags: { food_market: 1 }, totalMin: 100000 }, {}), []);
+assert.deepEqual(foodText({ food_market: 0, food_seafood: 0, food_variety: 0 }), []);
 // 食事で並べ替えた結果、第1候補だけが食事を楽しめる島なら、それを決め手にする
 assert.deepEqual(
-  decidingFactor({ tags: { food: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food: 0 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }),
+  decidingFactor({ tags: { food_seafood: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food_market: 0, food_seafood: 0, food_variety: 0 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }),
   { categories: ['food'], text: '候補の中で食事も楽しめる島' }
 );
 // 両方とも食事を楽しめるなら、いつもの決め手
 assert.equal(
-  decidingFactor({ tags: { food: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food: 1 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }).categories[0],
+  decidingFactor({ tags: { food_market: 1 }, tagScore: null, totalMin: 90000 }, { tags: { food_variety: 1 }, tagScore: null }, { ...dfCtx, tag1: '', tag2: '', food: true }).categories[0],
   'budget'
 );
 

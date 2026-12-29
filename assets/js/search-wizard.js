@@ -84,7 +84,7 @@
     // 自由入力で拾った町・島の名前（「パタヤから日帰り」のパタヤ）と日帰り
     if (a.place) { p.push('place=' + encodeURIComponent(a.place)); }
     if (a.daytrip) { p.push('daytrip=1'); }
-    // 食事の言葉：結果で食事を楽しめる島（tags.food）を前にする
+    // 食事の言葉：結果で食事を楽しめる島（food_market/food_seafood/food_variety のどれかが1）を前にする
     if (a.food) { p.push('food=1'); }
     return p.join('&');
   }

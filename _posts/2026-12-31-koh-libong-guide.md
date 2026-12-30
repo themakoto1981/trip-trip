@@ -2,7 +2,7 @@
 layout: post
 title: "リボン島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-12-31
-last_verified: 2026-12-24
+last_verified: 2026-12-31
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
 categories: [タイ, 島]
 excerpt: "タイ南部トラン県でいちばん大きな島、リボン島。周りの浅瀬にはジュゴンが暮らす海草の藻場が広がり、宿で申し込むボートツアーでジュゴン探しができます。トラン空港からバンとロングテールボートで渡る行き方・ベストシーズン・予算をまとめました。"
@@ -14,7 +14,7 @@ excerpt: "タイ南部トラン県でいちばん大きな島、リボン島。�
 
 日本からの直行便は無いため、**バンコクで1泊し、翌朝の国内線でトラン空港へ飛び、乗り合いバンとロングテールボートで島へ渡ります**。
 
-- **日本からバンコク（BKK）へ**：成田・羽田・関西からZIPAIR・タイ国際航空・タイ・ベトジェット・エアなどの直行便があります（約6時間30分〜7時間30分）
+- **日本からバンコク（BKK）へ**：<span data-dep="tokyo">成田発のZIPAIRまたは羽田発のタイ国際航空の直行便で約7時間5〜15分です。</span><span data-dep="kansai">関西空港発のタイ国際航空またはタイ・ベトジェット・エアの直行便で約6時間30〜35分です。</span>
 - **バンコクからトラン（TST）へ**：ドンムアン空港から国内線で約1時間20〜35分。朝の便に乗れば、その日の昼には島に着けます
 - **トラン空港⇔リボン島**：乗り合いバンとロングテールボートを乗り継いで、空港発は約2時間40分（10:00発）、島発は約1時間50分（12:00発など）、片道3,000〜3,600円ほど。島内の宿までの送迎が付いています<br><a class="schedule-tag" href="https://12go.asia/en/travel/trang-airport/koh-libong?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 - **島内の移動**：宿の送迎やバイクタクシーが中心です
@@ -49,7 +49,7 @@ excerpt: "タイ南部トラン県でいちばん大きな島、リボン島。�
 - **ゆる旅**：タイ国際航空でバンコクへ、国内線でトランへ｜クチコミ評価9.1の宿に3連泊｜バンコクの移動はタクシーで<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：タイ国際航空でバンコクへ、国内線でトランへ｜ビーチ沿いの星3つのリゾートに3連泊｜ジュゴン探しは貸切ボートで<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-※島内には高級リゾートが無いため、らぐ旅も島のビーチ沿いのリゾートを選んでいます。航空券・ホテル・ボートの料金は2026年12月時点の目安です（要再確認（価格変動あり））。
+※島内には高級リゾートが無いため、らぐ旅も島のビーチ沿いのリゾートを選んでいます。航空券・ホテル・ボートの料金は2026年12月時点の目安です。時期や為替で変わるため、予約前に最新の料金を確認してください。
 
 ## おすすめ旅程（やす旅向け／5泊6日（うち機内1泊）の例）
 

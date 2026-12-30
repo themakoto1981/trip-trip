@@ -2,7 +2,6 @@
 # 方針（ユーザー、2026-12-24）：個別ガイド（ベース記事）を優先し、横断記事は個別ガイドの合間か後ろに回す。
 # 公開した行はこのファイルから削除する。各下書きのfront matterのdateとdata.ymlのurlはこの日付に合わせる（クラウド側の保険タスクはfront matterのdateで下書きを選ぶため）。順番を変えたら3か所とも直す。
 # 国ページの新設（taiwan・india）はユーザー承認済み。
-- { date: 2026-12-31, slug: koh-libong-guide }
 - { date: 2027-01-01, slug: puerto-galera-guide }
 - { date: 2027-01-02, slug: port-barton-guide }
 - { date: 2027-01-03, slug: cat-ba-guide }

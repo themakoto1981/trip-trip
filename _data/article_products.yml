@@ -651,3 +651,14 @@ koh-jum-guide:
       order: 2
       reason: "ロングテールボートでの移動中や、ビーチでの撮影に"
       status: active
+koh-libong-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "ロングテールボートの乗り降りで足が濡れる場面に"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "ジュゴン探しのボートツアーで、水しぶきから守りながら撮影するのに"
+      status: active

@@ -3640,3 +3640,41 @@ koh-jum-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782"
     image: "https://pix8.agoda.net/hotelImages/528782/-1/7a87db1902b826cfcff59985adb9b13a.jpg?ca=23&ce=0&s=1024x768"
+koh-libong-guide:
+  - name: ラーンカオ・ビーチ
+    lat: 7.2191286
+    lng: 99.368692
+    desc: 島の南西岸にある、宿が集まる砂浜。夕日が海に沈む
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
+    category: beach
+    tags: ["ビーチ", "夕日"]
+  - name: バーンプラーオ桟橋
+    lat: 7.2594261
+    lng: 99.397992
+    desc: 本土のハートヤーオ港からのロングテールボートが着く島の桟橋
+    category: spot
+    tags: ["玄関口"]
+  - name: "Libong Beach Resort"
+    lat: 7.2265406
+    lng: 99.3660626
+    desc: "やす旅向け、島の南西岸のビーチ沿いのバンガロー（クチコミ評価7.8）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D503011"
+    image: "https://pix8.agoda.net/hotelImages/503011/0/0a5047e8752937f313d874cdec8ababd.jpeg?ce=3&s=1024x768"
+  - name: "Ban Slow life koh libong"
+    lat: 7.22085
+    lng: 99.3684006
+    desc: "ゆる旅向け、ラーンカオ・ビーチ近くの宿（クチコミ評価9.1）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D72083891"
+    image: "https://pix8.agoda.net/hotelImages/72083891/0/0155f63bbb114d4db714092cbcefeb6c.jpeg?s=1024x768"
+  - name: "Le Dugong Libong Resort"
+    lat: 7.2280503
+    lng: 99.3666755
+    desc: "らぐ旅向け、ビーチ沿いの星3つのリゾート"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D58289676"
+    image: "https://pix8.agoda.net/hotelImages/58289676/0/9668ac73e9592fa371988c221363c5f6.jpeg?ce=3&s=1024x768"

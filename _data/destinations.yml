@@ -3191,3 +3191,50 @@
   beach_underwater: 2
   beach_sand: 3
   beach_waves: "なし"
+- name: リボン島
+  en_name: "Koh Libong, Thailand"
+  slug: koh-libong-guide
+  tripcom_city_id: 59975
+  tripcom_city_name: "Koh Libong"
+  country: タイ
+  country_slug: thailand
+  description: "トラン県でいちばん大きな島。周りの浅瀬にはジュゴンが暮らす海草の藻場が広がり、宿のボートツアーでジュゴン探しができる。南西岸のラーンカオ・ビーチに宿が集まる静かな島。"
+  lat: 7.25
+  lng: 99.40
+  flight_min: 113000
+  flight_max: 163000
+  flight_min_kansai: 96000
+  flight_max_kansai: 139000
+  hotel_min: 5300
+  hotel_max: 10500
+  transport_min: 1500
+  transport_max: 3000
+  food_min: 1500
+  food_max: 3500
+  yasu_hotel: 5600
+  yasu_transport: 1500
+  yasu_food: 1500
+  yuru_hotel: 7700
+  yuru_transport: 2000
+  yuru_food: 2500
+  ragu_hotel: 9400
+  ragu_transport: 3000
+  ragu_food: 3500
+  flight_hours: "約6時間30分〜7時間30分（成田・羽田・関西からバンコクまで直行便）＋バンコク1泊を挟みトラン空港へ国内線で約1時間20〜35分、空港から乗り合いバン＋ロングテールボートで約2時間40分"
+  recommended_nights: "5泊以上"
+  visa: "不要（30日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg/960px-Ko_Libong%2C_Kantang_District%2C_Trang%2C_Thailand_-_panoramio_%2813%29.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Ko_Libong,_Kantang_District,_Trang,_Thailand_-_panoramio_(13).jpg"
+  suited_for: [couple, solo, family]
+  best_months: [12, 1, 2]
+  budget_tags:
+    yasu: [TR02, TR04, SC03, HT05]
+    yuru: [TR04, SC03, HT05]
+    ragu: [TR04, SC03, HT03]
+  url: /2026/12/31/koh-libong-guide/
+  tags: { beach: 3, resort: 1, island: 5, city_base: 0, sightseeing: 2, relax: 5, party: 0, activity: 3, food_market: 0, food_seafood: 0, food_variety: 0 }
+  beach_name: "ラーンカオ・ビーチ"
+  beach_visibility: 3
+  beach_underwater: 2
+  beach_sand: 3
+  beach_waves: "なし"

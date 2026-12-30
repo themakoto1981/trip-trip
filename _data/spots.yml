@@ -3584,3 +3584,59 @@ andaman-havelock-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D64197208"
     image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/474921972.jpg?k=0ddbb85feaf3afb159675ada6b027a78cd197aef1d8662e4db8b8cf6a7a50153&o="
+koh-jum-guide:
+  - name: ゴールデンパール・ビーチ
+    lat: 7.805854
+    lng: 98.9703187
+    desc: 島の西海岸にあるビーチ。バンガロー風の宿が並ぶ
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ko_Jum_from_sea.jpg/960px-Ko_Jum_from_sea.jpg"
+    category: beach
+    tags: ["ビーチ"]
+  - name: ルーボア・ビーチ
+    lat: 7.7961783
+    lng: 98.9854788
+    desc: 島の南西にある静かなビーチ
+    category: beach
+    tags: ["ビーチ"]
+  - name: ティンライ湾
+    lat: 7.8271017
+    lng: 98.9551399
+    desc: 島の北西にある穏やかな入り江
+    category: beach
+    tags: ["ビーチ"]
+  - name: プー山の展望ポイント
+    lat: 7.8401601
+    lng: 98.9521197
+    desc: 島の北にある山の展望ポイント。島と周りの海を見渡せる
+    category: spot
+    tags: ["絶景"]
+  - name: ムトゥ桟橋
+    lat: 7.8103254
+    lng: 98.9811972
+    desc: クラビ空港への帰りのボートが出る桟橋
+    category: spot
+    tags: ["玄関口"]
+  - name: "Horizon Beach Resort Koh Jum"
+    lat: 7.8106675
+    lng: 98.9690677
+    desc: "やす旅向け、ゴールデンパール・ビーチ沿いのバンガロー（クチコミ評価8.7）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10946488"
+    image: "https://pix8.agoda.net/hotelImages/10946488/0/6c956c4cd59a30cbab47d3146a72bee2.jpeg?s=1024x768"
+  - name: "Koh Jum Resort"
+    lat: 7.8263022
+    lng: 98.9561656
+    desc: "ゆる旅向け、島の北西のティンライ湾に面したリゾート（クチコミ評価8.0）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D237350"
+    image: "https://pix8.agoda.net/hotelImages/237350/0/7de32b59b89fd416bac5f32c9f5d7b5a.jpeg?ce=3&s=1024x768"
+  - name: "Koh Jum Beach Villas"
+    lat: 7.8032373
+    lng: 98.9723048
+    desc: "らぐ旅向け、プールのある星5つのヴィラリゾート（クチコミ評価9.2）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D528782"
+    image: "https://pix8.agoda.net/hotelImages/528782/-1/7a87db1902b826cfcff59985adb9b13a.jpg?ca=23&ce=0&s=1024x768"

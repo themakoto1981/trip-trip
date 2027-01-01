@@ -4,12 +4,30 @@ import SW from '../assets/js/search-wizard.js';
 // --- 気分 → 既存の8タグ・2つ選択へのマッピング（destinations.yml の実データで候補が分かれる組み合わせ、2026-12-27） ---
 assert.deepEqual(SW.MOODS.map(m => [m.id, m.tags]), [
   ['beach_activity', ['beach', 'activity']], ['island_relax', ['island', 'relax']], ['resort_relax', ['resort', 'relax']],
-  ['city_beach', ['city_base', 'party']], ['party_island', ['party', 'island']], ['none', null]
+  ['city_beach', ['city_base', 'party']], ['party_island', ['party', 'island']], ['night_food', ['city_base', 'relax']],
+  ['activity_party', ['activity', 'party']], ['activity_city', ['activity', 'city_base']],
+  ['resort_party', ['resort', 'party']], ['resort_city', ['resort', 'city_base']], ['none', null]
 ]);
+// 同じタグの組み合わせの気分が2つあると、results の表示名と戻り値が決まらない
+assert.equal(new Set(SW.MOODS.filter(m => m.tags).map(m => m.tags.slice().sort().join('+'))).size, SW.MOODS.filter(m => m.tags).length);
 // 1問目「海を楽しむ？夜も楽しむ？」→ それに合う2問目。「どちらでも」なら2問目は飛ばす
 assert.deepEqual(SW.SCENES.map(x => x[0]), ['sea', 'night', 'none']);
 assert.deepEqual(SW.moodOptions('sea').map(m => m.label), ['海で遊ぶ（シュノーケル）', '離島でのんびり', 'ホテルでまったり', '特にない']);
-assert.deepEqual(SW.moodOptions('night').map(m => m.label), ['夜もにぎやかなビーチ', 'パーティの島', '特にない']);
+assert.deepEqual(SW.moodOptions('night').map(m => m.label), ['夜もにぎやかなビーチ', 'パーティの島', '夜ご飯を楽しむ（屋台・海鮮）', '特にない']);
+// 「夜ご飯を楽しむ」は食事の島を前に出す（food=1）
+assert.equal(SW.toQuery({ scene: 'night', mood: 'night_food' }), 'nights=3&tag1=city_base&tag2=relax&food=1');
+assert.equal(SW.toQuery({ scene: 'night', mood: 'night_food', food: true }), 'nights=3&tag1=city_base&tag2=relax&food=1');
+assert.equal(SW.fromQuery('?tag1=city_base&tag2=relax&food=1').mood, 'night_food');
+// 海の過ごし方＋夜の希望は組み合わせで拾う（片方が消えない）。「パーティの島」「夜もにぎやかなビーチ」は今まで通り
+assert.equal(SW.parseFreeText('海で遊んで夜はバー').mood, 'activity_party');
+assert.equal(SW.toQuery(SW.parseFreeText('海で遊んで夜はバー')), 'nights=3&tag1=activity&tag2=party');
+assert.equal(SW.parseFreeText('シュノーケルして夜は街でショッピング').mood, 'activity_city');
+assert.equal(SW.parseFreeText('リゾートホテルでまったりして夜はクラブ').mood, 'resort_party');
+assert.equal(SW.parseFreeText('プールヴィラに泊まって夜は繁華街').mood, 'resort_city');
+assert.equal(SW.parseFreeText('パーティの島').mood, 'party_island');
+assert.equal(SW.parseFreeText('夜もにぎやかなビーチ').mood, 'city_beach');
+assert.deepEqual(SW.parseFreeText('海も楽しみたいけど、夜ご飯を楽しみたい'), { scene: 'sea', mood: 'island_relax', food: true });
+assert.equal(SW.fromQuery('?tag1=party&tag2=activity').mood, 'activity_party');
 
 // --- ステップ遷移 ---
 assert.equal(SW.nextStep(null, {}), 'scene');

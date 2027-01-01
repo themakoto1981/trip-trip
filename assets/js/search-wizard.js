@@ -24,12 +24,19 @@
     { id: 'resort_relax', scene: 'sea', label: 'ホテルでまったり', tags: ['resort', 'relax'] },
     { id: 'city_beach', scene: 'night', label: '夜もにぎやかなビーチ', tags: ['city_base', 'party'] },
     { id: 'party_island', scene: 'night', label: 'パーティの島', tags: ['party', 'island'] },
+    // 夜は食事を楽しみたい人向け（タグは街拠点×まったり。city_base×beach は以前の「夜もにぎやかなビーチ」なので使わない）。food=1 も付けて、屋台・海鮮・飲食店のある島を前にする（2027-01-02、ユーザー了承）
+    { id: 'night_food', scene: 'night', label: '夜ご飯を楽しむ（屋台・海鮮）', tags: ['city_base', 'relax'], food: true },
+    // 自由入力で海の過ごし方と夜の希望を両方書いた時の組み合わせ（「海で遊んで夜はバー」）。選択肢には出さない（hidden）
+    { id: 'activity_party', scene: 'night', label: '海で遊んで夜はパーティ', tags: ['activity', 'party'], hidden: true },
+    { id: 'activity_city', scene: 'night', label: '海で遊んで夜は街へ', tags: ['activity', 'city_base'], hidden: true },
+    { id: 'resort_party', scene: 'night', label: 'ホテルで過ごして夜はパーティ', tags: ['resort', 'party'], hidden: true },
+    { id: 'resort_city', scene: 'night', label: 'ホテルで過ごして夜は街へ', tags: ['resort', 'city_base'], hidden: true },
     { id: 'none', scene: null, label: '特にない', tags: null }
   ];
 
   // 選んだ「海を楽しむ／夜も楽しむ」に合う気分の選択肢（最後に「特にない」）
   function moodOptions(scene) {
-    return MOODS.filter(function (m) { return m.scene === scene || m.id === 'none'; });
+    return MOODS.filter(function (m) { return !m.hidden && (m.scene === scene || m.id === 'none'); });
   }
 
   function isSkipped(step, a) {
@@ -85,7 +92,7 @@
     if (a.place) { p.push('place=' + encodeURIComponent(a.place)); }
     if (a.daytrip) { p.push('daytrip=1'); }
     // 食事の言葉：結果で食事を楽しめる島（food_market/food_seafood/food_variety のどれかが1）を前にする
-    if (a.food) { p.push('food=1'); }
+    if (a.food || (mood && mood.food)) { p.push('food=1'); }
     // 検索ワードごとの基準（destinations.yml の ratings）で並べる言葉（「年越し」→ theme=newyear）
     if (a.theme) { p.push('theme=' + a.theme); }
     return p.join('&');
@@ -131,7 +138,7 @@
     beach: ['ビーチ', '海', '透明', '白砂', '島', '秘境', '穴場', '南国', '絶景', '映え', 'エメラルド', 'サンセット', '夕日', '夕陽', '人が少な', '混んでな', '自然'],
     relax: ['のんびり', 'まったり', 'ゆっくり', '静か', '癒', 'くつろ', '何もしない', 'ぼーっと', 'ぼーっ', 'だらだら', 'ダラダラ', 'ごろごろ', 'ゴロゴロ', '休養', 'リフレッシュ', 'デトックス', '読書', 'のどか'],
     resort: ['リゾート', 'ホテル', 'プールヴィラ', 'ヴィラ', 'ハネムーン', '新婚', '記念日', 'カップル', '女子旅', 'スパ', 'エステ', 'マッサージ', '子連れ', '子供', '子ども', 'こども', '赤ちゃん', '家族', 'ファミリー', 'オールインクルーシブ', 'インフィニティプール', 'プール'],
-    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'サップ', 'アイランドホッピング', 'ホッピング', '泳'],
+    activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', '遊ん', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'サップ', 'アイランドホッピング', 'ホッピング', '泳'],
     party: ['フルムーンパーティ', 'パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
     city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
     sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産'],
@@ -249,8 +256,13 @@
     for (var k in MOOD_WORDS) { f[k] = hasAny(t, MOOD_WORDS[k]); }
     // 「夜遊び」は party。activity の「遊び」で拾わないよう先に外す
     if (t.indexOf('夜遊び') !== -1 && !hasAny(t.replace(/夜遊び/g, ''), MOOD_WORDS.activity)) { f.activity = false; }
+    // 海での過ごし方（遊ぶ・ホテル）と夜の希望（パーティ・街）が両方ある時は、片方に絞らず組み合わせる（「海で遊んで夜はバー」）。
+    // 「島」「ビーチ」だけでは組み合わせない（「パーティの島」「夜もにぎやかなビーチ」は今まで通り）
+    var night = t.indexOf('夜遊び') !== -1 || f.city ? 'city' : (f.party ? 'party' : null);
+    var sea = f.activity ? 'activity' : (f.resort ? 'resort' : null);
+    if (night && sea) { return sea + '_' + night; }
     // 街・夜遊びの言葉は「夜もにぎやかなビーチ」、パーティは「パーティの島」。観光だけの言葉は今の選択肢に無いので拾わない
-    if (t.indexOf('夜遊び') !== -1 || f.city) { return 'city_beach'; }
+    if (night === 'city') { return 'city_beach'; }
     if (f.party) { return 'party_island'; }
     if (f.activity) { return 'beach_activity'; }
     if (f.resort) { return 'resort_relax'; }

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "プエルトガレラ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-01
+date: 2027-01-08
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/White_Beach_in_San_Isidro_near_Puerto_Galera.jpg/960px-White_Beach_in_San_Isidro_near_Puerto_Galera.jpg"
 categories: [フィリピン, 島]

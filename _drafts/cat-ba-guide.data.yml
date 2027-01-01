@@ -49,7 +49,7 @@ destinations: |
       yasu: [TR02, TR03, SC01, HT16]
       yuru: [TR03, SC01, HT03]
       ragu: [TR03, SC01, HT11]
-    url: /2027/01/03/cat-ba-guide/
+    url: /2027/01/02/cat-ba-guide/
     tags: { beach: 3, resort: 3, island: 5, city_base: 2, sightseeing: 5, relax: 3, party: 2, activity: 5 }
     beach_name: "カットコー1ビーチ"
     beach_visibility: 2

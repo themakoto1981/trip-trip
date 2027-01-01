@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "サマル島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-05
+date: 2027-01-04
 last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Samal_beach_1.jpg/960px-Samal_beach_1.jpg"
 categories: [フィリピン, 島]

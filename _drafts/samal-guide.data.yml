@@ -57,7 +57,7 @@ destinations: |
       yasu: [TR02, TR04, SC01, HT03]
       yuru: [TR04, SC01, HT03, HT06]
       ragu: [TR04, SC01, HT11, HT06]
-    url: /2027/01/05/samal-guide/
+    url: /2027/01/04/samal-guide/
     tags: { beach: 4, resort: 4, island: 4, city_base: 2, sightseeing: 3, relax: 5, party: 1, activity: 3 }
     beach_name: "カプティアン・ビーチ"
     beach_visibility: 4

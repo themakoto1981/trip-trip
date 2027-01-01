@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "小琉球完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-06
+date: 2027-01-05
 last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Vase_Rock%2C_Lamay_Island_2015-10-09.jpg/960px-Vase_Rock%2C_Lamay_Island_2015-10-09.jpg"
 categories: [台湾, 島]

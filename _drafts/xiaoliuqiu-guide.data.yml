@@ -56,7 +56,7 @@ destinations: |
       yasu: [TR02, TR03, SC01, HT17]
       yuru: [TR03, SC02, HT06, HT17]
       ragu: [TR03, SC02, HT06, HT03]
-    url: /2027/01/06/xiaoliuqiu-guide/
+    url: /2027/01/05/xiaoliuqiu-guide/
     tags: { beach: 3, resort: 2, island: 5, city_base: 2, sightseeing: 4, relax: 4, party: 1, activity: 4 }
     beach_name: "蛤板灣"
     beach_visibility: 4

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "シーチャン島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-07
+date: 2027-01-06
 last_verified: 2026-12-26
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Ko_Sichang_District.jpg/960px-Ko_Sichang_District.jpg"
 categories: [タイ, 島]

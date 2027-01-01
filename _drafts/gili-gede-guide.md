@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ギリ・グデ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-08
+date: 2027-01-07
 last_verified: 2026-12-26
 image: "/assets/images/posts/gili-gede-guide/gili-gede-sunset.jpg"
 categories: [インドネシア, 島]

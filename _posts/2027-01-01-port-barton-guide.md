@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "ポートバートン完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-02
-last_verified: 2026-12-24
+date: 2027-01-01
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg/960px-Port_Barton_Beach%2C_Palawan%2C_Philippines.jpg"
 categories: [フィリピン, 島]
 excerpt: "フィリピン・パラワン島の西海岸にある小さな港町、ポートバートン。プエルトプリンセサから乗り合いバンで約3時間30分、エルニドより静かで素朴な町を拠点に、サンゴ礁や白砂の小島を巡るアイランドホッピングが楽しめます。行き方・ベストシーズン・予算をまとめました。"
@@ -14,7 +14,7 @@ excerpt: "フィリピン・パラワン島の西海岸にある小さな港町�
 
 日本からの直行便はマニラまでで、**マニラで国内線に乗り継いでプエルトプリンセサへ飛び、1泊してから翌朝の乗り合いバンでポートバートンへ向かいます**。
 
-- **日本からマニラ（MNL）へ**：成田・関西からフィリピン航空・セブパシフィック航空などの直行便があります（約4時間30分〜5時間30分）
+- **日本からマニラ（MNL）へ**：<span data-dep="tokyo">成田からフィリピン航空・セブパシフィック航空などの直行便で約5時間20分です。</span><span data-dep="kansai">関西空港からフィリピン航空・セブパシフィック航空などの直行便で約4時間30分です。</span>
 - **マニラからプエルトプリンセサ（PPS）へ**：国内線で約1時間20〜40分、1日に何便も運航しています
 - **プエルトプリンセサ⇔ポートバートン**：乗り合いバンで約3〜4時間、片道1,000〜2,200円ほど。プエルトプリンセサ発は早朝から夕方まで1日に何便もあり、市内のホテルまで迎えに来る便もあります<br><a class="schedule-tag" href="https://12go.asia/en/travel/puerto-princesa/port-barton?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 - **島内の移動**：町は歩いて回れる広さです。周りの島へはボートで渡ります
@@ -49,7 +49,7 @@ excerpt: "フィリピン・パラワン島の西海岸にある小さな港町�
 - **ゆる旅**：フィリピン航空でプエルトプリンセサへ、乗り合いバンで｜クチコミ評価9.4の宿に3連泊｜帰りはマニラの空港近くの星4つのホテルで1泊<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：フィリピン航空でプエルトプリンセサへ、乗り合いバンで｜ビーチ沿いの星4つのリゾートに3連泊｜アイランドホッピングは貸切ボートで<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-※航空券・ホテル・バンの料金は2026年12月時点の目安です（要再確認（価格変動あり））。らぐ旅のParrots Boutique Resortは2月の検索で満室だったため、3月の料金を目安にしています。
+※航空券・ホテル・バンの料金は2026年12月時点の目安です。時期や為替で変わるため、予約前に最新の料金を確認してください。らぐ旅のParrots Boutique Resortは2月の検索で満室だったため、3月の料金を目安にしています。
 
 ## おすすめ旅程（やす旅向け／5泊6日の例）
 

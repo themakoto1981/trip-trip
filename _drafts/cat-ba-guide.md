@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "カットバ島完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
-date: 2027-01-03
+date: 2027-01-02
 last_verified: 2026-12-24
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg/960px-Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
 categories: [ベトナム, 島]

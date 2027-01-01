@@ -2,13 +2,13 @@
 # 方針（ユーザー、2026-12-24）：個別ガイド（ベース記事）を優先し、横断記事は個別ガイドの合間か後ろに回す。
 # 公開した行はこのファイルから削除する。各下書きのfront matterのdateとdata.ymlのurlはこの日付に合わせる（クラウド側の保険タスクはfront matterのdateで下書きを選ぶため）。順番を変えたら3か所とも直す。
 # 国ページの新設（taiwan・india）はユーザー承認済み。
-- { date: 2027-01-01, slug: puerto-galera-guide }
-- { date: 2027-01-02, slug: port-barton-guide }
-- { date: 2027-01-03, slug: cat-ba-guide }
-- { date: 2027-01-04, slug: quy-nhon-guide }
-- { date: 2027-01-05, slug: samal-guide }
-- { date: 2027-01-06, slug: xiaoliuqiu-guide }
-- { date: 2027-01-07, slug: koh-si-chang-guide }
-- { date: 2027-01-08, slug: gili-gede-guide }
+# 2027-01-01：プエルトガレラは復路の高速船（バラテロ港08:15発）が12goで見つからず旅程の組み直しが必要なため、1/8に後ろ倒し（クラウド側の注記はcontent-plan.md）。
+- { date: 2027-01-02, slug: cat-ba-guide }
+- { date: 2027-01-03, slug: quy-nhon-guide }
+- { date: 2027-01-04, slug: samal-guide }
+- { date: 2027-01-05, slug: xiaoliuqiu-guide }
+- { date: 2027-01-06, slug: koh-si-chang-guide }
+- { date: 2027-01-07, slug: gili-gede-guide }
+- { date: 2027-01-08, slug: puerto-galera-guide }
 - { date: 2027-01-09, slug: island-access-roundup }
 - { date: 2027-01-10, slug: island-nights-roundup }

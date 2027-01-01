@@ -337,6 +337,19 @@ assert.equal(mood('nightlife'), mood('ナイトライフ'));
 // ジャム島
 assert.equal(country('ジャム島へ2月に'), 'thailand');
 assert.equal(country('いちごジャム'), undefined);
+// リボン島・ポートバートン（2027-01の週次メンテナンス。「ポートバートン」の「バー」はパーティではない）
+assert.deepEqual(SW.parseFreeText('リボン島に行きたい 2月'), { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
+assert.deepEqual(SW.parseFreeText('koh libong in February'), { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
+assert.deepEqual(SW.parseFreeText('ポートバートンに行きたい 2月'), { month: 2, country: 'philippines', place: 'ポートバートン' });
+assert.deepEqual(SW.parseFreeText('port barton in February'), { month: 2, country: 'philippines', place: 'ポートバートン' });
+assert.equal(mood('ポートバートンでバーに行きたい'), 'party_island');
+// 「バレンタイン」の「タイ」はタイではなく2月。ホワイトデー・ハロウィン・元日も時期として拾う
+assert.deepEqual(SW.parseFreeText('バレンタインに恋人と星空ディナー'), { month: 2 });
+assert.deepEqual(SW.parseFreeText('バレンタインにタイへ'), { month: 2, country: 'thailand' });
+assert.equal(SW.parseFreeText('ホワイトデーに行きたい').month, 3);
+assert.equal(SW.parseFreeText('ハロウィンに行きたい').month, 10);
+assert.equal(SW.parseFreeText('元日に行きたい').month, 1);
+assert.deepEqual(SW.parseFreeText('タイに行きたい 2月'), { month: 2, country: 'thailand' });
 // ひらがなの「りぺとう」「3がつ」
 assert.deepEqual(SW.parseFreeText('りぺとうにいきたい 3がつ'), { scene: 'sea', mood: 'island_relax', month: 3, country: 'thailand', place: 'リペ' });
 // 「ホテル込み」は予算の話で、ホテルでまったりではない

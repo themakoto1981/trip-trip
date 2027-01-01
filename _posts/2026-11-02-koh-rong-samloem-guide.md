@@ -2,7 +2,7 @@
 layout: post
 title: "ロンサンレム島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-02
-last_verified: 2026-11-15
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Saracen_Bay_on_Koh_Rong_Sanloem_Island_in_Cambodia.jpg/960px-Saracen_Bay_on_Koh_Rong_Sanloem_Island_in_Cambodia.jpg"
 categories: [カンボジア, 島]
 excerpt: "弧を描く白砂のサラセン湾と、車のない静かな時間。ロン島の隣にあるカンボジアの小さな離島、ロンサンレム島の基本情報をまとめました。"
@@ -137,8 +137,8 @@ excerpt: "弧を描く白砂のサラセン湾と、車のない静かな時間�
 ## おすすめ旅程（ゆる旅向け・関西発／直行便利用・5泊6日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物受取後、市内のホテルへ
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物受取後、市内のホテルへ
 
 **2日目（ロンサンレム島泊）**
 - 09:00　ホーチミン発（ベトナム航空、シアヌークビル行き短距離便、約1時間15分）
@@ -196,8 +196,8 @@ excerpt: "弧を描く白砂のサラセン湾と、車のない静かな時間�
 ## おすすめ旅程（らぐ旅向け・関西発／直行便利用・5泊6日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物受取後、[Sheraton Saigon Hotel & Towers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D12132)にチェックイン
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物受取後、[Sheraton Saigon Hotel & Towers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D12132)にチェックイン
 
 **2日目（ロンサンレム島泊）**
 - 09:00　ホーチミン発（ベトナム航空、シアヌークビル行き短距離便、約1時間15分）

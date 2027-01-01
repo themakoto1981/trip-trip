@@ -2,7 +2,7 @@
 layout: post
 title: "コンダオ島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-19
-last_verified: 2026-11-15
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/C%C3%B4n_%C4%90%E1%BA%A3o_National_Park.jpg/960px-C%C3%B4n_%C4%90%E1%BA%A3o_National_Park.jpg"
 categories: [ベトナム, 島]
 excerpt: "「ベトナム最後の楽園」と呼ばれる南シナ海の秘島コンダオ。フランス統治時代の監獄跡とウミガメの産卵地、日本からの旅行者もまだ多くない今だからこその基本情報をまとめました。"
@@ -140,8 +140,8 @@ excerpt: "「ベトナム最後の楽園」と呼ばれる南シナ海の秘島�
 ## おすすめ旅程（ゆる旅向け・関西発／ホーチミン1泊・4泊5日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
 
 **2日目（コンダオ泊）**
 - 11:05　ホーチミン発（ベトナム航空、約50分）
@@ -204,8 +204,8 @@ excerpt: "「ベトナム最後の楽園」と呼ばれる南シナ海の秘島�
 ## おすすめ旅程（らぐ旅向け・関西発／ホーチミン1泊・4泊5日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査後、Grabカーで市内の[Novotel Saigon Centre](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D315667)へ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査後、Grabカーで市内の[Novotel Saigon Centre](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D315667)へ、1泊
 
 **2日目（コンダオ泊）**
 - 09:30頃　ホテルから空港へ移動

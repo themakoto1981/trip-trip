@@ -2,7 +2,7 @@
 layout: post
 title: "フーコック島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-09-30
-last_verified: 2026-11-15
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Phu_Quoc_beach_01.jpg/960px-Phu_Quoc_beach_01.jpg"
 categories: [ベトナム, 島]
 excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の島、フーコック島。免税エリアとしても知られる南部リゾートの基本情報をまとめました。"
@@ -139,8 +139,8 @@ excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の
 ## おすすめ旅程（ゆる旅向け・関西発／直行便利用・4泊5日の例）
 
 **1日目（フーコック泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物の再チェックインに2.5時間ほどみておく
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物の再チェックインに2.5時間ほどみておく
 - 16:30　ホーチミン発（ベトナム航空国内線、約55分）
 - 17:25頃　フーコック着
 - 18:00頃　[Seashells Phu Quoc Hotel & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2430159)にチェックイン（ズオンドン中心部）。関西発は到着が早いため、ホーチミン泊なしでその日のうちに島入りできる
@@ -203,8 +203,8 @@ excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の
 ## おすすめ旅程（らぐ旅向け・関西発／直行便利用・4泊5日の例）
 
 **1日目（フーコック泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物の再チェックインに2.5時間ほどみておく
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物の再チェックインに2.5時間ほどみておく
 - 16:30　ホーチミン発（ベトナム航空国内線、約55分）
 - 17:25頃　フーコック着
 - 18:00頃　[InterContinental Phu Quoc Long Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3648660)にチェックイン（ロングビーチ沿いの高級リゾート）。関西発は到着が早いため、ホーチミン泊なしでその日のうちに島入りできる

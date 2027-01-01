@@ -2,7 +2,7 @@
 layout: post
 title: "ムイネービーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-11-17
-last_verified: 2026-11-17
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/White_Dune_-_Mui_Ne.jpg/960px-White_Dune_-_Mui_Ne.jpg"
 photo_credit_url: "https://commons.wikimedia.org/wiki/File:White_Dune_-_Mui_Ne.jpg"
 categories: [ベトナム, 島]
@@ -138,8 +138,8 @@ excerpt: "赤砂丘・白砂丘が広がる「ベトナムの小さな砂漠」�
 ## おすすめ旅程（ゆる旅向け・関西発／ムイネー1泊・4泊5日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
 
 **2日目（ムイネー泊）**
 - 07:00　ホーチミン発（バス、約5.5時間）
@@ -196,8 +196,8 @@ excerpt: "赤砂丘・白砂丘が広がる「ベトナムの小さな砂漠」�
 ## おすすめ旅程（らぐ旅向け・関西発／ムイネー1泊・4泊5日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査後、Grabカーで市内の[Novotel Saigon Centre](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D315667)へ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査後、Grabカーで市内の[Novotel Saigon Centre](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D315667)へ、1泊
 
 **2日目（ムイネー泊）**
 - 06:30頃　ホテルから専用車でムイネーへ移動（約5時間）

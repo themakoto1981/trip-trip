@@ -2,7 +2,7 @@
 layout: post
 title: "ロン島ビーチ完全ガイド｜行き方・ベストシーズン・予算・持ち物まとめ"
 date: 2026-10-29
-last_verified: 2026-11-15
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Long-beach-kog-rong-cambodia.jpg/960px-Long-beach-kog-rong-cambodia.jpg"
 categories: [カンボジア, 島]
 excerpt: "白砂のロングビーチと夜光虫で知られる、カンボジア随一の離島。ゲートウェイのシアヌークビルから船で渡る、まだ観光地化しすぎていないビーチの基本情報をまとめました。"
@@ -137,8 +137,8 @@ excerpt: "白砂のロングビーチと夜光虫で知られる、カンボジ�
 ## おすすめ旅程（ゆる旅向け・関西発／直行便利用・5泊6日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物受取後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物受取後、[ibis Saigon Airport](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1602693)の無料シャトルでホテルへ、1泊
 
 **2日目（ロン島泊）**
 - 09:00　ホーチミン発（ベトナム航空、シアヌークビル行き短距離便、約1時間15分）
@@ -195,8 +195,8 @@ excerpt: "白砂のロングビーチと夜光虫で知られる、カンボジ�
 ## おすすめ旅程（らぐ旅向け・関西発／直行便利用・プライベート送迎・5泊6日の例）
 
 **1日目（ホーチミン泊）**
-- 10:30　関空発（ベトナム航空VN321、約5時間30分）
-- 14:00　ホーチミン着。入国審査・荷物受取後、Grabカーで[Sheraton Saigon Hotel & Towers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D12132)へ、1泊
+- 10:00　関空発（ベトナム航空VN321、約5時間50分）
+- 13:50　ホーチミン着。入国審査・荷物受取後、Grabカーで[Sheraton Saigon Hotel & Towers](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D12132)へ、1泊
 
 **2日目（ロン島泊）**
 - 09:00　ホーチミン発（ベトナム航空、シアヌークビル行き短距離便、約1時間15分）

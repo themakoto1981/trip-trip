@@ -61,7 +61,9 @@
   }
   function findPlace(list, place) {
     if (!place) { return null; }
-    for (var i = 0; i < list.length; i++) { if ((list[i].name || '').indexOf(place) !== -1) { return list[i]; } }
+    // 「ヤオヤイ」と「ヤオ・ヤイ島」のように、中黒の有無は区別しない
+    var key = place.replace(/・/g, '');
+    for (var i = 0; i < list.length; i++) { if ((list[i].name || '').replace(/・/g, '').indexOf(key) !== -1) { return list[i]; } }
     return null;
   }
   function dayTripPicks(destinations, satellites, place) {

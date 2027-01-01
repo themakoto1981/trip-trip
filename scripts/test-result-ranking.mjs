@@ -73,6 +73,8 @@ assert.deepEqual(R.dayTripPicks(all, sats, 'チャン島').picks, []);
 assert.deepEqual(R.placeFirst([changI, larn, pattaya], 'パタヤ').map(d => d.name), ['パタヤ', 'チャン島', 'ラン島']);
 assert.deepEqual(R.placeFirst([changI, larn], '').map(d => d.name), ['チャン島', 'ラン島']);
 assert.deepEqual(R.placeFirst([changI, larn], 'セブ').map(d => d.name), ['チャン島', 'ラン島']);
+// 中黒の有無は区別しない（「ヤオヤイ」で「ヤオ・ヤイ島」）
+assert.deepEqual(R.placeFirst([{ name: 'ヤオ・ノイ島' }, { name: 'ヤオ・ヤイ島' }], 'ヤオヤイ').map(d => d.name), ['ヤオ・ヤイ島', 'ヤオ・ノイ島']);
 // 季節などで外れていても、名前で探した島は戻して先頭に
 assert.deepEqual(R.placeFirst([changI, larn], 'パタヤ', all).map(d => d.name), ['パタヤ', 'チャン島', 'ラン島']);
 

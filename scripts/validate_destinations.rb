@@ -65,6 +65,18 @@ data.each_with_index do |entry, i|
     errors << "#{label}: missing tags hash"
   end
 
+  # 検索ワードごとの基準点（ratings）。newyear は best_months と記事の記述（rating_notes.newyear）で決まる
+  ratings = entry['ratings']
+  if ratings.is_a?(Hash) && ratings.key?('newyear')
+    months = entry['best_months'].is_a?(Array) ? entry['best_months'] : []
+    season = (months.include?(12) ? 1 : 0) + (months.include?(1) ? 1 : 0)
+    note = entry['rating_notes'].is_a?(Hash) ? entry['rating_notes']['newyear'] : nil
+    expected = season == 2 && note.is_a?(String) && !note.empty? ? 3 : season
+    errors << "#{label}: ratings.newyear must be #{expected} (best_months・rating_notes.newyear から)" unless ratings['newyear'] == expected
+  else
+    errors << "#{label}: missing ratings.newyear"
+  end
+
   if entry['flight_min'].is_a?(Numeric) && entry['flight_max'].is_a?(Numeric) && entry['flight_min'] > entry['flight_max']
     errors << "#{label}: flight_min > flight_max"
   end

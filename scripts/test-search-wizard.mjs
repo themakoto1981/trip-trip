@@ -363,3 +363,13 @@ assert.equal(SW.parseFreeText('梅雨明けに').month, 7);
 assert.deepEqual(SW.parseFreeText('朝市と市場めぐり、ローカル飯がうまい港町'), { food: true });
 
 console.log('search-wizard: all tests passed');
+
+// --- 検索ワードごとの基準（destinations.yml の ratings）：「年越し」→ theme=newyear（2027-01-01） ---
+assert.deepEqual(SW.parseFreeText('年越し'), { month: 1, theme: 'newyear' });
+assert.equal(SW.parseFreeText('カウントダウンを海外の島で').theme, 'newyear');
+assert.equal(SW.parseFreeText('大晦日にビーチ').theme, 'newyear');
+assert.equal(SW.parseFreeText('年末年始にタイ').theme, 'newyear');
+assert.equal(SW.parseFreeText('正月休みに').theme, undefined);
+assert.equal(SW.toQuery({ month: 1, theme: 'newyear' }), 'month=1&nights=3&theme=newyear');
+assert.equal(SW.fromQuery('?month=1&theme=newyear').theme, 'newyear');
+assert.equal(SW.fromQuery('?theme=unknown').theme, undefined);

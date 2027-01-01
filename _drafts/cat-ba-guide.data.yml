@@ -51,6 +51,7 @@ destinations: |
       ragu: [TR03, SC01, HT11]
     url: /2027/01/02/cat-ba-guide/
     tags: { beach: 3, resort: 3, island: 5, city_base: 2, sightseeing: 5, relax: 3, party: 2, activity: 5 }
+    ratings: { newyear: 0 }
     beach_name: "カットコー1ビーチ"
     beach_visibility: 2
     beach_underwater: 2

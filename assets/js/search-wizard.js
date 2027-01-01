@@ -86,6 +86,8 @@
     if (a.daytrip) { p.push('daytrip=1'); }
     // 食事の言葉：結果で食事を楽しめる島（food_market/food_seafood/food_variety のどれかが1）を前にする
     if (a.food) { p.push('food=1'); }
+    // 検索ワードごとの基準（destinations.yml の ratings）で並べる言葉（「年越し」→ theme=newyear）
+    if (a.theme) { p.push('theme=' + a.theme); }
     return p.join('&');
   }
 
@@ -102,6 +104,7 @@
     if (q.nights) { a.nights = q.nights; }
     if (q.budget) { a.budget = q.budget; }
     if (q.country) { a.country = q.country; }
+    if (q.theme && THEME_WORDS[q.theme]) { a.theme = q.theme; }
     if (q.tag1 && q.tag2) {
       for (var j = 0; j < MOODS.length; j++) {
         var t = MOODS[j].tags;
@@ -135,6 +138,11 @@
     // 食事の言葉。気分（scene/mood）は決めず、food=1 で食事を楽しめる島を前にする（2026-12-29）。
     // 気分の選択肢に「グルメ」を足すのは見送り。自由入力の食事の検索がさらに増えたら検討する
     food: ['ご飯', 'ごはん', '食事', 'グルメ', '料理', '美味し', 'おいし', 'シーフード', '海鮮', '屋台', '食べ歩き', 'ローカル飯', '飯がうまい', '朝市']
+  };
+  // 検索ワードごとの基準点（destinations.yml の ratings.<キー>）で結果を並べる言葉。基準の定義は destinations.yml の先頭に書く。
+  // 言葉を足す時は、基準を決めて全島に点数を付けること（2027-01-01、ユーザー指示）
+  var THEME_WORDS = {
+    newyear: ['年越し', 'カウントダウン', '大晦日', '年末年始']
   };
   var BUDGET_OPTIONS = [80000, 120000, 180000, 250000, 400000];
 
@@ -285,7 +293,7 @@
 
   // 連休・行事・季節の言葉 → 月（上から順に見る。「年末年始」は「年末」より先、「夏休み」は「夏」より先）
   var MONTH_WORDS = [
-    [1, ['年末年始', '正月', '年始', '年明け', '元日']],
+    [1, ['年末年始', '年越し', '正月', '年始', '年明け', '元日']],
     [3, ['ホワイトデー']],
     [10, ['ハロウィン']],
     [12, ['年末', '大晦日', 'クリスマス', '冬休み']],
@@ -321,6 +329,7 @@
     if (mood) { a.scene = moodById(mood).scene; a.mood = mood; }
     // 食事の言葉は気分を決めず、food として結果の並べ替えにだけ使う（「料理はいらない」のような打ち消しは拾わない）
     if (hasAny(removeNegated(t, MOOD_WORDS.food).t, MOOD_WORDS.food)) { a.food = true; }
+    for (var th in THEME_WORDS) { if (hasAny(t, THEME_WORDS[th])) { a.theme = th; break; } }
     var month = parseMonth(t, now || new Date());
     if (month) { a.month = month; }
     var nights = parseNights(t);

@@ -101,6 +101,20 @@
   // 理由は2段：①検索で指定した条件に合うもの（気分・食事・同行者・季節・波・予算）は必ず書く、
   // ②ビーチの評価などは①が3つに満たない時の補い。以前は上から3つで切っていて、指定した条件が落ちることがあった（2026-12-29）。
   // ctx.decisive（第1候補の決め手）があれば先頭に置き、同じ内容の理由は省く
+  // 検索ワードごとの基準（destinations.yml の ratings・rating_notes）。点数の根拠をそのまま書く
+  function themeRating(d, theme) { return (d.ratings && d.ratings[theme]) || 0; }
+  var THEMES = {
+    newyear: {
+      line: function (d) {
+        var r = themeRating(d, 'newyear');
+        if (r === 3) { return d.rating_notes && d.rating_notes.newyear; }
+        if (r === 2) { return '12月と1月はどちらもベストシーズン'; }
+        return null;
+      },
+      decisive: { 3: '候補の中で年越しのカウントダウンや花火がある島', 2: '候補の中で12月と1月がどちらもベストシーズンの島' }
+    }
+  };
+
   function computeRecommendationReasons(d, ctx) {
     var nights = ctx.nights || 3;
     var activityMood = ctx.tag1 === 'activity' || ctx.tag2 === 'activity';
@@ -124,7 +138,12 @@
     if (ctx.companion && d.suited_for && d.suited_for.indexOf(ctx.companion) !== -1) {
       stated.push({ category: 'companion', text: ctx.companionLabelMap[ctx.companion] + '向き' });
     }
-    if (d.best_months && d.best_months.indexOf(ctx.currentMonth) !== -1) {
+    var theme = ctx.theme && THEMES[ctx.theme];
+    var themeText = theme ? theme.line(d) : null;
+    if (themeText) { stated.push({ category: 'theme', text: themeText }); }
+    // 年越しの2点（12月と1月がどちらもベストシーズン）は季節の行と同じ話なので、季節の行は出さない
+    var themeCoversSeason = ctx.theme === 'newyear' && themeRating(d, 'newyear') === 2;
+    if (!themeCoversSeason && d.best_months && d.best_months.indexOf(ctx.currentMonth) !== -1) {
       var range = monthRanges(d.best_months);
       stated.push({ category: 'season', text: ctx.currentMonth + '月はベストシーズン' + (d.best_months.length > 1 ? '（' + range + '）' : '') });
     }
@@ -186,6 +205,10 @@
   // 第1候補の決め手（第2候補との比較）。results.html の並び順（気分の点数 → 同行者 → 季節 → 最安の目安）に対応する
   function decidingFactor(top, runnerUp, ctx) {
     if (!runnerUp) { return null; }
+    if (ctx.theme && THEMES[ctx.theme] && themeRating(top, ctx.theme) > themeRating(runnerUp, ctx.theme)) {
+      var dt = THEMES[ctx.theme].decisive[themeRating(top, ctx.theme)];
+      if (dt) { return { categories: ['theme', 'season'], text: dt }; }
+    }
     if (ctx.food && hasFood(top) && !hasFood(runnerUp)) {
       return { categories: ['food'], text: '候補の中で屋台・海鮮・飲食店のどれかがある島' };
     }

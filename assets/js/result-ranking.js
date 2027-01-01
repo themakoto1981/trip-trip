@@ -86,6 +86,15 @@
     return [hit].concat(list.filter(function (d) { return d !== hit; }));
   }
 
+  // 検索ワードごとの基準（「年越し」→ newyear）で探した時は、destinations.yml の ratings.<theme> が高い順に。同じ点数の中の並びは保つ
+  function themeFirst(list, theme) {
+    if (!theme) { return list; }
+    var score = function (d) { return (d.ratings && d.ratings[theme]) || 0; };
+    return list.map(function (d, i) { return { d: d, i: i }; })
+      .sort(function (x, y) { return score(y.d) - score(x.d) || x.i - y.i; })
+      .map(function (x) { return x.d; });
+  }
+
   // 食事の言葉で探した時は、食事を楽しめる島（food_market/food_seafood/food_variety のどれかが1）を前に。それぞれの中の並びは保つ
   function foodFirst(list) {
     var hasFood = function (d) { return !!(d.tags && (d.tags.food_market || d.tags.food_seafood || d.tags.food_variety)); };
@@ -93,6 +102,6 @@
   }
 
   return { WEAK_SCORE: WEAK_SCORE, filterWeakMatches: filterWeakMatches, longerStayHint: longerStayHint,
-    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst,
+    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst, themeFirst: themeFirst,
     foodFirst: foodFirst };
 });

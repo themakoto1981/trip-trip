@@ -88,3 +88,8 @@ assert.deepEqual(R.foodFirst([isl('E', {}), fB]).map(d => d.name), ['B', 'E']);
 assert.deepEqual(R.placeFirst(R.foodFirst([fA, fB]), 'A').map(d => d.name), ['A', 'B']);
 
 console.log('result-ranking: all tests passed');
+
+// 検索ワードごとの基準（ratings）で並べる。同じ点数の中の並びは保つ。基準点の無い島は0点
+const ny = (name, r) => ({ name, ratings: r === undefined ? undefined : { newyear: r } });
+assert.deepEqual(R.themeFirst([ny('A', 1), ny('B', 3), ny('C'), ny('D', 2), ny('E', 3)], 'newyear').map(d => d.name), ['B', 'E', 'D', 'A', 'C']);
+assert.deepEqual(R.themeFirst([ny('A', 1), ny('B', 3)], '').map(d => d.name), ['A', 'B']);

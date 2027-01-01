@@ -205,3 +205,22 @@ assert.equal(
 );
 
 console.log('All recommendation-reasons tests passed.');
+
+// --- 年越し（theme=newyear）：点数の根拠を書く。2点は季節の行と同じ話なので季節の行は出さない（2027-01-01） ---
+{
+  const nyCtx = Object.assign({}, baseCtx, { currentMonth: 1, theme: 'newyear' });
+  const event = { name: 'X', best_months: [12, 1, 2], ratings: { newyear: 3 }, rating_notes: { newyear: 'パトンビーチで年越しのカウントダウン花火が上がる' }, tags: {}, totalMin: 100000 };
+  const season = { name: 'Y', best_months: [12, 1, 2], ratings: { newyear: 2 }, tags: {}, totalMin: 100000 };
+  const none = { name: 'Z', best_months: [1, 2, 3], ratings: { newyear: 1 }, tags: {}, totalMin: 100000 };
+  const texts = d => computeRecommendationReasons(d, nyCtx).map(r => r.text);
+  assert.equal(texts(event)[0], 'パトンビーチで年越しのカウントダウン花火が上がる');
+  assert.ok(texts(event).includes('1月はベストシーズン（12〜2月）'));
+  assert.equal(texts(season)[0], '12月と1月はどちらもベストシーズン');
+  assert.ok(!texts(season).some(t => t.startsWith('1月はベストシーズン')));
+  assert.equal(texts(none)[0], '1月はベストシーズン（1〜3月）');
+  // theme が無ければ基準の行は出ない
+  assert.ok(!computeRecommendationReasons(season, Object.assign({}, nyCtx, { theme: '' })).some(r => r.text.includes('どちらも')));
+  const dfNy = Object.assign({}, nyCtx);
+  assert.deepEqual(decidingFactor(event, season, dfNy), { categories: ['theme', 'season'], text: '候補の中で年越しのカウントダウンや花火がある島' });
+  assert.deepEqual(decidingFactor(season, none, dfNy), { categories: ['theme', 'season'], text: '候補の中で12月と1月がどちらもベストシーズンの島' });
+}

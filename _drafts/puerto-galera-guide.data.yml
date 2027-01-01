@@ -52,6 +52,7 @@ destinations: |
       ragu: [TR03, SC03, HT03]
     url: /2027/01/08/puerto-galera-guide/
     tags: { beach: 4, resort: 3, island: 4, city_base: 1, sightseeing: 2, relax: 4, party: 3, activity: 4 }
+    ratings: { newyear: 1 }
     beach_name: "ホワイトビーチ"
     beach_visibility: 3
     beach_underwater: 3

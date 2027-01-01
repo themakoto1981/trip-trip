@@ -2,7 +2,7 @@
 layout: post
 title: "ティオマン島ビーチ完全ガイド｜メルシン発フェリーの行き方・予算まとめ"
 date: 2026-10-23
-last_verified: 2026-11-15
+last_verified: 2027-01-01
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Tioman_island_%283678622941%29.jpg/960px-Tioman_island_%283678622941%29.jpg"
 categories: [マレーシア, 島]
 excerpt: "マレーシア半島の東海岸沖に浮かぶ、ジャングルとサンゴ礁に囲まれたティオマン島。メルシンからフェリーで渡る海洋公園の島の基本情報をまとめました。"
@@ -199,10 +199,10 @@ ANAは関西発着のクアラルンプール線を運航していないため�
 ## おすすめ旅程（らぐ旅向け／ANA直行便・離島の高級リゾート・6泊7日の例）
 
 **1日目（機内泊）**
-- 23:30　羽田発（ANA NH885、約7時間30分）
+- 00:05　羽田発（ANA NH885、約7時間40分）
 
 **2日目（メルシン泊）**
-- 06:00　クアラルンプール着。入国審査後、GrabカーでTBSへ向かう
+- 06:45　クアラルンプール着。入国審査後、GrabカーでTBSへ向かう
 - 10:00　TBS発の長距離バスでメルシンへ（約5時間、[12go.asiaで予約可](https://12go.asia/en/travel/kuala-lumpur/mersing?z=17114820)）
 - 15:00　メルシン着。[Timotel Hotel Mersing](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D478364)にチェックイン。港周辺を散策して1泊
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D478364" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/478364/0/75e180490ca58566554d81edd333a66a.jpeg?va=1&ce=0&s=1024x768" alt="Timotel Hotel Mersing" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>

@@ -61,7 +61,7 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 ## 行き方
 
 <span data-dep="tokyo">日本からバンコクへは、成田発のZIPAIRまたは羽田発のANAの直行便で約7時間15分です。</span><span data-dep="kansai">日本からバンコクへは、関空発のタイ国際航空またはタイ・ベトジェット・エアの直行便で約6時間30〜35分です。</span>
-バンコクからパタヤへは、スワンナプーム空港発の直行バスが便利です（Roong Reuang Coachが06:00から30分おき、約2時間）<br><a class="schedule-tag" href="https://12go.asia/jp/bus/suvarnabhumi-airport/pattaya/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のバススケジュール</a>。パタヤのバス乗り場からは、Grabで宿泊エリア（ナーチョムティアン／ジョムティエン・ビーチなど）まで移動します（車で20〜30分ほど）。
+バンコクからパタヤへは、スワンナプーム空港発の直行バスが便利です（06:00から30分おき、約2時間）<br><a class="schedule-tag" href="https://12go.asia/jp/bus/suvarnabhumi-airport/pattaya/?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで最新のバススケジュール</a>。パタヤのバス乗り場からは、Grabで宿泊エリア（ナーチョムティアン／ジョムティエン・ビーチなど）まで移動します（車で20〜30分ほど）。
 
 - **泊まるエリアの選び方**：ウォーキングストリート周辺の中心部は歓楽街としての賑わいが目的でなければ避けたほうが無難です。少し南のナーチョムティアンやジョムティエン・ビーチ方面は、同じパタヤでも落ち着いた時間が流れるエリアです。
 
@@ -103,7 +103,7 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 
 **2日目（パタヤ泊）**
 - 08:30　チェックアウトし、車で空港へ（約10〜20分）
-- 09:00　空港発の直行バス（Roong Reuang Coach、30分おき）でパタヤへ（約2時間）
+- 09:00　空港発の直行バス（30分おき）でパタヤへ（約2時間）
 - 11:00　パタヤ着。Grabでジョムティエンへ（約20〜30分）
 - 11:30　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)に荷物を預ける（ジョムティエン・ビーチまで徒歩約3分）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/287670/0/5ac0a44cb0c40f715c77ef3754385b7a.jpeg?ce=3&s=1024x768" alt="Jomtien Hostel" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
@@ -142,7 +142,7 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 **1日目（パタヤ泊）**
 - 08:55　関空発（タイ・ベトジェット・エア、直行、約6時間35分）
 - 13:30　バンコク（スワンナプーム空港）着
-- 14:30　空港発の直行バス（Roong Reuang Coach、30分おき）でパタヤへ（約2時間）
+- 14:30　空港発の直行バス（30分おき）でパタヤへ（約2時間）
 - 16:30　パタヤ着。Grabでジョムティエンへ（約20〜30分）
 - 17:15　[Jomtien Hostel](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D287670)にチェックイン（ジョムティエン・ビーチまで徒歩約3分）
 - 19:00　ジョムティエンのナイトマーケットで夕食

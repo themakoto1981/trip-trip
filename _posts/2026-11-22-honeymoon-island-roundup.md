@@ -2,7 +2,7 @@
 layout: post
 title: "まとめ｜ハネムーン・カップル旅行におすすめの島6選"
 date: 2026-11-22
-last_verified: 2026-11-22
+last_verified: 2027-01-01
 related_guides: [bali-guide, el-nido-guide, nusa-penida-guide, langkawi-guide, redang-guide, koh-phiphi-guide]
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kelingking_Beach_%282022%29.jpg/960px-Kelingking_Beach_%282022%29.jpg"
 categories: [まとめ]
@@ -49,7 +49,7 @@ exclude_from_adjacent_nav: true
 </a>
 </div>
 
-石灰岩の断崖とエメラルドグリーンの入り江が広がるパラワン島北部の町。ボートで巡るラグーンめぐりは、大型リゾートが並ぶビーチとは違う**二人だけの秘境感**を味わえます。日本からの直行便はなく、セブまたはクラーク経由（国内線で各約1時間45分）が基本です。
+石灰岩の断崖とエメラルドグリーンの入り江が広がるパラワン島北部の町。ボートで巡るラグーンめぐりは、大型リゾートが並ぶビーチとは違う**二人だけの秘境感**を味わえます。日本からの直行便はなく、セブ経由（国内線で約1時間50分）またはクラーク経由（同約1時間35分）が基本です。
 
 ## ヌサペニダ島（インドネシア）｜断崖絶壁の絶景を写真に
 

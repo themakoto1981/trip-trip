@@ -369,7 +369,7 @@
     return false;
   }
 
-  var MATCH_KEYS = ['mood', 'month', 'nights', 'budget', 'country', 'food'];
+  var MATCH_KEYS = ['mood', 'month', 'nights', 'budget', 'country', 'food', 'theme'];
   function freeTextEvent(text, parsed) {
     var t = String(text || '').replace(/\s+/g, ' ').trim();
     if (!t || looksPersonal(t)) { return null; }

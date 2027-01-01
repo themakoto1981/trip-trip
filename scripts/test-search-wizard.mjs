@@ -373,3 +373,4 @@ assert.equal(SW.parseFreeText('正月休みに').theme, undefined);
 assert.equal(SW.toQuery({ month: 1, theme: 'newyear' }), 'month=1&nights=3&theme=newyear');
 assert.equal(SW.fromQuery('?month=1&theme=newyear').theme, 'newyear');
 assert.equal(SW.fromQuery('?theme=unknown').theme, undefined);
+assert.deepEqual(SW.freeTextEvent('年越し', SW.parseFreeText('年越し')), { text: '年越し', matched: 'month,theme' });

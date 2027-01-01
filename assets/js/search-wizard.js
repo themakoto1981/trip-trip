@@ -15,7 +15,8 @@
   // 候補がきちんと分かれるタグの組み合わせだけにした（2026-12-27。beach は53/63島が4以上で絞れないため単独の「透明な海」は置かない、
   // 「島」は relax と組むと町の無い静かな離島に絞れる、「夜もにぎやかなビーチ」は city_base+party でパタヤ・プーケット・バリが上位に来る。
   // city_base+beach だとナイトライフ1のホアヒンが残っていたため party に変更）
-  var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['none', 'どちらでも']];
+  // 「街歩きも楽しむ」は2問目なしで city_sightseeing（街拠点×観光）に決まる。夜は静かな街の島（ダナン・ニャチャンなど）への入口（2027-01-02、ユーザー了承）
+  var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['city', '街歩きも楽しむ'], ['none', 'どちらでも']];
 
   // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
   var MOODS = [
@@ -31,6 +32,7 @@
     { id: 'activity_city', scene: 'night', label: '海で遊んで夜は街へ', tags: ['activity', 'city_base'], hidden: true },
     { id: 'resort_party', scene: 'night', label: 'ホテルで過ごして夜はパーティ', tags: ['resort', 'party'], hidden: true },
     { id: 'resort_city', scene: 'night', label: 'ホテルで過ごして夜は街へ', tags: ['resort', 'city_base'], hidden: true },
+    { id: 'city_sightseeing', scene: 'city', label: '街歩きも楽しむ', tags: ['city_base', 'sightseeing'], hidden: true },
     { id: 'none', scene: null, label: '特にない', tags: null }
   ];
 
@@ -40,7 +42,7 @@
   }
 
   function isSkipped(step, a) {
-    return step === 'mood' && a.scene === 'none';
+    return step === 'mood' && (a.scene === 'none' || a.scene === 'city');
   }
 
   // from の次に表示するステップ。答え済み・不要なステップは飛ばすが、最後の国の画面（検索ボタンがある）は必ず出す
@@ -67,6 +69,7 @@
   function answer(a, step, value) {
     var o = assign(a, {});
     o[step] = value;
+    if (step === 'scene' && value === 'city') { o.mood = 'city_sightseeing'; return o; }
     if (step === 'scene' && o.mood !== undefined) {
       var m = moodById(o.mood);
       if (!m || m.scene !== value) { delete o.mood; }
@@ -141,7 +144,7 @@
     activity: ['アクティブ', 'アクティビティ', 'シュノーケ', 'スノーケ', 'ダイビング', 'ダイブ', '潜', 'マリンスポーツ', 'マリンアクティビティ', 'サーフィン', 'サーフ', '遊び', '遊ぶ', '遊ん', 'ウミガメ', 'カメと', 'ジンベエ', 'イルカ', 'マンタ', '魚', 'サンゴ', '珊瑚', 'カヤック', 'SUP', 'サップ', 'アイランドホッピング', 'ホッピング', '泳'],
     party: ['フルムーンパーティ', 'パーティ', 'パーティー', 'クラブ', '盛り上が', '夜遊び', 'ナイトライフ', 'バー', 'フルムーン', 'EDM', '飲み', 'お酒', '騒ぎ'],
     city: ['都会', '街', '都市', 'ショッピング', '買い物', '繁華街', 'ナイトマーケット', '夜市', '夜も', 'にぎやか', '賑やか'],
-    sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産'],
+    sightseeing: ['観光', '遺跡', '寺院', '食べ歩き', '世界遺産', '街歩き', '街並み', '旧市街', '古い町並み', '町歩き', '散策'],
     // 食事の言葉。気分（scene/mood）は決めず、food=1 で食事を楽しめる島を前にする（2026-12-29）。
     // 気分の選択肢に「グルメ」を足すのは見送り。自由入力の食事の検索がさらに増えたら検討する
     food: ['ご飯', 'ごはん', '食事', 'グルメ', '料理', '美味し', 'おいし', 'シーフード', '海鮮', '屋台', '食べ歩き', 'ローカル飯', '飯がうまい', '朝市']
@@ -254,6 +257,9 @@
     t = removeNegated(noisy.t, MOOD_WORDS.beach.concat(MOOD_WORDS.relax, MOOD_WORDS.resort, MOOD_WORDS.activity, MOOD_WORDS.food)).t;
     var f = {};
     for (var k in MOOD_WORDS) { f[k] = hasAny(t, MOOD_WORDS[k]); }
+    // 「街歩き」「街並み」「旧市街」の「街」は夜の街ではない。「食べ歩き」は食事の言葉として food で拾い、観光の気分にはしない
+    f.city = hasAny(t.replace(/街歩き|街並み|旧市街/g, ''), MOOD_WORDS.city);
+    f.sightseeing = hasAny(t.replace(/食べ歩き/g, ''), MOOD_WORDS.sightseeing);
     // 「夜遊び」は party。activity の「遊び」で拾わないよう先に外す
     if (t.indexOf('夜遊び') !== -1 && !hasAny(t.replace(/夜遊び/g, ''), MOOD_WORDS.activity)) { f.activity = false; }
     // 海での過ごし方（遊ぶ・ホテル）と夜の希望（パーティ・街）が両方ある時は、片方に絞らず組み合わせる（「海で遊んで夜はバー」）。
@@ -261,9 +267,11 @@
     var night = t.indexOf('夜遊び') !== -1 || f.city ? 'city' : (f.party ? 'party' : null);
     var sea = f.activity ? 'activity' : (f.resort ? 'resort' : null);
     if (night && sea) { return sea + '_' + night; }
-    // 街・夜遊びの言葉は「夜もにぎやかなビーチ」、パーティは「パーティの島」。観光だけの言葉は今の選択肢に無いので拾わない
+    // 街・夜遊びの言葉は「夜もにぎやかなビーチ」、パーティは「パーティの島」
     if (night === 'city') { return 'city_beach'; }
     if (f.party) { return 'party_island'; }
+    // 観光の言葉は「街歩きも楽しむ」。ただし夜・遊ぶ・ホテルの言葉があればそちら（「リゾートに泊まって観光も」はホテル）
+    if (f.sightseeing && !f.activity && !f.resort) { return 'city_sightseeing'; }
     if (f.activity) { return 'beach_activity'; }
     if (f.resort) { return 'resort_relax'; }
     if (f.beach || f.relax || noisy.hit) { return 'island_relax'; }

@@ -1339,6 +1339,8 @@
   .blogmura-banners-row { display: flex; align-items: center; gap: 0.75rem; }
   .author-card { display: flex; align-items: center; gap: 1rem; margin: 2rem 0; padding: 1.25rem; background: var(--sb-cream); border-radius: 10px; }
   .author-card-avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: 50% 12%; flex-shrink: 0; }
+  /* TRiPxTRiP名義の記事はマスコットの象（検索ポップアップ・理由文の吹き出しと同じ画像）。背景透過で横長なので丸の中に収める */
+  .author-card-avatar--mascot { object-fit: contain; object-position: center; background: var(--sb-cream); border: 1px solid var(--sb-border); padding: 7px; box-sizing: border-box; }
   .author-card-name { font-weight: 700; color: var(--sb-green-dark); margin: 0 0 0.25rem; }
   .author-card-bio { font-size: 0.85rem; color: var(--sb-brown-soft); margin: 0; }
 

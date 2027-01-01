@@ -321,4 +321,32 @@ assert.equal(food('静かな島'), undefined);
 assert.equal(SW.toQuery({ food: true }).indexOf('food=1') !== -1, true);
 assert.equal(SW.freeTextEvent('ご飯が美味しい島', SW.parseFreeText('ご飯が美味しい島')).matched.indexOf('food') !== -1, true);
 
+// --- GA4 の入力ログから追加（2027-01-01） ---
+// 「シルバーウィーク」の「バー」をパーティと誤認しない
+assert.deepEqual(SW.parseFreeText('シルバーウィークに子連れで5泊6日、プール付きホテルでゆっくり'),
+  { scene: 'sea', mood: 'resort_relax', month: 9, nights: '6' });
+assert.equal(mood('シルバーウイークに'), undefined);
+assert.equal(mood('バーで飲みたい'), 'party_island');
+// 「お酒は飲まない」「no nightlife」は打ち消し
+assert.equal(mood('お酒は飲まない、朝ヨガとスパで整えたい'), 'resort_relax');
+assert.equal(mood('お酒は飲めないので静かに'), 'island_relax');
+assert.deepEqual(SW.parseFreeText('koh jum February, no nightlife please'),
+  { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'ジャム島' });
+assert.equal(mood('no party'), 'island_relax');
+assert.equal(mood('nightlife'), mood('ナイトライフ'));
+// ジャム島
+assert.equal(country('ジャム島へ2月に'), 'thailand');
+assert.equal(country('いちごジャム'), undefined);
+// ひらがなの「りぺとう」「3がつ」
+assert.deepEqual(SW.parseFreeText('りぺとうにいきたい 3がつ'), { scene: 'sea', mood: 'island_relax', month: 3, country: 'thailand', place: 'リペ' });
+// 「ホテル込み」は予算の話で、ホテルでまったりではない
+assert.deepEqual(SW.parseFreeText('9万円ぴったり、飛行機とホテル込みで収めたい'), { budget: '120000' });
+assert.equal(mood('ホテル込みでリゾート'), 'resort_relax');
+// 月の言葉
+assert.equal(SW.parseFreeText('大晦日に初日の出').month, 12);
+assert.equal(SW.parseFreeText('梅雨時期でも晴れやすい').month, 6);
+assert.equal(SW.parseFreeText('梅雨明けに').month, 7);
+// 食事の言葉
+assert.deepEqual(SW.parseFreeText('朝市と市場めぐり、ローカル飯がうまい港町'), { food: true });
+
 console.log('search-wizard: all tests passed');

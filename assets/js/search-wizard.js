@@ -16,7 +16,7 @@
   // 「島」は relax と組むと町の無い静かな離島に絞れる、「夜もにぎやかなビーチ」は city_base+party でパタヤ・プーケット・バリが上位に来る。
   // city_base+beach だとナイトライフ1のホアヒンが残っていたため party に変更）
   // 「街歩きも楽しむ」は2問目なしで city_sightseeing（街拠点×観光）に決まる。夜は静かな街の島（ダナン・ニャチャンなど）への入口（2027-01-02、ユーザー了承）
-  var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['city', '街歩きも楽しむ'], ['none', 'どちらでも']];
+  var SCENES = [['sea', '海を楽しむ'], ['night', '夜も楽しむ'], ['city', '街歩きも楽しむ'], ['none', 'おまかせ']];
 
   // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
   var MOODS = [

@@ -10,7 +10,8 @@ assert.deepEqual(SW.MOODS.map(m => [m.id, m.tags]), [
 ]);
 // 同じタグの組み合わせの気分が2つあると、results の表示名と戻り値が決まらない
 assert.equal(new Set(SW.MOODS.filter(m => m.tags).map(m => m.tags.slice().sort().join('+'))).size, SW.MOODS.filter(m => m.tags).length);
-// 1問目「海を楽しむ？夜も楽しむ？」→ それに合う2問目。「どちらでも」なら2問目は飛ばす
+// 1問目「海のほかに何を楽しむ？」→ それに合う2問目。「おまかせ」「街歩きも楽しむ」なら2問目は飛ばす
+assert.deepEqual(SW.SCENES.map(x => x[1]), ['海を楽しむ', '夜も楽しむ', '街歩きも楽しむ', 'おまかせ']);
 assert.deepEqual(SW.SCENES.map(x => x[0]), ['sea', 'night', 'city', 'none']);
 // 「街歩きも楽しむ」は2問目なしで街拠点×観光に決まり、月の質問へ。海に変えたら気分は消える
 assert.deepEqual(SW.answer({}, 'scene', 'city'), { scene: 'city', mood: 'city_sightseeing' });

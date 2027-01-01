@@ -224,3 +224,21 @@ console.log('All recommendation-reasons tests passed.');
   assert.deepEqual(decidingFactor(event, season, dfNy), { categories: ['theme', 'season'], text: '候補の中で年越しのカウントダウンや花火がある島' });
   assert.deepEqual(decidingFactor(season, none, dfNy), { categories: ['theme', 'season'], text: '候補の中で12月と1月がどちらもベストシーズンの島' });
 }
+
+// --- バレンタイン（theme=valentine）：3点はまとめで挙げた理由（rating_notes.couple）を書き、2点は季節の行だけ（2027-01-01） ---
+{
+  const vCtx = Object.assign({}, baseCtx, { currentMonth: 2, theme: 'valentine' });
+  const couple = { name: 'X', best_months: [12, 1, 2, 3], ratings: { valentine: 3 }, rating_notes: { couple: 'スカイブリッジから夕暮れのアンダマン海を一望できる' }, tags: {}, totalMin: 100000 };
+  const season = { name: 'Y', best_months: [1, 2], ratings: { valentine: 2 }, tags: {}, totalMin: 100000 };
+  const off = { name: 'Z', best_months: [6, 7], ratings: { valentine: 0 }, tags: {}, totalMin: 100000 };
+  const texts = d => computeRecommendationReasons(d, vCtx).map(r => r.text);
+  assert.equal(texts(couple)[0], 'カップル向けのまとめで選んだ島（スカイブリッジから夕暮れのアンダマン海を一望できる）');
+  assert.ok(texts(couple).includes('2月はベストシーズン（12〜3月）'));
+  assert.equal(texts(season)[0], '2月はベストシーズン（1〜2月）');
+  assert.ok(!texts(season).some(t => t.startsWith('カップル')));
+  assert.deepEqual(decidingFactor(couple, season, vCtx), { categories: ['theme', 'season'], text: '候補の中でカップル向けのまとめで選んだ島' });
+  assert.deepEqual(decidingFactor(season, off, vCtx), { categories: ['theme', 'season'], text: '候補の中で2月がベストシーズンの島' });
+  // ハロウィンは3点の島が無いので、2点は10月の季節の行だけ
+  const h = { name: 'H', best_months: [10], ratings: { halloween: 2 }, tags: {}, totalMin: 100000 };
+  assert.equal(computeRecommendationReasons(h, Object.assign({}, baseCtx, { currentMonth: 10, theme: 'halloween' }))[0].text, '10月はベストシーズン');
+}

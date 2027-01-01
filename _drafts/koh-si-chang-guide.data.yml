@@ -56,7 +56,7 @@ destinations: |
       ragu: [TR03, SC03, HT06, HT03]
     url: /2027/01/06/koh-si-chang-guide/
     tags: { beach: 2, resort: 2, island: 4, city_base: 2, sightseeing: 4, relax: 4, party: 1, activity: 2 }
-    ratings: { newyear: 2 }
+    ratings: { newyear: 2, valentine: 2, whiteday: 0, halloween: 0 }
     beach_name: "タムパン・ビーチ"
     beach_visibility: 2
     beach_underwater: 2

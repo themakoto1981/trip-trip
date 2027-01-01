@@ -112,8 +112,22 @@
         return null;
       },
       decisive: { 3: '候補の中で年越しのカウントダウンや花火がある島', 2: '候補の中で12月と1月がどちらもベストシーズンの島' }
-    }
+    },
+    valentine: monthTheme('valentine', 2, 'couple', 'カップル向けのまとめで選んだ島'),
+    whiteday: monthTheme('whiteday', 3, 'couple', 'カップル向けのまとめで選んだ島'),
+    halloween: monthTheme('halloween', 10, 'halloween', 'ハロウィンのイベントがある島')
   };
+  // 1つの月に結び付く言葉（バレンタイン＝2月など）。2点（その月がベストシーズン）は季節の行がそのまま書くので、
+  // 理由の行は3点（記事に書いた根拠 rating_notes.<noteKey>）の時だけ出す
+  function monthTheme(key, month, noteKey, label) {
+    return {
+      line: function (d) {
+        var note = d.rating_notes && d.rating_notes[noteKey];
+        return themeRating(d, key) === 3 && note ? label + '（' + note + '）' : null;
+      },
+      decisive: { 3: '候補の中で' + label, 2: '候補の中で' + month + '月がベストシーズンの島' }
+    };
+  }
 
   function computeRecommendationReasons(d, ctx) {
     var nights = ctx.nights || 3;

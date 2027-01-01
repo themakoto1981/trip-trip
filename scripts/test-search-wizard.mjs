@@ -85,7 +85,7 @@ assert.deepEqual(SW.parseFreeText('週末にベトナム'), { nights: '2', count
 assert.deepEqual(SW.parseFreeText('1週間くらい'), { nights: '6' });
 assert.deepEqual(SW.parseFreeText('今月行けるところ'), { month: 'now' });
 // 月の言葉（2026-12-28）：連休・行事・季節も月として拾い、月の質問を飛ばす
-assert.deepEqual(SW.parseFreeText('正月に秘境的な島に行きたい'), { scene: 'sea', mood: 'island_relax', month: 1 });
+assert.deepEqual(SW.parseFreeText('正月に秘境的な島に行きたい'), { scene: 'sea', mood: 'island_relax', month: 1, theme: 'newyear' });
 assert.equal(SW.parseFreeText('お正月休みに').month, 1);
 assert.equal(SW.parseFreeText('年末年始に海外').month, 1);
 assert.equal(SW.parseFreeText('年明けに').month, 1);
@@ -261,7 +261,7 @@ assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'sea', mood
 assert.deepEqual(SW.parseFreeText(''), {});
 
 // --- 自由入力の記録（2026-12-28）：GA4 に送る中身。個人情報らしき入力は丸ごと送らない ---
-assert.deepEqual(SW.freeTextEvent('正月に秘境的な島', SW.parseFreeText('正月に秘境的な島')), { text: '正月に秘境的な島', matched: 'mood,month' });
+assert.deepEqual(SW.freeTextEvent('正月に秘境的な島', SW.parseFreeText('正月に秘境的な島')), { text: '正月に秘境的な島', matched: 'mood,month,theme' });
 assert.deepEqual(SW.freeTextEvent('よくわからない', {}), { text: 'よくわからない', matched: 'none' });
 assert.deepEqual(SW.freeTextEvent('  タイ　で\n 3泊 ', SW.parseFreeText('タイで3泊')), { text: 'タイ で 3泊', matched: 'nights,country' });
 assert.equal(SW.freeTextEvent('あ'.repeat(150), {}).text.length, 100);
@@ -344,8 +344,8 @@ assert.deepEqual(SW.parseFreeText('ポートバートンに行きたい 2月'), 
 assert.deepEqual(SW.parseFreeText('port barton in February'), { month: 2, country: 'philippines', place: 'ポートバートン' });
 assert.equal(mood('ポートバートンでバーに行きたい'), 'party_island');
 // 「バレンタイン」の「タイ」はタイではなく2月。ホワイトデー・ハロウィン・元日も時期として拾う
-assert.deepEqual(SW.parseFreeText('バレンタインに恋人と星空ディナー'), { month: 2 });
-assert.deepEqual(SW.parseFreeText('バレンタインにタイへ'), { month: 2, country: 'thailand' });
+assert.deepEqual(SW.parseFreeText('バレンタインに恋人と星空ディナー'), { month: 2, theme: 'valentine' });
+assert.deepEqual(SW.parseFreeText('バレンタインにタイへ'), { month: 2, country: 'thailand', theme: 'valentine' });
 assert.equal(SW.parseFreeText('ホワイトデーに行きたい').month, 3);
 assert.equal(SW.parseFreeText('ハロウィンに行きたい').month, 10);
 assert.equal(SW.parseFreeText('元日に行きたい').month, 1);
@@ -369,7 +369,14 @@ assert.deepEqual(SW.parseFreeText('年越し'), { month: 1, theme: 'newyear' });
 assert.equal(SW.parseFreeText('カウントダウンを海外の島で').theme, 'newyear');
 assert.equal(SW.parseFreeText('大晦日にビーチ').theme, 'newyear');
 assert.equal(SW.parseFreeText('年末年始にタイ').theme, 'newyear');
-assert.equal(SW.parseFreeText('正月休みに').theme, undefined);
+assert.equal(SW.parseFreeText('正月休みに').theme, 'newyear');
+assert.equal(SW.parseFreeText('元日に行きたい').theme, 'newyear');
+// バレンタイン・ホワイトデー・ハロウィンも基準つきの言葉（theme）。月も一緒に決まる
+assert.equal(SW.parseFreeText('ホワイトデーに行きたい').theme, 'whiteday');
+assert.equal(SW.parseFreeText('ハロウィンに行きたい').theme, 'halloween');
+assert.equal(SW.toQuery(SW.parseFreeText('バレンタイン')), 'month=2&nights=3&theme=valentine');
+assert.equal(SW.fromQuery('?month=10&theme=halloween').theme, 'halloween');
+assert.deepEqual(SW.freeTextEvent('バレンタイン', SW.parseFreeText('バレンタイン')), { text: 'バレンタイン', matched: 'month,theme' });
 assert.equal(SW.toQuery({ month: 1, theme: 'newyear' }), 'month=1&nights=3&theme=newyear');
 assert.equal(SW.fromQuery('?month=1&theme=newyear').theme, 'newyear');
 assert.equal(SW.fromQuery('?theme=unknown').theme, undefined);

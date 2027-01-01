@@ -134,7 +134,7 @@ layout: default
   var food = params.get('food') === '1';
   // 検索ワードごとの基準（「年越し」→ newyear）。destinations.yml の ratings.<theme> で並べ、根拠をおすすめ理由に書く
   var theme = params.get('theme') || '';
-  var themeLabelMap = { newyear: '年越し' };
+  var themeLabelMap = { newyear: '年越し', valentine: 'バレンタイン', whiteday: 'ホワイトデー', halloween: 'ハロウィン' };
 
   var nightsLabelMap = { 1: '1泊2日', 2: '2泊3日', 3: '3泊4日', 4: '4泊5日', 6: '5泊以上' };
   var budgetLabelMap = { '80000': '8万円まで', '120000': '12万円まで', '180000': '18万円まで', '250000': '25万円まで', '400000': '40万円まで', '999999999': '上限なし' };

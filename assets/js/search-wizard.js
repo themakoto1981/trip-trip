@@ -142,7 +142,10 @@
   // 検索ワードごとの基準点（destinations.yml の ratings.<キー>）で結果を並べる言葉。基準の定義は destinations.yml の先頭に書く。
   // 言葉を足す時は、基準を決めて全島に点数を付けること（2027-01-01、ユーザー指示）
   var THEME_WORDS = {
-    newyear: ['年越し', 'カウントダウン', '大晦日', '年末年始']
+    newyear: ['年越し', 'カウントダウン', '大晦日', '年末年始', '元日', '正月'],
+    valentine: ['バレンデー'],
+    whiteday: ['ホワイトデー'],
+    halloween: ['ハロウィン']
   };
   var BUDGET_OPTIONS = [80000, 120000, 180000, 250000, 400000];
 
@@ -216,8 +219,8 @@
   var NOISE_WORDS = /タイミング|タイプ|タイム|ネクタイ|バリバリ|バリアフリー|バリエーション|ギリギリ|バーベキュー|オーバー|メンバー|カバー|レストラン/g;
   function normalize(text) {
     var s = fromHiragana(fromEnglish(toHalfWidth(text || '')));
-    // 「バレンタイン」は「タイ」を含むので、国の言葉として拾う前に時期（2月）に置き換える
-    return s.replace(/バレンタイン/g, '2月').replace(/ダイバー/g, 'ダイビング').replace(NOISE_WORDS, '');
+    // 「バレンタイン」は「タイ」を含むので、国の言葉として拾う前に時期（2月）と「タイ」を含まない目印（THEME_WORDS.valentine）に置き換える
+    return s.replace(/バレンタイン/g, '2月バレンデー').replace(/ダイバー/g, 'ダイビング').replace(NOISE_WORDS, '');
   }
   function hasAny(text, words) {
     for (var i = 0; i < words.length; i++) { if (text.indexOf(words[i]) !== -1) { return true; } }

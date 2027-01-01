@@ -57,7 +57,7 @@ destinations: |
       ragu: [TR10, TR03, SC03, HT11, HT14]
     url: /2027/01/03/quy-nhon-guide/
     tags: { beach: 4, resort: 4, island: 1, city_base: 4, sightseeing: 4, relax: 4, party: 1, activity: 3 }
-    ratings: { newyear: 0 }
+    ratings: { newyear: 0, valentine: 0, whiteday: 2, halloween: 0 }
     beach_name: "キーコー・ビーチ"
     beach_visibility: 4
     beach_underwater: 3

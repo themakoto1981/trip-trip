@@ -76,6 +76,17 @@ data.each_with_index do |entry, i|
   else
     errors << "#{label}: missing ratings.newyear"
   end
+  # valentine・whiteday・halloween は対象月が best_months なら2、さらに記事の根拠（rating_notes）があれば3
+  { 'valentine' => [2, 'couple'], 'whiteday' => [3, 'couple'], 'halloween' => [10, 'halloween'] }.each do |key, (month, note_key)|
+    unless ratings.is_a?(Hash) && ratings.key?(key)
+      errors << "#{label}: missing ratings.#{key}"
+      next
+    end
+    months = entry['best_months'].is_a?(Array) ? entry['best_months'] : []
+    note = entry['rating_notes'].is_a?(Hash) ? entry['rating_notes'][note_key] : nil
+    expected = months.include?(month) ? (note.is_a?(String) && !note.empty? ? 3 : 2) : 0
+    errors << "#{label}: ratings.#{key} must be #{expected} (best_months・rating_notes.#{note_key} から)" unless ratings[key] == expected
+  end
 
   if entry['flight_min'].is_a?(Numeric) && entry['flight_max'].is_a?(Numeric) && entry['flight_min'] > entry['flight_max']
     errors << "#{label}: flight_min > flight_max"

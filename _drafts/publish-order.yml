@@ -3,7 +3,6 @@
 # 公開した行はこのファイルから削除する。各下書きのfront matterのdateとdata.ymlのurlはこの日付に合わせる（クラウド側の保険タスクはfront matterのdateで下書きを選ぶため）。順番を変えたら3か所とも直す。
 # 国ページの新設（taiwan・india）はユーザー承認済み。
 # 2027-01-01：プエルトガレラは復路の高速船（バラテロ港08:15発）が12goで見つからず旅程の組み直しが必要なため、1/8に後ろ倒し（クラウド側の注記はcontent-plan.md）。
-- { date: 2027-01-02, slug: cat-ba-guide }
 - { date: 2027-01-03, slug: quy-nhon-guide }
 - { date: 2027-01-04, slug: samal-guide }
 - { date: 2027-01-05, slug: xiaoliuqiu-guide }

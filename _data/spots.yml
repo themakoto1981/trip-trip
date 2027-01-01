@@ -3740,3 +3740,59 @@ port-barton-guide:
     letter: "ら"
     url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D11282358"
     image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/817041614.jpg?k=26263cf14e97fb30a768507ccbe7578f2cd26c88ff0743a254b8168340eacf4c&o="
+cat-ba-guide:
+  - name: ランハ湾
+    lat: 20.7237207
+    lng: 107.0465615
+    desc: 石灰岩の小島が並ぶ湾。ボートツアーでカヤックや海水浴が楽しめる
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg/960px-Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+    category: beach
+    tags: ["絶景", "カヤック"]
+  - name: カットコー1ビーチ
+    lat: 20.7177766
+    lng: 107.0527438
+    desc: 町の近くにある砂浜。リゾートが並ぶ
+    category: beach
+    tags: ["ビーチ"]
+  - name: キャノン砦
+    lat: 20.7212836
+    lng: 107.0537112
+    desc: 町の近くの丘の上にある旧砲台。町と湾を見下ろせる
+    category: spot
+    tags: ["絶景", "歴史"]
+  - name: グーラム山（カットバ国立公園）
+    lat: 20.7933929
+    lng: 106.9989653
+    desc: 国立公園の森の中の山。展望台から森と山並みを見渡せる
+    category: spot
+    tags: ["自然", "トレッキング"]
+  - name: モンキー島
+    lat: 20.7279523
+    lng: 107.0794128
+    desc: 町の沖にある小島。ボートで渡る
+    category: beach
+    tags: ["離島"]
+  - name: "Catba Buffalo Hostel"
+    lat: 20.7439387
+    lng: 107.0293626
+    desc: "やす旅向け、町の北西のランハ湾側にあるホステル（クチコミ評価9.1）"
+    type: hotel
+    letter: "や"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D15889966"
+    image: "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/604314607.jpg?k=8a8f90bb44e0f44090de7e4bfd4c22d25cdda56314ad8997dc14c879f06331a3&o="
+  - name: "Flamingo Cat Ba Sea & Sand Resort"
+    lat: 20.7184694
+    lng: 107.0527976
+    desc: "ゆる旅向け、カットコー1ビーチ沿いの星4つのリゾート（クチコミ評価8.4）"
+    type: hotel
+    letter: "ゆ"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D92198935"
+    image: "https://pix8.agoda.net/hotelImages/92198935/0/0d2f2e9d4231e3fa5ebd181de7442df3.jpg?ce=3&s=1024x768"
+  - name: "Flamingo Cat Ba Resort"
+    lat: 20.7193634
+    lng: 107.0541541
+    desc: "らぐ旅向け、カットコー1ビーチ沿いの星5つのリゾート（クチコミ評価8.5）"
+    type: hotel
+    letter: "ら"
+    url: "https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D21971824"
+    image: "https://pix8.agoda.net/hotelImages/21971824/0/8a29485797b011f2ce2e71e197236997.jpg?ce=4&s=1024x768"

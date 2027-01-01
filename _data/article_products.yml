@@ -673,3 +673,14 @@ port-barton-guide:
       order: 2
       reason: "ツインリーフでのシュノーケリング中や、ボートの上での撮影に"
       status: active
+cat-ba-guide:
+  heading: "持っていくと便利なもの"
+  items:
+    - product_id: water-shoes
+      order: 1
+      reason: "ランハ湾のカヤックや、ボートの乗り降りで"
+      status: active
+    - product_id: waterproof-phone-case
+      order: 2
+      reason: "ランハ湾のボートツアーやカヤック中の撮影に"
+      status: active

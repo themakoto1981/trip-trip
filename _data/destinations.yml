@@ -3376,3 +3376,51 @@
   beach_underwater: 2
   beach_sand: 3
   beach_waves: "なし"
+- name: カットバ島
+  en_name: "Cat Ba Island, Vietnam"
+  tripcom_city_id: 6942
+  tripcom_city_name: "Haiphong"
+  slug: cat-ba-guide
+  country: ベトナム
+  country_slug: vietnam
+  description: "ハロン湾の南に浮かぶ、島の多くが国立公園の森に覆われた島。ハノイの空港からバスとフェリーで約4時間30分。石灰岩の小島が並ぶランハ湾のボートツアーや、カットコー1ビーチ、グーラム山の森歩きが楽しめる。"
+  lat: 20.76
+  lng: 107.00
+  flight_min: 74000
+  flight_max: 116000
+  flight_min_kansai: 68000
+  flight_max_kansai: 158000
+  hotel_min: 3100
+  hotel_max: 19800
+  transport_min: 1500
+  transport_max: 4000
+  food_min: 1500
+  food_max: 4000
+  yasu_hotel: 3200
+  yasu_transport: 1500
+  yasu_food: 1500
+  yuru_hotel: 13500
+  yuru_transport: 2500
+  yuru_food: 2500
+  ragu_hotel: 19700
+  ragu_transport: 4000
+  ragu_food: 4000
+  flight_hours: "約5時間〜5時間40分（成田・関西からハノイまで直行便）＋空港からバス＋フェリーで約4時間30分（当日着）"
+  recommended_nights: "4泊以上"
+  visa: "不要（45日以内）"
+  photo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg/960px-Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+  photo_credit_url: "https://commons.wikimedia.org/wiki/File:Lan_Ha_Bay-Cat_Ba_Vietnam-Andres_Larin.jpg"
+  suited_for: [friends, couple, solo, family]
+  best_months: [5, 6]
+  budget_tags:
+    yasu: [TR02, TR03, SC01, HT16]
+    yuru: [TR03, SC01, HT03]
+    ragu: [TR03, SC01, HT11]
+  url: /2027/01/02/cat-ba-guide/
+  tags: { beach: 3, resort: 3, island: 5, city_base: 2, sightseeing: 5, relax: 3, party: 2, activity: 5, food_market: 0, food_seafood: 1, food_variety: 0 }
+  ratings: { newyear: 0, valentine: 0, whiteday: 0, halloween: 0 }
+  beach_name: "カットコー1ビーチ"
+  beach_visibility: 2
+  beach_underwater: 2
+  beach_sand: 3
+  beach_waves: "なし"

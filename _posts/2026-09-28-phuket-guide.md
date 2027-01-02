@@ -247,6 +247,90 @@ excerpt: "アンダマン海に浮かぶタイ最大の島プーケット。ビ�
 **5日目（帰国日）**
 - 07:20　関空着
 
+## おすすめ旅程（やす旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 23:30　羽田空港へ
+{% include transit-flight.html hub="singapore" route="haneda" tier="yasu_night" dir="out" %}
+
+**2日目**
+- 08:45　乗り継ぎ（シンガポールで約3時間20分）
+- 12:00　シンガポール発（スクート、プーケット行き、約2時間5分）
+- 13:05　プーケット空港着
+- 13:35　タクシーでパトンへ（約1時間）
+- 14:35　[C&N Hotel Patong](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D836197)にチェックイン（パトンの手頃なホテル、クチコミ評価8.5）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D836197" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/836197/0/d70f5447af6e1b90f1364581c937cdc2.jpeg?va=1&ce=3&s=1024x768" alt="C&N Hotel Patong" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 16:00　パトンビーチでのんびり
+- 19:00　バングラ通り周辺で夕食
+
+## おすすめ旅程（ゆる旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:30　羽田空港へ
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 05:30　入国審査のあと、国内線の乗継カウンターへ
+- 07:40　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 09:10　プーケット空港着
+- 09:40　タクシーでパトンへ（約1時間）
+- 10:40　[The Crib Patong](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D567170)に荷物を預ける（パトンのブティックホテル、クチコミ評価8.3）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D567170" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/567170/0/bb405141d9c27e5d6f3cd640e2a0f22f.jpeg?va=1&ce=2&s=1024x768" alt="The Crib Patong" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　パトンビーチでのんびり
+- 14:00　チェックイン
+- 19:00　バングラ通り周辺で夕食
+
+## おすすめ旅程（ゆる旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　関空へ
+{% include transit-flight.html hub="bangkok" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 05:30　入国審査のあと、国内線の乗継カウンターへ
+- 07:40　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 09:10　プーケット空港着
+- 09:40　タクシーでパトンへ（約1時間）
+- 10:40　[The Crib Patong](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D567170)に荷物を預ける（パトンのブティックホテル、クチコミ評価8.3）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D567170" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/567170/0/bb405141d9c27e5d6f3cd640e2a0f22f.jpeg?va=1&ce=2&s=1024x768" alt="The Crib Patong" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　パトンビーチでのんびり
+- 14:00　チェックイン
+- 19:00　バングラ通り周辺で夕食
+
+## おすすめ旅程（らぐ旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:30　羽田空港へ
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 05:30　入国審査のあと、国内線の乗継カウンターへ
+- 07:40　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 09:10　プーケット空港着
+- 09:40　専用車でパトンへ（約1時間）
+- 10:40　[Diamond Cliff Resort and Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10893)に荷物を預ける（パトンビーチを見下ろす高台のリゾート、クチコミ評価8.6）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10893" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10893/0/5e458797b2e8bcb168076b4444343d41.jpeg?va=1&s=1024x768" alt="Diamond Cliff Resort and Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　ホテルのプールでのんびり
+- 14:00　チェックイン
+- 19:00　ホテルのレストランで夕食
+
+## おすすめ旅程（らぐ旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　関空へ
+{% include transit-flight.html hub="bangkok" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 05:30　入国審査のあと、国内線の乗継カウンターへ
+- 07:40　バンコク発（タイ国際航空、プーケット行き、約1時間30分）
+- 09:10　プーケット空港着
+- 09:40　専用車でパトンへ（約1時間）
+- 10:40　[Diamond Cliff Resort and Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10893)に荷物を預ける（パトンビーチを見下ろす高台のリゾート、クチコミ評価8.6）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10893" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10893/0/5e458797b2e8bcb168076b4444343d41.jpeg?va=1&s=1024x768" alt="Diamond Cliff Resort and Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　ホテルのプールでのんびり
+- 14:00　チェックイン
+- 19:00　ホテルのレストランで夕食
+
 ## おすすめビーチ・スポット
 
 - **パトンビーチ**：ナイトライフも充実するプーケット随一の繁華ビーチ

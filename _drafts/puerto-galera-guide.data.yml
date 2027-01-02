@@ -1,6 +1,6 @@
 # 公開時にそのまま追記するデータ（_drafts/puerto-galera-guide.md 用）
 # 公開手順：
-#   0. マニラ⇔バタンガス港のバス（マニラ06:00発・バタンガス港10:00発）と高速船（バタンガス09:45発・バラテロ08:15発）を12go.asiaで公開日に近い日付で再確認する
+#   0. マニラ⇔バタンガス港のバス（空港T3 10:00発のRRCG・バタンガス港12:00発のCeres）と高速船（バタンガス09:45発・12:45発、バラテロ10:00発）を12go.asiaで公開日に近い日付で再確認する
 #   1. _drafts/puerto-galera-guide.md → _posts/YYYY-MM-DD-puerto-galera-guide.md にリネームし、front matterの date も同じ日付にする
 #   2. destinations: を _data/destinations.yml、spots: を _data/spots.yml、article_products: を _data/article_products.yml の末尾に追記（url の日付を公開日に合わせる）
 #   3. ruby scripts/validate_destinations.rb を実行
@@ -30,7 +30,7 @@ destinations: |
     transport_max: 6000
     food_min: 2000
     food_max: 5000
-    yasu_hotel: 6400
+    yasu_hotel: 5800
     yasu_transport: 2000
     yasu_food: 2000
     yuru_hotel: 11700

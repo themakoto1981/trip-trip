@@ -51,6 +51,7 @@ exclude:
   - persona.md
   - references.md
   - content-plan.md
+  - docs/
   - scripts/
   - review-reports/
   - .env.example

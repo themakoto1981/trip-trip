@@ -186,6 +186,7 @@ layout: default
   </script>
   <script src="{{ '/assets/js/departure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="{{ '/assets/js/budget-nights.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/assets/js/trip-stretch.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCQd0WmNOB9Xz5Km4xwmAxV3v8Y5pwHIuo"></script>
   <script>
   (function () {
@@ -375,8 +376,12 @@ layout: default
         nightsByTierDep[tierName][dep] = parsed;
       });
     });
+    // 右上の泊数で変えた時の泊数（プラン×発着ごと）。機内泊の数は変わらない
+    var nightsOverride = {};
     function nightsInfo(tierName, dep) {
-      return (nightsByTierDep[tierName] && nightsByTierDep[tierName][dep]) || { nights: nights, away: 0, awayLabel: '' };
+      var info = (nightsByTierDep[tierName] && nightsByTierDep[tierName][dep]) || { nights: nights, away: 0, awayLabel: '' };
+      var o = nightsOverride[tierName] && nightsOverride[tierName][dep];
+      return o != null ? { nights: o, away: info.away, awayLabel: info.awayLabel } : info;
     }
     function nightsFor(tierName, dep) {
       return nightsInfo(tierName, dep).nights;
@@ -1239,6 +1244,8 @@ layout: default
       // tierName -> { tokyo: timelineWrapEl|undefined, kansai: timelineWrapEl|undefined }
       // 見出しに「東京発」「関西発」の表記が無い記事（未対応記事）は東京発として扱う
       var itineraryRegistry = {};
+      // 泊数の切り替えで描き直す旅程（プラン×発着ごと。元の日の並び・元の泊数・描き直す関数）
+      var stretchEntries = [];
 
       // ラン島トライアルのみ：旅程の各項目をキーワードから線画アイコン＋タグで表示する
       var itineraryIconPaths = {
@@ -1365,9 +1372,10 @@ layout: default
           noteDiv.innerHTML = n.innerHTML;
           timelineWrap.appendChild(noteDiv);
         });
-        dayBlocks.forEach(function (block) {
+        // 1日分の表示。block = { label, items: [{ html, text }], added }（泊数を変えた時も同じ関数で描き直す）
+        function buildDayDiv(block) {
           var dayDiv = document.createElement('div');
-          dayDiv.className = 'itinerary-day';
+          dayDiv.className = 'itinerary-day' + (block.added ? ' itinerary-day-added' : '');
           var titleDiv = document.createElement('div');
           titleDiv.className = 'itinerary-day-title';
           titleDiv.textContent = block.label;
@@ -1376,8 +1384,8 @@ layout: default
           listUl.className = 'itinerary-list';
           var lastTransportIcon = null;
           var TRANSPORT_ICONS = ['plane', 'ferry', 'taxi', 'motorbike'];
-          block.ulNode.querySelectorAll('li').forEach(function (li) {
-            var html = li.innerHTML;
+          block.items.forEach(function (li) {
+            var html = li.html;
             var idx = html.indexOf('　');
             var timeLabel = idx > -1 ? html.slice(0, idx) : '';
             var desc = idx > -1 ? html.slice(idx + 1) : html;
@@ -1385,17 +1393,17 @@ layout: default
 
             if (isSlideTrial) {
               itemLi.className = 'itinerary-item itinerary-item-rich';
-              var meta = itineraryMeta(li.textContent);
+              var meta = itineraryMeta(li.text);
               if (isTransitItinerary && meta && meta.tag === '直行便') { meta.tag = null; }
               // 地名が未知の到着行（「〇〇着」）は、直前の移動手段アイコンを引き継ぐ
-              if ((!meta || !meta.icon) && li.textContent.indexOf('着') !== -1 && lastTransportIcon) {
+              if ((!meta || !meta.icon) && li.text.indexOf('着') !== -1 && lastTransportIcon) {
                 meta = meta || {};
                 meta.icon = lastTransportIcon;
               }
               if (meta && meta.icon && TRANSPORT_ICONS.indexOf(meta.icon) !== -1) {
                 lastTransportIcon = meta.icon;
               }
-              var duration = extractDuration(li.textContent);
+              var duration = extractDuration(li.text);
               desc = stripDuration(desc, duration);
               var iconSpan = document.createElement('span');
               iconSpan.className = 'itinerary-icon';
@@ -1441,8 +1449,28 @@ layout: default
             listUl.appendChild(itemLi);
           });
           dayDiv.appendChild(listUl);
-          timelineWrap.appendChild(dayDiv);
+          return dayDiv;
+        }
+        var baseDays = dayBlocks.map(function (block) {
+          return {
+            label: block.label,
+            items: Array.prototype.map.call(block.ulNode.querySelectorAll('li'), function (li) { return { html: li.innerHTML, text: li.textContent }; })
+          };
         });
+        // 泊数を変えた時の描き直し：日の部分だけ入れ替え、注記・費用の内訳はそのまま（費用の内訳は元の泊数の金額なので隠す）
+        function renderDays(wrap, days, changed) {
+          wrap.querySelectorAll('.itinerary-day, .itinerary-stretch-note').forEach(function (el) { el.remove(); });
+          var anchor = wrap.querySelector('.itinerary-cost-breakdown');
+          if (anchor) { anchor.hidden = !!changed; }
+          if (changed) {
+            var note = document.createElement('div');
+            note.className = 'itinerary-note itinerary-stretch-note';
+            note.textContent = '選んだ泊数に合わせて、島で過ごす日を調整した旅程です（足した日は過ごし方の一例です）';
+            wrap.insertBefore(note, anchor);
+          }
+          days.forEach(function (d) { wrap.insertBefore(buildDayDiv(d), anchor); });
+        }
+        baseDays.forEach(function (d) { timelineWrap.appendChild(buildDayDiv(d)); });
         if (costNode) {
           var costDiv = document.createElement('div');
           costDiv.className = 'itinerary-cost-breakdown';
@@ -1473,6 +1501,10 @@ layout: default
           itineraryRegistry[tierName] = itineraryRegistry[tierName] || {};
           // 同じプラン・同じ発着が複数見出しにまたがることは無い想定。万一あれば後勝ち
           itineraryRegistry[tierName][headingDep] = wrap;
+          var parsedHeading = window.BudgetNights.parseHeading(headingText);
+          if (parsedHeading && window.TripStretch) {
+            stretchEntries.push({ tier: tierName, dep: headingDep, wrap: wrap, days: baseDays, base: parsedHeading.nights, render: renderDays });
+          }
           attached = true;
         });
 
@@ -1540,27 +1572,150 @@ layout: default
       if (window.console && console.error) { console.error('itinerary timeline failed:', e); }
     }
 
-    // 右上の「東京発／関西発」ボタン。前の記事で選んだ方（記憶）で表示を始める
-    if (match && hasKansaiFlight && window.Departure) {
+    // 右上の「東京発・◯泊 ▾」ボタン（2027-01-02、東京発／関西発の切り替えに泊数を加えてひとまとめに）。
+    // 押すと小さなパネルが開き、発着と泊数を選べる。発着は記憶して次の記事に引き継ぎ、泊数は記事ごとに元の旅程から始める。
+    // 泊数を変えると、各プランの旅程の「島で過ごす日」を足し引きし（assets/js/trip-stretch.js）、予算カードも計算し直す
+    var selectedNights = null; // null＝記事の旅程どおり
+    function entriesFor(dep) {
+      var list = stretchEntries.filter(function (e) { return e.dep === dep; });
+      return list.length ? list : stretchEntries.filter(function (e) { return e.dep === 'tokyo'; });
+    }
+    function entryRange(e) {
+      return window.TripStretch.range(e.days, e.base) || { min: e.base, max: e.base };
+    }
+    function nightsBounds(dep) {
+      var list = entriesFor(dep);
+      if (!list.length) { return null; }
+      var rs = list.map(entryRange);
+      var b = { min: Math.min.apply(null, rs.map(function (r) { return r.min; })), max: Math.max.apply(null, rs.map(function (r) { return r.max; })) };
+      return b.max > b.min ? b : null;
+    }
+    // 泊数を選んでいない時に表示する泊数：おすすめのゆる旅（無ければ最初のプラン）の元の泊数
+    function defaultNights(dep) {
+      var list = entriesFor(dep);
+      var yuru = list.filter(function (e) { return e.tier === 'ゆる旅'; })[0] || list[0];
+      return yuru ? yuru.base : null;
+    }
+    function refreshBudgetCards() {
+      budgetTiersByDep = {
+        tokyo: buildBudgetTiers(match.flight_min, match.flight_max, 'tokyo'),
+        kansai: buildBudgetTiers(kansaiFlightMin, kansaiFlightMax, 'kansai')
+      };
+      budgetTiersByDep.tokyo.forEach(function (t, i) {
+        var kt = budgetTiersByDep.kansai[i];
+        var row = document.querySelector('.budget-tier-row[data-tier-name="' + t[0] + '"]');
+        if (!row) { return; }
+        var amount = row.querySelector('.budget-tier-amount');
+        var nightsEl = row.querySelector('.budget-tier-nights');
+        var breakdown = row.querySelector('.budget-tier-breakdown');
+        if (amount) { amount.setAttribute('data-tokyo-amount', t[1]); amount.setAttribute('data-kansai-amount', kt[1]); }
+        if (nightsEl) { nightsEl.setAttribute('data-tokyo-nights', t[4] + '泊' + (t[4] + 1) + '日'); nightsEl.setAttribute('data-kansai-nights', kt[4] + '泊' + (kt[4] + 1) + '日'); }
+        if (breakdown) { breakdown.setAttribute('data-tokyo-breakdown', t[2]); breakdown.setAttribute('data-kansai-breakdown', kt[2]); }
+      });
+    }
+    function applyNights(n) {
+      selectedNights = n;
+      nightsOverride = {};
+      stretchEntries.forEach(function (e) {
+        if (n == null) { e.render(e.wrap, e.days, false); return; }
+        var days = window.TripStretch.stretch(e.days, e.base, n, slideSpots.length ? slideSpots : (allSpots[match.slug] || []));
+        if (!days) { e.render(e.wrap, e.days, false); return; }
+        var eff = days.length - 1;
+        e.render(e.wrap, days, eff !== e.base);
+        nightsOverride[e.tier] = nightsOverride[e.tier] || {};
+        nightsOverride[e.tier][e.dep] = eff;
+      });
+      refreshBudgetCards();
+      setDeparture(currentDeparture);
+    }
+
+    var tripSwitchCanNights = !!(window.TripStretch && (nightsBounds('tokyo') || nightsBounds('kansai')));
+    if (match && window.Departure && (hasKansaiFlight || tripSwitchCanNights)) {
       var depSwitch = document.createElement('div');
       depSwitch.id = 'dep-switch';
-      depSwitch.setAttribute('role', 'group');
-      depSwitch.setAttribute('aria-label', '出発地');
-      window.Departure.OPTIONS.forEach(function (o) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.dataset.dep = o[0];
-        b.textContent = o[1];
-        b.addEventListener('click', function () {
-          if (o[0] === currentDeparture) { return; }
-          window.Departure.save(window.localStorage, o[0]);
-          setDeparture(o[0]);
+      var toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'trip-switch-toggle';
+      toggle.setAttribute('aria-expanded', 'false');
+      var panel = document.createElement('div');
+      panel.className = 'trip-switch-panel';
+      panel.hidden = true;
+      depSwitch.appendChild(toggle);
+      depSwitch.appendChild(panel);
+
+      if (hasKansaiFlight) {
+        var depRow = document.createElement('div');
+        depRow.className = 'trip-switch-row';
+        depRow.setAttribute('role', 'group');
+        depRow.setAttribute('aria-label', '出発地');
+        window.Departure.OPTIONS.forEach(function (o) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.dataset.dep = o[0];
+          b.textContent = o[1];
+          b.addEventListener('click', function () {
+            if (o[0] === currentDeparture) { return; }
+            window.Departure.save(window.localStorage, o[0]);
+            setDeparture(o[0]);
+          });
+          depRow.appendChild(b);
         });
-        depSwitch.appendChild(b);
+        panel.appendChild(depRow);
+      }
+
+      var nightsRow = document.createElement('div');
+      nightsRow.className = 'trip-switch-row trip-switch-nights';
+      nightsRow.innerHTML = '<button type="button" class="trip-switch-step" data-step="-1" aria-label="1泊へらす">－</button>' +
+        '<span class="trip-switch-nights-value" aria-live="polite"></span>' +
+        '<button type="button" class="trip-switch-step" data-step="1" aria-label="1泊ふやす">＋</button>';
+      var resetBtn = document.createElement('button');
+      resetBtn.type = 'button';
+      resetBtn.className = 'trip-switch-reset';
+      resetBtn.textContent = '記事の旅程に戻す';
+      panel.appendChild(nightsRow);
+      panel.appendChild(resetBtn);
+
+      var updateTripSwitch = function () {
+        var depLabel = currentDeparture === 'kansai' ? '関西発' : '東京発';
+        var bounds = nightsBounds(currentDeparture);
+        var shown = selectedNights != null ? selectedNights : defaultNights(currentDeparture);
+        nightsRow.hidden = !bounds;
+        resetBtn.hidden = !bounds || selectedNights == null;
+        if (bounds && shown != null) {
+          nightsRow.querySelector('.trip-switch-nights-value').textContent = shown + '泊' + (shown + 1) + '日';
+          nightsRow.querySelector('[data-step="-1"]').disabled = shown <= bounds.min;
+          nightsRow.querySelector('[data-step="1"]').disabled = shown >= bounds.max;
+        }
+        toggle.textContent = (hasKansaiFlight ? depLabel : '') + (hasKansaiFlight && bounds && shown != null ? '・' : '') + (bounds && shown != null ? shown + '泊' : '') + ' ▾';
+      };
+      nightsRow.querySelectorAll('.trip-switch-step').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var bounds = nightsBounds(currentDeparture);
+          var cur = selectedNights != null ? selectedNights : defaultNights(currentDeparture);
+          if (!bounds || cur == null) { return; }
+          var next = Math.max(bounds.min, Math.min(bounds.max, cur + parseInt(b.dataset.step, 10)));
+          applyNights(next);
+        });
       });
+      resetBtn.addEventListener('click', function () { applyNights(null); });
+      toggle.addEventListener('click', function () {
+        panel.hidden = !panel.hidden;
+        toggle.setAttribute('aria-expanded', panel.hidden ? 'false' : 'true');
+      });
+      document.addEventListener('click', function (ev) {
+        if (!panel.hidden && !depSwitch.contains(ev.target)) { panel.hidden = true; toggle.setAttribute('aria-expanded', 'false'); }
+      });
+      departureSwitchCallbacks.push(updateTripSwitch);
+
       document.body.appendChild(depSwitch);
       document.body.classList.add('has-dep-switch');
-      setDeparture(window.Departure.load(window.localStorage));
+      setDeparture(hasKansaiFlight ? window.Departure.load(window.localStorage) : 'tokyo');
+      // 検索結果などから ?nights=N で来た時は、その泊数で始める
+      var nightsParam = parseInt(new URLSearchParams(window.location.search).get('nights') || '', 10);
+      var startBounds = nightsBounds(currentDeparture);
+      if (startBounds && nightsParam > 0) {
+        applyNights(Math.max(startBounds.min, Math.min(startBounds.max, nightsParam)));
+      }
     }
 
     // 予算プラン横スライドのタブ/ドット連動＋無限ループ（ラン島トライアルのみ）

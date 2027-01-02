@@ -1245,26 +1245,75 @@
     top: calc(68px + env(safe-area-inset-top, 0px));
     right: 1rem;
     z-index: 390;
-    display: flex;
-    gap: 2px;
-    padding: 2px;
-    background: #E0EEE9; /* ブランドグリーン12%相当の不透明色（半透明だと下の本文が透ける） */
+  }
+  /* 閉じている時の表示：「東京発・4泊 ▾」（2027-01-02、泊数の切り替えを加えてひとまとめに） */
+  #dep-switch .trip-switch-toggle {
     border: none;
+    background: var(--sb-green);
+    color: #fff;
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.45rem 0.8rem;
     border-radius: 999px;
     box-shadow: 0 2px 8px rgba(30, 57, 50, 0.25);
+    cursor: pointer;
+    white-space: nowrap;
   }
-  #dep-switch button {
+  #dep-switch .trip-switch-panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    min-width: 12.5rem;
+    padding: 0.6rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(30, 57, 50, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  #dep-switch .trip-switch-panel[hidden] { display: none; }
+  #dep-switch .trip-switch-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2px;
+    padding: 2px;
+    background: #E0EEE9; /* ブランドグリーン12%相当の不透明色 */
+    border-radius: 999px;
+  }
+  #dep-switch .trip-switch-row[hidden] { display: none; }
+  #dep-switch .trip-switch-row button {
+    flex: 1 1 0;
     border: none;
     background: transparent;
     color: var(--sb-green);
     font-family: inherit;
-    font-size: 0.72rem;
+    font-size: 0.78rem;
     font-weight: 700;
-    padding: 0.38rem 0.7rem;
+    padding: 0.4rem 0.7rem;
     border-radius: 999px;
     cursor: pointer;
   }
-  #dep-switch button.active { background: var(--sb-green); color: #fff; }
+  #dep-switch .trip-switch-row button.active { background: var(--sb-green); color: #fff; }
+  #dep-switch .trip-switch-row button:disabled { opacity: 0.35; cursor: default; }
+  #dep-switch .trip-switch-nights button { flex: 0 0 2.2rem; font-size: 1rem; padding: 0.25rem 0; }
+  #dep-switch .trip-switch-nights-value { flex: 1 1 auto; text-align: center; font-size: 0.82rem; font-weight: 700; color: var(--sb-green); }
+  #dep-switch .trip-switch-reset {
+    border: none;
+    background: none;
+    color: var(--sb-green);
+    font-family: inherit;
+    font-size: 0.72rem;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0.1rem;
+  }
+  #dep-switch .trip-switch-reset[hidden] { display: none; }
+  /* 泊数に合わせて足した日は、元の旅程と見分けられるよう少し控えめに */
+  .itinerary-day-added .itinerary-day-title { opacity: 0.8; }
+  .itinerary-day-added .itinerary-day-title::after { content: '（追加）'; font-weight: 400; font-size: 0.85em; }
   /* ページ先頭では切り替えボタンが記事タイトルと同じ高さに来るので、タイトルの右側をボタンの幅だけ空ける */
   body.has-dep-switch .post-title { padding-right: 8rem; }
 

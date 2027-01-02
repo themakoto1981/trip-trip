@@ -93,3 +93,18 @@ console.log('result-ranking: all tests passed');
 const ny = (name, r) => ({ name, ratings: r === undefined ? undefined : { newyear: r } });
 assert.deepEqual(R.themeFirst([ny('A', 1), ny('B', 3), ny('C'), ny('D', 2), ny('E', 3)], 'newyear').map(d => d.name), ['B', 'E', 'D', 'A', 'C']);
 assert.deepEqual(R.themeFirst([ny('A', 1), ny('B', 3)], '').map(d => d.name), ['A', 'B']);
+
+// --- 名前で探した島だけを出し、近い島を2つ添える（2027-01-02） ---
+const phiphi = { name: 'ピピ島', lat: 7.74, lng: 98.77 };
+const krabiP = { name: 'クラビ', lat: 8.03, lng: 98.83 };
+const lantaP = { name: 'ランタ島', lat: 7.62, lng: 99.05 };
+const changP = { name: 'チャン島', lat: 12.05, lng: 102.32 };
+const huahinP = { name: 'ホアヒン', lat: 12.57, lng: 99.96 };
+const pp = R.placePicks([changP, huahinP, phiphi, krabiP, lantaP], 'ピピ');
+assert.equal(pp.hit.name, 'ピピ島');
+assert.deepEqual(pp.nearby.map(x => x.dest.name), ['クラビ', 'ランタ島']);
+assert.ok(pp.nearby[0].km > 0 && pp.nearby[0].km < 50);
+assert.equal(R.placePicks([changP], 'ピピ'), null);
+assert.equal(R.placePicks([changP], ''), null);
+// 位置の無い島は近くの島に入れない
+assert.deepEqual(R.placePicks([phiphi, { name: 'X' }], 'ピピ').nearby, []);

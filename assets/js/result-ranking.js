@@ -86,6 +86,20 @@
     return [hit].concat(list.filter(function (d) { return d !== hit; }));
   }
 
+  // 町・島の名前で探した時（2027-01-02、「ピピに行きたい 2月」でチャン島・ホアヒンが第2・第3候補に出ていた）：
+  // その島だけを候補にし、近い島を2つ添える（一緒に回る先の候補）。名前の島が無ければ null（いつもの並べ方）
+  var NEARBY_COUNT = 2;
+  function placePicks(pool, place) {
+    var hit = findPlace(pool, place);
+    if (!hit) { return null; }
+    var hasPos = function (d) { return typeof d.lat === 'number' && typeof d.lng === 'number'; };
+    var nearby = hasPos(hit) ? pool.filter(function (d) { return d !== hit && hasPos(d); })
+      .map(function (d) { return { dest: d, km: Math.round(distanceKm(hit, d)) }; })
+      .sort(function (a, b) { return a.km - b.km; })
+      .slice(0, NEARBY_COUNT) : [];
+    return { hit: hit, nearby: nearby };
+  }
+
   // 検索ワードごとの基準（「年越し」→ newyear）で探した時は、destinations.yml の ratings.<theme> が高い順に。同じ点数の中の並びは保つ
   function themeFirst(list, theme) {
     if (!theme) { return list; }
@@ -102,6 +116,6 @@
   }
 
   return { WEAK_SCORE: WEAK_SCORE, filterWeakMatches: filterWeakMatches, longerStayHint: longerStayHint,
-    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst, themeFirst: themeFirst,
+    DAYTRIP_KM: DAYTRIP_KM, distanceKm: distanceKm, dayTripPicks: dayTripPicks, placeFirst: placeFirst, placePicks: placePicks, themeFirst: themeFirst,
     foodFirst: foodFirst };
 });

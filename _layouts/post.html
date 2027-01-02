@@ -1576,6 +1576,8 @@ layout: default
     // 押すと小さなパネルが開き、発着と泊数を選べる。発着は記憶して次の記事に引き継ぎ、泊数は記事ごとに元の旅程から始める。
     // 泊数を変えると、各プランの旅程の「島で過ごす日」を足し引きし（assets/js/trip-stretch.js）、予算カードも計算し直す
     var selectedNights = null; // null＝記事の旅程どおり
+    // 横スライド（ラン島・カットバ島など）の無限ループ用の複製カードを、泊数を変えた後の中身に揃える（下の横スライドの処理で設定）
+    var resyncSlideClones = null;
     function entriesFor(dep) {
       var list = stretchEntries.filter(function (e) { return e.dep === dep; });
       return list.length ? list : stretchEntries.filter(function (e) { return e.dep === 'tokyo'; });
@@ -1627,6 +1629,7 @@ layout: default
       });
       refreshBudgetCards();
       setDeparture(currentDeparture);
+      if (resyncSlideClones) { resyncSlideClones(); }
     }
 
     var tripSwitchCanNights = !!(window.TripStretch && (nightsBounds('tokyo') || nightsBounds('kansai')));
@@ -1772,6 +1775,10 @@ layout: default
           cloneOfFirst.setAttribute('aria-hidden', 'true');
           slideEl.insertBefore(cloneOfLast, realCards[0]);
           slideEl.appendChild(cloneOfFirst);
+          resyncSlideClones = function () {
+            cloneOfLast.innerHTML = realCards[realCards.length - 1].innerHTML;
+            cloneOfFirst.innerHTML = realCards[0].innerHTML;
+          };
           goToCard(realCards[0], false);
 
           // クローンはcloneNode時点のitinerary-timeline表示状態をそのまま複製しただけで、

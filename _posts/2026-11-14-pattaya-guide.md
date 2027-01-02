@@ -321,6 +321,60 @@ excerpt: "バンコクから空港バスで約2時間半。中心部の喧騒を
 **5日目（帰国日）**
 - 07:20　関空着
 
+## おすすめ旅程（ゆる旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:30　羽田空港へ
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（パタヤ泊）**
+- 05:40　入国審査のあと、Grabタクシーでナーチョムティアンへ（約1時間30分、早朝は道が空いている）
+- 08:00　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)に荷物を預ける（ナーチョムティアンのビーチ目の前に建つホテル。客室はコンパクトだが立地の良さが魅力）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2011272/0/5594b2fe44b2615f5b55c2c3f8954eb4.jpeg?s=1024x768" alt="Zand Morada Pattaya" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 08:30　ホテル近くのカフェで朝食、ジョムティエン・ビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ジョムティエンのナイトマーケットで夕食
+
+## おすすめ旅程（ゆる旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　関空へ
+{% include transit-flight.html hub="bangkok" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（パタヤ泊）**
+- 05:30　入国審査のあと、Grabタクシーでナーチョムティアンへ（約1時間30分、早朝は道が空いている）
+- 08:00　[Zand Morada Pattaya](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2011272)に荷物を預ける（ナーチョムティアンのビーチ目の前に建つホテル。客室はコンパクトだが立地の良さが魅力）
+- 08:30　ホテル近くのカフェで朝食、ジョムティエン・ビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ジョムティエンのナイトマーケットで夕食
+
+## おすすめ旅程（らぐ旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:30　羽田空港へ
+{% include transit-flight.html hub="bangkok" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（パタヤ泊）**
+- 05:40　入国審査のあと、空港送迎サービスの専用車でナーチョムティアンへ（約1時間30分、早朝は道が空いている）
+- 08:00　[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)に荷物を預ける（ビーチ沿いのプール・ビーチクラブを備えたデザイナーズホテル）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/66231082/0/282560d9ab5efa87f5203ff3bf169ee8.jpeg?ce=3&s=1024x768" alt="The Standard, Pattaya Na Jomtien" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 08:30　ホテル近くのカフェで朝食、ジョムティエン・ビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ジョムティエンのナイトマーケットで夕食
+
+## おすすめ旅程（らぐ旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　関空へ
+{% include transit-flight.html hub="bangkok" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（パタヤ泊）**
+- 05:30　入国審査のあと、空港送迎サービスの専用車でナーチョムティアンへ（約1時間30分、早朝は道が空いている）
+- 08:00　[The Standard, Pattaya Na Jomtien](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D66231082)に荷物を預ける（ビーチ沿いのプール・ビーチクラブを備えたデザイナーズホテル）
+- 08:30　ホテル近くのカフェで朝食、ジョムティエン・ビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ジョムティエンのナイトマーケットで夕食
+
 ## おすすめビーチ・スポット
 
 - **ジョムティエン・ビーチ**：約6kmにわたって砂浜が続く、パタヤ中心部より落ち着いた雰囲気のビーチ。海の家でサマーベッドをレンタルできる

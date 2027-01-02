@@ -303,7 +303,9 @@
   }
 
   function nightsOption(n) {
-    if (n <= 2) { return '2'; }
+    // 1泊は2泊に丸めず、そのまま結果ページへ（1泊2日で組める島が無いことを伝える、2027-01-02）
+    if (n <= 1) { return '1'; }
+    if (n === 2) { return '2'; }
     if (n === 3 || n === 4) { return String(n); }
     return '6';
   }

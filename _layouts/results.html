@@ -131,6 +131,8 @@ layout: default
   var country = params.get('country') || '';
   var place = params.get('place') || '';
   var daytrip = params.get('daytrip') === '1';
+  // 1泊2日：日本発着で自信をもって組める島が無いため、島は出さずに理由と2泊3日への案内だけ出す（2027-01-02）
+  var oneNight = !daytrip && nights === 1;
   var food = params.get('food') === '1';
   // 検索ワードごとの基準（「年越し」→ newyear）。destinations.yml の ratings.<theme> で並べ、根拠をおすすめ理由に書く
   var theme = params.get('theme') || '';
@@ -249,7 +251,7 @@ layout: default
   if (themeLabelMap[theme]) { filtered = window.ResultRanking.themeFirst(filtered, theme); }
   // 町・島の名前で探した時は、その島を先頭に（「パタヤで3泊」でチャン島が第1候補にならないように）
   filtered = window.ResultRanking.placeFirst(filtered, place, countryFiltered);
-  if (!daytrip && moodResult.allWeak) {
+  if (!daytrip && !oneNight && moodResult.allWeak) {
     var warnEl4 = document.createElement('p');
     warnEl4.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl4.textContent = 'この条件では、選んだ気分に合う島が見つかりませんでした。（以下は参考情報として表示しています）';
@@ -257,7 +259,7 @@ layout: default
   }
   // 泊数が足りないだけで外れた、より気分に合う島があれば、泊数を延ばした検索へ案内する
   var stayHint = window.ResultRanking.longerStayHint(budgetFiltered, filtered, tag1, tag2);
-  if (!daytrip && stayHint && !allTooShort) {
+  if (!daytrip && !oneNight && stayHint && !allTooShort) {
     var hintNights = stayHint.nights >= 5 ? 6 : stayHint.nights;
     var hintParams = new URLSearchParams(window.location.search);
     hintParams.set('nights', String(hintNights));
@@ -267,19 +269,19 @@ layout: default
       '<a href="{{ site.baseurl }}/results/?' + hintParams.toString() + '">' + (nightsLabelMap[hintNights] || hintNights + '泊') + 'で探し直す →</a>';
     document.querySelector('.result-list-card').insertAdjacentElement('beforebegin', hintEl);
   }
-  if (!daytrip && allWavesMismatch) {
+  if (!daytrip && !oneNight && allWavesMismatch) {
     var warnEl3 = document.createElement('p');
     warnEl3.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl3.textContent = '「' + (wavesLabelMap[waves] || waves) + '」に完全一致する島が見つかりませんでした。（以下は参考情報として表示しています）';
     document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl3);
   }
-  if (!daytrip && allOffSeason) {
+  if (!daytrip && !oneNight && allOffSeason) {
     var warnEl2 = document.createElement('p');
     warnEl2.style.cssText = 'background:#F3ECE0;color:#8a6d3b;padding:0.75rem 1rem;border-radius:8px;margin-bottom:1.25rem;font-weight:600;';
     warnEl2.textContent = currentMonth + '月はベストシーズンの島がありません。（以下はオフシーズンの参考情報として表示しています）';
     document.getElementById('condition-chips').insertAdjacentElement('afterend', warnEl2);
   }
-  if (!daytrip && allTooShort) {
+  if (!daytrip && !oneNight && allTooShort) {
     var minNightsValues = withTotals.map(function (d) {
       var m = (d.recommended_nights || '').match(/(\d+)/);
       return m ? parseInt(m[1], 10) : null;
@@ -326,6 +328,11 @@ layout: default
       more.innerHTML = stayLink;
       list.appendChild(more);
     }
+  } else if (oneNight) {
+    var twoParams = new URLSearchParams(window.location.search);
+    twoParams.set('nights', '2');
+    list.innerHTML = '<li class="no-result">1泊2日で自信をもっておすすめできる島は、まだありません。日本からいちばん近いダナンでも、帰りの直行便は深夜発だけです。ホテル1泊＋機内1泊の2泊3日からになります。' +
+      '<a href="{{ site.baseurl }}/results/?' + twoParams.toString() + '">2泊3日で探す →</a></li>';
   } else if (filtered.length === 0) {
     list.innerHTML = '<li class="no-result">条件に合う島がまだ見つかりませんでした。記事は随時追加中です。</li>';
   } else {

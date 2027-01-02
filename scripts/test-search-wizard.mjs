@@ -208,6 +208,12 @@ assert.equal(nights('10日間'), '6');
 assert.equal(nights('2週間'), '6');
 assert.equal(nights('ロングステイ'), '6');
 assert.equal(nights('10日に出発'), undefined);
+// 1泊は2泊に丸めない（結果ページで「1泊2日で組める島は無い」と伝える、2027-01-02）
+assert.equal(nights('1泊2日'), '1');
+assert.equal(nights('一泊'), '1');
+assert.equal(nights('2日間'), '1');
+assert.equal(nights('2泊'), '2');
+assert.equal(SW.toQuery({ nights: '1' }), 'nights=1');
 // 予算
 const budget = t => SW.parseFreeText(t).budget;
 assert.equal(budget('プチ贅沢'), '250000');

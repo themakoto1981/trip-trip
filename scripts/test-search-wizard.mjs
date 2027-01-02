@@ -181,6 +181,12 @@ assert.equal(mood('アイランドホッピング'), 'beach_activity');
 assert.equal(mood('カップルでシュノーケル'), 'beach_activity');
 assert.equal(mood('フルムーンパーティー'), 'party_island');
 assert.equal(mood('お酒を飲みたい'), 'party_island');
+// 「コーヒー飲みながら」の「飲み」をパーティと誤認しない
+assert.deepEqual(SW.parseFreeText('ベトナムの島でコーヒー飲みながら本を読む休日 3泊'),
+  { scene: 'sea', mood: 'island_relax', nights: '3', country: 'vietnam' });
+assert.equal(mood('コーヒーを飲みながら静かに読書 3泊'), 'island_relax');
+assert.equal(mood('夜は飲み歩きたい'), 'party_island');
+assert.equal(mood('飲み屋が多い島'), 'party_island');
 assert.equal(mood('ナイトマーケットで買い物'), 'city_beach');
 assert.equal(mood('海も夜も楽しみたい'), 'city_beach');
 // 気分に結びつかない言葉は拾わない

@@ -65,7 +65,7 @@ Q6「どの国へ行く？」 どこでもいい／タイ／インドネシア�
 - 気分：MOOD_WORDS（beach/relax/resort/activity/party/city/sightseeing）の有無で決める
   - 海の過ごし方（遊ぶ・ホテル）と夜の希望（パーティ・街）が両方あれば組み合わせ（例「海で遊んで夜はバー」→ activity_party）
   - 街・夜遊び → city_beach、パーティ → party_island、観光だけ → city_sightseeing、遊ぶ → beach_activity、ホテル → resort_relax、海・のんびり・にぎやかさを嫌う → island_relax
-  - 「街歩き・街並み・旧市街」の「街」は夜の街ではない。「食べ歩き」は食事として拾う。否定（「にぎやかじゃない」など）は打ち消す
+  - 「街歩き・街並み・旧市街」の「街」は夜の街ではない。「飲み」単独はパーティにしない（飲み歩・飲み屋・飲み会・お酒で拾う）。「食べ歩き」は食事として拾う。否定（「にぎやかじゃない」など）は打ち消す
 - 食事：food の言葉 → food=1（食事3軸 food_market/food_seafood/food_variety のどれかが1の島を前に）
 - 検索ワードの基準点：THEME_WORDS → theme=<key>（destinations.yml の ratings.<key> の高い島を前に）
   - 今ある軸：newyear（年越し・カウントダウン・大晦日・年末年始・元日・正月）、valentine、whiteday、halloween
@@ -92,6 +92,7 @@ Q6「どの国へ行く？」 どこでもいい／タイ／インドネシア�
 
 ## 変更履歴
 
+- 2027-01-02：パーティの言葉「飲み」を「飲み歩・飲み屋・飲み会」に（「コーヒー飲みながら」をパーティと誤認しない）
 - 2027-01-02：1問目を「とことん海を楽しむ／ホテルを楽しむ／夜遊びも楽しむ／街歩きも楽しむ／おまかせ」に。ホテルの下に「街に近いリゾート」（resort_city）を選択肢として追加、「離島でのんびり」を海の下へ、「夜ご飯」を街の下へ（21f034f）
 - 2027-01-02：「街歩きも楽しむ」を1問目に追加、夜ご飯の選択肢を追加、theme を GA4 matched に追加
 - 2027-01-01：検索ワードの基準点（ratings）を導入（newyear、続いて valentine/whiteday/halloween）

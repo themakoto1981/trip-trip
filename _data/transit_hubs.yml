@@ -20,7 +20,8 @@ bangkok:
     yuru_ragu:
       out: { dep_time: "11:00", arr_time: "15:30", airline: "タイ国際航空", flight: "TG623", duration: "約6時間30分" }
       in:  { dep_time: "23:59", arr_time: "翌07:20", airline: "タイ国際航空", flight: "TG622", duration: "約5時間20分" }
-    # 夜発（記事右上の「夜発」で行きの日を入れ替える、2027-01-02 Googleフライトで2027年2月の便を確認）
+    # 夜発（記事右上の「夜発」で行きの日を入れ替える、2027-01-02 Googleフライトで2027年2月の便を確認）。
+    # 関空〜バンコクにANAの便は無いため JAL
     yuru_ragu_night:
       out: { dep_time: "00:45", arr_time: "05:00", airline: "JAL", flight: "", duration: "約6時間15分" }
   haneda:
@@ -30,9 +31,10 @@ bangkok:
     yuru_ragu_sameday:
       out: { dep_time: "11:05", arr_time: "16:20", airline: "ANA", flight: "", duration: "約7時間15分" }
       in:  { dep_time: "22:25", arr_time: "翌06:05", airline: "ANA", flight: "", duration: "約5時間40分" }
-    # 夜発（2027-01-02 Googleフライトで2027年2月の便を確認。同じ時間帯に ANA 0:05発・タイ国際航空 0:20発もある）
+    # 夜発（2027-01-02 Googleフライトで2027年2月の便を確認。往復でANA 157,450円〜・JAL 0:10発 165,090円〜のためANA。
+    # JAL・ANAどちらでも組める時はANAを優先する）
     yuru_ragu_night:
-      out: { dep_time: "00:10", arr_time: "05:05", airline: "JAL", flight: "", duration: "約6時間55分" }
+      out: { dep_time: "00:05", arr_time: "05:10", airline: "ANA", flight: "", duration: "約7時間5分" }
 singapore:
   arr_city_label: "シンガポール（チャンギ空港）"
   haneda:

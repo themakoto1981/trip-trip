@@ -1,11 +1,12 @@
 {
-  "last_checked": "2026-12-29",
+  "last_checked": "2027-01-02",
   "jal": {
     "last_sale_name": "JALunLun 新春セール2027",
     "announced": "2026-12-28",
     "sales_period": "2027-01-04 17:00 〜 2027-01-20 23:59（セール全体）",
     "international_air": "Coming Soon（販売期間・対象路線・運賃・搭乗期間は未発表）",
-    "international_benchmark_done": false
+    "international_benchmark_done": false,
+    "note": "2027-01-02時点で国際線の詳細は検索で確認できず。international_benchmark_doneがfalseの間は、セール名が同じでも、国際線の詳細（対象路線・運賃・搭乗期間）が公開されたら新規扱いにしてベンチマークと通知を行う。国際線を含むセール開始は2027-01-04 17:00（JST）の見込み。"
   },
   "ana": {
     "last_sale_name": "ANA国際線航空券タイムセール（2026年11月回）",

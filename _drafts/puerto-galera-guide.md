@@ -15,7 +15,7 @@ excerpt: "マニラからバスと高速船で約4〜5時間、ミンドロ島�
 日本からマニラまで直行便で飛び、**マニラで1泊してから、翌朝の長距離バスでバタンガス港へ向かい、高速船でプエルトガレラに渡ります**。
 
 - **日本からマニラ（MNL）へ**：成田・羽田・関西からフィリピン航空・セブパシフィック航空などの直行便があります（約4時間30分〜5時間30分）
-- **マニラからバタンガス港へ**：LRTブエンディア駅前などのバス乗り場から長距離バスで約2時間、片道950〜1,100円ほど。早朝から1日に何便も出ています<br><a class="schedule-tag" href="https://12go.asia/en/travel/manila-airport/batangas?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
+- **マニラからバタンガス港へ**：空港のターミナル3やLRTブエンディア駅前のバス乗り場から長距離バスで約1時間40分〜2時間、片道950〜1,250円ほど。1日に何便も出ています<br><a class="schedule-tag" href="https://12go.asia/en/travel/manila-airport/batangas?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 - **バタンガス港⇔プエルトガレラ**：高速船で約45分、片道2,500円ほど。バタンガス港発・プエルトガレラ（バラテロ港）発とも、朝から午後まで1日に何便もあります<br><a class="schedule-tag" href="https://12go.asia/en/travel/batangas/puerto-galera?z=17114820" target="_blank" rel="noopener noreferrer">12go.asiaで予約・最新スケジュール</a>
 - **島内の移動**：港とビーチの間はトライシクル（バイクタクシー）や乗り合いのジープニーで移動します
 - **入国前の手続き**：日本のパスポートなら30日以内の観光はビザ不要です。フィリピン入国前にはオンラインの電子入国登録（eTravel）が必要です
@@ -58,11 +58,11 @@ excerpt: "マニラからバスと高速船で約4〜5時間、ミンドロ島�
 - 17:20　マニラ着。入国審査後、タクシーで空港近くの[Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ（約10分）、1泊
 
 **2日目（プエルトガレラ泊）**
-- 05:15　チェックアウト、タクシーでLRTブエンディア駅前のバス乗り場へ（約20〜40分）
-- 06:00　マニラ発の長距離バスでバタンガス港へ（約2時間、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
-- 08:00　バタンガス港着、高速船の乗船手続き
-- 09:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
-- 10:30　バラテロ港着、トライシクルで[Summer Connection](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956)へ（約12分、ホワイトビーチ沿いのリゾート、クチコミ評価8.4）
+- 09:15　チェックアウト、タクシーで空港のターミナル3のバス乗り場へ（約10〜15分）
+- 10:00　ターミナル3発の長距離バス（RRCG）でバタンガス港へ（約1時間40分、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
+- 11:40　バタンガス港着、港で昼食、高速船の乗船手続き
+- 12:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
+- 13:30　バラテロ港着、トライシクルで[Summer Connection](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956)へ（約12分、ホワイトビーチ沿いのリゾート、クチコミ評価8.4）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/292956/0/c8cfdd8f120f45681ffcb9c8518d060c.jpeg?ce=3&s=1024x768" alt="Summer Connection" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 14:00　チェックイン、ビーチを散策
 
@@ -93,11 +93,11 @@ excerpt: "マニラからバスと高速船で約4〜5時間、ミンドロ島�
 - 13:35　マニラ着。入国審査後、タクシーで空港近くの[Go Hotels Manila Airport Road](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1155667)へ（約10分）、1泊
 
 **2日目（プエルトガレラ泊）**
-- 05:15　チェックアウト、タクシーでLRTブエンディア駅前のバス乗り場へ（約20〜40分）
-- 06:00　マニラ発の長距離バスでバタンガス港へ（約2時間、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
-- 08:00　バタンガス港着、高速船の乗船手続き
-- 09:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
-- 10:30　バラテロ港着、トライシクルで[Summer Connection](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956)へ（約12分、ホワイトビーチ沿いのリゾート、クチコミ評価8.4）
+- 09:15　チェックアウト、タクシーで空港のターミナル3のバス乗り場へ（約10〜15分）
+- 10:00　ターミナル3発の長距離バス（RRCG）でバタンガス港へ（約1時間40分、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
+- 11:40　バタンガス港着、港で昼食、高速船の乗船手続き
+- 12:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
+- 13:30　バラテロ港着、トライシクルで[Summer Connection](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956)へ（約12分、ホワイトビーチ沿いのリゾート、クチコミ評価8.4）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D292956" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/292956/0/c8cfdd8f120f45681ffcb9c8518d060c.jpeg?ce=3&s=1024x768" alt="Summer Connection" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 14:00　チェックイン、ビーチを散策
 
@@ -128,11 +128,11 @@ excerpt: "マニラからバスと高速船で約4〜5時間、ミンドロ島�
 - 13:40　マニラ着。入国審査後、タクシーで空港近くの[Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ（約15分）、1泊
 
 **2日目（プエルトガレラ泊）**
-- 05:15　チェックアウト、タクシーでLRTブエンディア駅前のバス乗り場へ（約20〜40分）
-- 06:00　マニラ発の長距離バスでバタンガス港へ（約2時間、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
-- 08:00　バタンガス港着、高速船の乗船手続き
-- 09:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
-- 10:30　バラテロ港着、トライシクルで[Steps Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494)へ（約19分、サバン・ビーチのそばの星4つのリゾート、クチコミ評価8.6）
+- 09:15　チェックアウト、タクシーで空港のターミナル3のバス乗り場へ（約10〜15分）
+- 10:00　ターミナル3発の長距離バス（RRCG）でバタンガス港へ（約1時間40分、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
+- 11:40　バタンガス港着、港で昼食、高速船の乗船手続き
+- 12:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
+- 13:30　バラテロ港着、トライシクルで[Steps Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494)へ（約19分、サバン・ビーチのそばの星4つのリゾート、クチコミ評価8.6）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2416494/0/0aa3dd80fa46288ddc9281a05f2aa0be.jpeg?ce=3&s=1024x768" alt="Steps Garden Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 14:00　チェックイン、ビーチを散策
 
@@ -163,11 +163,11 @@ excerpt: "マニラからバスと高速船で約4〜5時間、ミンドロ島�
 - 13:35　マニラ着。入国審査後、タクシーで空港近くの[Belmont Hotel Manila](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1061886)へ（約15分）、1泊
 
 **2日目（プエルトガレラ泊）**
-- 05:15　チェックアウト、タクシーでLRTブエンディア駅前のバス乗り場へ（約20〜40分）
-- 06:00　マニラ発の長距離バスでバタンガス港へ（約2時間、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
-- 08:00　バタンガス港着、高速船の乗船手続き
-- 09:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
-- 10:30　バラテロ港着、トライシクルで[Steps Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494)へ（約19分、サバン・ビーチのそばの星4つのリゾート、クチコミ評価8.6）
+- 09:15　チェックアウト、タクシーで空港のターミナル3のバス乗り場へ（約10〜15分）
+- 10:00　ターミナル3発の長距離バス（RRCG）でバタンガス港へ（約1時間40分、[12go.asiaで予約可](https://12go.asia/en/travel/manila-airport/batangas?z=17114820)）
+- 11:40　バタンガス港着、港で昼食、高速船の乗船手続き
+- 12:45　バタンガス港発の高速船でプエルトガレラへ（約45分、[12go.asia](https://12go.asia/en/travel/batangas/puerto-galera?z=17114820)）
+- 13:30　バラテロ港着、トライシクルで[Steps Garden Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494)へ（約19分、サバン・ビーチのそばの星4つのリゾート、クチコミ評価8.6）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D2416494" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/2416494/0/0aa3dd80fa46288ddc9281a05f2aa0be.jpeg?ce=3&s=1024x768" alt="Steps Garden Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 - 14:00　チェックイン、ビーチを散策
 

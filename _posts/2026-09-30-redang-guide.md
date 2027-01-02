@@ -91,7 +91,7 @@ excerpt: "「マレーシアで一番美しい海」とも称される透明度�
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・機内1泊＋島3泊の5泊6日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け／LCC利用・島3泊の5泊6日（うち機内2泊）の例）
 
 **1日目（機内泊）**
 - 23:50　羽田発（AirAsia X、約7時間25分）
@@ -162,10 +162,13 @@ excerpt: "「マレーシアで一番美しい海」とも称される透明度�
 **6日目（帰国日）**
 - 09:50　関空着
 
-## おすすめ旅程（ゆる旅向け／空路クアラルンプール乗継・4泊5日の例）
+## おすすめ旅程（ゆる旅向け／空路クアラルンプール乗継・5泊6日（うち機内1泊）の例）
 
-**1日目**
+**1日目（機内泊）**
+- 22:00　羽田空港へ
 - 00:05　羽田発（ANA NH885、約7時間40分）
+
+**2日目**
 - 06:45　クアラルンプール着。入国審査後、国内線カウンターへ（乗継時間に余裕あり）
 - 08:15　クアラルンプール発（マレーシア航空MH1326、約1時間）
 - 09:15　クアラトレンガヌ着
@@ -174,20 +177,20 @@ excerpt: "「マレーシアで一番美しい海」とも称される透明度�
 - 11:30頃　[Laguna Redang Island Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D96173708)にチェックイン（ガーデンビュールームから選べるリゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D96173708" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/300772/0/dfc88804a873ef7066ffaaeabd84782a.jpeg?va=1&ce=2&s=1024x768" alt="Laguna Redang Island Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
-**2日目（終日フリー）**
+**3日目（終日フリー）**
 - 09:00　マリンパーク（コーラルガーデン）でシュノーケリングツアー
 - 13:00　ホテルのプールやビーチでのんびり
 - 18:00　ビーチサイドのレストランでシーフードディナー
 
-**3日目（終日フリー）**
+**4日目（終日フリー）**
 - 09:00　パシール・パンジャンでのんびり
 - 13:00　チャガル・フータンへ（ウミガメ観察、時期が合えば）
 - 18:00　離島ならではの満天の星空観察
 
-**4日目（終日フリー）**
+**5日目（終日フリー）**
 - 09:00〜　朝はゆっくりホテルでのんびり、追加のシュノーケリングポイント巡りやカヤック体験など
 
-**5日目（帰国日）**
+**6日目（帰国日）**
 - 08:00　最後のビーチタイム
 - 09:00頃　フェリー＋Grabカーでクアラトレンガヌ空港へ
 - 09:50　クアラトレンガヌ発（マレーシア航空MH1327、約1時間10分）
@@ -230,10 +233,13 @@ ANAは関西発着のクアラルンプール線を運航していないため�
 **6日目（帰国日）**
 - 09:50　関空着
 
-## おすすめ旅程（らぐ旅向け／空路クアラルンプール乗継・4泊5日の例）
+## おすすめ旅程（らぐ旅向け／空路クアラルンプール乗継・5泊6日（うち機内1泊）の例）
 
-**1日目**
+**1日目（機内泊）**
+- 22:00　羽田空港へ
 - 00:05　羽田発（ANA NH885、約7時間40分）
+
+**2日目**
 - 06:45　クアラルンプール着。入国審査後、国内線カウンターへ（乗継時間に余裕あり）
 - 08:15　クアラルンプール発（マレーシア航空MH1326、約1時間）
 - 09:15　クアラトレンガヌ着
@@ -242,20 +248,20 @@ ANAは関西発着のクアラルンプール線を運航していないため�
 - 11:30頃　[The Taaras Beach & Spa Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44569)にチェックイン（高級5つ星リゾート）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D44569" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/44569/0/bfd9775c886b8f0760cb5972cf84a928.jpeg?va=1&ce=3&s=1024x768" alt="The Taaras Beach & Spa Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
-**2日目（終日フリー）**
+**3日目（終日フリー）**
 - 09:00　マリンパーク（コーラルガーデン）でシュノーケリングツアー
 - 13:00　ホテルのプールやビーチでのんびり
 - 18:00　ビーチサイドのレストランでシーフードディナー
 
-**3日目（終日フリー）**
+**4日目（終日フリー）**
 - 09:00　パシール・パンジャンでのんびり
 - 13:00　チャガル・フータンへ（ウミガメ観察、時期が合えば）
 - 18:00　離島ならではの満天の星空観察
 
-**4日目（終日フリー）**
+**5日目（終日フリー）**
 - 09:00〜　朝はゆっくりホテルのスパでトリートメント、追加のシュノーケリングポイント巡りなど
 
-**5日目（帰国日）**
+**6日目（帰国日）**
 - 08:00　最後のビーチタイム
 - 09:00頃　フェリー＋Grabカーでクアラトレンガヌ空港へ
 - 09:50　クアラトレンガヌ発（マレーシア航空MH1327、約1時間10分）

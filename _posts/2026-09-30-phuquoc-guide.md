@@ -36,43 +36,46 @@ excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の
 晴天率が高く海も穏やかな時期です。雨季でも一日中降り続くことは少なく、観光客が少なく航空券やホテルが安くなるメリットもあります。
 
 ## 予算の目安
-やす旅はホーチミン乗継のみで4泊5日（うち機内1泊）、ゆる旅・らぐ旅はホーチミンで1泊を挟むため5泊6日（うち機内1泊）が目安です。
+やす旅はホーチミン乗継のみで、東京発は深夜便で発つため5泊6日（うち機内2泊）、関西発は4泊5日（うち機内1泊）。ゆる旅・らぐ旅はホーチミンで1泊を挟むため5泊6日（うち機内1泊）が目安です。
 
 - **やす旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・4泊5日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け／LCC利用・5泊6日（うち機内2泊）の例）
 
-**1日目**
+**1日目（機内泊）**
+- 23:30　羽田空港へ
 - 02:00　羽田発（Vietjet Air、約6時間10分）
+
+**2日目**
 - 06:10　ホーチミン着。入国審査・荷物の再チェックインに2.5時間ほどみておく
 - 11:00　ホーチミン発（Vietjet Air国内線、約55分）
 - 11:55頃　フーコック着
 - 12:30頃　[Sol by Meliá Phu Quoc](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1266957)にチェックイン（5つ星、1泊9,000円前後から）
   <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D1266957" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/1266957/0/2de3ea1e87a9027f7417b1bbbc26c4f5.jpeg?va=1&ce=2&s=1024x768" alt="Sol by Meliá Phu Quoc" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
 
-**2日目（終日フリー）**
+**3日目（終日フリー）**
 - 09:00　ロングビーチでのんびり
 - 13:00　ビンパールサファリやグランドワールドなどのテーマパークへ
 - 18:00　サンセット鑑賞とシーフードディナー
 
-**3日目（終日フリー）**
+**4日目（終日フリー）**
 - 09:00　サオビーチへ（「星の砂」で知られる南部のビーチ）
 - 13:00　免税店やナイトマーケットの下見
 - 17:00　ハムニン漁村でシーフードディナー
 
-**4日目**
+**5日目**
 - 09:00　免税店でお土産を購入
 - 11:00　Grabカーで空港へ移動（出発2.5〜3時間前を目安に）
 - 14:00頃　フーコック発（Vietjet Air国内線、約55分）
 - 14:55頃　ホーチミン着。国内線ターミナルから国際線ターミナルへ移動
 - 20:00　ホーチミン発（Vietjet Air、約5時間50分）
 
-**5日目（帰国日）**
+**6日目（帰国日）**
 - 03:50　羽田着
 
-## おすすめ旅程（やす旅向け・関西発／LCC利用・4泊5日の例）
+## おすすめ旅程（やす旅向け・関西発／LCC利用・4泊5日（うち機内1泊）の例）
 
 **1日目**
 - 09:30　関空発（Vietjet Air VJ829、約5時間30分）
@@ -136,7 +139,7 @@ excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の
 **6日目（帰国日）**
 - 04:50　羽田着
 
-## おすすめ旅程（ゆる旅向け・関西発／直行便利用・4泊5日の例）
+## おすすめ旅程（ゆる旅向け・関西発／直行便利用・4泊5日（うち機内1泊）の例）
 
 **1日目（フーコック泊）**
 - 10:00　関空発（ベトナム航空VN321、約5時間50分）
@@ -200,7 +203,7 @@ excerpt: "「アジアNo.1リゾート」とも称されるベトナム最大の
 **6日目（帰国日）**
 - 04:50　羽田着
 
-## おすすめ旅程（らぐ旅向け・関西発／直行便利用・4泊5日の例）
+## おすすめ旅程（らぐ旅向け・関西発／直行便利用・4泊5日（うち機内1泊）の例）
 
 **1日目（フーコック泊）**
 - 10:00　関空発（ベトナム航空VN321、約5時間50分）

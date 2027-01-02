@@ -185,6 +185,7 @@ layout: default
   })();
   </script>
   <script src="{{ '/assets/js/departure.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/assets/js/budget-nights.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCQd0WmNOB9Xz5Km4xwmAxV3v8Y5pwHIuo"></script>
   <script>
   (function () {
@@ -365,17 +366,20 @@ layout: default
       var headingText = h.textContent;
       // 見出し中の「バンコク1泊」等の経由地泊数と誤って拾わないよう、
       // 合計の宿泊数を表す「X泊Y日」の組み合わせ表記のみにマッチさせる
-      var nMatch = headingText.match(/(\d+)泊(\d+)日/);
-      if (!nMatch) { return; }
-      var n = parseInt(nMatch[1], 10);
+      // 「うち機内N泊」「うち車中N泊」はホテルに泊まらない夜として別に持つ（ホテル代を数えない）
+      var parsed = window.BudgetNights.parseHeading(headingText);
+      if (!parsed) { return; }
       var dep = headingText.indexOf('関西発') !== -1 ? 'kansai' : 'tokyo';
       (headingText.match(/やす旅|ゆる旅|らぐ旅/g) || []).forEach(function (tierName) {
         nightsByTierDep[tierName] = nightsByTierDep[tierName] || {};
-        nightsByTierDep[tierName][dep] = n;
+        nightsByTierDep[tierName][dep] = parsed;
       });
     });
+    function nightsInfo(tierName, dep) {
+      return (nightsByTierDep[tierName] && nightsByTierDep[tierName][dep]) || { nights: nights, away: 0, awayLabel: '' };
+    }
     function nightsFor(tierName, dep) {
-      return (nightsByTierDep[tierName] && nightsByTierDep[tierName][dep] != null) ? nightsByTierDep[tierName][dep] : nights;
+      return nightsInfo(tierName, dep).nights;
     }
 
     // 宿泊・移動・食費はプランごとに実際の金額を確定値として持つ
@@ -462,26 +466,33 @@ layout: default
       { name: 'らぐ旅', airline: 'ANA・JAL', hotel: 'リゾートのオーシャンビュー' }
     ];
     function buildBudgetTiers(flightMin, flightMax, dep) {
-      var yasuNights = nightsFor('やす旅', dep);
-      var yuruNights = nightsFor('ゆる旅', dep);
-      var raguNights = nightsFor('らぐ旅', dep);
-      var yasuTotal = flightMin + yasuDaily * yasuNights;
-      var yuruTotal = flightMax + yuruDaily * yuruNights;
-      var raguTotal = flightMax + raguDaily * raguNights;
+      var yasuInfo = nightsInfo('やす旅', dep);
+      var yuruInfo = nightsInfo('ゆる旅', dep);
+      var raguInfo = nightsInfo('らぐ旅', dep);
+      var yasuNights = yasuInfo.nights;
+      var yuruNights = yuruInfo.nights;
+      var raguNights = raguInfo.nights;
+      var yasuTotal = window.BudgetNights.total(flightMin, { hotel: match.yasu_hotel, transport: match.yasu_transport, food: match.yasu_food }, yasuNights, yasuInfo.away);
+      var yuruTotal = window.BudgetNights.total(flightMax, { hotel: match.yuru_hotel, transport: match.yuru_transport, food: match.yuru_food }, yuruNights, yuruInfo.away);
+      var raguTotal = window.BudgetNights.total(flightMax, { hotel: match.ragu_hotel, transport: match.ragu_transport, food: match.ragu_food }, raguNights, raguInfo.away);
+      // 機内泊などホテルに泊まらない夜があれば、その夜の宿泊費を差し引いたことを内訳に書く
+      function awayNote(info, hotel) {
+        return info.away ? ' − ' + info.awayLabel + info.away + '泊の宿泊費' + (hotel * info.away).toLocaleString() + '円' : '';
+      }
       return [
         ['やす旅',
           yasuTotal.toLocaleString() + '円',
-          '航空券' + flightMin.toLocaleString() + '円 ＋ 宿泊/移動/食費（1泊）' + yasuDaily.toLocaleString() + '円 ×' + yasuNights + '泊',
+          '航空券' + flightMin.toLocaleString() + '円 ＋ 宿泊/移動/食費（1泊）' + yasuDaily.toLocaleString() + '円 ×' + yasuNights + '泊' + awayNote(yasuInfo, match.yasu_hotel),
           'とにかく費用を抑えて、シンプルに楽しみたい方に。',
           yasuNights],
         ['ゆる旅',
           yuruTotal.toLocaleString() + '円',
-          '航空券' + flightMax.toLocaleString() + '円 ＋ 宿泊/移動/食費（1泊）' + yuruDaily.toLocaleString() + '円 ×' + yuruNights + '泊',
+          '航空券' + flightMax.toLocaleString() + '円 ＋ 宿泊/移動/食費（1泊）' + yuruDaily.toLocaleString() + '円 ×' + yuruNights + '泊' + awayNote(yuruInfo, match.yuru_hotel),
           '移動も観光も楽しみながら、バランスよく旅をしたい方に。',
           yuruNights],
         ['らぐ旅',
           raguTotal.toLocaleString() + '円',
-          '航空券' + flightMax.toLocaleString() + '円 ＋ 上質な宿泊/食費（1泊）' + raguDaily.toLocaleString() + '円 ×' + raguNights + '泊',
+          '航空券' + flightMax.toLocaleString() + '円 ＋ 上質な宿泊/食費（1泊）' + raguDaily.toLocaleString() + '円 ×' + raguNights + '泊' + awayNote(raguInfo, match.ragu_hotel),
           '上質な滞在で、ゆったり贅沢に過ごしたい方に。',
           raguNights]
       ];

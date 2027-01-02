@@ -40,7 +40,7 @@ excerpt: "マレーシア屈指のリゾートアイランド、ランカウイ�
 - **ゆる旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 - **らぐ旅**：<br><a class="schedule-tag" href="https://px.a8.net/svt/ejp?a8mat=4BE7SS+1THPBM+5WOE+5ZU2A" target="_blank" rel="noopener noreferrer">最新フライトスケジュール</a>
 
-## おすすめ旅程（やす旅向け／LCC利用・5泊6日（うち機内1泊）の例）
+## おすすめ旅程（やす旅向け／LCC利用・5泊6日（うち機内2泊）の例）
 
 **1日目**
 - 23:50　羽田発（AirAsia X）

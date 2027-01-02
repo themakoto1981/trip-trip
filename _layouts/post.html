@@ -1627,6 +1627,15 @@ layout: default
         nightsOverride[e.tier] = nightsOverride[e.tier] || {};
         nightsOverride[e.tier][e.dep] = eff;
       });
+      // 旅程の無いプラン・発着（例：ダナンの東京発やす旅）も、予算だけは選んだ泊数で出す
+      if (n != null) {
+        ['やす旅', 'ゆる旅', 'らぐ旅'].forEach(function (tier) {
+          ['tokyo', 'kansai'].forEach(function (dep) {
+            nightsOverride[tier] = nightsOverride[tier] || {};
+            if (nightsOverride[tier][dep] == null) { nightsOverride[tier][dep] = n; }
+          });
+        });
+      }
       refreshBudgetCards();
       setDeparture(currentDeparture);
       if (resyncSlideClones) { resyncSlideClones(); }

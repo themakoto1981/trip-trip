@@ -10,28 +10,38 @@ assert.deepEqual(SW.MOODS.map(m => [m.id, m.tags]), [
 ]);
 // 同じタグの組み合わせの気分が2つあると、results の表示名と戻り値が決まらない
 assert.equal(new Set(SW.MOODS.filter(m => m.tags).map(m => m.tags.slice().sort().join('+'))).size, SW.MOODS.filter(m => m.tags).length);
-// 1問目「海のほかに何を楽しむ？」→ それに合う2問目。「おまかせ」「街歩きも楽しむ」なら2問目は飛ばす
-assert.deepEqual(SW.SCENES.map(x => x[1]), ['海を楽しむ', '夜も楽しむ', '街歩きも楽しむ', 'おまかせ']);
-assert.deepEqual(SW.SCENES.map(x => x[0]), ['sea', 'night', 'city', 'none']);
-// 「街歩きも楽しむ」は2問目なしで街拠点×観光に決まり、月の質問へ。海に変えたら気分は消える
-assert.deepEqual(SW.answer({}, 'scene', 'city'), { scene: 'city', mood: 'city_sightseeing' });
-assert.equal(SW.nextStep('scene', SW.answer({}, 'scene', 'city')), 'month');
-assert.equal(SW.nextStep('scene', { scene: 'city' }), 'month');
-assert.equal(SW.answer({ scene: 'city', mood: 'city_sightseeing' }, 'scene', 'sea').mood, undefined);
-assert.equal(SW.toQuery(SW.answer({}, 'scene', 'city')), 'nights=3&tag1=city_base&tag2=sightseeing');
+// 1問目「どんな島に行きたい？」は島のタイプの大分類（2027-01-02）。「海で遊ぶ島」「おまかせ」なら2問目は飛ばす
+assert.deepEqual(SW.SCENES.map(x => x[1]), ['海で遊ぶ島', 'のんびりする島', '夜もにぎやかな島', '街も楽しめる島', 'おまかせ']);
+assert.deepEqual(SW.SCENES.map(x => x[0]), ['play', 'relax', 'night', 'city', 'none']);
+// 「海で遊ぶ島」は2問目なしで海×アクティビティに決まり、月の質問へ。別のタイプに変えたら気分は消える
+assert.deepEqual(SW.answer({}, 'scene', 'play'), { scene: 'play', mood: 'beach_activity' });
+assert.equal(SW.nextStep('scene', SW.answer({}, 'scene', 'play')), 'month');
+assert.equal(SW.nextStep('scene', { scene: 'play' }), 'month');
+assert.equal(SW.answer({ scene: 'play', mood: 'beach_activity' }, 'scene', 'relax').mood, undefined);
+assert.equal(SW.toQuery(SW.answer({}, 'scene', 'play')), 'nights=3&tag1=beach&tag2=activity');
+assert.deepEqual(SW.fromQuery('?tag1=activity&tag2=beach'), { scene: 'play', mood: 'beach_activity' });
+assert.deepEqual(SW.moodOptions('play').map(m => m.id), ['none']);
+// 2問目：のんびり（離島／ホテル）、夜（繁華街／パーティ）、街（街歩き／夜ご飯）
+assert.deepEqual(SW.moodOptions('relax').map(m => m.label), ['静かな離島', 'リゾートホテルでまったり', '特にない']);
+assert.deepEqual(SW.moodOptions('night').map(m => m.label), ['繁華街のあるビーチ', 'パーティの島', '特にない']);
+assert.deepEqual(SW.moodOptions('city').map(m => m.label), ['夜ご飯（屋台・海鮮）', '街歩き・観光', '特にない']);
+assert.equal(SW.nextStep('scene', { scene: 'city' }), 'mood');
+assert.equal(SW.toQuery({ scene: 'city', mood: 'city_sightseeing' }), 'nights=3&tag1=city_base&tag2=sightseeing');
+// 旧リンク（tag1/tag2）は新しいタイプに入る。気分の id（GA4 の mood）は以前と同じ
 assert.deepEqual(SW.fromQuery('?tag1=sightseeing&tag2=city_base'), { scene: 'city', mood: 'city_sightseeing' });
-assert.deepEqual(SW.moodOptions('city').map(m => m.id), ['none']);
+assert.deepEqual(SW.fromQuery('?tag1=island&tag2=relax'), { scene: 'relax', mood: 'island_relax' });
+assert.deepEqual(SW.fromQuery('?tag1=resort&tag2=relax'), { scene: 'relax', mood: 'resort_relax' });
+assert.deepEqual(SW.fromQuery('?tag1=city_base&tag2=party'), { scene: 'night', mood: 'city_beach' });
+assert.deepEqual(SW.fromQuery('?tag1=city_base&tag2=relax&food=1'), { scene: 'city', mood: 'night_food' });
 // 自由入力の観光の言葉も街歩きに。「街歩き」の「街」は夜の街ではない。遊ぶ・ホテル・夜の言葉があればそちら
 assert.equal(SW.parseFreeText('街歩きしたい').mood, 'city_sightseeing');
 assert.equal(SW.parseFreeText('世界遺産の街並みを散策').mood, 'city_sightseeing');
 assert.equal(SW.parseFreeText('ホイアンの旧市街').mood, 'city_sightseeing');
 assert.equal(SW.parseFreeText('シュノーケルと観光').mood, 'beach_activity');
 assert.equal(SW.parseFreeText('観光して夜はクラブ').mood, 'party_island');
-assert.deepEqual(SW.moodOptions('sea').map(m => m.label), ['海で遊ぶ（シュノーケル）', '離島でのんびり', 'ホテルでまったり', '特にない']);
-assert.deepEqual(SW.moodOptions('night').map(m => m.label), ['夜もにぎやかなビーチ', 'パーティの島', '夜ご飯を楽しむ（屋台・海鮮）', '特にない']);
-// 「夜ご飯を楽しむ」は食事の島を前に出す（food=1）
-assert.equal(SW.toQuery({ scene: 'night', mood: 'night_food' }), 'nights=3&tag1=city_base&tag2=relax&food=1');
-assert.equal(SW.toQuery({ scene: 'night', mood: 'night_food', food: true }), 'nights=3&tag1=city_base&tag2=relax&food=1');
+// 「夜ご飯」は食事の島を前に出す（food=1）
+assert.equal(SW.toQuery({ scene: 'city', mood: 'night_food' }), 'nights=3&tag1=city_base&tag2=relax&food=1');
+assert.equal(SW.toQuery({ scene: 'city', mood: 'night_food', food: true }), 'nights=3&tag1=city_base&tag2=relax&food=1');
 assert.equal(SW.fromQuery('?tag1=city_base&tag2=relax&food=1').mood, 'night_food');
 // 海の過ごし方＋夜の希望は組み合わせで拾う（片方が消えない）。「パーティの島」「夜もにぎやかなビーチ」は今まで通り
 assert.equal(SW.parseFreeText('海で遊んで夜はバー').mood, 'activity_party');
@@ -41,12 +51,12 @@ assert.equal(SW.parseFreeText('リゾートホテルでまったりして夜は�
 assert.equal(SW.parseFreeText('プールヴィラに泊まって夜は繁華街').mood, 'resort_city');
 assert.equal(SW.parseFreeText('パーティの島').mood, 'party_island');
 assert.equal(SW.parseFreeText('夜もにぎやかなビーチ').mood, 'city_beach');
-assert.deepEqual(SW.parseFreeText('海も楽しみたいけど、夜ご飯を楽しみたい'), { scene: 'sea', mood: 'island_relax', food: true });
+assert.deepEqual(SW.parseFreeText('海も楽しみたいけど、夜ご飯を楽しみたい'), { scene: 'relax', mood: 'island_relax', food: true });
 assert.equal(SW.fromQuery('?tag1=party&tag2=activity').mood, 'activity_party');
 
 // --- ステップ遷移 ---
 assert.equal(SW.nextStep(null, {}), 'scene');
-assert.equal(SW.nextStep('scene', { scene: 'sea' }), 'mood');
+assert.equal(SW.nextStep('scene', { scene: 'relax' }), 'mood');
 assert.equal(SW.nextStep('scene', { scene: 'none' }), 'month');
 assert.equal(SW.nextStep('mood', { scene: 'night', mood: 'party_island' }), 'month');
 // 月は1問だけ（以前は「いつ頃」→「何月」の2問だった）
@@ -57,7 +67,7 @@ assert.equal(SW.nextStep('budget', { budget: '120000' }), 'country');
 // 国が最後。その先は無い
 assert.equal(SW.nextStep('country', { country: 'any' }), null);
 // 自由入力で埋まった項目は飛ばす（最後の国の画面は「検索する」ボタンがあるので必ず出す）
-const pre = { scene: 'sea', mood: 'island_relax', month: 3, country: 'thailand' };
+const pre = { scene: 'relax', mood: 'island_relax', month: 3, country: 'thailand' };
 assert.equal(SW.nextStep(null, pre), 'nights');
 assert.equal(SW.nextStep('nights', { ...pre, nights: '4' }), 'budget');
 assert.equal(SW.nextStep(null, { ...pre, nights: '4', budget: '180000' }), 'country');
@@ -68,10 +78,10 @@ assert.equal(SW.stepNumber('nights'), 4);
 assert.equal(SW.stepNumber('country'), 6);
 assert.equal(SW.STEPS.length, 6);
 
-// 「海／街」を変えたら合わない気分は消す。同じなら残す
-assert.deepEqual(SW.answer({ scene: 'sea', mood: 'island_relax' }, 'scene', 'night'), { scene: 'night' });
-assert.deepEqual(SW.answer({ scene: 'sea', mood: 'island_relax' }, 'scene', 'sea'), { scene: 'sea', mood: 'island_relax' });
-assert.deepEqual(SW.answer({ scene: 'sea', mood: 'island_relax' }, 'scene', 'none'), { scene: 'none' });
+// 島のタイプを変えたら合わない気分は消す。同じなら残す
+assert.deepEqual(SW.answer({ scene: 'relax', mood: 'island_relax' }, 'scene', 'night'), { scene: 'night' });
+assert.deepEqual(SW.answer({ scene: 'relax', mood: 'island_relax' }, 'scene', 'relax'), { scene: 'relax', mood: 'island_relax' });
+assert.deepEqual(SW.answer({ scene: 'relax', mood: 'island_relax' }, 'scene', 'none'), { scene: 'none' });
 
 // --- URLパラメータ変換（results.html の既存形式） ---
 assert.equal(
@@ -85,7 +95,7 @@ assert.equal(
 );
 assert.equal(SW.toQuery({ month: 'none' }), 'nights=3');
 // 途中のステップから検索した時（未回答は指定なし）
-assert.equal(SW.toQuery({ scene: 'sea', mood: 'beach_activity' }), 'nights=3&tag1=beach&tag2=activity');
+assert.equal(SW.toQuery({ scene: 'play', mood: 'beach_activity' }), 'nights=3&tag1=beach&tag2=activity');
 assert.equal(SW.toQuery({}), 'nights=3');
 
 // 逆変換（results の「条件を変更する」から戻った時の復元）
@@ -93,7 +103,7 @@ assert.deepEqual(
   SW.fromQuery('?month=3&nights=4&budget=120000&country=thailand&tag1=city_base&tag2=party'),
   { scene: 'night', mood: 'city_beach', month: 3, nights: '4', budget: '120000', country: 'thailand' }
 );
-assert.deepEqual(SW.fromQuery('?tag1=relax&tag2=island'), { scene: 'sea', mood: 'island_relax' });
+assert.deepEqual(SW.fromQuery('?tag1=relax&tag2=island'), { scene: 'relax', mood: 'island_relax' });
 assert.deepEqual(SW.fromQuery(''), {});
 // 一覧に無いタグの組み合わせ（以前の選択肢「海でまったり」の beach×relax、変更前の「夜もにぎやかなビーチ」の city_base×beach など）は気分として復元しない
 assert.deepEqual(SW.fromQuery('?tag1=beach&tag2=relax'), {});
@@ -101,24 +111,24 @@ assert.deepEqual(SW.fromQuery('?tag1=city_base&tag2=beach'), {});
 
 // --- 自由入力のキーワード解析 ---
 assert.deepEqual(SW.parseFreeText('3月にタイのビーチでのんびりしたい'),
-  { scene: 'sea', mood: 'island_relax', month: 3, country: 'thailand' });
+  { scene: 'relax', mood: 'island_relax', month: 3, country: 'thailand' });
 assert.deepEqual(SW.parseFreeText('海がきれいで静かな島に安く'),
-  { scene: 'sea', mood: 'island_relax', budget: '120000' });
+  { scene: 'relax', mood: 'island_relax', budget: '120000' });
 assert.deepEqual(SW.parseFreeText('１２月にセブでダイビング、3泊で'),
-  { scene: 'sea', mood: 'beach_activity', month: 12, nights: '3', country: 'philippines', place: 'セブ' });
+  { scene: 'play', mood: 'beach_activity', month: 12, nights: '3', country: 'philippines', place: 'セブ' });
 assert.deepEqual(SW.parseFreeText('バリで贅沢なリゾートステイ'),
-  { scene: 'sea', mood: 'resort_relax', budget: '999999999', country: 'indonesia', place: 'バリ' });
+  { scene: 'relax', mood: 'resort_relax', budget: '999999999', country: 'indonesia', place: 'バリ' });
 assert.deepEqual(SW.parseFreeText('夜遊びできる都会'), { scene: 'night', mood: 'city_beach' });
 assert.deepEqual(SW.parseFreeText('パーティで盛り上がりたい'), { scene: 'night', mood: 'party_island' });
 // 観光の言葉は「街歩きも楽しむ」（2027-01-02）。「街」は夜もにぎやかなビーチ
 assert.deepEqual(SW.parseFreeText('遺跡観光、予算10万'), { scene: 'city', mood: 'city_sightseeing', budget: '120000' });
 assert.deepEqual(SW.parseFreeText('街に泊まりたい'), { scene: 'night', mood: 'city_beach' });
-assert.deepEqual(SW.parseFreeText('リゾートに泊まって観光も'), { scene: 'sea', mood: 'resort_relax' });
+assert.deepEqual(SW.parseFreeText('リゾートに泊まって観光も'), { scene: 'relax', mood: 'resort_relax' });
 assert.deepEqual(SW.parseFreeText('週末にベトナム'), { nights: '2', country: 'vietnam' });
 assert.deepEqual(SW.parseFreeText('1週間くらい'), { nights: '6' });
 assert.deepEqual(SW.parseFreeText('今月行けるところ'), { month: 'now' });
 // 月の言葉（2026-12-28）：連休・行事・季節も月として拾い、月の質問を飛ばす
-assert.deepEqual(SW.parseFreeText('正月に秘境的な島に行きたい'), { scene: 'sea', mood: 'island_relax', month: 1, theme: 'newyear' });
+assert.deepEqual(SW.parseFreeText('正月に秘境的な島に行きたい'), { scene: 'relax', mood: 'island_relax', month: 1, theme: 'newyear' });
 assert.equal(SW.parseFreeText('お正月休みに').month, 1);
 assert.equal(SW.parseFreeText('年末年始に海外').month, 1);
 assert.equal(SW.parseFreeText('年明けに').month, 1);
@@ -243,8 +253,8 @@ assert.equal(mood('都会じゃなくて静かな島'), 'island_relax');
 assert.equal(mood('混んでない島'), 'island_relax');
 assert.equal(mood('パーティで盛り上がりたい'), 'party_island');
 // --- 英語・ローマ字 ---
-assert.deepEqual(SW.parseFreeText('bali honeymoon'), { scene: 'sea', mood: 'resort_relax', country: 'indonesia', place: 'バリ' });
-assert.deepEqual(SW.parseFreeText('Cebu diving 3 nights'), { scene: 'sea', mood: 'beach_activity', nights: '3', country: 'philippines', place: 'セブ' });
+assert.deepEqual(SW.parseFreeText('bali honeymoon'), { scene: 'relax', mood: 'resort_relax', country: 'indonesia', place: 'バリ' });
+assert.deepEqual(SW.parseFreeText('Cebu diving 3 nights'), { scene: 'play', mood: 'beach_activity', nights: '3', country: 'philippines', place: 'セブ' });
 assert.equal(country('phuket'), 'thailand');
 assert.equal(country('BORACAY'), 'philippines');
 assert.equal(country('Langkawi'), 'malaysia');
@@ -290,7 +300,7 @@ assert.equal(budget('15万から20万'), '250000');
 assert.equal(budget('7.5万'), '80000');
 assert.deepEqual(SW.parseFreeText('予算50万'), { budget: '999999999' });
 // 「したい」の「たい」をタイと誤認しない
-assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'sea', mood: 'island_relax' });
+assert.deepEqual(SW.parseFreeText('ゆっくりしたい'), { scene: 'relax', mood: 'island_relax' });
 assert.deepEqual(SW.parseFreeText(''), {});
 
 // --- 自由入力の記録（2026-12-28）：GA4 に送る中身。個人情報らしき入力は丸ごと送らない ---
@@ -357,22 +367,22 @@ assert.equal(SW.freeTextEvent('ご飯が美味しい島', SW.parseFreeText('ご�
 // --- GA4 の入力ログから追加（2027-01-01） ---
 // 「シルバーウィーク」の「バー」をパーティと誤認しない
 assert.deepEqual(SW.parseFreeText('シルバーウィークに子連れで5泊6日、プール付きホテルでゆっくり'),
-  { scene: 'sea', mood: 'resort_relax', month: 9, nights: '6' });
+  { scene: 'relax', mood: 'resort_relax', month: 9, nights: '6' });
 assert.equal(mood('シルバーウイークに'), undefined);
 assert.equal(mood('バーで飲みたい'), 'party_island');
 // 「お酒は飲まない」「no nightlife」は打ち消し
 assert.equal(mood('お酒は飲まない、朝ヨガとスパで整えたい'), 'resort_relax');
 assert.equal(mood('お酒は飲めないので静かに'), 'island_relax');
 assert.deepEqual(SW.parseFreeText('koh jum February, no nightlife please'),
-  { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'ジャム島' });
+  { scene: 'relax', mood: 'island_relax', month: 2, country: 'thailand', place: 'ジャム島' });
 assert.equal(mood('no party'), 'island_relax');
 assert.equal(mood('nightlife'), mood('ナイトライフ'));
 // ジャム島
 assert.equal(country('ジャム島へ2月に'), 'thailand');
 assert.equal(country('いちごジャム'), undefined);
 // リボン島・ポートバートン（2027-01の週次メンテナンス。「ポートバートン」の「バー」はパーティではない）
-assert.deepEqual(SW.parseFreeText('リボン島に行きたい 2月'), { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
-assert.deepEqual(SW.parseFreeText('koh libong in February'), { scene: 'sea', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
+assert.deepEqual(SW.parseFreeText('リボン島に行きたい 2月'), { scene: 'relax', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
+assert.deepEqual(SW.parseFreeText('koh libong in February'), { scene: 'relax', mood: 'island_relax', month: 2, country: 'thailand', place: 'リボン島' });
 assert.deepEqual(SW.parseFreeText('ポートバートンに行きたい 2月'), { month: 2, country: 'philippines', place: 'ポートバートン' });
 assert.deepEqual(SW.parseFreeText('port barton in February'), { month: 2, country: 'philippines', place: 'ポートバートン' });
 assert.equal(mood('ポートバートンでバーに行きたい'), 'party_island');
@@ -384,7 +394,7 @@ assert.equal(SW.parseFreeText('ハロウィンに行きたい').month, 10);
 assert.equal(SW.parseFreeText('元日に行きたい').month, 1);
 assert.deepEqual(SW.parseFreeText('タイに行きたい 2月'), { month: 2, country: 'thailand' });
 // ひらがなの「りぺとう」「3がつ」
-assert.deepEqual(SW.parseFreeText('りぺとうにいきたい 3がつ'), { scene: 'sea', mood: 'island_relax', month: 3, country: 'thailand', place: 'リペ' });
+assert.deepEqual(SW.parseFreeText('りぺとうにいきたい 3がつ'), { scene: 'relax', mood: 'island_relax', month: 3, country: 'thailand', place: 'リペ' });
 // 「ホテル込み」は予算の話で、ホテルでまったりではない
 assert.deepEqual(SW.parseFreeText('9万円ぴったり、飛行機とホテル込みで収めたい'), { budget: '120000' });
 assert.equal(mood('ホテル込みでリゾート'), 'resort_relax');

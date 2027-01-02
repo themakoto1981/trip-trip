@@ -15,28 +15,29 @@
   // 候補がきちんと分かれるタグの組み合わせだけにした（2026-12-27。beach は53/63島が4以上で絞れないため単独の「透明な海」は置かない、
   // 「島」は relax と組むと町の無い静かな離島に絞れる、「夜もにぎやかなビーチ」は city_base+party でパタヤ・プーケット・バリが上位に来る。
   // city_base+beach だとナイトライフ1のホアヒンが残っていたため party に変更）
-  // 1問目は島のタイプ（個性）の大分類。「海で遊ぶ島」（56島）と「のんびりする島」（離島58・ホテル46）を分け、
-  // 海で遊ぶ島は2問目なしで beach_activity に決まる。街も楽しめる島は街歩き／夜ご飯の2択（2027-01-02、ユーザー了承）。
+  // 1問目は島のタイプ（個性）の大分類、2問目でタグの組み合わせに決める（2027-01-02、ユーザー了承）。
+  // 海＝海そのものが主役の島、ホテル＝離島のリゾートか街に近いリゾート（ダナンは resort×relax だと31位だが resort×city_base なら1位）、
+  // 夜遊び＝パタヤ・プーケットなど、街歩き＝ダナン・プーケットなど。1島が複数のタイプに入ってよい。
   // 気分の id とタグは変えないので、GA4 の mood と旧リンク（tag1/tag2）はそのまま新しいタイプに入る
-  var SCENES = [['play', '海で遊ぶ島'], ['relax', 'のんびりする島'], ['night', '夜もにぎやかな島'], ['city', '街も楽しめる島'], ['none', 'おまかせ']];
-  // 2問目を出さず、1問目だけで気分が決まるタイプ
-  var SCENE_MOOD = { play: 'beach_activity' };
+  var SCENES = [['sea', 'とことん海を楽しむ'], ['hotel', 'ホテルを楽しむ'], ['night', '夜遊びも楽しむ'], ['city', '街歩きも楽しむ'], ['none', 'おまかせ']];
+  // 2問目を出さず、1問目だけで気分が決まるタイプ（今は無し）
+  var SCENE_MOOD = {};
 
-  // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）
+  // 気分の選択肢。tags は results.html の tag1/tag2（destinations.yml の tags のキー）。並び順が2問目の表示順
   var MOODS = [
-    { id: 'beach_activity', scene: 'play', label: '海で遊ぶ（シュノーケル）', tags: ['beach', 'activity'], hidden: true },
-    { id: 'island_relax', scene: 'relax', label: '静かな離島', tags: ['island', 'relax'] },
-    { id: 'resort_relax', scene: 'relax', label: 'リゾートホテルでまったり', tags: ['resort', 'relax'] },
+    { id: 'beach_activity', scene: 'sea', label: 'シュノーケル・ダイビング', tags: ['beach', 'activity'] },
+    { id: 'island_relax', scene: 'sea', label: '静かな離島でのんびり', tags: ['island', 'relax'] },
+    { id: 'resort_relax', scene: 'hotel', label: '離島のリゾート', tags: ['resort', 'relax'] },
+    { id: 'resort_city', scene: 'hotel', label: '街に近いリゾート', tags: ['resort', 'city_base'] },
     { id: 'city_beach', scene: 'night', label: '繁華街のあるビーチ', tags: ['city_base', 'party'] },
     { id: 'party_island', scene: 'night', label: 'パーティの島', tags: ['party', 'island'] },
+    { id: 'city_sightseeing', scene: 'city', label: '街歩き・観光', tags: ['city_base', 'sightseeing'] },
     // 夜は食事を楽しみたい人向け（タグは街拠点×まったり。city_base×beach は以前の「夜もにぎやかなビーチ」なので使わない）。food=1 も付けて、屋台・海鮮・飲食店のある島を前にする（2027-01-02、ユーザー了承）
     { id: 'night_food', scene: 'city', label: '夜ご飯（屋台・海鮮）', tags: ['city_base', 'relax'], food: true },
     // 自由入力で海の過ごし方と夜の希望を両方書いた時の組み合わせ（「海で遊んで夜はバー」）。選択肢には出さない（hidden）
     { id: 'activity_party', scene: 'night', label: '海で遊んで夜はパーティ', tags: ['activity', 'party'], hidden: true },
     { id: 'activity_city', scene: 'city', label: '海で遊んで夜は街へ', tags: ['activity', 'city_base'], hidden: true },
     { id: 'resort_party', scene: 'night', label: 'ホテルで過ごして夜はパーティ', tags: ['resort', 'party'], hidden: true },
-    { id: 'resort_city', scene: 'city', label: 'ホテルで過ごして夜は街へ', tags: ['resort', 'city_base'], hidden: true },
-    { id: 'city_sightseeing', scene: 'city', label: '街歩き・観光', tags: ['city_base', 'sightseeing'] },
     { id: 'none', scene: null, label: '特にない', tags: null }
   ];
 

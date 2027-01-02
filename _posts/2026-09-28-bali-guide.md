@@ -226,6 +226,68 @@ excerpt: "「神々の島」バリ島。ビーチリゾートから文化体験�
 **5日目（帰国日）**
 - 08:50　関空着
 
+## おすすめ旅程（ゆる旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　羽田空港へ
+{% include transit-flight.html hub="singapore" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（バリ泊）**
+- 07:00　乗り継ぎ（シンガポールで約2時間20分）
+- 09:15　シンガポール発（シンガポール航空、デンパサール行き、約2時間50分）
+- 12:05　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 13:10　Grabカーで[Ramayana Suites & Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45562)へ（約10分）、荷物を預ける（クタビーチ・ショッピングエリアまで徒歩圏内）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45562" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/45562/0/b718bed681928a698e56f778efc4e182.jpeg?va=1&ce=2&s=1024x768" alt="Ramayana Suites & Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 14:00　チェックイン。クタビーチでのんびり
+- 19:00　ホテル近くで夕食
+
+## おすすめ旅程（ゆる旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:00　関空へ
+{% include transit-flight.html hub="singapore" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（バリ泊）**
+- 05:00　乗り継ぎ（シンガポールで約1時間45分）
+- 06:45　シンガポール発（シンガポール航空、デンパサール行き、約2時間45分）
+- 09:30　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 10:30　Grabカーで[Ramayana Suites & Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45562)へ（約10分）、荷物を預ける（クタビーチ・ショッピングエリアまで徒歩圏内）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D45562" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/45562/0/b718bed681928a698e56f778efc4e182.jpeg?va=1&ce=2&s=1024x768" alt="Ramayana Suites & Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　クタビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ホテル近くで夕食
+
+## おすすめ旅程（らぐ旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　羽田空港へ
+{% include transit-flight.html hub="singapore" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（バリ泊）**
+- 07:00　乗り継ぎ（シンガポールで約2時間20分）
+- 09:15　シンガポール発（シンガポール航空、デンパサール行き、約2時間50分）
+- 12:05　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 13:10　専用車で[Four Seasons Resort Bali at Sayan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48716)へ（約1時間）、チェックイン（ウブド郊外、渓谷を望むヴィラ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48716" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/83160592.jpg?k=6d0c8a818604f0a31545186425f6adcb74e5146b6fb5ab88877adbad4457a905&o=" alt="Four Seasons Resort Bali at Sayan" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 15:00　渓谷を望むプールでのんびり
+- 19:00　リゾートのレストランで夕食
+
+## おすすめ旅程（らぐ旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 21:00　関空へ
+{% include transit-flight.html hub="singapore" route="kansai" tier="yuru_ragu_night" dir="out" %}
+
+**2日目（バリ泊）**
+- 05:00　乗り継ぎ（シンガポールで約1時間45分）
+- 06:45　シンガポール発（シンガポール航空、デンパサール行き、約2時間45分）
+- 09:30　デンパサール着。到着ビザの手続き・荷物受取に1時間ほどみておく
+- 10:30　専用車で[Four Seasons Resort Bali at Sayan](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48716)へ（約1時間）、荷物を預ける（ウブド郊外、渓谷を望むヴィラ）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D48716" rel="nofollow"><img src="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/83160592.jpg?k=6d0c8a818604f0a31545186425f6adcb74e5146b6fb5ab88877adbad4457a905&o=" alt="Four Seasons Resort Bali at Sayan" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:30　リゾートのプールでのんびり
+- 14:00　チェックイン
+- 19:00　リゾートのレストランで夕食
+
 ## おすすめビーチ・スポット
 
 - **クタビーチ**：サーフィンで有名な定番ビーチ、サンセットスポットとしても人気

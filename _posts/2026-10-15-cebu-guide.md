@@ -193,6 +193,70 @@ excerpt: "成田・関西から直行便で約5時間、空港から近いリゾ
 - 08:25　セブ発（フィリピン航空、直行、約4時間10分）
 - 13:35　関空着
 
+## おすすめ旅程（ゆる旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:30　羽田空港へ
+{% include transit-flight.html hub="manila" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 06:00　入国審査のあと、国内線の乗継カウンターへ
+- 08:50　マニラ発（フィリピン航空、セブ行き、約1時間20分）
+- 10:10　セブ着
+- 10:40　[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、荷物を預ける（マクタン島のビーチフロントリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　ホテルの前のビーチでのんびり
+- 14:00　チェックイン
+- 19:00　ホテルのレストランで夕食
+
+## おすすめ旅程（ゆる旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 19:30　関空へ
+- 21:20　関空発（フィリピン航空、マニラ行き、約4時間35分）
+
+**2日目**
+- 00:55　マニラ着。入国審査のあと、国内線の乗継カウンターへ
+- 03:00　マニラ発（フィリピン航空、セブ行き、約1時間20分）
+- 04:20　セブ着
+- 05:00　[Grab](/grab/)で[Bluewater Maribago Beach Resort](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526)へ（約18分）、荷物を預ける（マクタン島のビーチフロントリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D10526" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/10526/0/7dd2e93d4850f8d573fa2f091b6f365b.jpg?va=1&ce=3&s=1024x768" alt="Bluewater Maribago Beach Resort" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:00　ホテルで朝食のあと、ロビーやプールサイドで休憩
+- 14:00　チェックイン。部屋でひと休み
+- 19:00　ホテルのレストランで夕食
+
+## おすすめ旅程（らぐ旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:30　羽田空港へ
+{% include transit-flight.html hub="manila" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 06:00　入国審査のあと、国内線の乗継カウンターへ
+- 08:50　マニラ発（フィリピン航空、セブ行き、約1時間20分）
+- 10:10　セブ着
+- 10:40　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、荷物を預ける（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 11:00　ホテルのプールでのんびり
+- 14:00　チェックイン
+- 19:00　ホテルのレストランで夕食
+
+## おすすめ旅程（らぐ旅向け・関西発／夜発・行きの日）
+
+**1日目（機内泊）**
+- 19:30　関空へ
+- 21:20　関空発（フィリピン航空、マニラ行き、約4時間35分）
+
+**2日目**
+- 00:55　マニラ着。入国審査のあと、国内線の乗継カウンターへ
+- 03:00　マニラ発（フィリピン航空、セブ行き、約1時間20分）
+- 04:20　セブ着
+- 05:00　[Grab](/grab/)で[Shangri-La's Mactan Resort & Spa](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771)へ（約15分）、荷物を預ける（ビーチフロントの高級リゾート、敷地内に魚の保護区あり）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D3135771" rel="nofollow"><img src="https://pix8.agoda.net/property/85875405/0/306f211d26eeb0925062c24ad844b8a1.jpeg?va=1&ce=3&s=1024x768" alt="Shangri-La's Mactan Resort & Spa" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 07:00　ホテルで朝食のあと、ロビーやプールサイドで休憩
+- 14:00　チェックイン。部屋でひと休み
+- 19:00　ホテルのレストランで夕食
+
 ## おすすめビーチ・スポット
 
 - **マクタン・ニュータウン・ビーチウォーク**：マクタン島の遊歩道沿いのビーチエリア。リゾートの多くはこの周辺のプライベートビーチ

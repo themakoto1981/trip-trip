@@ -43,3 +43,25 @@ singapore:
     # 関西発は夜に出るLCCが無く、東京経由や大韓航空の仁川経由は片道1.5万〜5万円高くなるため、関西発のやす旅には夜発を作らない
     yasu_night:
       out: { dep_time: "02:15", arr_time: "08:40", airline: "スクート", flight: "", duration: "約7時間25分" }
+    # 夜発のゆる旅・らぐ旅（バリ行きの乗り継ぎ）。往復でANA 118,010円〜・JAL 0:05発 167,650円〜・シンガポール航空 22:55発 259,380円〜のためANA（2027-01-02確認）
+    yuru_ragu_night:
+      out: { dep_time: "00:25", arr_time: "06:55", airline: "ANA", flight: "", duration: "約7時間30分" }
+  kansai:
+    dep_city_label: "関空"
+    # 夜発のゆる旅・らぐ旅。関空からシンガポールへ夜に出るANA・JALは無いため、シンガポール航空（2027-01-02確認）
+    yuru_ragu_night:
+      out: { dep_time: "23:20", arr_time: "05:00", airline: "シンガポール航空", flight: "", duration: "約6時間40分" }
+manila:
+  arr_city_label: "マニラ（ニノイ・アキノ空港）"
+  haneda:
+    dep_city_label: "羽田"
+    # 夜発のゆる旅・らぐ旅（セブ行きの乗り継ぎ）。夜に出るANAは無く、往復でフィリピン航空 97,150円〜・JAL 1:45発 118,229円〜のためフィリピン航空（2027-01-02確認）
+    yuru_ragu_night:
+      out: { dep_time: "01:35", arr_time: "05:25", airline: "フィリピン航空", flight: "", duration: "約4時間50分" }
+hochiminh:
+  arr_city_label: "ホーチミン（タンソンニャット空港）"
+  haneda:
+    dep_city_label: "羽田"
+    # 夜発のゆる旅・らぐ旅（ダナン行きの乗り継ぎ）。夜に出るANAは無いため JAL（往復177,740円〜、2027-01-02確認）
+    yuru_ragu_night:
+      out: { dep_time: "01:25", arr_time: "05:55", airline: "JAL", flight: "", duration: "約6時間30分" }

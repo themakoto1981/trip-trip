@@ -182,6 +182,41 @@ Vietjet Airは火・木・土・日運航。土曜発なら、有休を1日も�
 - 01:10　ダナン発（ベトナム航空 VN336、約4時間45分）
 - 07:55　関空着
 
+## おすすめ旅程（ゆる旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　羽田空港へ
+{% include transit-flight.html hub="hochiminh" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 06:30　入国審査のあと、国内線の乗継カウンターへ
+- 08:00　ホーチミン発（ベトナム航空、ダナン行き、約1時間20分）
+- 09:20　ダナン着
+- 09:45頃　Grabカーでホテルへ移動（所要約10〜15分）
+- 10:00頃　[A La Carte Danang Beach](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D569663)に荷物を預ける（ミーケービーチ沿い、4つ星ホテル）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D569663" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/569663/0/284b58efefa9b20383d4182b7e704be1.jpeg?va=1&ce=2&s=1024x768" alt="A La Carte Danang Beach" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:30　ミーケービーチでのんびり
+- 14:00　チェックイン
+- 17:00頃　Grabカーでホイアンへ（所要約45分）。旧市街のランタン夜市を散策し、名物バインミーで夕食
+- 21:00頃　ダナンへ戻り就寝
+
+## おすすめ旅程（らぐ旅向け／夜発・行きの日）
+
+**1日目（機内泊）**
+- 22:00　羽田空港へ
+{% include transit-flight.html hub="hochiminh" route="haneda" tier="yuru_ragu_night" dir="out" %}
+
+**2日目**
+- 06:30　入国審査のあと、国内線の乗継カウンターへ
+- 08:00　ホーチミン発（ベトナム航空、ダナン行き、約1時間20分）
+- 09:20　ダナン着
+- 09:45頃　Grabカーでホテルへ移動（所要約10〜15分）
+- 10:00頃　[ナマンリトリート（Naman Retreat）](https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D761550)に荷物を預ける（空港から車で15分、プライベートビーチを備えたウェルネス重視のラグジュアリーリゾート）
+  <a href="https://px.a8.net/svt/ejp?a8mat=4BEMLT+9T22IA+4X1W+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Faccom%2Fproperty%3FpropertyId%3D761550" rel="nofollow"><img src="https://pix8.agoda.net/hotelImages/761550/0/5e1ca2559e68a0a59b4c8f6a1e8ef106.jpeg?va=1&ce=2&s=1024x768" alt="Naman Retreat Da Nang" style="width:100%;max-width:420px;height:230px;object-fit:cover;border-radius:8px;margin:6px 0 10px;display:block;" loading="lazy"></a>
+- 10:30　ミーケービーチでのんびり
+- 14:00　チェックイン
+- 17:00頃　Grabカーでホイアンへ（所要約45分）。ランタンの旧市街を散策し、川沿いのレストランで夕食
+
 ## おすすめビーチ・スポット
 
 - **ミーケービーチ**：ダナンを代表する白砂のビーチ、ホテルが立ち並ぶリゾートエリア

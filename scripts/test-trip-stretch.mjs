@@ -23,6 +23,8 @@ const spots = [
 assert.equal(TS.isStayDay(phuket[1]), true);
 assert.equal(TS.isStayDay(phuket[0]), false);
 assert.equal(TS.isStayDay(phuket[3]), false);
+// 「ツアーに出発（…）」は移動日ではない（プーケットの2日目が移動日扱いになり、泊数も夜発も効かなかった）
+assert.equal(TS.isStayDay(day('2日目', '07:30　ホテルの送迎でピピ諸島のツアーに出発（シュノーケリング、昼食付き）')), true);
 assert.equal(TS.isStayDay(day('3日目（終日フリー）', '08:00　港へ移動してボートツアー')), true);
 // 島で過ごす日が2日なので縮められない。伸ばすのは3泊まで
 assert.deepEqual(TS.range(phuket, 4), { min: 4, max: 7 });
